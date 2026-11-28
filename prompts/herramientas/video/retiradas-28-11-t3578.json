@@ -520,5 +520,92 @@
   "conf": 2,
   "cab": "articulo 22",
   "id": "8-360"
+ },
+ {
+  "lote": "a7",
+  "i": 64,
+  "v": "v10",
+  "t": 7,
+  "refs": [
+   {
+    "n": "LOTC",
+    "art": "9"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. Respecto a la elección del Presidente del Tribunal Constitucional, señale la opción CORRECTA:",
+  "opciones": [
+   "En primera votación se requerirá la mayoría absoluta. Si ésta no se alcanzase se procederá a una segunda votación, en la que resultará elegido quien obtuviese mayor número de votos.",
+   "El Presidente del Tribunal Constitucional será nombrado por el Rey, a propuesta del Consejo General del Poder Judicial.",
+   "El nombre del elegido se elevará al Rey para su nombramiento por un período de tres años, expirado el cual no podrá ser reelegido hasta finalizar su mandato.",
+   "Todas las opciones son correctas. A (B a."
+  ],
+  "correcta": 0,
+  "lila": "Art. 9 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "Uno. El Tribunal en Pleno elige de entre sus miembros por votación secreta a su Presidente y propone al Rey su nombramiento. Dos. En primera votación se requerirá la mayoría absoluta. Si ésta no se alcanzase se procederá a una segunda votación, en la que resultará elegido quien obtuviese mayor número de votos. En caso de empate se efectuará una última votación y si éste se repitiese, será propuesto el de mayor antigüedad en el cargo y en caso de igualdad el de mayor edad. Tres. El nombre del elegido se elevará al Rey para su nombramiento por un período de tres años, expirado el cual podrá ser reelegido por una sola vez.",
+  "exp": "Es lo que dispone la elección en dos votaciones; nombra el Rey a propuesta del propio Pleno y cabe una reelección.",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "par": "8-1-0",
+  "pz": "a-9",
+  "conf": 2,
+  "cab": "articulo 9 presidente y vicepresidente",
+  "id": "7-212"
+ },
+ {
+  "lote": "a7",
+  "i": 81,
+  "v": "v11",
+  "t": 7,
+  "refs": [
+   {
+    "n": "LOH",
+    "art": "3"
+   }
+  ],
+  "pregunta": "Ley Orgánica de protección civil del derecho al honor. a la intimidad personal y familiar y a la propia imagen. Disposiciones generales. ¿Por quién deberá prestarse el consentimiento de los menores o incapaces?:",
+  "opciones": [
+   "Por ellos mismos si fueren mayores de catorce años, de acuerdo con la legislación civil.",
+   "Por ellos mismos si sus condiciones de madurez lo permiten, de acuerdo con la legislación civil.",
+   "Por escrito de su representante legal, quien estará obligado a poner en conocimiento previo del Ministerio Fiscal el consentimiento proyectado.",
+   "Si fueren menores de dieciséis años, por escrito de su representante legal, quien estará obligado a poner en conocimiento previo del Ministerio Fiscal el consentimiento proyectado."
+  ],
+  "correcta": 1,
+  "lila": "Art. 3 · Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen",
+  "rojo": "Uno. El consentimiento de los menores e incapaces deberá prestarse por ellos mismos si sus condiciones de madurez lo permiten, de acuerdo con la legislación civil. Dos. En los restantes casos, el consentimiento habrá de otorgarse mediante escrito por su representante legal, quien estará obligado a poner en conocimiento previo del Ministerio Fiscal el consentimiento proyectado. Si en el plazo de ocho días el Ministerio Fiscal se opusiere, resolverá el Juez.",
+  "exp": "Lo prestan ellos mismos si sus condiciones de madurez lo permiten, según la legislación civil.",
+  "apartado": "Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "par": "50-0",
+  "pz": "c-3",
+  "conf": 2,
+  "cab": "articulo 3 consentimiento de menores e incapaces",
+  "id": "7-228"
+ },
+ {
+  "lote": "a7",
+  "i": 115,
+  "v": "v12",
+  "t": 7,
+  "refs": [
+   {
+    "n": "LOH",
+    "art": "7"
+   }
+  ],
+  "pregunta": "Ley Orgánica de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen. De la protección civil del honor, de la intimidad y de la propia imagen. Tendrán la consideración de intromisiones ilegítimas en el ámbito de protección delimitado por la presente Ley:",
+  "opciones": [
+   "La utilización del delito por el condenado en sentencia penal firme para conseguir notoriedad pública, cuando ello suponga el menoscabo de la dignidad de las víctimas.",
+   "Todas las opciones son correctas.",
+   "La divulgación de datos falsos sobre los hechos delictivos, cuando ello suponga el menoscabo de la dignidad de las víctimas.",
+   "La imputación de hechos o la manifestación de juicios de valor a través de acciones o expresiones que de cualquier modo lesionen la dignidad de otra persona, menoscabando su fama."
+  ],
+  "correcta": 1,
+  "lila": "Art. 7 · Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen",
+  "rojo": "Tendrán la consideración de intromisiones ilegítimas en el ámbito de protección delimitado por el artículo segundo de esta Ley: 1. El emplazamiento en cualquier lugar de aparatos de escucha, de filmación, de dispositivos ópticos o de cualquier otro medio apto para grabar o reproducir la vida íntima de las personas. 2. La utilización de aparatos de escucha, dispositivos ópticos, o de cualquier otro medio para el conocimiento de la vida íntima de las personas o de manifestaciones o cartas privadas no destinadas a quien haga uso de tales medios, así como su grabación, registro o reproducción. 3. La divulgación de hechos relativos a la vida privada de una persona o familia que afecten a su reputación y buen nombre, así como la revelación o publicación del contenido de cartas, memorias u otros escritos personales de carácter íntimo. 4. La revelación de datos privados de una persona o familia conocidos a través de la actividad profesional u oficial de quien los revela. 5. La captación, reproducción o publicación por fotografía, filme, o cualquier otro procedimiento, de la imagen de una persona en lugares o momentos de su vida privada o fuera de ellos, salvo los casos previstos en el artículo octavo, dos. 6. La utilización del nombre, de la voz o de la imagen de una persona para fines publicitarios, comerciales o de naturaleza análoga. 7. La imputación de hechos o la manifestación de juicios de valor a través de acciones o expresiones que de cualquier modo lesionen la dignidad de otra persona, menoscabando su fama o atentando contra su propia estimación. 8. La utilización del delito por el condenado en sentencia penal firme para conseguir notoriedad pública u obtener provecho económico, o la divulgación de datos falsos sobre los hechos delictivos, cuando ello suponga el menoscabo de la dignidad de las víctimas.",
+  "exp": "Las tres conductas figuran en los apartados 7 y 8.",
+  "apartado": "Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "par": "54-8",
+  "pz": "c-7",
+  "conf": 2,
+  "cab": "articulo 7 intromisiones ilegitimas",
+  "id": "7-254"
  }
 ]

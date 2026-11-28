@@ -45,6 +45,9 @@
 | T07.2 - Derecho al honor, intimidad e imagen - parte 2 |  personas que desempeñen funciones que por su naturaleza necesiten el anonimato de la persona que las ejerza?: | la respuesta exige interpretar las opciones alteradas |
 | T07.2 - Derecho al honor, intimidad e imagen - parte 2 |  por sí o por su representante legal las citadas acciones por las circunstancias en que la lesión se produjo?: | ninguna opción reproduce el artículo 6 |
 | T07.2 - Derecho al honor, intimidad e imagen - parte 2 |  caso, la consideración de intromisiones ilegítimas en el ámbito de protección delimitado por la presente Ley: | «todas» depende de opciones recortadas |
+| T07.1 - Tribunal Constitucional - parte 2 |  Constitucional. Respecto a la elección del Presidente del Tribunal Constitucional, señale la opción CORRECTA: | alguna opción recortada también podría discutirse |
+| T07.2 - Derecho al honor, intimidad e imagen - parte 1 | ia imagen. Disposiciones generales. ¿Por quién deberá prestarse el consentimiento de los menores o incapaces?: | alguna opción recortada también podría discutirse |
+| T07.2 - Derecho al honor, intimidad e imagen - parte 2 | endrán la consideración de intromisiones ilegítimas en el ámbito de protección delimitado por la presente Ley: | alguna opción recortada también podría discutirse |
 
 ## Tema 8
 
