@@ -1,0 +1,1955 @@
+[
+ {
+  "lote": "a5",
+  "i": 3,
+  "v": "v04",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "42"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). El Supervisor Europeo de Protección de Datos garantizará que se lleve a cabo una auditoría de las actividades de tratamiento de datos personales de eu-Lisa con arreglo a las normas internacionales de auditoría aplicables, ¿cada cuánto tiempo?:",
+  "opciones": [
+   "Anualmente.",
+   "Cada cuatro años.",
+   "Cada tres años.",
+   "Cada cinco años."
+  ],
+  "correcta": 1,
+  "lila": "Art. 42.2 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "2. El Supervisor Europeo de Protección de Datos garantizará que, al menos cada cuatro años, se lleve a cabo una auditoría de las actividades de tratamiento de datos personales de eu-LISA con arreglo a las normas internacionales de auditoría aplicables. Se enviará un informe de la auditoría al Parlamento Europeo, al Consejo, a eu-LISA, a la Comisión y a las autoridades de control. Se brindará a eu-LISA la oportunidad de formular observaciones antes de que se adopten los informes.",
+  "exp": "La auditoría de las actividades de tratamiento de eu-LISA se hace al menos cada cuatro años.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "258-8-0",
+  "pz": "v-27",
+  "conf": 1,
+  "cab": "recuerda del temario reglamento vis r10 a r18",
+  "id": "5-512"
+ },
+ {
+  "lote": "a5",
+  "i": 4,
+  "v": "v04",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "9 undecies"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). ¿Quién definirá, establecerá, revisará y suprimirá los indicadores de riesgo específicos?:",
+  "opciones": [
+   "La unidad central del SEIAV, previa consulta al Consejo de Detección del VIS.",
+   "La unidad central del SEIAV, previa consulta al Supervisor Europeo de Protección de Datos.",
+   "El Consejo de Detección del VIS, previa consulta al Supervisor Europeo de Protección de Datos.",
+   "El Parlamento Europeo, previa consulta del Consejo de Detección del VIS."
+  ],
+  "correcta": 0,
+  "lila": "Art. 9 undecies.6 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "6. La unidad central del SEIAV definirá, establecerá, evaluará inicialmente, aplicará, evaluará posteriormente, revisará y suprimirá los indicadores de riesgo específicos previa consulta al Consejo de Detección del VIS.",
+  "exp": "Los indicadores los define, revisa y suprime la unidad central del SEIAV, previa consulta al Consejo de Detección del VIS.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "85-7-0",
+  "pz": "v-19",
+  "conf": 1.8333333333333335,
+  "cab": "articulo 9 undecies indicadores de riesgo especificos",
+  "id": "5-513"
+ },
+ {
+  "lote": "a5",
+  "i": 5,
+  "v": "v04",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "4"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Disposiciones generales. A los efectos del presente Reglamento, ¿qué se entenderá por «identificación»?:",
+  "opciones": [
+   "Los datos representados por letras, dígitos, caracteres especiales, espacios y signos de puntuación.",
+   "Todas las opciones son correctas.",
+   "El proceso de determinación de la identidad de una persona por comparación entre varias series de datos de una base de datos (control por comparación de varias muestras).",
+   "El proceso de comparación de series de datos para establecer la validez de una identidad declarada (control por comparación de dos muestras)."
+  ],
+  "correcta": 2,
+  "lila": "Art. 4 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "9. «verificación», el proceso de comparación de series de datos para establecer la validez de una identidad declarada (control por comparación de dos muestras); 10. «identificación», el proceso de determinación de la identidad de una persona por comparación entre varias series de datos de una base de datos (control por comparación de varias muestras);",
+  "exp": "La identificación compara varias series de datos de una base de datos (varias muestras); la comparación de dos muestras es la verificación.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "67-2",
+  "pz": "v-16",
+  "conf": 2,
+  "cab": "articulo 4 definiciones",
+  "id": "5-514"
+ },
+ {
+  "lote": "a5",
+  "i": 6,
+  "v": "v04",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "9 terdecies"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). ¿Por quién NO estará formado el Consejo de Orientación sobre Derechos Fundamentales del VIS?:",
+  "opciones": [
+   "Por el agente de derechos fundamentales de la Agencia Europea de la Guardia de Fronteras y Costas.",
+   "Por un representante del Supervisor Europeo de Protección de Datos.",
+   "Por un representante del foro consultivo sobre derechos fundamentales de la Agencia Europea de la Guardia de Fronteras y Costas.",
+   "Por un representante de la autoridad de protección de datos de cada Estado miembro."
+  ],
+  "correcta": 3,
+  "lila": "Art. 9 terdecies.1 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "1. Se crea un Consejo de Orientación sobre Derechos Fundamentales del VIS independiente con funciones consultivas y de evaluación. Sin perjuicio de sus competencias e independencia respectivas, estará formado por el agente de derechos fundamentales de la Agencia Europea de la Guardia de Fronteras y Costas, un representante del foro consultivo sobre derechos fundamentales de la Agencia Europea de la Guardia de Fronteras y Costas, un representante del Supervisor Europeo de Protección de Datos, un representante del Comité Europeo de Protección de Datos establecido en virtud del Reglamento (UE) 2016/679 y un representante de la Agencia de los Derechos Fundamentales de la Unión Europea.",
+  "exp": "No figura ningún representante de las autoridades de protección de datos de cada Estado miembro; las otras tres figuras sí forman parte.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "254-4-0",
+  "pz": "v-19",
+  "conf": 0.5714285714285714,
+  "cab": "articulo 4 creacion de la autoridad nacional del vis",
+  "id": "5-515"
+ },
+ {
+  "lote": "a5",
+  "i": 7,
+  "v": "v04",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "9 sexies"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Verificación manual de las respuestas positivas por parte de las autoridades designadas para el VIS. ¿En qué plazo la autoridad del SEIAV verificará, a partir de la notificación enviada por el VIS, si la identidad del solicitante registrada en el expediente de solicitud se corresponde con los datos de la lista de alerta rápida del SEIAV?:",
+  "opciones": [
+   "A la mayor brevedad posible.",
+   "En el plazo de dos días laborables a partir de la notificación enviada por el VIS.",
+   "En el plazo de dos días naturales a partir de la notificación enviada por el VIS.",
+   "En el plazo de 24 horas laborables a partir de la notificación enviada por el VIS."
+  ],
+  "correcta": 1,
+  "lila": "Art. 9 sexies.2 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "2. La unidad nacional del SEIAV correspondiente verificará, en un plazo de dos días laborables a partir de la notificación enviada por el VIS, si los datos registrados en el expediente de solicitud se corresponden con los datos de la lista de alerta rápida del SEIAV.",
+  "exp": "El plazo es de dos días laborables a partir de la notificación enviada por el VIS.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "81-4-0",
+  "pz": "v-19",
+  "conf": 2,
+  "cab": "articulo 9 sexies verificacion manual y seguimiento de las respuestas positivas en la lista de alerta rapida del seiav",
+  "id": "5-516"
+ },
+ {
+  "lote": "a5",
+  "i": 8,
+  "v": "v04",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "14"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Datos que se añadirán tras la prórroga del visado. En el expediente de solicitud también se indicarán los motivos de prórroga del visado. ¿Cuál de las siguientes opciones NO será un motivo para la prórroga del visado?:",
+  "opciones": [
+   "Fuerza mayor.",
+   "Razones personales graves.",
+   "Motivos humanitarios.",
+   "Motivos graves de salud."
+  ],
+  "correcta": 3,
+  "lila": "Art. 14.2 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "2. En el expediente de solicitud también se indicarán los motivos de prórroga del visado, que podrán ser uno o varios de los siguientes: a) fuerza mayor; b) motivos humanitarios; c) (Suprimido) d) razones personales graves.",
+  "exp": "Los motivos son fuerza mayor, motivos humanitarios y razones personales graves; no aparecen los motivos graves de salud.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "90-3",
+  "pz": "v-21",
+  "conf": 1.8285714285714287,
+  "cab": "articulo 14 datos que se anadiran tras la prorroga del visado",
+  "id": "5-517"
+ },
+ {
+  "lote": "a5",
+  "i": 9,
+  "v": "v04",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "26"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). ¿A quién incumbirá la supervisión de la infraestructura de comunicación entre el VIS central y las INU?:",
+  "opciones": [
+   "A cada Estado miembro.",
+   "A eu-Lisa.",
+   "A la autoridad de protección de datos.",
+   "A la Comisión."
+  ],
+  "correcta": 1,
+  "lila": "Art. 26.2 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "2. Incumbirán a eu-LISA las siguientes funciones relacionadas con la infraestructura de comunicación entre el VIS central y las INU: a) la supervisión; b) la seguridad; c) la coordinación de las relaciones entre los Estados miembros y el proveedor; d) las funciones relativas a la ejecución del presupuesto; e) la adquisición y renovación; f) las cuestiones contractuales.",
+  "exp": "La supervisión de esa infraestructura de comunicación incumbe a eu-LISA.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "127-1",
+  "pz": "v-23",
+  "conf": 1.9090909090909092,
+  "cab": "articulo 26 gestion operativa",
+  "id": "5-518"
+ },
+ {
+  "lote": "a5",
+  "i": 10,
+  "v": "v04",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "42"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). El Supervisor Europeo de Protección de Datos se encargará de supervisar las actividades de tratamiento de datos personales de _____________ en virtud del presente Reglamento y de garantizar que dichas actividades se lleven a cabo de conformidad con lo dispuesto en el presente Reglamento. Señale la opción INCORRECTA:",
+  "opciones": [
+   "La Agencia Europea de la Guardia de Fronteras y Costas.",
+   "Los Estados miembro.",
+   "Europol.",
+   "Eu-Lisa."
+  ],
+  "correcta": 1,
+  "lila": "Art. 42.1 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "1. El Supervisor Europeo de Protección de Datos se encargará de supervisar las actividades de tratamiento de datos personales de eu-LISA, Europol y la Agencia Europea de la Guardia de Fronteras y Costas en virtud del presente Reglamento y de garantizar que dichas actividades se lleven a cabo de conformidad con lo dispuesto en el presente Reglamento y en el Reglamento (UE) 2018/1725 o, por lo que respecta a Europol, en el Reglamento (UE) 2016/794.",
+  "exp": "El Supervisor Europeo supervisa los tratamientos de eu-LISA, Europol y la Agencia Europea de la Guardia de Fronteras y Costas, no los de los Estados miembros.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "147-0-0",
+  "pz": "v-27",
+  "conf": 2,
+  "cab": "articulo 42 supervision por parte del supervisor europeo de proteccion de datos",
+  "id": "5-519"
+ },
+ {
+  "lote": "a5",
+  "i": 11,
+  "v": "v04",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "2"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Disposiciones generales. Señale la opción INCORRECTA. ¿cuál será el objetivo del VIS?:",
+  "opciones": [
+   "Mejorar la política común de visados para estancias de larga duración.",
+   "Mejorar la aplicación de la política común de visados para estancias de corta duración.",
+   "La consulta entre las autoridades competentes en materia de visados, facilitando el intercambio de datos entre los Estados miembros sobre las solicitudes y sobre las decisiones correspondientes.",
+   "La cooperación consular."
+  ],
+  "correcta": 0,
+  "lila": "Art. 2.1 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "1. El VIS tendrá por objetivo mejorar la aplicación de la política común de visados para estancias de corta duración, la cooperación consular y la consulta entre las autoridades competentes en materia de visados, facilitando el intercambio de datos entre los Estados miembros sobre las solicitudes y sobre las decisiones correspondientes, a fin de: a) facilitar el procedimiento de solicitud de visados; b) impedir que se incumplan los criterios para determinar el Estado miembro responsable del examen de la solicitud de visado; c) facilitar la lucha contra el fraude; d) facilitar los controles en los pasos fronterizos exteriores y en el territorio de los Estados miembros; e) prestar asistencia en la identificación y el retorno de cualquier persona que no cumpla o haya dejado de cumplir las condiciones de entrada, estancia o residencia en el territorio de los Estados miembros; f) prestar asistencia en la identificación de las personas que se encuentren en las circunstancias específicas a que se refiere el artículo 22 septdecies; g) facilitar la aplicación del Reglamento (UE) n.º 604/2013 del Parlamento Europeo y del Consejo y de la Directiva 2013/32/UE del Parlamento Europeo y del Consejo; h) contribuir a la prevención, detección e investigación de los delitos de terrorismo u otros delitos graves; i) contribuir a la prevención de las amenazas contra la seguridad interior de cualquiera de los Estados miembros; j) contribuir a la correcta identificación de las personas; k) apoyar los objetivos del Sistema de Información de Schengen (SIS) en relación con las descripciones de nacionales de terceros países que sean objeto de una denegación de entrada, personas buscadas para su detención a efectos de entrega o extradición, personas desaparecidas o personas vulnerables, personas cuya presencia se necesita para que presten asistencia en un procedimiento judicial y personas a efectos de controles discretos, controles de investigación o controles específicos.",
+  "exp": "La mejora de la política de visados se refiere a las estancias de corta duración, no a las de larga duración.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "65-0",
+  "pz": "v-15",
+  "conf": 1.7272727272727273,
+  "cab": "articulo 2 objetivo",
+  "id": "5-520"
+ },
+ {
+  "lote": "a5",
+  "i": 12,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "9"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Datos que se introducirán con motivo de la solicitud. Señale la opción INCORRECTA. ¿Qué datos introducirá la autoridad competente en materia de visados en el expediente de solicitud?:",
+  "opciones": [
+   "Información sobre la situación del expediente, con la indicación de que se ha solicitado el visado.",
+   "La autoridad ante la que se ha presentado la solicitud, sin incluir su ubicación, indicando si la solicitud se ha presentado ante dicha autoridad en representación de otro Estado miembro.",
+   "Una copia electrónica de la página de datos personales del documento de viaje y, en su caso, de los datos cargados de conformidad con el Reglamento (CE) no 810/2009.",
+   "Número de expediente."
+  ],
+  "correcta": 1,
+  "lila": "Art. 9 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "La autoridad competente en materia de visados introducirá en el expediente de solicitud los datos siguientes: 1. número de expediente; 2. información sobre la situación del expediente, con la indicación de que se ha solicitado el visado; 3. autoridad ante la que se ha presentado la solicitud, incluida su ubicación, indicando si la solicitud se ha presentado ante dicha autoridad en representación de otro Estado miembro; 7. una copia electrónica de la página de datos personales del documento de viaje y, en su caso, de los datos cargados de conformidad con el artículo 12, apartado 6, párrafo segundo, del Reglamento (CE) n.º 810/2009.",
+  "exp": "La autoridad ante la que se presenta la solicitud se registra incluida su ubicación. Las demás son datos del artículo.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "76-0",
+  "pz": "v-19",
+  "conf": 2,
+  "cab": "articulo 9 datos que se introduciran con motivo de la solicitud",
+  "id": "5-521"
+ },
+ {
+  "lote": "a5",
+  "i": 13,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "45 quater"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). ¿Quién será responsable de la seguridad de la pasarela para los transportistas, de la seguridad de los datos personales que contenga y del proceso de extracción de datos personales para su incorporación a la base de datos separada solo de lectura?:",
+  "opciones": [
+   "Los Estados miembros.",
+   "La Comisión junto con los Estados miembros.",
+   "La Comisión.",
+   "Eu-Lisa."
+  ],
+  "correcta": 3,
+  "lila": "Art. 45 quater.6 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "6. La pasarela para los transportistas utilizará una base de datos separada solo de lectura, que se actualizará diariamente mediante la extracción unidireccional del subconjunto mínimo necesario de datos del VIS. Por su parte, eu-LISA será la responsable de la seguridad de la pasarela para los transportistas, de la seguridad de los datos personales que contenga y del proceso de extracción de datos personales para su incorporación a la base de datos separada solo de lectura.",
+  "exp": "La seguridad de la pasarela, de sus datos y de la extracción corresponde a eu-LISA.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "152-8-0",
+  "pz": "v-27",
+  "conf": 2,
+  "cab": "articulo 45 quater acceso a los datos para su verificacion por los transportistas",
+  "id": "5-522"
+ },
+ {
+  "lote": "a5",
+  "i": 14,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "9 ter"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Disposiciones específicas aplicables a los miembros de la familia de ciudadanos de la Unión o de nacionales de terceros países que disfruten del derecho de libre circulación con arreglo al Derecho de la Unión. ¿Qué NO verificará el VIS?:",
+  "opciones": [
+   "Si consta que el solicitante ha sobrepasado un período de estancia autorizada, o que lo hizo en el pasado, como resultado de una consulta del SES.",
+   "Si el solicitante corresponde a una persona cuyos datos no están registrados en el sistema Eurodac.",
+   "Todas las opciones son incorrectas.",
+   "La comprobación de que no existen indicios concretos ni motivos razonables basados en indicios concretos para concluir que la presencia de dicho nacional de un tercer país en el territorio de los Estados miembros supone un riesgo para la seguridad o un riesgo elevado de epidemia."
+  ],
+  "correcta": 0,
+  "lila": "Art. 9 ter.2 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "2. El VIS no verificará: a) si consta que el solicitante ha sobrepasado un período de estancia autorizada, o que lo hizo en el pasado, como resultado de una consulta del SES; b) si el solicitante corresponde a una persona cuyos datos están registrados en el sistema Eurodac.",
+  "exp": "El VIS no verifica si consta que el solicitante ha sobrepasado un período de estancia autorizada según el SES. La comprobación de riesgos para la seguridad o de epidemia sí se hace, y respecto de Eurodac lo excluido es comprobar si sus datos están registrados.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "78-3",
+  "pz": "v-19",
+  "conf": 2,
+  "cab": "articulo 9 ter consultas y verificaciones",
+  "id": "5-523"
+ },
+ {
+  "lote": "a5",
+  "i": 15,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "2 bis"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Disposiciones generales. ¿Dónde estará ubicado el Sistema central del VIS?:",
+  "opciones": [
+   "Sankt Johann im Pongau (Austria).",
+   "Bruselas (Bélgica).",
+   "Estrasburgo (Francia).",
+   "Varsovia (Polonia)."
+  ],
+  "correcta": 2,
+  "lila": "Art. 2 bis.3 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "3. El sistema central del VIS realizará funciones de supervisión y gestión técnicas y dispondrá de un sistema central del VIS de reserva capaz de realizar todas las funciones del sistema central del VIS en caso de fallo de dicho sistema. El sistema central del VIS estará ubicado en Estrasburgo (Francia) y habrá un sistema central del VIS de reserva ubicado en Sankt Johann im Pongau (Austria).",
+  "exp": "El sistema central está en Estrasburgo; el de reserva, en Sankt Johann im Pongau.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "66-0",
+  "pz": "v-15",
+  "conf": 1.0410958904109588,
+  "cab": "articulo 2 bis arquitectura",
+  "id": "5-524"
+ },
+ {
+  "lote": "a5",
+  "i": 17,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "51"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Entrada en vigor y aplicación. Respecto a la aplicación del presente reglamente, señala la opción CORRECTA:",
+  "opciones": [
+   "Será obligatorio en los términos en que el Estado miembro respectivo haya suscrito el instrumento de adhesión.",
+   "Será obligatorio en todos sus elementos y directamente aplicable en cada Estado miembro, salvo en aquellos Estados que hubieren decidido no suscribirse al mismo.",
+   "Será obligatorio en todos sus elementos y directamente aplicable a cada Estado miembro que lo haya suscrito.",
+   "Será obligatorio en todos sus elementos y directamente aplicable en cada Estado miembro. B (9) 6."
+  ],
+  "correcta": 3,
+  "lila": "Art. 51 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "El presente Reglamento será obligatorio en todos sus elementos y directamente aplicable en cada Estado miembro, de conformidad con el Tratado constitutivo de la Comunidad Europea. Hecho en Estrasburgo, el 9 de julio de 2008.",
+  "exp": "El Reglamento es obligatorio en todos sus elementos y directamente aplicable en cada Estado miembro.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "257-0-0",
+  "pz": "v-27",
+  "conf": 0.3333333333333333,
+  "cab": "recuerda del temario reglamento ue 2018/1861 sis r1 a r9",
+  "id": "5-525"
+ },
+ {
+  "lote": "a5",
+  "i": 18,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "2 bis"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Ubicación del VIS. Señale la opción CORRECTA:",
+  "opciones": [
+   "El sistema central del VIS y un sistema central de reserva estarán ubicados en Estrarburgo (Francia).",
+   "El sistema central del VIS estará ubicado en Sankt Johann im Pongau (Austria).",
+   "El sistema central del VIS estará ubicado en Estrasburgo (Francia).",
+   "Habrá un sistema central del VIS de reserva ubicado en Estrasburgo (Francia)."
+  ],
+  "correcta": 2,
+  "lila": "Art. 2 bis.3 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "3. El sistema central del VIS realizará funciones de supervisión y gestión técnicas y dispondrá de un sistema central del VIS de reserva capaz de realizar todas las funciones del sistema central del VIS en caso de fallo de dicho sistema. El sistema central del VIS estará ubicado en Estrasburgo (Francia) y habrá un sistema central del VIS de reserva ubicado en Sankt Johann im Pongau (Austria).",
+  "exp": "Solo el sistema central está en Estrasburgo; el de reserva está en Sankt Johann im Pongau (Austria).",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "66-0",
+  "pz": "v-15",
+  "conf": 1.5714285714285714,
+  "cab": "articulo 2 bis arquitectura",
+  "id": "5-526"
+ },
+ {
+  "lote": "a5",
+  "i": 19,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "34"
+   },
+   {
+    "n": "VIS",
+    "art": "34"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Conservación de registros por parte de cada Estado miembro, la Agencia Europea de la Guardia de Fronteras y Costas y eu-Lisa. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Los registros se protegerán con medidas adecuadas contra todo acceso o modificación no autorizados, y se suprimirán transcurrido un período de un año desde la expiración del período de retención, cuando no se requieran para procedimientos de supervisión ya en curso.",
+   "Cada Estado miembro, la Agencia Europea de la Guardia de Fronteras y Costas y eu-Lisa conservarán registros de todas sus operaciones de tratamiento de datos en el VIS.",
+   "En los registros se indicarán, entre otros, las huellas dactilares, en el caso de que sea jurídicamente posible.",
+   "Los registros conservados únicamente se emplearán para supervisar la admisibilidad del tratamiento de datos y para garantizar la seguridad de los datos."
+  ],
+  "correcta": 2,
+  "lila": "Art. 34.1 y Art. 34.4 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "Art. 34.1. 1. Cada Estado miembro, la Agencia Europea de la Guardia de Fronteras y Costas y eu-LISA conservarán registros de todas sus operaciones de tratamiento de datos en el VIS. En dichos registros se indicarán: a) el motivo del acceso; b) la fecha y la hora; c) el tipo de datos consignados; d) el tipo de datos utilizados para la búsqueda, y e) el nombre de la autoridad que haya introducido o extraído los datos. Además, cada Estado miembro llevará registros del personal debidamente autorizado para introducir o extraer datos del VIS.<br>Art. 34.4. 4. Los registros conservados con arreglo al presente artículo únicamente se emplearán para supervisar la admisibilidad del tratamiento de datos y para garantizar la seguridad de los datos. Los registros se protegerán con medidas adecuadas contra todo acceso o modificación no autorizados, se suprimirán transcurrido un período de un año desde la expiración del período de retención a que se refiere el artículo 23, cuando no se requieran para procedimientos de supervisión ya en curso.",
+  "exp": "Entre lo que indican los registros no figuran las huellas dactilares. Las otras tres reproducen el artículo 34.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "138-2",
+  "pz": "v-26",
+  "conf": 1.9333333333333333,
+  "cab": "articulo 34 conservacion de registros",
+  "id": "5-527"
+ },
+ {
+  "lote": "a5",
+  "i": 20,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "2 bis"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Disposiciones generales. En referencia a las interfaces nacionales uniformes (INU), ¿Cuántas interfaces nacionales uniformes (INU), habrá en cada Estado miembro, basadas en especificaciones técnicas comunes e idénticas para todos los Estados miembros, que permitan la conexión del sistema central del VIS con las infraestructuras nacionales en los Estados miembros?:",
+  "opciones": [
+   "Al menos una.",
+   "Al menos tres.",
+   "Al menos cuatro.",
+   "Al menos dos."
+  ],
+  "correcta": 3,
+  "lila": "Art. 2 bis.2 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "2. Habrá al menos dos de las INU a que se refiere el apartado 1, letra c), por Estado miembro, que proporcionarán la conexión física entre los Estados miembros y la red física del VIS. La conexión a través de la infraestructura de comunicación a que se refiere el apartado 1, letra d), será cifrada. Las INU estarán ubicadas en locales del Estado miembro. Las INU se utilizarán exclusivamente para los fines establecidos en los actos legislativos de la Unión.",
+  "exp": "Habrá al menos dos interfaces nacionales uniformes por Estado miembro.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "86-5-0",
+  "pz": "v-15",
+  "conf": 1,
+  "cab": "articulo 9 duodecies consejo de deteccion del vis",
+  "id": "5-528"
+ },
+ {
+  "lote": "a5",
+  "i": 21,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "28"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Relación con los sistemas nacionales. Antes de quedar autorizado a tratar los datos almacenados en el VIS, el personal de las autoridades que tengan derecho de acceso al VIS, ¿sobre qué recibirán una formación adecuada?:",
+  "opciones": [
+   "Normas de protección de datos.",
+   "Normas de seguridad de datos.",
+   "Todas las opciones son correctas.",
+   "Será informado de los delitos y sanciones penales pertinentes."
+  ],
+  "correcta": 2,
+  "lila": "Art. 28.5 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "5. Antes de quedar autorizado a tratar los datos almacenados en el VIS, el personal de las autoridades que tengan derecho de acceso al VIS recibirá la formación adecuada sobre normas de seguridad y protección de datos y será informado de los delitos y sanciones penales pertinentes.",
+  "exp": "La formación versa sobre normas de seguridad y de protección de datos, y se informa de los delitos y sanciones penales pertinentes.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "130-3-0",
+  "pz": "v-25",
+  "conf": 2,
+  "cab": "articulo 28 relacion con los sistemas nacionales",
+  "id": "5-529"
+ },
+ {
+  "lote": "a5",
+  "i": 22,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "50"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Supervisión y evaluación. ¿Cada cuánto tiempo presentará euLISA al Parlamento Europeo, al Consejo y a la Comisión un informe sobre el funcionamiento técnico del VIS, con inclusión de su seguridad y costes?:",
+  "opciones": [
+   "Anualmente.",
+   "Cada dos años.",
+   "Cada tres años.",
+   "Cada cuatro años."
+  ],
+  "correcta": 1,
+  "lila": "Art. 50.3 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "3. Cada dos años, eu-LISA presentará al Parlamento Europeo, al Consejo y a la Comisión un informe sobre el funcionamiento técnico del VIS, con inclusión de su seguridad y costes. El informe contendrá asimismo, una vez que la tecnología esté en uso, una evaluación del uso de imágenes faciales para identificar a las personas, incluida una evaluación de las dificultades encontradas.",
+  "exp": "El informe sobre el funcionamiento técnico se presenta cada dos años.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "159-1-0",
+  "pz": "v-27",
+  "conf": 2,
+  "cab": "articulo 50 supervision y evaluacion",
+  "id": "5-530"
+ },
+ {
+  "lote": "a5",
+  "i": 24,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "2 bis"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). El VIS se basará en una arquitectura centralizada y consistirá en, entre otros, una infraestructura de comunicación segura entre el sistema central del VIS y... Señale la opción INCORRECTA:",
+  "opciones": [
+   "El mecanismo de consulta.",
+   "Las infraestructuras centrales del portal europeo de búsqueda (PEB).",
+   "El RCDI.",
+   "El servicio de correspondencia biométrica compartido."
+  ],
+  "correcta": 0,
+  "lila": "Art. 2 bis.1 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "1. El VIS se basará en una arquitectura centralizada y consistirá en: a) el registro común de datos de identidad (RCDI) establecido por el artículo 17, apartado 1, del Reglamento (UE) 2019/817; b) un sistema de información central (el «sistema central del VIS»); c) interfaces nacionales uniformes (INU) en cada Estado miembro, basadas en especificaciones técnicas comunes e idénticas para todos los Estados miembros, que permitan la conexión del sistema central del VIS con las infraestructuras nacionales en los Estados miembros; d) una infraestructura de comunicación entre el sistema central del VIS y las INU; e) un canal seguro de comunicación entre el sistema central del VIS y el sistema central del Sistema de Entradas y Salidas (SES); f) una infraestructura de comunicación segura entre el sistema central del VIS y i) las infraestructuras centrales del portal europeo de búsqueda (PEB) creado en virtud del artículo 6 del Reglamento (UE) 2019/817, ii) el servicio de correspondencia biométrica compartido establecido por el artículo 12 del Reglamento (UE) 2019/817, iii) el RCDI, y iv) el detector de identidades múltiples establecido en virtud del artículo 25 del Reglamento (UE) 2019/817; f bis) Plataforma de solicitud de visados de la UE (en lo sucesivo, «PSV de la UE»); g) un mecanismo de consulta sobre las solicitudes y el intercambio de información entre las autoridades competentes en materia de visados (VISMail); h) una pasarela para los transportistas; i) un servicio web seguro que permita la comunicación entre el sistema central del VIS, por una parte, y la pasarela para los transportistas y los sistemas internacionales (bases de datos de Interpol), por otra; j) un repositorio de datos para la presentación de informes y estadísticas.",
+  "exp": "El mecanismo de consulta es otro componente del VIS; la infraestructura segura une el sistema central con el PEB, el servicio de correspondencia biométrica, el RCDI y el detector de identidades múltiples.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "66-0",
+  "pz": "v-15",
+  "conf": 2,
+  "cab": "articulo 2 bis arquitectura",
+  "id": "5-531"
+ },
+ {
+  "lote": "a5",
+  "i": 25,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "32 bis"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Señale la opción INCORRECTA. ¿A quién se facilitará la información relativa a cualquier incidente de seguridad que repercuta o pueda tener repercusiones sobre el funcionamiento del VIS o sobre la disponibilidad, integridad y confidencialidad de los datos?:",
+  "opciones": [
+   "A Eu-Lisa.",
+   "A la Agencia Europea Guardia de Fronteras y Costas, en caso de que se vea afectada.",
+   "A la Comisión.",
+   "A los Estados Miembros, en caso de que se vean afectados."
+  ],
+  "correcta": 0,
+  "lila": "Art. 32 bis.4 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "4. Se facilitará a la Comisión y, en caso de que se vean afectados, a los Estados miembros, a Europol y a la Agencia Europea de la Guardia de Fronteras y Costas, la información relativa a cualquier incidente de seguridad que tenga o pueda tener repercusiones sobre el funcionamiento del VIS o sobre la disponibilidad, integridad y confidencialidad de los datos del VIS. Estos incidentes se comunicarán también a los Estados miembros, en cumplimiento del plan de gestión de incidentes que suministre eu-LISA.",
+  "exp": "La información se facilita a la Comisión y, si se ven afectados, a los Estados miembros, Europol y la Agencia de la Guardia de Fronteras y Costas; eu-LISA no figura como destinataria.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "136-2",
+  "pz": "v-25",
+  "conf": 2,
+  "cab": "articulo 32 bis incidentes de seguridad",
+  "id": "5-532"
+ },
+ {
+  "lote": "a5",
+  "i": 26,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "2"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Señale la opción INCORRECTA. El VIS tendrá por objetivo mejorar la aplicación de la política común de visados para estancias de corta duración, la cooperación consular y la consulta entre las autoridades competentes en materia de visados, facilitando el intercambio de datos entre los Estados miembros sobre las solicitudes y sobre las decisiones correspondientes. ¿Con qué fines?:",
+  "opciones": [
+   "Facilitar el procedimiento de solicitud de visados.",
+   "Facilitar la lucha contra el fraude.",
+   "Impedir que se incumplan los criterios para determinar el Estado miembro responsable del examen de la solicitud de visado.",
+   "Contribuir a la prevención de las amenazas contra la seguridad exterior de cualquiera de los Estados miembros."
+  ],
+  "correcta": 3,
+  "lila": "Art. 2.1 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "1. El VIS tendrá por objetivo mejorar la aplicación de la política común de visados para estancias de corta duración, la cooperación consular y la consulta entre las autoridades competentes en materia de visados, facilitando el intercambio de datos entre los Estados miembros sobre las solicitudes y sobre las decisiones correspondientes, a fin de: a) facilitar el procedimiento de solicitud de visados; b) impedir que se incumplan los criterios para determinar el Estado miembro responsable del examen de la solicitud de visado; c) facilitar la lucha contra el fraude; d) facilitar los controles en los pasos fronterizos exteriores y en el territorio de los Estados miembros; e) prestar asistencia en la identificación y el retorno de cualquier persona que no cumpla o haya dejado de cumplir las condiciones de entrada, estancia o residencia en el territorio de los Estados miembros; f) prestar asistencia en la identificación de las personas que se encuentren en las circunstancias específicas a que se refiere el artículo 22 septdecies; g) facilitar la aplicación del Reglamento (UE) n.º 604/2013 del Parlamento Europeo y del Consejo y de la Directiva 2013/32/UE del Parlamento Europeo y del Consejo; h) contribuir a la prevención, detección e investigación de los delitos de terrorismo u otros delitos graves; i) contribuir a la prevención de las amenazas contra la seguridad interior de cualquiera de los Estados miembros; j) contribuir a la correcta identificación de las personas; k) apoyar los objetivos del Sistema de Información de Schengen (SIS) en relación con las descripciones de nacionales de terceros países que sean objeto de una denegación de entrada, personas buscadas para su detención a efectos de entrega o extradición, personas desaparecidas o personas vulnerables, personas cuya presencia se necesita para que presten asistencia en un procedimiento judicial y personas a efectos de controles discretos, controles de investigación o controles específicos.",
+  "exp": "El objetivo se refiere a las amenazas contra la seguridad interior, no exterior.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "65-1",
+  "pz": "v-15",
+  "conf": 2,
+  "cab": "articulo 2 objetivo",
+  "id": "5-533"
+ },
+ {
+  "lote": "a5",
+  "i": 27,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "9 duodecies"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Se crea un Consejo de Detección del VIS en la Agencia Europea de la Guardia de Fronteras y Costas con funciones:",
+  "opciones": [
+   "De evaluación.",
+   "Administrativas.",
+   "Consultivas.",
+   "Decisorias."
+  ],
+  "correcta": 2,
+  "lila": "Art. 9 duodecies.1 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "1. Se crea un Consejo de Detección del VIS con funciones consultivas en la Agencia Europea de la Guardia de Fronteras y Costas. Estará integrado por un representante de la autoridad central competente en materia de visados de cada Estado miembro, de la Agencia Europea de la Guardia de Fronteras y Costas y de Europol.",
+  "exp": "El Consejo de Detección del VIS tiene funciones consultivas.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "86-0",
+  "pz": "v-19",
+  "conf": 2,
+  "cab": "articulo 9 duodecies consejo de deteccion del vis",
+  "id": "5-534"
+ },
+ {
+  "lote": "a5",
+  "i": 29,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "23"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Período de conservación de los datos almacenados. Señale la opción INCORRECTA. Cada expediente de solicitud se almacenará en el VIS durante cinco años como máximo. ¿Cuándo comenzará dicho periodo?:",
+  "opciones": [
+   "En la fecha de denegación del expediente de solicitud en el VIS, cuando se haya retirado y archivado la solicitud.",
+   "En la fecha de expiración del visado, del visado para estancia de larga duración o del permiso de residencia, cuando se haya expedido un visado, un visado para estancia de larga duración o un permiso de residencia.",
+   "En la fecha de la decisión de la autoridad responsable cuando se haya denegado, retirado o anulado un visado, un visado para estancia de larga duración o un permiso de residencia, según proceda.",
+   "En la nueva fecha de expiración del visado, del visado para estancia de larga duración o del permiso de residencia, cuando se haya prorrogado o renovado un visado, un visado para estancia de larga duración o un permiso de residencia."
+  ],
+  "correcta": 0,
+  "lila": "Art. 23.1 y 2 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "1. Cada expediente de solicitud se almacenará en el VIS durante cinco años como máximo, sin perjuicio de la supresión a que se refieren los artículos 24 y 25 y de la conservación de los registros a que se refiere el artículo 34. 2. Dicho período comenzará: a) en la fecha de expiración del visado, del visado para estancia de larga duración o del permiso de residencia, cuando se haya expedido un visado, un visado para estancia de larga duración o un permiso de residencia; b) en la nueva fecha de expiración del visado, del visado para estancia de larga duración o del permiso de residencia, cuando se haya prorrogado o renovado un visado, un visado para estancia de larga duración o un permiso de residencia; c) en la fecha de creación del expediente de solicitud en el VIS, cuando se haya retirado y archivado la solicitud; d) en la fecha de la decisión de la autoridad responsable cuando se haya denegado, retirado o anulado un visado, un visado para estancia de larga duración o un permiso de residencia, según proceda.",
+  "exp": "Cuando la solicitud se retira y archiva, el plazo empieza en la fecha de creación del expediente, no en la de denegación.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "124-0-0",
+  "pz": "v-23",
+  "conf": 1.9444444444444444,
+  "cab": "articulo 23 periodo de conservacion de los datos almacenados",
+  "id": "5-535"
+ },
+ {
+  "lote": "a5",
+  "i": 30,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "7"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). ¿Cómo será el interés superior del niño de los Estados miembros en todos los procedimientos con arreglo al presente Reglamento, de conformidad con las garantías establecidas en la Convención de las Naciones Unidas sobre los Derechos del Niño?:",
+  "opciones": [
+   "Será un principio del ordenamiento jurídico.",
+   "Será una consideración primordial.",
+   "No será una consideración principal.",
+   "Será una consideración secundaria."
+  ],
+  "correcta": 1,
+  "lila": "Art. 7.3 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "3. El interés superior del niño será una consideración primordial de los Estados miembros en todos los procedimientos con arreglo al presente Reglamento, de conformidad con las garantías establecidas en la Convención de las Naciones Unidas sobre los Derechos del Niño. Se tendrán en cuenta el bienestar, la seguridad y la protección del menor, especialmente cuando exista el riesgo de que este sea víctima de la trata de seres humanos.",
+  "exp": "El interés superior del niño es una consideración primordial.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "70-3-0",
+  "pz": "v-17",
+  "conf": 2,
+  "cab": "articulo 7 principios generales",
+  "id": "5-536"
+ },
+ {
+  "lote": "a5",
+  "i": 32,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "7"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). El interés superior del niño será una consideración primordial de los Estados miembros en todos los procedimientos con arreglo al presente Reglamento, de conformidad con las garantías establecidas en la Convención de las Naciones Unidas sobre los Derechos del Niño. Se tendrán en cuenta el bienestar, la seguridad y la protección del menor, ¿pero especialmente cuando?:",
+  "opciones": [
+   "Cuando exista el riesgo de que este sea víctima de delitos de lesa humanidad.",
+   "Cuando exista el riesgo de que este sea víctima de la trata de seres humanos.",
+   "Cuando exista el riesgo de que este sea víctima de cualquier delito grave.",
+   "Cuando exista el riesgo de que este sea víctima del delito de genocidio."
+  ],
+  "correcta": 1,
+  "lila": "Art. 7.3 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "3. El interés superior del niño será una consideración primordial de los Estados miembros en todos los procedimientos con arreglo al presente Reglamento, de conformidad con las garantías establecidas en la Convención de las Naciones Unidas sobre los Derechos del Niño. Se tendrán en cuenta el bienestar, la seguridad y la protección del menor, especialmente cuando exista el riesgo de que este sea víctima de la trata de seres humanos.",
+  "exp": "Se tiene en cuenta especialmente cuando exista riesgo de que sea víctima de la trata de seres humanos.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "70-3",
+  "pz": "v-17",
+  "conf": 2,
+  "cab": "articulo 7 principios generales",
+  "id": "5-537"
+ },
+ {
+  "lote": "a5",
+  "i": 33,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "28"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Conservación y modificación de los datos. Señale la opción INCORRECTA. Los Estados miembros serán responsables de:",
+  "opciones": [
+   "La organización, gestión, funcionamiento y mantenimiento de su sistema nacional.",
+   "La gestión y las disposiciones oportunas para el acceso al VIS del personal debidamente autorizado de las autoridades competentes nacionales, de conformidad con el presente Reglamento, y de establecer y actualizar periódicamente la lista de dicho personal y sus cualificaciones profesionales.",
+   "El desarrollo del sistema nacional y su adaptación al VIS.",
+   "Sufragar los costes de los sistemas nacionales y los costes de su conexión a la INU, sin incluir los costes de funcionamiento e inversión de la infraestructura de comunicación entre la INU y el sistema nacional."
+  ],
+  "correcta": 3,
+  "lila": "Art. 28.4 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "4. Los Estados miembros serán responsables: a) el desarrollo del sistema nacional y su adaptación al VIS; b) de la organización, gestión, funcionamiento y mantenimiento de su sistema nacional; c) de la gestión y las disposiciones oportunas para el acceso al VIS del personal debidamente autorizado de las autoridades competentes nacionales, de conformidad con el presente Reglamento, y de establecer y actualizar periódicamente la lista de dicho personal y sus cualificaciones profesionales; d) de sufragar los costes de los sistemas nacionales y los costes de su conexión a la INU, incluidos los costes de funcionamiento e inversión de la infraestructura de comunicación entre la INU y el sistema nacional.",
+  "exp": "Los costes que sufragan los Estados incluyen los de funcionamiento e inversión de la infraestructura entre la INU y el sistema nacional.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "130-1",
+  "pz": "v-25",
+  "conf": 1.9,
+  "cab": "articulo 28 relacion con los sistemas nacionales",
+  "id": "5-538"
+ },
+ {
+  "lote": "a5",
+  "i": 34,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "22 quindecies"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Procedimiento de acceso a datos del VIS con fines policiales. En caso de urgencia excepcional, cuando se necesite prevenir un peligro inminente para la vida de una persona asociado a un delito de terrorismo u otro delito grave, el punto de acceso central tramitará las solicitudes de inmediato y verificará únicamente a posteriori si se cumplen todas las condiciones de acceso a los datos del VIS, incluida la existencia real de un caso de urgencia. En cualquier caso, ¿cuándo se llevará a cabo la verificación a posteriori?:",
+  "opciones": [
+   "En un plazo máximo de siete días laborables desde la fecha de tramitación de la solicitud.",
+   "En un plazo máximo de tres días laborables desde la fecha de tramitación de la solicitud.",
+   "En un plazo máximo de catorce días laborables desde la fecha de tramitación de la solicitud.",
+   "En un plazo máximo de cinco días laborables desde la fecha de tramitación de la solicitud."
+  ],
+  "correcta": 0,
+  "lila": "Art. 22 quindecies.2 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "2. En caso de urgencia excepcional, cuando se necesite prevenir un peligro inminente para la vida de una persona asociado a un delito de terrorismo u otro delito grave, el punto de acceso central tramitará las solicitudes de inmediato y verificará únicamente a posteriori si se cumplen todas las condiciones del artículo 22 sexdecies, incluida la existencia real de un caso de urgencia. La verificación a posteriori se llevará a cabo sin retrasos indebidos y, en cualquier caso, en un plazo máximo de siete días laborables desde la fecha de tramitación de la solicitud.",
+  "exp": "La verificación a posteriori se hace en un plazo máximo de siete días laborables desde la tramitación de la solicitud.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "117-3-0",
+  "pz": "v-22",
+  "conf": 1,
+  "cab": "articulo 22 quindecies procedimiento de acceso a datos del vis con fines policiales",
+  "id": "5-539"
+ },
+ {
+  "lote": "a5",
+  "i": 35,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "2"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). ¿Cuál será un objetivo del VIS?:",
+  "opciones": [
+   "La cooperación consular y la consulta entre las autoridades competentes en materia de visados.",
+   "Todas las opciones son correctas.",
+   "Facilitar el intercambio de datos entre los Estados miembros sobre las solicitudes y sobre las decisiones correspondientes.",
+   "Mejorar la aplicación de la política común de visados para estancias de corta duración."
+  ],
+  "correcta": 1,
+  "lila": "Art. 2.1 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "1. El VIS tendrá por objetivo mejorar la aplicación de la política común de visados para estancias de corta duración, la cooperación consular y la consulta entre las autoridades competentes en materia de visados, facilitando el intercambio de datos entre los Estados miembros sobre las solicitudes y sobre las decisiones correspondientes, a fin de: a) facilitar el procedimiento de solicitud de visados; b) impedir que se incumplan los criterios para determinar el Estado miembro responsable del examen de la solicitud de visado; c) facilitar la lucha contra el fraude; d) facilitar los controles en los pasos fronterizos exteriores y en el territorio de los Estados miembros; e) prestar asistencia en la identificación y el retorno de cualquier persona que no cumpla o haya dejado de cumplir las condiciones de entrada, estancia o residencia en el territorio de los Estados miembros; f) prestar asistencia en la identificación de las personas que se encuentren en las circunstancias específicas a que se refiere el artículo 22 septdecies; g) facilitar la aplicación del Reglamento (UE) n.º 604/2013 del Parlamento Europeo y del Consejo y de la Directiva 2013/32/UE del Parlamento Europeo y del Consejo; h) contribuir a la prevención, detección e investigación de los delitos de terrorismo u otros delitos graves; i) contribuir a la prevención de las amenazas contra la seguridad interior de cualquiera de los Estados miembros; j) contribuir a la correcta identificación de las personas; k) apoyar los objetivos del Sistema de Información de Schengen (SIS) en relación con las descripciones de nacionales de terceros países que sean objeto de una denegación de entrada, personas buscadas para su detención a efectos de entrega o extradición, personas desaparecidas o personas vulnerables, personas cuya presencia se necesita para que presten asistencia en un procedimiento judicial y personas a efectos de controles discretos, controles de investigación o controles específicos.",
+  "exp": "Las tres opciones forman parte del objetivo del VIS.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "65-0",
+  "pz": "v-15",
+  "conf": 1.7272727272727273,
+  "cab": "articulo 2 objetivo",
+  "id": "5-540"
+ },
+ {
+  "lote": "a5",
+  "i": 36,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "7"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Disposiciones generales. Toda autoridad competente autorizada para acceder al VIS de conformidad con el presente Reglamento, garantizará que la utilización del VIS es:",
+  "opciones": [
+   "Todas las opciones son correctas.",
+   "Apropiada para cumplir los cometidos de las autoridades competentes.",
+   "Necesaria para cumplir los cometidos de las autoridades competentes.",
+   "Proporcionada para cumplir los cometidos de las autoridades competentes."
+  ],
+  "correcta": 0,
+  "lila": "Art. 7.1 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "1. Toda autoridad competente autorizada para acceder al VIS de conformidad con el presente Reglamento garantizará que la utilización del VIS es necesaria, apropiada y proporcionada para cumplir los cometidos de las autoridades competentes.",
+  "exp": "La utilización del VIS debe ser necesaria, apropiada y proporcionada.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "70-0-0",
+  "pz": "v-17",
+  "conf": 2,
+  "cab": "articulo 7 principios generales",
+  "id": "5-541"
+ },
+ {
+  "lote": "a5",
+  "i": 37,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "8"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Si el solicitante viaja en grupo con otros solicitantes o con su cónyuge y sus hijos, ¿cómo procederá la autoridad competente en materia de visados?:",
+  "opciones": [
+   "Creará un expediente de solicitud común para los solicitantes, vinculando a cada una de las personas que viajan juntas.",
+   "Creará un expediente de solicitud para cada solicitante y vinculará los expedientes de solicitud de las personas que viajan juntas.",
+   "Creará un expediente de solicitud común para las personas que viajan juntas, vinculando a cada uno de los solicitantes.",
+   "Creará un expediente de solicitud para cada una de las personas que viajan juntas y vinculará los expedientes de los solicitantes."
+  ],
+  "correcta": 1,
+  "lila": "Art. 8.4 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "4. Si el solicitante viaja en grupo con otros solicitantes o con su cónyuge y sus hijos, la autoridad competente en materia de visados creará un expediente de solicitud para cada solicitante y vinculará los expedientes de solicitud de las personas que viajan juntas.",
+  "exp": "Se crea un expediente para cada solicitante y se vinculan los de quienes viajan juntos.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "75-0-0",
+  "pz": "v-19",
+  "conf": 2,
+  "cab": "articulo 8 introduccion de datos al recibirse la solicitud",
+  "id": "5-542"
+ },
+ {
+  "lote": "a5",
+  "i": 38,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "2 bis"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Señale la opción INCORRECTA. El VIS se basará en una arquitectura centralizada y consistirá, en:",
+  "opciones": [
+   "El registro común de datos de identidad (RCDI).",
+   "Interfaces nacionales uniformes (INU) en cada Estado miembro, basadas en especificaciones técnicas comunes e idénticas para todos los Estados miembros, que permitan la conexión del sistema central del VIS con las infraestructuras nacionales en los Estados miembros.",
+   "Una infraestructura de comunicación entre el sistema central del VIS y el SES.",
+   "Una pasarela para los transportistas."
+  ],
+  "correcta": 2,
+  "lila": "Art. 2 bis.1 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "1. El VIS se basará en una arquitectura centralizada y consistirá en: a) el registro común de datos de identidad (RCDI) establecido por el artículo 17, apartado 1, del Reglamento (UE) 2019/817; b) un sistema de información central (el «sistema central del VIS»); c) interfaces nacionales uniformes (INU) en cada Estado miembro, basadas en especificaciones técnicas comunes e idénticas para todos los Estados miembros, que permitan la conexión del sistema central del VIS con las infraestructuras nacionales en los Estados miembros; d) una infraestructura de comunicación entre el sistema central del VIS y las INU; e) un canal seguro de comunicación entre el sistema central del VIS y el sistema central del Sistema de Entradas y Salidas (SES); f) una infraestructura de comunicación segura entre el sistema central del VIS y i) las infraestructuras centrales del portal europeo de búsqueda (PEB) creado en virtud del artículo 6 del Reglamento (UE) 2019/817, ii) el servicio de correspondencia biométrica compartido establecido por el artículo 12 del Reglamento (UE) 2019/817, iii) el RCDI, y iv) el detector de identidades múltiples establecido en virtud del artículo 25 del Reglamento (UE) 2019/817; f bis) Plataforma de solicitud de visados de la UE (en lo sucesivo, «PSV de la UE»); g) un mecanismo de consulta sobre las solicitudes y el intercambio de información entre las autoridades competentes en materia de visados (VISMail); h) una pasarela para los transportistas; i) un servicio web seguro que permita la comunicación entre el sistema central del VIS, por una parte, y la pasarela para los transportistas y los sistemas internacionales (bases de datos de Interpol), por otra; j) un repositorio de datos para la presentación de informes y estadísticas.",
+  "exp": "Con el SES lo que existe es un canal seguro de comunicación; la infraestructura de comunicación une el sistema central con las INU.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "66-0",
+  "pz": "v-15",
+  "conf": 2,
+  "cab": "articulo 2 bis arquitectura",
+  "id": "5-543"
+ },
+ {
+  "lote": "a5",
+  "i": 39,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "4"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Según el presente Reglamento, ¿qué se entiende por \"verificación?:",
+  "opciones": [
+   "El proceso de comparación de series de datos para establecer la validez de una identidad declarada (control por comparación de dos muestras).",
+   "El proceso de comparación de series de datos para establecer la validez de una identidad declarada (control por comparación de varias muestras).",
+   "El proceso de determinación de la identidad de una persona por comparación entre varias series de datos de una base de datos (control por comparación de varias muestras).",
+   "El proceso de determinación de la identidad de una persona por comparación entre varias series de datos de una base de datos (control por comparación de solo dos muestras). (8) B c."
+  ],
+  "correcta": 0,
+  "lila": "Art. 4 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "9. «verificación», el proceso de comparación de series de datos para establecer la validez de una identidad declarada (control por comparación de dos muestras); 10. «identificación», el proceso de determinación de la identidad de una persona por comparación entre varias series de datos de una base de datos (control por comparación de varias muestras);",
+  "exp": "La verificación compara series de datos para validar una identidad declarada, con dos muestras.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "67-2",
+  "pz": "v-16",
+  "conf": 2,
+  "cab": "articulo 4 definiciones",
+  "id": "5-544"
+ },
+ {
+  "lote": "a5",
+  "i": 40,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "49 bis"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Eu-LISA creará un grupo _____________ que le proporcionará conocimientos técnicos relacionados con el VIS, en particular en el contexto de la elaboración de su programa de trabajo anual y de su informe de actividad anual:",
+  "opciones": [
+   "Asesor.",
+   "De coordinación.",
+   "De apoyo.",
+   "Consultivo."
+  ],
+  "correcta": 3,
+  "lila": "Art. 49 bis · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "eu-LISA creará un grupo consultivo que le proporcionará conocimientos técnicos relacionados con el VIS, en particular en el contexto de la elaboración de su programa de trabajo anual y de su informe de actividad anual.",
+  "exp": "eu-LISA crea un grupo consultivo.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "158-0",
+  "pz": "v-27",
+  "conf": 2,
+  "cab": "articulo 49 bis grupo consultivo",
+  "id": "5-545"
+ },
+ {
+  "lote": "a5",
+  "i": 41,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "51"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Entrada en vigor y aplicación. ¿Dónde está hecho el presente reglamento?:",
+  "opciones": [
+   "Varsovia.",
+   "Viena.",
+   "Bruselas.",
+   "Estrasburgo."
+  ],
+  "correcta": 3,
+  "lila": "Art. 51 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "El presente Reglamento será obligatorio en todos sus elementos y directamente aplicable en cada Estado miembro, de conformidad con el Tratado constitutivo de la Comunidad Europea. Hecho en Estrasburgo, el 9 de julio de 2008.",
+  "exp": "El Reglamento está hecho en Estrasburgo.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "128-0",
+  "pz": "v-27",
+  "conf": 1,
+  "cab": "articulo 27 ubicacion del sistema de informacion de visados central",
+  "id": "5-546"
+ },
+ {
+  "lote": "a5",
+  "i": 44,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "57"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Cada cuatro años, la Comisión realizará una evaluación global de Eurodac en la que comparará los resultados alcanzados con los objetivos y estudiará sus efectos sobre los derechos fundamentales. ¿Quiénes facilitarán a la Comisión la información necesaria para elaborar el informe de evaluación citado anteriormente?:",
+  "opciones": [
+   "El Supervisor Europeo de Protección de Datos, Eu-Lisa y los Estados miembros.",
+   "Los Estados miembros, Europol e Interpol.",
+   "El Consejo, Europol y los Estados miembros.",
+   "La Agencia eu-Lisa, los Estados miembros y Europol."
+  ],
+  "correcta": 3,
+  "lila": "Art. 57.7 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "7. La Agencia eu-LISA, los Estados miembros y Europol facilitarán a la Comisión la información necesaria para elaborar los informes de evaluación a que se refiere el apartado 5. Esta información no pondrá en peligro los métodos de trabajo ni incluir datos que revelen fuentes, miembros del personal o investigaciones de las autoridades designadas.",
+  "exp": "La información para los informes de evaluación la facilitan eu-LISA, los Estados miembros y Europol.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "246-5",
+  "pz": "e-148",
+  "conf": 1.7826086956521738,
+  "cab": "articulo 57 informes seguimiento y evaluacion",
+  "id": "5-547"
+ },
+ {
+  "lote": "a5",
+  "i": 45,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "55"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". ¿Quién sufragará los costes de creación y de funcionamiento de Eurodac y de la Infraestructura de Comunicación?:",
+  "opciones": [
+   "El presupuesto general de la Unión.",
+   "El presupuesto general de la Unión y el presupuesto de los diferentes Estados miembros en la proporción que se estime pertinente.",
+   "La Secretaría General de Naciones Unidas.",
+   "El presupuesto general de la Unión sufragará los costes de creación y de funcionamiento de Eurodac, y los Estados miembros los de la Infraestructura de Comunicación."
+  ],
+  "correcta": 0,
+  "lila": "Art. 55.1 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "1. El presupuesto general de la Unión sufragará los costes de creación y de funcionamiento de Eurodac y de la Infraestructura de Comunicación.",
+  "exp": "Los costes de creación y funcionamiento de Eurodac y de la infraestructura de comunicación los sufraga el presupuesto general de la Unión.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "244-0-0",
+  "pz": "e-147",
+  "conf": 2,
+  "cab": "articulo 55 costes",
+  "id": "5-548"
+ },
+ {
+  "lote": "a5",
+  "i": 46,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "52"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Si cualquier incumplimiento, por parte de un Estado miembro, de las obligaciones impuestas por el presente Reglamento ocasionase daños a Eurodac, el responsable será...:",
+  "opciones": [
+   "Dicho Estado miembro, aunque eu-Lisa u otro Estado miembro no hubieren tomado las medidas oportunas para impedir que se causaran los daños o para paliar sus consecuencias.",
+   "Eu-Lisa, salvo que otros Estados miembros no hubieren tomado las medidas oportunas para impedir que se causaran los daños o para paliar sus consecuencias.",
+   "Dicho Estado miembro, salvo que eu-Lisa u otro Estado miembro no hubieren tomado las medidas oportunas para impedir que se causaran los daños o para paliar sus consecuencias.",
+   "Dicho Estado miembro, en todo caso."
+  ],
+  "correcta": 2,
+  "lila": "Art. 52.2 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "2. Si cualquier incumplimiento, por parte de un Estado miembro, de las obligaciones impuestas por el presente Reglamento ocasionase daños a Eurodac, el responsable será dicho Estado miembro, salvo que eu-LISA u otro Estado miembro no hubieren tomado las medidas oportunas para impedir que se causaran los daños o para paliar sus consecuencias.",
+  "exp": "Responde ese Estado miembro, salvo que eu-LISA u otro Estado no hubieran tomado las medidas para impedir o paliar el daño.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "243-1-0",
+  "pz": "e-146",
+  "conf": 2,
+  "cab": "articulo 52 responsabilidad",
+  "id": "5-549"
+ },
+ {
+  "lote": "a5",
+  "i": 47,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "50"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Transferencia de datos a terceros países a efectos de retorno. ¿Cuándo podrán tener acceso terceros países a Eurodac para comparar o transmitir datos biométricos?:",
+  "opciones": [
+   "Todas las opciones son incorrectas.",
+   "A efectos de retorno de apátridas, por conducto del Punto de Acceso Nacional de un Estado miembro y con autorización previa de la Comisión.",
+   "A efectos de retorno de nacionales del respectivo tercer país.",
+   "A efectos de retorno de sus nacionales, por conducto del Punto de Acceso Nacional de un Estado miembro."
+  ],
+  "correcta": 0,
+  "lila": "Art. 50.6 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "6. Los terceros países no tendrán acceso directo a Eurodac para comparar o transmitir datos biométricos ni ningún otro dato personal de un nacional de un tercer país o apátrida, ni se les concederá acceso a Eurodac por conducto del Punto de Acceso Nacional de un Estado miembro.",
+  "exp": "Los terceros países no tienen acceso a Eurodac, ni directo ni por el Punto de Acceso Nacional.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "241-2-0",
+  "pz": "e-142",
+  "conf": 1.9375,
+  "cab": "articulo 50 transferencia de datos a terceros paises a efectos de retorno",
+  "id": "5-550"
+ },
+ {
+  "lote": "a5",
+  "i": 48,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "48"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Seguridad de los datos. ¿A quién informarán los Estados miembros y Europol de los incidentes de seguridad relativos a Eurodac detectados en sus sistemas?:",
+  "opciones": [
+   "Al Defensor del Pueblo Europeo.",
+   "Al Supervisor Europeo de Protección de Datos.",
+   "A la Comisión.",
+   "A eu-Lisa."
+  ],
+  "correcta": 3,
+  "lila": "Art. 48.3 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "3. Los Estados miembros y Europol informarán a eu-LISA de los incidentes de seguridad relativos a Eurodac detectados en sus sistemas, sin perjuicio de la notificación y comunicación de una violación de un dato personal, de conformidad con los artículos 33 y 34 del Reglamento (UE) 2016/679, los artículos 30 y 31 de la Directiva (UE) 2016/680 y los artículos 34 y 35 del Reglamento (UE) 2016/794, respectivamente. La Agencia eu-LISA informará sin demora injustificada a los Estados miembros, a Europol y al Supervisor Europeo de Protección de Datos de los incidentes de seguridad relativos a Eurodac detectados en sus sistemas, sin perjuicio de los artículos 34 y 35 del Reglamento (UE) 2018/1725. Los Estados miembros de que se trate, eu-LISA y Europol colaborarán durante un incidente de seguridad.",
+  "exp": "Los Estados miembros y Europol informan a eu-LISA de los incidentes.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "239-1",
+  "pz": "e-140",
+  "conf": 1,
+  "cab": "articulo 31 marcado de datos",
+  "id": "5-551"
+ },
+ {
+  "lote": "a5",
+  "i": 49,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "40"
+   },
+   {
+    "n": "EUR",
+    "art": "40"
+   },
+   {
+    "n": "EUR",
+    "art": "40"
+   },
+   {
+    "n": "EUR",
+    "art": "37"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Tratamiento de los datos, protección de los datos y responsabilidad. Señale la opción CORRECTA:",
+  "opciones": [
+   "Unicamente eu-Lisa estará facultado para modificar los datos por transmitidos a Eurodac por un Estado miembro, rectificándolos o completándolos, o para suprimirlos, sin perjuicio de la supresión efectuada en aplicacación del presente Reglamento.",
+   "La Agencia eu-Lisa no transferirá ni facilitará datos registrados en Eurodac a las autoridades de un tercer país. Esta prohibición se aplicará igualmente a las transferencias de dichos datos a terceros países.",
+   "Los datos transmitidos desde los Estados miembros a Eurodac y de este a los Estados miembros utilizarán la Infraestructura de eu-Lisa.",
+   "El Estado miembro de origen tendrá acceso a los datos que haya transmitido y que estén registrados en Eurodac con arreglo al presente Reglamento."
+  ],
+  "correcta": 3,
+  "lila": "Art. 40.1 y Art. 40.3 y Art. 40.6 y Art. 37.2 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "Art. 40.1. 1. El Estado miembro de origen tendrá acceso a los datos que haya transmitido y que estén registrados en Eurodac con arreglo al presente Reglamento. Los Estados miembros no efectuarán búsquedas en los datos transmitidos por otro Estado miembro ni recibirán tales datos, excepto los que sean resultado de la comparación indicada en los artículos 27 y 28.<br>Art. 40.3. 3. Únicamente el Estado miembro de origen estará facultado para modificar los datos por él transmitidos a Eurodac, rectificándolos o completándolos, o para suprimirlos, sin perjuicio de la supresión efectuada en aplicación del artículo 29.<br>Art. 40.6. 6. La Agencia eu-LISA no transferirá ni facilitará datos registrados en Eurodac a las autoridades de un tercer país. Esta prohibición no se aplicará a las transferencias de dichos datos a terceros países que se rigen por el Reglamento (UE) 2024/1351.<br>Art. 37.2. 2. Los Estados miembros transmitirán por vía electrónica los datos biométricos y de los demás datos a que se refieren el artículo 17, apartados 1 y 2, el artículo 19, apartado 1, el artículo 21, apartado 1, el artículo 22, apartados 2 y 3, el artículo 23, apartados 2 y 3, el artículo 24, apartados 2 y 3, y el artículo 26, apartado 2. Los datos a que se refieren el artículo 17, apartados 1 y 2, el artículo 19, apartado 1, el artículo 21, apartado 1, el artículo 22, apartados 2 y 3, el artículo 23, apartados 2 y 3, el artículo 24, apartados 2 y 3, y el artículo 26, apartado 2, se registrarán automáticamente en Eurodac. En la medida en que sea preciso para el funcionamiento eficaz de Eurodac, eu-LISA establecerá los requisitos técnicos necesarios por lo que respecta al formato de transmisión electrónica de datos de los Estados miembros a Eurodac y de este a los Estados miembros.",
+  "exp": "El Estado de origen accede a los datos que haya transmitido. Modificarlos le corresponde solo a ese Estado y la prohibición de transferencia a terceros países tiene la excepción del Reglamento 2024/1351.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "232-3",
+  "pz": "e-134",
+  "conf": 1.95,
+  "cab": "articulo 40 acceso a los datos registrados en eurodac rectificacion y supresion de estos",
+  "id": "5-552"
+ },
+ {
+  "lote": "a5",
+  "i": 50,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "33"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Las autoridades designadas, a efectos de aplicación de la ley, únicamente podrán presentar una solicitud electrónica motivada de comparación de datos biométricos o alfanuméricos con los datos conservados en Eurodac, dentro de los límites de sus competencias, si se han cumplido todas las condiciones siguientes... Señale la condición INCORRECTA:",
+  "opciones": [
+   "Se ha efectuado una comprobación previa en las bases de datos nacionales o los sistemas automatizados de identificación dactilar de Europol.",
+   "La comparación sea necesaria a efectos de prevención, detección o investigación de delitos de terrorismo o de otros delitos graves, es decir, que exista un interés superior de seguridad pública que haga que la consulta de la base de datos sea proporcionada al objetivo perseguido.",
+   "Existan motivos razonables para considerar que la comparación contribuirá sustancialmente a la prevención, detección o investigación de cualquiera de los delitos de terrorismo u otros delitos graves en cuestión.",
+   "La comparación sea necesaria en un caso concreto para personas concretas."
+  ],
+  "correcta": 0,
+  "lila": "Art. 33.1 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "1. Las autoridades designadas, a efectos de aplicación de la ley, únicamente podrán presentar una solicitud electrónica motivada de comparación de datos biométricos o alfanuméricos con los datos conservados en Eurodac, dentro de los límites de sus competencias, si se han cumplido todas las condiciones siguientes: a) se ha efectuado una comprobación previa en: i) las bases de datos nacionales, y ii) los sistemas automatizados de identificación dactilar de todos los demás Estados miembros en virtud de la Decisión 2008/615/JAI cuando la comparación sea posible desde el punto de vista técnico, a menos que existan motivos fundados para creer que la comparación con estos sistemas no va a permitir establecer la identidad del interesado; se incluirán estos motivos fundados en la solicitud electrónica motivada de comparación con los datos de Eurodac que envíe la autoridad designada a la autoridad verificadora; b) la comparación sea necesaria a efectos de prevención, detección o investigación de delitos de terrorismo o de otros delitos graves, es decir, que exista un interés superior de seguridad pública que haga que la consulta de la base de datos sea proporcionada al objetivo perseguido; c) la comparación sea necesaria en un caso concreto para personas concretas, y d) existan motivos razonables para considerar que la comparación contribuirá sustancialmente a la prevención, detección o investigación de cualquiera de los delitos de terrorismo u otros delitos graves en cuestión. Existirán dichos motivos razonables, en particular, cuando haya sospechas fundadas de que el sospechoso, el autor o la víctima de un delito de terrorismo o de otro delito grave están encuadrados en una categoría regulada por el presente Reglamento. Aparte de las comprobaciones previas de las bases de datos a que se refiere el párrafo primero, las autoridades designadas podrán realizar también una comprobación simultánea en el VIS, siempre que se hayan cumplido las condiciones para una comparación con los datos ahí conservados, tal como figura en la Decisión 2008/633/JAI. Las autoridades designadas podrán presentar la solicitud electrónica motivada a que se refiere el párrafo primero simultáneamente con una solicitud de comparación con los datos conservados en el VIS.",
+  "exp": "La comprobación previa se refiere a los sistemas dactilares de los demás Estados miembros, no de Europol.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "225-2-0",
+  "pz": "e-130",
+  "conf": 2,
+  "cab": "articulo 33 condiciones de acceso a eurodac por parte de las autoridades designadas",
+  "id": "5-553"
+ },
+ {
+  "lote": "a5",
+  "i": 52,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "2"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". A efectos del presente Reglamento, se entiende por delito grave, un delito que se corresponde con, o es equivalente a, alguno de los delitos recogidos en el artículo 2, apartado 2, de la Decisión Marco 2002/584/Jai, si es punible con arreglo al Derecho nacional con una pena privativa de libertad o de internamiento de una duración....",
+  "opciones": [
+   "Máxima no inferior a 2 años.",
+   "Máxima no inferior a 5 años.",
+   "Máxima superior a 1 año.",
+   "Máxima no inferior a 3 años."
+  ],
+  "correcta": 3,
+  "lila": "Art. 2.1.p · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "1. A efectos del presente Reglamento, se entenderá por: p) «delito grave»: un delito que se corresponde con, o es equivalente a, alguno de los delitos recogidos en el artículo 2, apartado 2, de la Decisión Marco 2002/584/JAI, si es punible con arreglo al Derecho nacional con una pena privativa de libertad o de internamiento de una duración máxima no inferior a tres años;",
+  "exp": "Es delito grave el castigado con una duración máxima no inferior a tres años.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "198-8-0",
+  "pz": "e-100",
+  "conf": 1.8461538461538463,
+  "cab": "articulo 2 definiciones",
+  "id": "5-554"
+ },
+ {
+  "lote": "a5",
+  "i": 53,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "3"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Señale cuál de los siguientes órganos NO corresponde con la arquitectura del Sistema Eurodac:",
+  "opciones": [
+   "Un Sistema Central.",
+   "Una Oficina Central Nacional.",
+   "El RCDI.",
+   "Una Infraestructura de Comunicación."
+  ],
+  "correcta": 1,
+  "lila": "Art. 3.1 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "1. Eurodac constará de: a) un Sistema Central integrado por: i) una Unidad Central, ii) un plan y un sistema de continuidad operativa; b) una infraestructura de comunicación entre el Sistema Central y los Estados miembros que proveerá un canal de comunicación seguro y cifrado para los datos Eurodac (en lo sucesivo, «Infraestructura de Comunicación»); c) el RCDI; d) una infraestructura de comunicación segura entre el Sistema Central y las infraestructuras centrales del portal europeo de búsqueda y entre el Sistema Central y el RCDI.",
+  "exp": "La arquitectura no incluye ninguna Oficina Central Nacional.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "199-0",
+  "pz": "e-102",
+  "conf": 1.9473684210526314,
+  "cab": "articulo 3 arquitectura del sistema y principios basicos",
+  "id": "5-555"
+ },
+ {
+  "lote": "a5",
+  "i": 54,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "4"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". ¿Quién es responsable de la gestión operativa de Eurodac?:",
+  "opciones": [
+   "Eu-Lisa.",
+   "La Agencia.",
+   "La Comisión.",
+   "El Supervisor Europeo de Protección de Datos."
+  ],
+  "correcta": 0,
+  "lila": "Art. 4.1 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "1. eu-LISA será responsable de la gestión operativa de Eurodac. La gestión operativa de Eurodac consistirá en todas las funciones necesarias para mantener Eurodac en funcionamiento durante las 24 horas del día, siete días a la semana, de conformidad con el presente Reglamento, y, en particular, en el trabajo de mantenimiento y de desarrollo técnico necesario para garantizar que el sistema funciona a un nivel suficiente de calidad operativa, en particular en lo que se refiere al tiempo necesario para consultar Eurodac. eu-LISA elaborará un plan y sistema de continuidad operativa teniendo en cuenta las necesidades de mantenimiento y el tiempo de inactividad imprevisto de Eurodac, incluida la repercusión de las medidas de continuidad operativa en la protección y seguridad de los datos. eu-LISA se asegurará, en cooperación con los Estados miembros, de que en Eurodac se utilicen la tecnología y las técnicas mejores y más seguras que haya, sobre la base de un análisis de costes-beneficios.",
+  "exp": "La gestión operativa corresponde a eu-LISA.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "200-0-0",
+  "pz": "e-104",
+  "conf": 2,
+  "cab": "articulo 4 gestion operativa",
+  "id": "5-556"
+ },
+ {
+  "lote": "a5",
+  "i": 55,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "6"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Autoridades verificadoras de los Estados miembros a efectos de aplicación de la ley. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Los Estados miembros no podrán designar más de una autoridad verificadora, garantizando que se cumplan las condiciones para solicitar comparaciones de datos biométricos o alfanuméricos con los datos de Eurodac.",
+   "La autoridad designada y la autoridad verificadora pueden formar parte de la misma organización, si así lo permite el Derecho nacional, pero la autoridad verificadora actuará con independencia cuando desempeñe las funciones que le atribuye el presente Reglamento.",
+   "La autoridad verificadora será una autoridad del Estado miembro responsable de la prevención, detección o investigación de los delitos de terrorismo o de otros delitos graves.",
+   "Solo la autoridad verificadora estará autorizada a transmitir solicitudes de comparación de datos biométricos o alfanuméricos al Punto de Acceso Nacional."
+  ],
+  "correcta": 0,
+  "lila": "Art. 6.1 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "1. Cada Estado miembro designará a efectos de aplicación de la ley una autoridad nacional única o una unidad de dicha autoridad que actuará como autoridad verificadora. La autoridad verificadora será una autoridad del Estado miembro responsable de la prevención, detección o investigación de los delitos de terrorismo o de otros delitos graves. La autoridad designada y la autoridad verificadora pueden formar parte de la misma organización, si así lo permite el Derecho nacional, pero la autoridad verificadora actuará con independencia cuando desempeñe las funciones que le atribuye el presente Reglamento. La autoridad verificadora será distinta de las unidades operativas a que se refiere el artículo 5, apartado 3, y no recibirá instrucciones de ellas por lo que se refiere al resultado de la verificación. De acuerdo con sus requisitos constitucionales o jurídicos, los Estados miembros podrán designar más de una autoridad verificadoras para reflejar sus estructuras organizativas y administrativas.",
+  "exp": "Los Estados miembros sí pueden designar más de una autoridad verificadora.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "202-0",
+  "pz": "e-103",
+  "conf": 2,
+  "cab": "articulo 6 autoridades verificadoras de los estados miembros a efectos de aplicacion de la ley",
+  "id": "5-557"
+ },
+ {
+  "lote": "a5",
+  "i": 57,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "15"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Los Estados miembros tomarán los datos biométricos de cada solicitante de protección internacional:",
+  "opciones": [
+   "De al menos 12 años de edad.",
+   "De al menos 14 años de edad.",
+   "De al menos 10 años de edad.",
+   "De al menos 6 años de edad."
+  ],
+  "correcta": 3,
+  "lila": "Art. 15.1 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "1. Los Estados miembros tomarán, de conformidad con el artículo 13, apartado 2, los datos biométricos de cada solicitante de protección internacional de al menos seis años de edad: a) en el momento en el que se registre la solicitud de protección internacional a que se refiere el artículo 27 del Reglamento (UE) 2024/1348 y los transmitirán cuanto antes y, a más tardar, en las 72 horas a partir de dicho registro, junto con los otros datos a que se refiere el artículo 17, apartado 1, del presente Reglamento, a Eurodac, de conformidad con el artículo 3, apartado 2; del presente Reglamento, o b) en el momento en que se formule la solicitud de protección internacional, cuando la solicitud sea formulada en un paso fronterizo exterior o en una zona de tránsito por una persona que no cumpla las condiciones de entrada establecidas en el artículo 6 del Reglamento (UE) 2016/399, y los transmitirán cuanto antes y, a más tardar, 72 horas después de que se hayan tomado los datos biométricos, junto con los demás datos a que se refiere el artículo 17, apartado 1, del presente Reglamento a Eurodac, de conformidad con el artículo 3, apartado 2, del presente Reglamento. El incumplimiento del plazo de 72 horas a que se refiere el párrafo primero, letras a) y b), del presente apartado, no eximirá a los Estados miembros de la obligación de tomar los datos biométricos y transmitirlos a Eurodac. Cuando el estado de las yemas de los dedos no permita tomar impresiones dactilares de calidad que puedan compararse adecuadamente con arreglo al artículo 38, el Estado miembro de origen volverá a tomar las impresiones dactilares del solicitante y las volverá a transmitir cuanto antes y, a más tardar, 48 horas después de que se tomen de nuevo correctamente.",
+  "exp": "Se toman los datos de cada solicitante de al menos seis años.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "208-0-0",
+  "pz": "e-111",
+  "conf": 1.8484848484848486,
+  "cab": "articulo 15 recopilacion y transmision de los datos biometricos",
+  "id": "5-558"
+ },
+ {
+  "lote": "a5",
+  "i": 58,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "29"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Conservación de datos. Cada conjunto de datos con respecto a un solicitante de protección internacional registrado de conformidad con la presente norma se conservará en Eurodac durante __________ a partir de la fecha en que se hayan transmitido los datos biométricos:",
+  "opciones": [
+   "2 años.",
+   "10 años.",
+   "5 años.",
+   "3 años."
+  ],
+  "correcta": 1,
+  "lila": "Art. 29.1 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "1. Para los fines establecidos en el artículo 15, apartado 1, cada conjunto de datos con respecto a un solicitante de protección internacional registrado de conformidad con el artículo 17 se conservará en Eurodac durante diez años a partir de la fecha en que se hayan transmitido los datos biométricos.",
+  "exp": "Los datos del solicitante de protección internacional se conservan diez años.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "221-0-0",
+  "pz": "e-127",
+  "conf": 2,
+  "cab": "articulo 29 conservacion de datos",
+  "id": "5-559"
+ },
+ {
+  "lote": "a5",
+  "i": 59,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "36"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". ¿Quién será responsable de la identificación final de los datos, de conformidad con el artículo 38, apartado 4?:",
+  "opciones": [
+   "Eu-Lisa.",
+   "El Estado miembro de origen.",
+   "La Comisión.",
+   "El Estado miembro de acogida."
+  ],
+  "correcta": 1,
+  "lila": "Art. 36.3 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "3. El Estado miembro de origen será responsable de la identificación final de los datos, de conformidad con el artículo 38, apartado 4.",
+  "exp": "El Estado miembro de origen responde de la identificación final.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "228-1-0",
+  "pz": "e-132",
+  "conf": 2,
+  "cab": "articulo 36 responsabilidad en cuanto al tratamiento de los datos",
+  "id": "5-560"
+ },
+ {
+  "lote": "a5",
+  "i": 60,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "38"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Ejecución de la comparación y transmisión del resultado. Eurodac llevará a cabo las comparaciones siguiendo el orden de recepción de las solicitudes. ¿En qué plazo se tramitará toda solicitud?:",
+  "opciones": [
+   "En un plazo de 12 horas a partir de su recepción.",
+   "En un plazo de 72 horas a partir de su recepción.",
+   "En un plazo de 48 horas a partir de su recepción.",
+   "En un plazo de 24 horas a partir de su recepción."
+  ],
+  "correcta": 3,
+  "lila": "Art. 38.2 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "2. Eurodac llevará a cabo las comparaciones siguiendo el orden de recepción de las solicitudes. Toda solicitud se tramitará en un plazo de 24 horas a partir de su recepción. Los Estados miembros, basándose en razones de Derecho nacional, podrán exigir que se realice una comparación particularmente urgente en el plazo de una hora. Si, por razones ajenas a la responsabilidad de eu-LISA, no pudieran cumplirse los plazos de tramitación indicados, Eurodac, una vez desaparecidas dichas razones, tramitará con carácter prioritario las solicitudes de que se trate. En tales casos, y en la medida en que sea preciso para el funcionamiento eficaz de Eurodac, eu-LISA establecerá criterios destinados a garantizar el tratamiento prioritario de las solicitudes.",
+  "exp": "Toda solicitud se tramita en un plazo de 24 horas.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "230-1-0",
+  "pz": "e-134",
+  "conf": 2,
+  "cab": "articulo 38 ejecucion de la comparacion y transmision del resultado",
+  "id": "5-561"
+ },
+ {
+  "lote": "a5",
+  "i": 61,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "48"
+   },
+   {
+    "n": "EUR",
+    "art": "48"
+   },
+   {
+    "n": "EUR",
+    "art": "48"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Seguridad de los datos. Señale la opción CORRECTA:",
+  "opciones": [
+   "Los Estados miembros adoptarán, en relación con todos los datos tratados por sus autoridades competentes de conformidad con el presente Reglamento, las medidas necesarias, salvo un plan de seguridad de los datos.",
+   "La Agencia eu-Lisa adoptará las medidas necesarias para alcanzar los objetivos fijados en el Reglamento de Eurodac, entre los que no se incluirá la adopción de un plan de seguridad de los datos.",
+   "Los Estados miembros y Europol informarán a eu-Lisa de los incidentes de seguridad relativos a Eurodac detectados en sus sistemas, sin perjuicio de la notificación y comunicación de una violación de un dato personal.",
+   "EU-LISA garantizará la seguridad de los datos antes de la transmisión a Eurodac y mientras esta se produce."
+  ],
+  "correcta": 2,
+  "lila": "Art. 48.1 y Art. 48.3 y Art. 48.4 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "Art. 48.1. 1. El Estado miembro de origen garantizará la seguridad de los datos antes de la transmisión a Eurodac y mientras esta se produce.<br>Art. 48.3. 3. Los Estados miembros y Europol informarán a eu-LISA de los incidentes de seguridad relativos a Eurodac detectados en sus sistemas, sin perjuicio de la notificación y comunicación de una violación de un dato personal, de conformidad con los artículos 33 y 34 del Reglamento (UE) 2016/679, los artículos 30 y 31 de la Directiva (UE) 2016/680 y los artículos 34 y 35 del Reglamento (UE) 2016/794, respectivamente. La Agencia eu-LISA informará sin demora injustificada a los Estados miembros, a Europol y al Supervisor Europeo de Protección de Datos de los incidentes de seguridad relativos a Eurodac detectados en sus sistemas, sin perjuicio de los artículos 34 y 35 del Reglamento (UE) 2018/1725. Los Estados miembros de que se trate, eu-LISA y Europol colaborarán durante un incidente de seguridad.<br>Art. 48.4. 4. La Agencia eu-LISA adoptará las medidas necesarias para alcanzar los objetivos fijados en el apartado 2 del presente artículo en relación con el funcionamiento de Eurodac, incluida la adopción de un plan de seguridad de los datos. Antes de que comience el uso operativo de Eurodac, se actualizará el marco de seguridad para el entorno empresarial y técnico de Eurodac, de conformidad con el artículo 33 del Reglamento (UE) 2018/1725.",
+  "exp": "Los Estados miembros y Europol informan a eu-LISA de los incidentes. El plan de seguridad está incluido y la seguridad previa a la transmisión es del Estado de origen.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "239-1",
+  "pz": "e-140",
+  "conf": 1.1764705882352942,
+  "cab": "articulo 48 seguridad de los datos",
+  "id": "5-562"
+ },
+ {
+  "lote": "a5",
+  "i": 62,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "51"
+   },
+   {
+    "n": "EUR",
+    "art": "51"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Registro y documentación. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Los registros y la documentación solo se utilizarán para el control de la legalidad del tratamiento de datos y para garantizar la integridad y la seguridad de los datos.",
+   "Los Estados miembros y Europol se asegurarán de que todas las operaciones de tratamiento de datos derivadas de solicitudes de comparación con los datos de Eurodac a efectos de aplicación de la ley, queden registradas o sean documentadas para fines de control interno.",
+   "Los Estados miembros y Europol se asegurarán de que todas las operaciones de tratamiento de datos derivadas de solicitudes de comparación con los datos de Eurodac a efectos de aplicación de la ley, queden registradas o sean documentadas para comprobar la admisibilidad de la solicitud.",
+   "Los registros que contengan datos de carácter personal podrán utilizarse para el seguimiento y evaluación."
+  ],
+  "correcta": 3,
+  "lila": "Art. 51.1 y Art. 51.3 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "Art. 51.1. 1. Los Estados miembros y Europol se asegurarán de que todas las operaciones de tratamiento de datos derivadas de solicitudes de comparación con los datos de Eurodac a efectos de aplicación de la ley, queden registradas o sean documentadas para comprobar la admisibilidad de la solicitud, controlar la legalidad del tratamiento de datos y la integridad y seguridad de los datos, y para fines de control interno.<br>Art. 51.3. 3. Los registros y la documentación solo se utilizarán para el control de la legalidad del tratamiento de datos y para garantizar la integridad y la seguridad de los datos. Los registros que contengan datos de carácter personal no podrán utilizarse para el seguimiento y evaluación a que se refiere el artículo 57. Las autoridades de control nacionales responsables del control de la admisibilidad de la solicitud y del control de la legalidad del tratamiento de datos y de la integridad y seguridad de los datos tendrán acceso a dichos registros previa petición, a efectos del desempeño de sus funciones.",
+  "exp": "Los registros con datos personales no pueden utilizarse para el seguimiento y evaluación.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "242-2-0",
+  "pz": "e-142",
+  "conf": 2,
+  "cab": "articulo 51 registro y documentacion",
+  "id": "5-563"
+ },
+ {
+  "lote": "a5",
+  "i": 63,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "2"
+   },
+   {
+    "n": "EUR",
+    "art": "2"
+   },
+   {
+    "n": "EUR",
+    "art": "2"
+   },
+   {
+    "n": "EUR",
+    "art": "2"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Señale la definición INCORRECTA:",
+  "opciones": [
+   "«Datos biométricos»: los datos dactiloscópicos o los datos de imagen facial.",
+   "«Datos dactiloscópicos»: los datos relativos a impresiones simples y roladas de las impresiones dactilares de los diez dedos, cuando no falte ninguno, o una huella dactilar latente.",
+   "«Comparación»: la correspondencia o correspondencias establecidas por Eurodac mediante la respuesta positiva entre los datos biométricos de una persona conservados en la base de datos central informatizada y los transmitidos por Eurodac.",
+   "«Aplicación de la ley»: prevención, detección o investigación de los delitos de terrorismo o de otros delitos graves."
+  ],
+  "correcta": 2,
+  "lila": "Art. 2.1.j y Art. 2.1.n y Art. 2.1.q y Art. 2.1.s · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "Art. 2.1.j. 1. A efectos del presente Reglamento, se entenderá por: j) «respuesta positiva»: la correspondencia o correspondencias establecidas por Eurodac mediante una comparación entre los datos biométricos de una persona conservados en la base de datos central informatizada y los transmitidos por un Estado miembro, sin perjuicio de la obligación que tienen los Estados miembros de comprobar inmediatamente los resultados de la comparación, con arreglo al artículo 38, apartado 4;<br>Art. 2.1.n. 1. A efectos del presente Reglamento, se entenderá por: n) «aplicación de la ley»: prevención, detección o investigación de los delitos de terrorismo o de otros delitos graves;<br>Art. 2.1.q. 1. A efectos del presente Reglamento, se entenderá por: q) «datos dactiloscópicos»: los datos relativos a impresiones simples y roladas de las impresiones dactilares de los diez dedos, cuando no falte ninguno, o una huella dactilar latente;<br>Art. 2.1.s. 1. A efectos del presente Reglamento, se entenderá por: s) «datos biométricos»: los datos dactiloscópicos o los datos de imagen facial;",
+  "exp": "Ese texto corresponde a la definición de «respuesta positiva», no a la de «comparación».",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "198-3-0",
+  "pz": "e-100",
+  "conf": 1.9444444444444444,
+  "cab": "articulo 2 definiciones",
+  "id": "5-564"
+ },
+ {
+  "lote": "a5",
+  "i": 64,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "3"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Arquitectura del sistema y principios básicos. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Eurodac constará de un Sistema Central, integrado por una Unidad Central y una infraestructura de comunicación.",
+   "Las normas que rigen Eurodac se aplicarán también a las operaciones efectuadas por los Estados miembros desde la transmisión de los datos a Eurodac hasta la utilización de los resultados de la comparación.",
+   "La Infraestructura de Comunicación utilizará la red existente «Servicios Transeuropeos Seguros de Telemática entre Administraciones» (TESTA). Con el fin de garantizar la confidencialidad, los datos personales trasmitidos a o desde Eurodac irán encriptados.",
+   "Cada Estado miembro dispondrá de un único Punto de Acceso Nacional. Europol dispondrá de un único punto de acceso (en lo sucesivo, «Punto de Acceso de Europol»)."
+  ],
+  "correcta": 0,
+  "lila": "Art. 3 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "1. Eurodac constará de: a) un Sistema Central integrado por: i) una Unidad Central, ii) un plan y un sistema de continuidad operativa; b) una infraestructura de comunicación entre el Sistema Central y los Estados miembros que proveerá un canal de comunicación seguro y cifrado para los datos Eurodac (en lo sucesivo, «Infraestructura de Comunicación»); c) el RCDI; d) una infraestructura de comunicación segura entre el Sistema Central y las infraestructuras centrales del portal europeo de búsqueda y entre el Sistema Central y el RCDI. 2. El RCDI contendrá los datos a que se refieren el artículo 17, apartado 1, letras a) a f), h) e i), el artículo 19, apartado 1, letras a) a f), h) e i), el artículo 21, apartado 1, letras a) a f), h) e i), el artículo 22, apartado 2, letras a) a f), h) e i), el artículo 23, apartado 2, letras a) a f), h) e i), el artículo 24, apartado 2, letras a) a f) y h), y apartado 3, letra a), y el artículo 26, apartado 2, letras a) a f), h) e i). Los demás datos de Eurodac se conservarán en el Sistema Central. 3. La Infraestructura de Comunicación utilizará la red existente «Servicios Transeuropeos Seguros de Telemática entre Administraciones» (TESTA). Con el fin de garantizar la confidencialidad, los datos personales trasmitidos a o desde Eurodac irán encriptados. 4. Cada Estado miembro dispondrá de un único Punto de Acceso Nacional. Europol dispondrá de un único punto de acceso (en lo sucesivo, «Punto de Acceso de Europol»). 5. Los datos relativos a las personas a las que se aplican el artículo 15, apartado 1, el artículo 18, apartado 2, el artículo 20, apartado 1, el artículo 22, apartado 1, el artículo 23, apartado 1, el artículo 24, apartado 1, y el artículo 26, apartado 1, que sean objeto de tratamiento en Eurodac lo serán por cuenta del Estado miembro de origen de conformidad con lo dispuesto en el presente Reglamento y se separarán con los medios técnicos adecuados. 6. Todos los conjuntos de datos registrados en Eurodac correspondientes al mismo nacional de un tercer país o apátrida se vincularán en una secuencia. Cuando se efectúe una comparación automática de conformidad con los artículos 27 y 28 y se obtenga una respuesta positiva respecto de al menos otro conjunto de impresiones dactilares o —cuando esas impresiones dactilares sean de una calidad que no garantice una comparación adecuada o no estén disponibles— datos de imagen facial de otro conjunto de datos correspondiente al mismo nacional de un tercer país o apátrida, Eurodac vinculará automáticamente ambos conjuntos de datos a partir de la comparación. Cuando sea necesario, un experto comprobará, de conformidad con el artículo 38, apartados 4 y 5, el resultado de la comparación automática efectuada de conformidad con los artículos 27 y 28. Cuando el Estado miembro receptor confirme la respuesta positiva, enviará una notificación a eu-LISA en la que se confirme la vinculación de dichos conjuntos de datos. 7. Las normas que rigen Eurodac se aplicarán también a las operaciones efectuadas por los Estados miembros desde la transmisión de los datos a Eurodac hasta la utilización de los resultados de la comparación.",
+  "exp": "El Sistema Central está integrado por una Unidad Central y un plan y sistema de continuidad operativa; la infraestructura de comunicación es otro elemento.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "199-4-0",
+  "pz": "e-102",
+  "conf": 2,
+  "cab": "articulo 3 arquitectura del sistema y principios basicos",
+  "id": "5-565"
+ },
+ {
+  "lote": "a5",
+  "i": 65,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "4"
+   },
+   {
+    "n": "EUR",
+    "art": "4"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Señale cuál de las siguientes funciones, relacionadas con la Infraestructura de Comunicación, NO corresponde a la Agencia eu-LISA:",
+  "opciones": [
+   "Seguridad.",
+   "Coordinación de las relaciones entre los Estados miembros y el proveedor.",
+   "Adquisición y renovación.",
+   "Supervisión."
+  ],
+  "correcta": 2,
+  "lila": "Art. 4.3 y Art. 4.4 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "Art. 4.3. 3. La Agencia eu-LISA será responsable de las siguientes funciones relacionadas con la Infraestructura de Comunicación: a) supervisión; b) seguridad; c) coordinación de las relaciones entre los Estados miembros y el proveedor.<br>Art. 4.4. 4. La Comisión será responsable de todas las funciones relacionadas con la Infraestructura de Comunicación distintas de las mencionadas en el apartado 3, en particular: a) ejecución del presupuesto; b) adquisición y renovación; c) cuestiones contractuales.",
+  "exp": "A eu-LISA le tocan supervisión, seguridad y coordinación; la adquisición y renovación es de la Comisión.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "200-6",
+  "pz": "e-104",
+  "conf": 2,
+  "cab": "articulo 4 gestion operativa",
+  "id": "5-566"
+ },
+ {
+  "lote": "a5",
+  "i": 66,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "6"
+   },
+   {
+    "n": "EUR",
+    "art": "5"
+   },
+   {
+    "n": "EUR",
+    "art": "6"
+   },
+   {
+    "n": "EUR",
+    "art": "5"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Autoridades designadas y autoridades verificadoras de los Estados miembros a efectos de aplicación de la ley. Señale la opción INCORRECTA:",
+  "opciones": [
+   "La autoridad designada y la autoridad verificadora estarán autorizadas a transmitir solicitudes de comparación de datos biométricos o alfanuméricos al Punto de Acceso Nacional.",
+   "Las autoridades designadas serán autoridades de los Estados miembros responsables de la prevención, detección o investigación de los delitos de terrorismo o de otros delitos graves.",
+   "La autoridad designada y la autoridad verificadora pueden formar parte de la misma organización, si así lo permite el Derecho nacional, pero la autoridad verificadora actuará con independencia cuando desempeñe las funciones que le atribuye el presente Reglamento.",
+   "Cada Estado miembro dispondrá de una lista de las unidades operativas dependientes de sus autoridades designadas que estén autorizadas a solicitar comparaciones con los datos de Eurodac a través del Punto de Acceso Nacional."
+  ],
+  "correcta": 0,
+  "lila": "Art. 6.2 y Art. 5.1 y Art. 6.1 y Art. 5.3 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "Art. 6.2. 2. La autoridad verificadora garantizará que se cumplan las condiciones para solicitar comparaciones de datos biométricos o alfanuméricos con los datos de Eurodac. Solo el personal debidamente habilitado de la autoridad verificadora estará autorizado a recibir y transmitir solicitudes de acceso a Eurodac de conformidad con lo establecido en el artículo 32. Solo la autoridad verificadora estará autorizada a transmitir solicitudes de comparación de datos biométricos o alfanuméricos al Punto de Acceso Nacional.<br>Art. 5.1. 1. Los Estados miembros designarán a efectos de aplicación de la ley a las autoridades que estarán autorizadas a solicitar comparaciones con los datos de Eurodac con arreglo al presente Reglamento. Las autoridades designadas serán autoridades de los Estados miembros responsables de la prevención, detección o investigación de los delitos de terrorismo o de otros delitos graves.<br>Art. 6.1. 1. Cada Estado miembro designará a efectos de aplicación de la ley una autoridad nacional única o una unidad de dicha autoridad que actuará como autoridad verificadora. La autoridad verificadora será una autoridad del Estado miembro responsable de la prevención, detección o investigación de los delitos de terrorismo o de otros delitos graves. La autoridad designada y la autoridad verificadora pueden formar parte de la misma organización, si así lo permite el Derecho nacional, pero la autoridad verificadora actuará con independencia cuando desempeñe las funciones que le atribuye el presente Reglamento. La autoridad verificadora será distinta de las unidades operativas a que se refiere el artículo 5, apartado 3, y no recibirá instrucciones de ellas por lo que se refiere al resultado de la verificación. De acuerdo con sus requisitos constitucionales o jurídicos, los Estados miembros podrán designar más de una autoridad verificadoras para reflejar sus estructuras organizativas y administrativas.<br>Art. 5.3. 3. Cada Estado miembro dispondrá de una lista de las unidades operativas dependientes de sus autoridades designadas que estén autorizadas a solicitar comparaciones con los datos de Eurodac a través del Punto de Acceso Nacional.",
+  "exp": "Solo la autoridad verificadora puede transmitir las solicitudes al Punto de Acceso Nacional.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "202-0",
+  "pz": "e-103",
+  "conf": 2,
+  "cab": "articulo 6 autoridades verificadoras de los estados miembros a efectos de aplicacion de la ley",
+  "id": "5-567"
+ },
+ {
+  "lote": "a5",
+  "i": 67,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "13"
+   },
+   {
+    "n": "EUR",
+    "art": "13"
+   },
+   {
+    "n": "EUR",
+    "art": "13"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Obligación de tomar los datos biométricos. Señale la opción CORRECTA:",
+  "opciones": [
+   "Las autoridades del Estado miembro de que se trate podrán recurrir a medidas administrativas en aquellos casos en los que resulte imposible la toma de datos biométricos debido al estado de las yemas de sus dedos o su rostro, y cuando dicha persona no haya provocado tal condición de forma deliberada.",
+   "Las medidas para la toma de datos biométricos serán efectivas, proporcionadas y disuasorias, pero no podrán incluir el recurso a medidas de coerción.",
+   "Los Estados miembros respetarán la dignidad y la integridad física de la persona durante el proceso de toma de impresiones dactilares y la captación de la imagen facial.",
+   "Las medidas administrativas que tienen por objeto garantizar el cumplimiento de la obligación de proporcionar datos biométricos se establecerán en el Derecho de la Unión."
+  ],
+  "correcta": 2,
+  "lila": "Art. 13.2 y Art. 13.3 y Art. 13.5 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "Art. 13.2. 2. Los Estados miembros respetarán la dignidad y la integridad física de la persona durante el proceso de toma de impresiones dactilares y la captación de la imagen facial.<br>Art. 13.3. 3. Las medidas administrativas que tienen por objeto garantizar el cumplimiento de la obligación de proporcionar datos biométricos que figura en el apartado 1 se establecerán en el Derecho nacional. Estas medidas serán efectivas, proporcionadas y disuasorias y podrán incluir la posibilidad de recurrir a medidas de coerción como último recurso.<br>Art. 13.5. 5. Sin perjuicio de lo dispuesto en los apartados 3 y 4, en aquellos casos en los que resulte imposible la toma de datos biométricos de un nacional de terceros países o un apátrida considerado persona vulnerable debido al estado de las yemas de sus dedos o su rostro, y cuando dicha persona no haya provocado tal condición de forma deliberada, las autoridades del Estado miembro de que se trate no recurrirán a medidas administrativas para asegurar el cumplimiento de la obligación de proporcionar datos biométricos.",
+  "exp": "Se respetan la dignidad y la integridad física. Las medidas se fijan en el Derecho nacional y pueden incluir la coerción como último recurso.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "206-1-0",
+  "pz": "e-110",
+  "conf": 2,
+  "cab": "articulo 13 obligacion de tomar los datos biometricos",
+  "id": "5-568"
+ },
+ {
+  "lote": "a5",
+  "i": 68,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "29"
+   },
+   {
+    "n": "EUR",
+    "art": "18"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Conservación de datos. ¿Durante qué periodo de tiempo se registrarán los datos biométricos respecto de toda persona que tenga, como mínimo, 6 años de edad y que esté registrada con objeto de tramitar un procedimiento de admisión en virtud del Marco de Reasentamiento y Admisión Humanitaria de la Unión?:",
+  "opciones": [
+   "No se registrarán.",
+   "3 años.",
+   "5 años.",
+   "10 años."
+  ],
+  "correcta": 0,
+  "lila": "Art. 29.2 y Art. 18.1 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "Art. 29.2. 2. Los datos biométricos a que se refiere el artículo 18, apartado 1, no se registrarán en Eurodac.<br>Art. 18.1. 1. Cada Estado miembro tomará y transmitirá a Eurodac los datos biométricos de toda persona que tenga, como mínimo, seis años de edad y que esté registrada con objeto de tramitar un procedimiento de admisión en virtud del Marco de Reasentamiento y Admisión Humanitaria de la Unión lo antes posible tras el registro a que se refiere el artículo 9, apartado 3, del Reglamento (UE) 2024/1356 y, a más tardar, antes de llegar a la conclusión sobre la admisión a que se refiere el artículo 9, apartado 9, de dicho Reglamento. Esta obligación no se aplicará si un Estado miembro puede llegar a esa conclusión sin una comparación de los datos biométricos, cuando dicha conclusión sea negativa.",
+  "exp": "Los datos de las personas del artículo 18.1 no se registran en Eurodac.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "221-2-0",
+  "pz": "e-127",
+  "conf": 2,
+  "cab": "articulo 29 conservacion de datos",
+  "id": "5-569"
+ },
+ {
+  "lote": "a5",
+  "i": 69,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "33"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". ¿Con qué datos se llevarán a cabo las solicitudes de comparación con los datos de Eurodac a efectos de aplicación de la ley?:",
+  "opciones": [
+   "Exclusivamente con datos alfanuméricos.",
+   "Con datos biométricos o alfanuméricos.",
+   "Con datos dactiloscópicos, exclusivamente.",
+   "Con datos alfanuméricos o biométricos, salvo con datos de imagen facial."
+  ],
+  "correcta": 1,
+  "lila": "Art. 33.1 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "1. Las autoridades designadas, a efectos de aplicación de la ley, únicamente podrán presentar una solicitud electrónica motivada de comparación de datos biométricos o alfanuméricos con los datos conservados en Eurodac, dentro de los límites de sus competencias, si se han cumplido todas las condiciones siguientes: a) se ha efectuado una comprobación previa en: i) las bases de datos nacionales, y ii) los sistemas automatizados de identificación dactilar de todos los demás Estados miembros en virtud de la Decisión 2008/615/JAI cuando la comparación sea posible desde el punto de vista técnico, a menos que existan motivos fundados para creer que la comparación con estos sistemas no va a permitir establecer la identidad del interesado; se incluirán estos motivos fundados en la solicitud electrónica motivada de comparación con los datos de Eurodac que envíe la autoridad designada a la autoridad verificadora; b) la comparación sea necesaria a efectos de prevención, detección o investigación de delitos de terrorismo o de otros delitos graves, es decir, que exista un interés superior de seguridad pública que haga que la consulta de la base de datos sea proporcionada al objetivo perseguido; c) la comparación sea necesaria en un caso concreto para personas concretas, y d) existan motivos razonables para considerar que la comparación contribuirá sustancialmente a la prevención, detección o investigación de cualquiera de los delitos de terrorismo u otros delitos graves en cuestión. Existirán dichos motivos razonables, en particular, cuando haya sospechas fundadas de que el sospechoso, el autor o la víctima de un delito de terrorismo o de otro delito grave están encuadrados en una categoría regulada por el presente Reglamento. Aparte de las comprobaciones previas de las bases de datos a que se refiere el párrafo primero, las autoridades designadas podrán realizar también una comprobación simultánea en el VIS, siempre que se hayan cumplido las condiciones para una comparación con los datos ahí conservados, tal como figura en la Decisión 2008/633/JAI. Las autoridades designadas podrán presentar la solicitud electrónica motivada a que se refiere el párrafo primero simultáneamente con una solicitud de comparación con los datos conservados en el VIS.",
+  "exp": "La comparación se solicita con datos biométricos o alfanuméricos.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "225-5-0",
+  "pz": "e-130",
+  "conf": 2,
+  "cab": "articulo 33 condiciones de acceso a eurodac por parte de las autoridades designadas",
+  "id": "5-570"
+ },
+ {
+  "lote": "a5",
+  "i": 1027,
+  "v": "v03",
+  "t": 5,
+  "refs": [
+   {
+    "n": "SIS",
+    "art": "15"
+   }
+  ],
+  "pregunta": "Reglamento relativo al establecimiento, funcionamiento y utilización del Sistema de Información Schengen (SIS). En relación con las oficinas Sirene y la comunicación entre ellas, Eu-Lisa será responsable de las siguientes funciones:",
+  "opciones": [
+   "Mantenimiento y actualización de las especificaciones técnicas relativas al intercambio de información complementaria entre las oficinas Sirene y la infraestructura de comunicación.",
+   "Gestión del impacto de los cambios técnicos cuando afecten al SIS y al intercambio de información complementaria entre las oficinas Sirene.",
+   "Coordinación, gestión y apoyo de las actividades de prueba.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 15.3 · Reglamento (UE) 2018/1861 (Sistema de Información de Schengen)",
+  "rojo": "3. Eu-LISA será responsable asimismo de las siguientes funciones relacionadas con las oficinas Sirene y la comunicación entre ellas: a) coordinación, gestión y apoyo de las actividades de prueba; b) mantenimiento y actualización de las especificaciones técnicas relativas al intercambio de información complementaria entre las oficinas Sirene y la infraestructura de comunicación; y c) gestión del impacto de los cambios técnicos cuando afecten al SIS y al intercambio de información complementaria entre las oficinas Sirene.",
+  "exp": "Las tres funciones figuran en el apartado 3.",
+  "apartado": "Reglamento (UE) 2018/1861 (Sistema de Información de Schengen - SIS)",
+  "par": "15-2",
+  "pz": "s-9",
+  "conf": 1.875,
+  "cab": "articulo 15 gestion operativa",
+  "repetidaDe": "5-373"
+ },
+ {
+  "lote": "a5",
+  "i": 1229,
+  "v": "v03",
+  "t": 5,
+  "refs": [
+   {
+    "n": "SIS",
+    "art": "60"
+   }
+  ],
+  "pregunta": "Reglamento relativo al establecimiento, funcionamiento y utilización del Sistema de Información Schengen (SIS). Transcurridos _______ desde la fecha de aplicación del presente Reglamento y a continuación cada _______, eu-LISA presentará al Parlamento Europeo y al Consejo un informe sobre el funcionamiento técnico del SIS Central y de la infraestructura de comunicación:",
+  "opciones": [
+   "Tres años / cuatro años.",
+   "Dos años / tres años.",
+   "Dos años / dos años.",
+   "Tres años / dos años."
+  ],
+  "correcta": 2,
+  "lila": "Art. 60.7 · Reglamento (UE) 2018/1861 (Sistema de Información de Schengen)",
+  "rojo": "7. Transcurridos dos años desde la fecha de aplicación del presente Reglamento de conformidad con el artículo 66, apartado 5, párrafo primero, y a continuación cada dos años, eu-LISA presentará al Parlamento Europeo y al Consejo un informe sobre el funcionamiento técnico del SIS Central y de la infraestructura de comunicación, incluida la seguridad de ambos, sobre el SAID y sobre el intercambio bilateral y multilateral de información complementaria entre los Estados miembros. Dicho informe también incluirá, una vez que la tecnología esté en uso, una evaluación de la utilización de imágenes faciales para identificar a personas.",
+  "exp": "El informe se presenta transcurridos dos años desde la fecha de aplicación y a continuación cada dos años.",
+  "apartado": "Reglamento (UE) 2018/1861 (Sistema de Información de Schengen - SIS)",
+  "par": "59-4",
+  "pz": "s-14",
+  "conf": 1.975,
+  "cab": "articulo 60 seguimiento y estadisticas",
+  "id": "5-572"
+ },
+ {
+  "lote": "a5",
+  "i": 1007,
+  "v": "v04",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "22 terdecies"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Procedimiento y condiciones de acceso al VIS con fines policiales. Respecto a las autoridades designadas de los Estados miembros, señale la opción INCORRECTA:",
+  "opciones": [
+   "Los datos a los que accedan las autoridades habilitadas de los Estados miembros, solo se tratarán para los fines del caso específico para el que se hayan consultado.",
+   "Cada Estado miembro podrá modificar o sustituir en todo momento la lista comunicada e informará en consecuencia a la Comisión y a eu-LISA.",
+   "Cada Estado miembro dispondrá de una lista de sus autoridades designadas y la comunicará a la Comisión y a eu-LISA.",
+   "Cada Estado miembro designará a las autoridades habilitadas para consultar los datos del VIS a fin de prevenir, detectar o investigar exclusivamente los delitos de terrorismo."
+  ],
+  "correcta": 3,
+  "lila": "Art. 22 terdecies.1 y 2 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "1. Cada Estado miembro designará a las autoridades habilitadas para consultar los datos del VIS a fin de prevenir, detectar o investigar delitos de terrorismo u otros delitos graves. Los datos a los que accedan dichas autoridades solo se tratarán para los fines del caso específico para el que se hayan consultado. 2. Cada Estado miembro dispondrá de una lista de sus autoridades designadas y la comunicará a la Comisión y a eu-LISA. Cada Estado miembro podrá modificar o sustituir en todo momento la lista comunicada e informará en consecuencia a la Comisión y a eu-LISA.",
+  "exp": "Las autoridades se designan para delitos de terrorismo u otros delitos graves, no exclusivamente para terrorismo.",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "115-1-0",
+  "pz": "v-22",
+  "conf": 1,
+  "cab": "articulo 22 terdecies autoridades designadas de los estados miembros",
+  "id": "5-573"
+ },
+ {
+  "lote": "a5",
+  "i": 1512,
+  "v": "v05",
+  "t": 5,
+  "refs": [
+   {
+    "n": "VIS",
+    "art": "8"
+   }
+  ],
+  "pregunta": "Reglamento sobre el sistema de información de visados (VIS) y el intercambio de información entre los Estados miembros (Reglamento VIS). Procedimiento de introducción de datos al recibirse la solicitud. Cuando no sea obligatorio, por razones jurídicas, facilitar datos concretos, o dichos datos no puedan facilitarse, se indicará \"__________\" en los campos de datos específicos. La ausencia de impresiones dactilares será indicada como \"__________\":",
+  "opciones": [
+   "VIS 0 / no procede.",
+   "No procede / no procede.",
+   "No procede / VIS 0.",
+   "VIS 0 / VIS 0."
+  ],
+  "correcta": 2,
+  "lila": "Art. 8.5 · Reglamento (CE) n.º 767/2008 (Sistema de Información de Visados)",
+  "rojo": "5. Cuando no sea obligatorio, por razones jurídicas, facilitar datos concretos, o dichos datos no puedan facilitarse, se indicará «no procede» en los campos de datos específicos. La ausencia de impresiones dactilares será indicada como «VIS 0»; además, el sistema permitirá que se establezca una distinción entre los casos de conformidad con el artículo 13, apartado 7, letras a) a e), del Reglamento (CE) n.º 810/2009.",
+  "exp": "En los campos se indica «no procede» y la ausencia de impresiones dactilares se marca como «VIS 0».",
+  "apartado": "Del Sistema de Información de Visados",
+  "par": "75-1",
+  "pz": "v-19",
+  "conf": 1.3333333333333333,
+  "cab": "articulo 8 introduccion de datos al recibirse la solicitud",
+  "id": "5-574"
+ },
+ {
+  "lote": "a5",
+  "i": 1051,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "18"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Personas registradas con objeto de tramitar un procedimiento de admisión en virtud del Marco de Reasentamiento y Admisión Humanitaria de la Unión. Cuando así lo solicite el Estado miembro de que se trate, ¿cuál de los siguientes podrá tomar datos biométricos y transmitirlos al Estado miembro solicitante?:",
+  "opciones": [
+   "EUROPOL.",
+   "Cualquier Estado que cuente con autorización del Estado miembro de origen.",
+   "La toma de datos biométricos y la transmisión de los mismos solo puede ser ejercida por el Estado de origen.",
+   "La Agencia de Asilo de la Unión Europea."
+  ],
+  "correcta": 3,
+  "lila": "Art. 18.4 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "4. Cuando así lo solicite el Estado miembro de que se trate, otro Estado miembro, la Agencia de Asilo de la Unión Europea o una organización internacional pertinente podrán tomar datos biométricos y transmitirlos al Estado miembro solicitante, a efectos del Reglamento (UE) 2024/1350.",
+  "exp": "Pueden hacerlo otro Estado miembro, la Agencia de Asilo de la Unión Europea o una organización internacional pertinente.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "210-5",
+  "pz": "e-116",
+  "conf": 2,
+  "cab": "articulo 18 recopilacion y transmision de los datos biometricos",
+  "repetidaDe": "5-497"
+ },
+ {
+  "lote": "a5",
+  "i": 1094,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "29"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". En relación a las personas registradas como beneficiarias de protección temporal en el territorio de un Estado miembro, cada conjunto de datos relativo a un nacional de un tercer país o a un apátrida y registrado se conservará en Eurodac durante ___________ a partir de la fecha de entrada en vigor de la decisión de ejecución del Consejo pertinente. El período de conservación ___________:",
+  "opciones": [
+   "5 años / se prorrogará cada año a lo largo del período de protección temporal.",
+   "1 año / se prorrogará cada año a lo largo del período de protección temporal.",
+   "3 años / se prorrogará cada año a lo largo del período de protección temporal.",
+   "1 año / no podrá ser prorrogado."
+  ],
+  "correcta": 1,
+  "lila": "Art. 29.9 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "9. Para los fines establecidos en el artículo 26, apartado 1, cada conjunto de datos relativo a un nacional de un tercer país o a un apátrida y registrado de conformidad con el artículo 26 se conservará en Eurodac durante un año a partir de la fecha de entrada en vigor de la decisión de ejecución del Consejo pertinente. El período de conservación se prorrogará cada año a lo largo del período de protección temporal.",
+  "exp": "Se conservan un año y el período se prorroga cada año mientras dure la protección temporal.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "221-6-0",
+  "pz": "e-127",
+  "conf": 1.9285714285714286,
+  "cab": "articulo 29 conservacion de datos",
+  "id": "5-575"
+ }
+]

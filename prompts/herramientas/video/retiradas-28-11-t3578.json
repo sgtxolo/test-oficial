@@ -1,0 +1,524 @@
+[
+ {
+  "lote": "a3",
+  "i": 0,
+  "v": "v01",
+  "t": 3,
+  "refs": [
+   {
+    "n": "TFUE",
+    "art": "267"
+   }
+  ],
+  "pregunta": "Tratado de Funcionamiento de la Unión Europea. Disposiciones institucionales. El Tribunal de Justicia de la Unión Europea será competente para pronunciarse, con carácter prejudicial:",
+  "opciones": [
+   "Sobre la validez de los Tratados.",
+   "Sobre la validez e interpretación de los Tratados.",
+   "Sobre la validez e interpretación de las omisiones realizadas por las instituciones, órganos u organismos de la Unión.",
+   "Sobre la validez e interpretación de los actos adoptados por las instituciones, órganos u organismos de la Unión."
+  ],
+  "correcta": 3,
+  "lila": "Art. 267 · Tratado de Funcionamiento de la Unión Europea",
+  "rojo": "El Tribunal de Justicia de la Unión Europea será competente para pronunciarse, con carácter prejudicial: a) sobre la interpretación de los Tratados; b) sobre la validez e interpretación de los actos adoptados por las instituciones, órganos u organismos de la Unión. Cuando se plantee una cuestión de esta naturaleza ante un órgano jurisdiccional de uno de los Estados miembros, dicho órgano podrá pedir al Tribunal que se pronuncie sobre la misma, si estima necesaria una decisión al respecto para poder emitir su fallo. Cuando se plantee una cuestión de este tipo en un asunto pendiente ante un órgano jurisdiccional nacional, cuyas decisiones no sean susceptibles de ulterior recurso judicial de Derecho interno, dicho órgano estará obligado a someter la cuestión al Tribunal. Cuando se plantee una cuestión de este tipo en un asunto pendiente ante un órgano jurisdiccional nacional en relación con una persona privada de libertad, el Tribunal de Justicia de la Unión Europea se pronunciará con la mayor brevedad.",
+  "exp": "El carácter prejudicial abarca la interpretación de los Tratados y la validez e interpretación de los actos de las instituciones, órganos u organismos; la validez de los Tratados no se enjuicia y las omisiones no se citan.",
+  "apartado": "Tratado de Funcionamiento de la Unión Europea",
+  "par": "73-5-0",
+  "pz": "b-267",
+  "conf": 2,
+  "cab": "articulos 263 a 267 tfue anulacion omision y prejudicial r26",
+  "id": "3-634"
+ },
+ {
+  "lote": "a3",
+  "i": 4,
+  "v": "v01",
+  "t": 3,
+  "refs": [
+   {
+    "n": "TFUE",
+    "art": "88"
+   }
+  ],
+  "pregunta": "Tratado de Funcionamiento de la Unión Europea. Espacio de libertad, seguridad y justicia. ¿De quién es la función de apoyar y reforzar la actuación de las autoridades policiales y de los demás servicios con funciones coercitivas de los Estados miembros, así como su colaboración mutua en la prevención de la delincuencia grave que afecte a dos o más Estados miembros, del terrorismo y de las formas de delincuencia que lesionen un interés común que sea objeto de una política de la Unión, así como en la lucha en contra de ellos?:",
+  "opciones": [
+   "De Eurojust.",
+   "Del Consejo.",
+   "De Europol.",
+   "De la Comisión."
+  ],
+  "correcta": 2,
+  "lila": "Art. 88.1 · Tratado de Funcionamiento de la Unión Europea",
+  "rojo": "1. La función de Europol es apoyar y reforzar la actuación de las autoridades policiales y de los demás servicios con funciones coercitivas de los Estados miembros, así como su colaboración mutua en la prevención de la delincuencia grave que afecte a dos o más Estados miembros, del terrorismo y de las formas de delincuencia que lesionen un interés común que sea objeto de una política de la Unión, así como en la lucha en contra de ellos.",
+  "exp": "Es la definición literal de la función de Europol. Eurojust coordina la investigación y persecución.",
+  "apartado": "Tratado de Funcionamiento de la Unión Europea",
+  "par": "62-2-0",
+  "pz": "b-88",
+  "conf": 1,
+  "cab": "articulos 87 a 89 tfue cooperacion policial y europol r20",
+  "id": "3-638"
+ },
+ {
+  "lote": "a3",
+  "i": 18,
+  "v": "v01",
+  "t": 3,
+  "refs": [
+   {
+    "n": "TFUE",
+    "art": "240"
+   }
+  ],
+  "pregunta": "Tratado de Funcionamiento de la Unión Europea. Disposiciones instituciones y financieras. ¿Cómo se pronunciará el Consejo en las cuestiones de procedimiento y para la aprobación de su reglamento interno?:",
+  "opciones": [
+   "Por mayoría simple.",
+   "Por mayoría cualificada.",
+   "Por mayoría absoluta.",
+   "Por mayoría de los miembros que lo componen."
+  ],
+  "correcta": 0,
+  "lila": "Art. 240.3 · Tratado de Funcionamiento de la Unión Europea",
+  "rojo": "3. El Consejo se pronunciará por mayoría simple en las cuestiones de procedimiento y para la aprobación de su reglamento interno.",
+  "exp": "El Consejo se pronuncia por mayoría simple en cuestiones de procedimiento y para aprobar su reglamento interno.",
+  "apartado": "Tratado de Funcionamiento de la Unión Europea",
+  "par": "67-8-0",
+  "pz": "b-240",
+  "conf": 1,
+  "cab": "articulos 237 a 243 tfue el consejo r23",
+  "id": "3-651"
+ },
+ {
+  "lote": "a3",
+  "i": 35,
+  "v": "v02",
+  "t": 3,
+  "refs": [
+   {
+    "n": "TFUE",
+    "art": "67"
+   }
+  ],
+  "pregunta": "Tratado de Funcionamiento de la Unión Europea. La Unión facilitará la tutela judicial efectiva garantizando en especial el principio de reconocimiento mutuo de las resoluciones judiciales y extrajudiciales en materia:",
+  "opciones": [
+   "Penal.",
+   "Administrativa.",
+   "Civil y penal.",
+   "Civil."
+  ],
+  "correcta": 3,
+  "lila": "Art. 67.4 · Tratado de Funcionamiento de la Unión Europea",
+  "rojo": "4. La Unión facilitará la tutela judicial, garantizando en especial el principio de reconocimiento mutuo de las resoluciones judiciales y extrajudiciales en materia civil.",
+  "exp": "El reconocimiento mutuo de resoluciones judiciales y extrajudiciales que garantiza la tutela judicial se refiere a la materia civil.",
+  "apartado": "Tratado de Funcionamiento de la Unión Europea",
+  "par": "54-2-0",
+  "pz": "b-67",
+  "conf": 2,
+  "cab": "articulos 67 a 70 tfue disposiciones generales r17",
+  "id": "3-661"
+ },
+ {
+  "lote": "a3",
+  "i": 49,
+  "v": "v02",
+  "t": 3,
+  "refs": [
+   {
+    "n": "TFUE",
+    "art": "303"
+   }
+  ],
+  "pregunta": "Tratado de Funcionamiento de la Unión Europea. Disposiciones instituciones y financieras. El Comité Económico y Social designará de entre sus miembros al Presidente y a la Mesa, por un período de:",
+  "opciones": [
+   "Tres años.",
+   "Cinco años.",
+   "Dos años y medio.",
+   "Cuatro años."
+  ],
+  "correcta": 2,
+  "lila": "Art. 303 · Tratado de Funcionamiento de la Unión Europea",
+  "rojo": "El Comité designará de entre sus miembros al Presidente y a la Mesa, por un período de dos años y medio. Establecerá su reglamento interno. El Comité será convocado por su Presidente, a instancia del Parlamento Europeo, del Consejo o de la Comisión. También podrá reunirse por propia iniciativa.",
+  "exp": "El Presidente y la Mesa se designan por dos años y medio.",
+  "apartado": "Tratado de Funcionamiento de la Unión Europea",
+  "par": "77-2-0",
+  "pz": "b-303",
+  "conf": 1,
+  "cab": "articulos 301 a 304 tfue comite economico y social r28",
+  "id": "3-674"
+ },
+ {
+  "lote": "a5",
+  "i": 70,
+  "v": "v07",
+  "t": 5,
+  "refs": [
+   {
+    "n": "EUR",
+    "art": "38"
+   }
+  ],
+  "pregunta": "Reglamento Europeo relativo a la creación del sistema \"Eurodac\". Ejecución de la comparación y transmisión del resultado. Los Estados miembros, basándose en razones de Derecho nacional, podrán exigir que se realice una comparación particularmente urgente en el plazo de:",
+  "opciones": [
+   "8 horas.",
+   "24 horas.",
+   "1 hora.",
+   "6 horas."
+  ],
+  "correcta": 2,
+  "lila": "Art. 38.2 · Reglamento (UE) 2024/1358 (Sistema Eurodac)",
+  "rojo": "2. Eurodac llevará a cabo las comparaciones siguiendo el orden de recepción de las solicitudes. Toda solicitud se tramitará en un plazo de 24 horas a partir de su recepción. Los Estados miembros, basándose en razones de Derecho nacional, podrán exigir que se realice una comparación particularmente urgente en el plazo de una hora. Si, por razones ajenas a la responsabilidad de eu-LISA, no pudieran cumplirse los plazos de tramitación indicados, Eurodac, una vez desaparecidas dichas razones, tramitará con carácter prioritario las solicitudes de que se trate. En tales casos, y en la medida en que sea preciso para el funcionamiento eficaz de Eurodac, eu-LISA establecerá criterios destinados a garantizar el tratamiento prioritario de las solicitudes.",
+  "exp": "La comparación particularmente urgente puede exigirse en el plazo de una hora.",
+  "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
+  "par": "230-2-0",
+  "pz": "e-134",
+  "conf": 1.9230769230769231,
+  "cab": "articulo 38 ejecucion de la comparacion y transmision del resultado",
+  "id": "5-571"
+ },
+ {
+  "lote": "a7",
+  "i": 9,
+  "v": "v09",
+  "t": 7,
+  "refs": [
+   {
+    "n": "LOTC",
+    "art": "51"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. Del recurso de amparo constitucional. Admitida la demanda de amparo, la Sala requerirá con carácter urgente al órgano o a la autoridad de que dimane la decisión, el acto o el hecho, o al Juez o Tribunal que conoció del procedimiento precedente para que, en plazo que no podrá exceder de _________ días, remita las actuaciones o testimonio de ellas:",
+  "opciones": [
+   "Cinco.",
+   "Treinta.",
+   "Veinte.",
+   "Diez."
+  ],
+  "correcta": 3,
+  "lila": "Art. 51.1 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "Uno. Admitida la demanda de amparo, la Sala requerirá con carácter urgente al órgano o a la autoridad de que dimane la decisión, el acto o el hecho, o al Juez o Tribunal que conoció del procedimiento precedente para que, en plazo que no podrá exceder de diez días, remita las actuaciones o testimonio de ellas.",
+  "exp": "El plazo no puede exceder de diez días.",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "par": "39-0-0",
+  "pz": "a-51",
+  "conf": 2,
+  "cab": "articulo 51 requerimiento de las actuaciones",
+  "id": "7-165"
+ },
+ {
+  "lote": "a7",
+  "i": 20,
+  "v": "v09",
+  "t": 7,
+  "refs": [
+   {
+    "n": "LOTC",
+    "art": "55"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. Del recurso de amparo constitucional. La sentencia que otorgue el amparo contendrá alguno o algunos de los pronunciamientos siguientes:",
+  "opciones": [
+   "Restablecimiento del recurrente en la integridad de su derecho o libertad con la adopción de las medidas apropiadas, en todo caso, para su conservación.",
+   "Declaración de nulidad de la decisión, acto o resolución que hayan impedido el pleno ejercicio de los derechos o libertades protegidos, con determinación, en todo caso y sin que el recurrente formule expresa mención, de la extensión de sus efectos.",
+   "Apercibimiento al poder público que haya dictado la disposición, acto jurídico, omisión o simple vía de hecho declarada nula.",
+   "Reconocimiento del derecho o libertad pública, de conformidad con su contenido constitucionalmente declarado."
+  ],
+  "correcta": 3,
+  "lila": "Art. 55.1 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "Uno. La sentencia que otorgue el amparo contendrá alguno o algunos de los pronunciamientos siguientes: a) Declaración de nulidad de la decisión, acto o resolución que hayan impedido el pleno ejercicio de los derechos o libertades protegidos, con determinación, en su caso, de la extensión de sus efectos. b) Reconocimiento del derecho o libertad pública, de conformidad con su contenido constitucionalmente declarado. c) Restablecimiento del recurrente en la integridad de su derecho o libertad con la adopción de las medidas apropiadas, en su caso, para su conservación.",
+  "exp": "Es uno de los pronunciamientos literales. La nulidad determina su extensión «en su caso», igual que las medidas de conservación, y no se prevé apercibimiento.",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "par": "43-2-0",
+  "pz": "a-55",
+  "conf": 2,
+  "cab": "articulo 55 contenido de la sentencia de amparo",
+  "id": "7-176"
+ },
+ {
+  "lote": "a7",
+  "i": 25,
+  "v": "v09",
+  "t": 7,
+  "refs": [
+   {
+    "n": "LOTC",
+    "art": "2"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. Del Tribunal Constitucional. Señale la opción INCORRECTA. El Tribunal Constitucional conocerá en los casos y en la forma que esta Ley determina:",
+  "opciones": [
+   "De la declaración sobre la constitucionalidad de los tratados internacionales.",
+   "Del control previo de inconstitucionalidad en el supuesto previsto en el artículo setenta y nueve de la presente Ley.",
+   "De la verificación de los nombramientos de los Magistrados del Tribunal Supremo, para juzgar si los mismos reúnen los requisitos requeridos por la Constitución y la presente Ley.",
+   "De las impugnaciones previstas en el número dos del artículo ciento sesenta y uno de la Constitución."
+  ],
+  "correcta": 2,
+  "lila": "Art. 2.1 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "Uno. El Tribunal Constitucional conocerá en los casos y en la forma que esta Ley determina: a) Del recurso y de la cuestión de inconstitucionalidad contra Leyes, disposiciones normativas o actos con fuerza de Ley. b) Del recurso de amparo por violación de los derechos y libertades públicos relacionados en el artículo cincuenta y tres, dos, de la Constitución. c) De los conflictos constitucionales de competencia entre el Estado y las Comunidades Autónomas o de los de éstas entre sí. d) De los conflictos entre los órganos constitucionales del Estado. d) bis. De los conflictos en defensa de la autonomía local. e) De la declaración sobre la constitucionalidad de los tratados internacionales. e) bis. Del control previo de inconstitucionalidad en el supuesto previsto en el artículo setenta y nueve de la presente Ley. f) De las impugnaciones previstas en el número dos del artículo ciento sesenta y uno de la Constitución. g) De la verificación de los nombramientos de los Magistrados del Tribunal Constitucional, para juzgar si los mismos reúnen los requisitos requeridos por la Constitución y la presente Ley. h) De las demás materias que le atribuyen la Constitución y las Leyes orgánicas.",
+  "exp": "La verificación se refiere a los nombramientos de los Magistrados del Tribunal Constitucional, no del Tribunal Supremo.",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "par": "1-9",
+  "pz": "a-2",
+  "conf": 2,
+  "cab": "articulo 2 competencias",
+  "id": "7-180"
+ },
+ {
+  "lote": "a7",
+  "i": 35,
+  "v": "v09",
+  "t": 7,
+  "refs": [
+   {
+    "n": "LOTC",
+    "art": "58"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. De la resolución de los recursos de amparo constitucional y sus efectos. ¿En qué plazo deberán presentarse las peticiones de indemnización?:",
+  "opciones": [
+   "En el plazo de un año a partir de la publicación de la sentencia del Tribunal Constitucional.",
+   "En el plazo de seis meses a partir de la publicación de la sentencia del Tribunal Constitucional.",
+   "En el plazo de cuatro años a partir de la publicación de la sentencia del Tribunal Constitucional.",
+   "En el plazo de dos años a partir de la publicación de la sentencia del Tribunal Constitucional. (cy."
+  ],
+  "correcta": 0,
+  "lila": "Art. 58.2 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "Dos. Las peticiones de indemnización, que se sustanciarán por el trámite de los incidentes, deberán presentarse dentro del plazo de un año a partir de la publicación de la sentencia del Tribunal Constitucional.",
+  "exp": "Es de un año desde la publicación de la sentencia.",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "par": "46-1-0",
+  "pz": "a-58",
+  "conf": 2,
+  "cab": "articulo 58 indemnizacion por la suspension",
+  "id": "7-188"
+ },
+ {
+  "lote": "a7",
+  "i": 38,
+  "v": "v10",
+  "t": 7,
+  "refs": [
+   {
+    "n": "LOTC",
+    "art": "44"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. Del recurso de amparo constitucional. Las violaciones de los derechos y libertades susceptibles de amparo constitucional, que tuvieran su origen inmediato y directo en un acto u omisión de un órgano judicial, podrán dar lugar a este recurso siempre que se cumplan los requisitos siguientes:",
+  "opciones": [
+   "Que se haya denunciado formalmente en el proceso, si hubo oportunidad, la vulneración del derecho constitucional tan pronto como, una vez conocida, hubiera lugar para ello.",
+   "Que la violación del derecho o libertad sea imputable de modo inmediato y directo a una acción u omisión del órgano judicial.",
+   "Que se hayan agotado todos los medios de impugnación previstos por las normas procesales para el caso concreto dentro de la vía judicial.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 44.1 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "1. Las violaciones de los derechos y libertades susceptibles de amparo constitucional, que tuvieran su origen inmediato y directo en un acto u omisión de un órgano judicial, podrán dar lugar a este recurso siempre que se cumplan los requisitos siguientes: a) Que se hayan agotado todos los medios de impugnación previstos por las normas procesales para el caso concreto dentro de la vía judicial. b) Que la violación del derecho o libertad sea imputable de modo inmediato y directo a una acción u omisión del órgano judicial con independencia de los hechos que dieron lugar al proceso en que aquellas se produjeron, acerca de los que, en ningún caso, entrará a conocer el Tribunal Constitucional. c) Que se haya denunciado formalmente en el proceso, si hubo oportunidad, la vulneración del derecho constitucional tan pronto como, una vez conocida, hubiera lugar para ello.",
+  "exp": "Los tres son requisitos del artículo.",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "par": "32-0",
+  "pz": "a-44",
+  "conf": 1.95,
+  "cab": "articulo 44 amparo frente a organos judiciales",
+  "id": "7-190"
+ },
+ {
+  "lote": "a7",
+  "i": 90,
+  "v": "v11",
+  "t": 7,
+  "refs": [
+   {
+    "n": "LOH",
+    "art": "4"
+   }
+  ],
+  "pregunta": "Ley Orgánica de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen. Disposiciones generales. El ejercicio de las acciones de protección civil del honor, la intimidad o la imagen de una persona fallecida corresponde a:",
+  "opciones": [
+   "Sus herederos.",
+   "Sus causahabientes.",
+   "Quien la persona fallecida haya designado a tal efecto en su testamento.",
+   "Aquellas personas jurídicas a las que la ley reconoce legitimación para defender los derechos de las personas fallecidas, siempre que ello fuera autorizado por sus herederos."
+  ],
+  "correcta": 2,
+  "lila": "Art. 4.1 · Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen",
+  "rojo": "Uno. El ejercicio de las acciones de protección civil del honor, la intimidad o la imagen de una persona fallecida corresponde a quien ésta haya designado a tal efecto en su testamento. La designación puede recaer en una persona jurídica.",
+  "exp": "Corresponde a quien se haya designado en testamento.",
+  "apartado": "Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "par": "51-0",
+  "pz": "c-4",
+  "conf": 2,
+  "cab": "articulo 4 acciones de proteccion de una persona fallecida",
+  "id": "7-236"
+ },
+ {
+  "lote": "a7",
+  "i": 105,
+  "v": "v12",
+  "t": 7,
+  "refs": [
+   {
+    "n": "LOH",
+    "art": "1"
+   }
+  ],
+  "pregunta": "Ley Orgánica de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen. Disposiciones generales. El derecho al honor, a la intimidad personal y familiar y a la propia imagen es:",
+  "opciones": [
+   "Indescriptible.",
+   "Irrechazable.",
+   "Inalienable.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 2,
+  "lila": "Art. 1.3 · Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen",
+  "rojo": "3. El derecho al honor, a la intimidad personal y familiar y a la propia imagen es irrenunciable, inalienable e imprescriptible. La renuncia a la protección prevista en esta ley será nula, sin perjuicio de los supuestos de autorización o consentimiento a que se refiere el artículo segundo de esta ley.",
+  "exp": "Es inalienable; la ley no usa «indescriptible» ni «irrechazable».",
+  "apartado": "Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "par": "48-2-0",
+  "pz": "c-1",
+  "conf": 2,
+  "cab": "articulo 1 objeto y caracter",
+  "id": "7-247"
+ },
+ {
+  "lote": "a7",
+  "i": 108,
+  "v": "v12",
+  "t": 7,
+  "refs": [
+   {
+    "n": "LOH",
+    "art": "9"
+   }
+  ],
+  "pregunta": "Ley Orgánica de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen. De la protección civil del honor, de la intimidad y de la propia imagen. Señale la opción INCORRECTA. La tutela judicial comprenderá la adopción de todas las medidas necesarias para poner fin a la intromisión ilegítima de que se trate y, en particular, las necesarias para:",
+  "opciones": [
+   "Prevenir intromisiones inminentes o ulteriores.",
+   "La sanción de las intromisiones ilegítimas, mediante un procedimiento eficaz y disuasorio.",
+   "La indemnización de los daños y perjuicios causados.",
+   "La apropiación por el perjudicado del lucro obtenido con la intromisión ilegítima en sus derechos. (A, B c."
+  ],
+  "correcta": 1,
+  "lila": "Art. 9.2 · Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen",
+  "rojo": "Dos. La tutela judicial comprenderá la adopción de todas las medidas necesarias para poner fin a la intromisión ilegítima de que se trate y, en particular, las necesarias para: a) El restablecimiento del perjudicado en el pleno disfrute de sus derechos, con la declaración de la intromisión sufrida, el cese inmediato de la misma y la reposición del estado anterior. En caso de intromisión en el derecho al honor, el restablecimiento del derecho violado incluirá, sin perjuicio del derecho de réplica por el procedimiento legalmente previsto, la publicación total o parcial de la sentencia condenatoria a costa del condenado con al menos la misma difusión pública que tuvo la intromisión sufrida. b) Prevenir intromisiones inminentes o ulteriores. c) La indemnización de los daños y perjuicios causados. d) La apropiación por el perjudicado del lucro obtenido con la intromisión ilegítima en sus derechos. Estas medidas se entenderán sin perjuicio de la tutela cautelar necesaria para asegurar su efectividad.",
+  "exp": "La sanción de las intromisiones no es una de las medidas de la tutela judicial.",
+  "apartado": "Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "par": "56-5",
+  "pz": "c-9",
+  "conf": 2,
+  "cab": "articulo 9 tutela judicial",
+  "id": "7-250"
+ },
+ {
+  "lote": "a8",
+  "i": 5,
+  "v": "v13",
+  "t": 8,
+  "refs": [
+   {
+    "n": "LOPJ",
+    "art": "21"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Poder Judicial. De la extensión y límites de la jurisdicción. Los Tribunales civiles españoles conocerán de las pretensiones que se susciten en territorio español con arreglo a lo establecido:",
+  "opciones": [
+   "En los tratados y convenios internacionales.",
+   "En los tratados de la Unión Europea.",
+   "Todas las opciones son correctas.",
+   "En las leyes españolas."
+  ],
+  "correcta": 2,
+  "lila": "Art. 21.1 · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "1. Los Tribunales civiles españoles conocerán de las pretensiones que se susciten en territorio español con arreglo a lo establecido en los tratados y convenios internacionales en los que España sea parte, en las normas de la Unión Europea y en las leyes españolas.",
+  "exp": "Se aplican los tratados y convenios internacionales, las normas de la Unión Europea y las leyes españolas: las tres opciones.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "par": "22-0",
+  "pz": "a-21",
+  "conf": 2,
+  "cab": "articulo 21",
+  "id": "8-314"
+ },
+ {
+  "lote": "a8",
+  "i": 7,
+  "v": "v13",
+  "t": 8,
+  "refs": [
+   {
+    "n": "LOPJ",
+    "art": "389"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Poder Judicial. De la independencia judicial. El cargo de Juez o Magistrado es incompatible:",
+  "opciones": [
+   "Todas las opciones son correctas.",
+   "Con los empleos de todas clases en los Tribunales y Juzgados sólo del orden jurisdiccional penal.",
+   "Con todo tipo de asesoramiento jurídico, siempre que sea retribuido.",
+   "Con el ejercicio de toda actividad mercantil, por sí o por otro. (8) a."
+  ],
+  "correcta": 3,
+  "lila": "Art. 389 · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "El cargo de Juez o Magistrado es incompatible: 1.º Con el ejercicio de cualquier otra jurisdicción ajena a la del Poder Judicial. 2.º Con cualquier cargo de elección popular o designación política del Estado, Comunidades Autónomas, Provincias y demás entidades locales y organismos dependientes de cualquiera de ellos. 3.º Con los empleos o cargos dotados o retribuidos por la Administración del Estado, las Cortes Generales, la Casa Real, Comunidades Autónomas, Provincias, Municipios y cualesquiera entidades, organismo o empresas dependientes de unos u otras. 4.º Con los empleos de todas clases en los Tribunales y Juzgados de cualquier orden jurisdiccional. 5.º Con todo empleo, cargo o profesión retribuida, salvo la docencia o investigación jurídica, así como la producción y creación literaria, artística, científica y técnica, y las publicaciones derivadas de aquélla, de conformidad con lo dispuesto en la legislación sobre incompatibilidades del personal al servicio de las Administraciones Públicas. 6.º Con el ejercicio de la Abogacía y de la Procuraduría. 7.º Con todo tipo de asesoramiento jurídico, sea o no retribuido. 8.º Con el ejercicio de toda actividad mercantil, por sí o por otro. 9.º Con las funciones de Director, Gerente, Administrador, Consejero, socio colectivo o cualquier otra que implique intervención directa, administrativa o económica en sociedades o empresas mercantiles, públicas o privadas, de cualquier género.",
+  "exp": "Es incompatible con toda actividad mercantil. Los empleos en Juzgados lo son en cualquier orden y el asesoramiento jurídico sea o no retribuido.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "par": "130-1",
+  "pz": "a-389",
+  "conf": 2,
+  "cab": "articulo 389",
+  "id": "8-316"
+ },
+ {
+  "lote": "a8",
+  "i": 11,
+  "v": "v13",
+  "t": 8,
+  "refs": [
+   {
+    "n": "LOPJ",
+    "art": "82"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Poder Judicial. Las Audiencias Provinciales conocerán en el orden penal:",
+  "opciones": [
+   "De los recursos que establezca la ley contra las resoluciones de las Secciones de Vigilancia Penitenciaria de los Tribunales de Instancia.",
+   "De las causas por delito, a excepción de los que la ley atribuye al conocimiento de las Secciones de lo Penal de los Tribunales de Instancia o de otros Tribunales previstos en esta ley.",
+   "De los recursos contra las resoluciones de las Secciones de Menores del Tribunal Central de Instancia con sede en la provincia.",
+   "De los recursos que establezca la ley contra las resoluciones dictadas por las Secciones de Instrucción y de lo Penal de los Tribunales de Instancia de la provincia. Para el conocimiento de los recursos contra las citadas resoluciones la Audiencia se constituirá con un solo magistrado."
+  ],
+  "correcta": 1,
+  "lila": "Art. 82.1 · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "1. Las Audiencias Provinciales conocerán en el orden penal: 1.º De las causas por delito, a excepción de los que la ley atribuye al conocimiento de las Secciones de lo Penal de los Tribunales de Instancia o de otros Tribunales previstos en esta ley. 2.º De los recursos que establezca la ley contra las resoluciones dictadas por las Secciones de Instrucción y de lo Penal de los Tribunales de Instancia de la provincia. Para el conocimiento de los recursos contra resoluciones de las Secciones de Instrucción de los Tribunales de Instancia en juicios por delitos leves la Audiencia se constituirá con un solo magistrado o magistrada, mediante un turno de reparto. 3.º De los recursos que establezca la ley contra las resoluciones en materia penal dictadas por las Secciones de Violencia sobre la Mujer y por las Secciones de Violencia contra la Infancia y la Adolescencia. A fin de facilitar el conocimiento de estos recursos, y atendiendo al número de asuntos existentes, deberán especializarse una o varias de sus Secciones de conformidad con lo previsto en el artículo 80.3 de la presente ley orgánica. Esta especialización se extenderá a aquellos supuestos en que corresponda a la Audiencia Provincial el enjuiciamiento en primera instancia de asuntos instruidos por las Secciones de Violencia sobre la Mujer, por las Secciones de Violencia contra la Infancia y la Adolescencia y por las Secciones de Instrucción de los Tribunales de Instancia de la provincia, en procedimientos en los que las víctimas sean niños, niñas o adolescentes o víctimas de violencia sobre la mujer. 4.º Las Audiencias Provinciales conocerán también de los recursos contra las resoluciones de las Secciones de Menores de los Tribunales de Instancia con sede en la provincia y de las cuestiones de competencia entre los mismos. 5.º De los recursos que establezca la ley contra las resoluciones de las Secciones de Vigilancia Penitenciaria de los Tribunales de Instancia, cuando la competencia no corresponda a la Sala de lo Penal de la Audiencia Nacional. 6.º De los procedimientos de decomiso autónomo por los delitos para cuyo conocimiento sean competentes.",
+  "exp": "Es el número 1.º. Los recursos de Menores son de los Tribunales de Instancia y el magistrado único se prevé solo para juicios por delitos leves.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "par": "96-1",
+  "pz": "a-82",
+  "conf": 2,
+  "cab": "articulo 82",
+  "id": "8-320"
+ },
+ {
+  "lote": "a8",
+  "i": 66,
+  "v": "v15",
+  "t": 8,
+  "refs": [
+   {
+    "n": "LOPJ",
+    "art": "22"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Poder Judicial. De la extensión y límites de la jurisdicción. Con carácter exclusivo, los Tribunales españoles serán competentes en todo caso y con preferencia de cualquier otro, para conocer de las pretensiones relativas a las siguientes materias... Señale la opción INCORRECTA:",
+  "opciones": [
+   "Validez o nulidad de las inscripciones practicadas en un registro de la Unión Europea.",
+   "Constitución, validez, nulidad o disolución de sociedades o personas jurídicas que tengan su domicilio en territorio español, así como respecto de los acuerdos y decisiones de sus órganos.",
+   "Inscripciones o validez de patentes, marcas, diseños o dibujos y modelos y otros derechos sometidos a depósito o registro, cuando se hubiera solicitado o efectuado en España el depósito o el registro.",
+   "Derechos reales y arrendamientos de bienes inmuebles que se hallen en España."
+  ],
+  "correcta": 0,
+  "lila": "Art. 22 · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "Con carácter exclusivo, los Tribunales españoles serán competentes en todo caso y con preferencia de cualquier otro, para conocer de las pretensiones relativas a las siguientes materias: a) Derechos reales y arrendamientos de bienes inmuebles que se hallen en España. No obstante, en materia de contratos de arrendamiento de bienes inmuebles celebrados para un uso particular durante un plazo máximo de seis meses consecutivos, serán igualmente competentes los órganos jurisdiccionales españoles si el demandado estuviera domiciliado en España, siempre que el arrendatario sea una persona física y que éste y el propietario estén domiciliados en el mismo Estado. b) Constitución, validez, nulidad o disolución de sociedades o personas jurídicas que tengan su domicilio en territorio español, así como respecto de los acuerdos y decisiones de sus órganos. c) Validez o nulidad de las inscripciones practicadas en un registro español. d) Inscripciones o validez de patentes, marcas, diseños o dibujos y modelos y otros derechos sometidos a depósito o registro, cuando se hubiera solicitado o efectuado en España el depósito o el registro. e) Reconocimiento y ejecución en territorio español de sentencias y demás resoluciones judiciales, decisiones arbitrales y acuerdos de mediación dictados en el extranjero.",
+  "exp": "La competencia exclusiva se refiere a inscripciones en un registro español.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "par": "23-2",
+  "pz": "a-22",
+  "conf": 2,
+  "cab": "articulo 22",
+  "id": "8-360"
+ }
+]
