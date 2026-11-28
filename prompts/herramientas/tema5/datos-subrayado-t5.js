@@ -30,3 +30,6 @@ const D = { titulo: 'Tema 5 · Bases de datos europeas (tu resumen: SIS, VIS y C
 eur.forEach(p => p.qs.forEach(id => { preg[id] = p.id; })); D.cob.e = Object.keys(preg).length; D.cob.q = tot + eur.reduce((a, p) => a + p.qs.length, 0);
 fs.writeFileSync(path.join(ROOT, 'expres-subrayado', 'datos-t5.js'), '(window.EXSUB=window.EXSUB||{})[5]=' + JSON.stringify(D) + ';\n');
 console.log('piezas', D.piezas.length, '· preguntas del resumen', tot, '· con botón', D.cob.e);
+
+// páginas del temario para las preguntas fuera del resumen
+require("child_process").execSync("C:/Users/ruben/bin/py -I prompts/herramientas/tema5/anadir-fuera-resumen-t5.py", { cwd: ROOT, stdio: "inherit" });

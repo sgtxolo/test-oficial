@@ -133,3 +133,7 @@ Con `TEMA=N`, `SCRATCH=<carpeta temporal>/` (con barra final) y un wrapper `py` 
 3. `py subrayado-revision/aplicar-propuesta.py N '{"a-79":null,…}'` (`null` = entero: cuadros a mano, piezas manuales).
 4. `py subrayado-revision/ajustar-cortes.py` y `bash subrayado-revision/reconstruir.sh` (aplica, datos, bloques → «Añadir», cortes y páginas).
 5. `node prompts/herramientas/expres-subrayado-sinboton.js N todo` = 0 sin botón; revisar a ojo, subir caché, commit y push.
+
+## Ninguna pregunta se excluye (usuario, 28/11/2026)
+
+Ver la sección «NINGUNA PREGUNTA SE EXCLUYE» de `prompts/PROMPT_VIDEOS_TEST.md`: vale para todas las preguntas. Solo se quitan las repetidas; lo que falte se añade al esquema y al subrayado desde su temario; si no está en el temario, se avisa al final de la explicación.

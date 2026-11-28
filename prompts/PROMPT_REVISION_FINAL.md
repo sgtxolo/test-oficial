@@ -60,3 +60,7 @@ Uso: «Revisión final del Tema N». Carpeta de trabajo real: `Escritorio\HTML O
 - No regenerar entero un `datos-tN.js` antiguo sin comparar antes con git (puede perder cientos de enlaces).
 - No cambiar ids de preguntas ni borrar oficiales sin preguntar.
 - No dejar cambios sin commit/push.
+
+## Ninguna pregunta se excluye (usuario, 28/11/2026)
+
+Ver la sección «NINGUNA PREGUNTA SE EXCLUYE» de `prompts/PROMPT_VIDEOS_TEST.md`: vale para todas las preguntas. Solo se quitan las repetidas; lo que falte se añade al esquema y al subrayado desde su temario; si no está en el temario, se avisa al final de la explicación.

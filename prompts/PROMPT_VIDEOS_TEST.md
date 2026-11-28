@@ -26,6 +26,14 @@ Antes de subir, hacer una **segunda pasada** independiente sobre todas: enunciad
 
 Única excepción: si el usuario dice expresamente que ese vídeo muestra la corrección oficial. Aun así, contrastarla con el temario.
 
+## NINGUNA PREGUNTA SE EXCLUYE (usuario, 28/11/2026)
+
+- **Ninguna pregunta se excluye de los tests**, esté o no en el resumen del usuario. Lo único que no sale es la **repetida**. No crear listas de «apartadas» ni filtros tipo `FUERA_RESUMEN` en el test.
+- Toda pregunta lleva el **párrafo en rojo** (completo) para saber dónde está la respuesta.
+- Cada pregunta se coloca en su sitio: si el párrafo **no está en el esquema**, se añade al esquema (literal, en su ficha); si **no está en el temario subrayado**, se recorta del PDF del temario y se **añade al subrayado** (pieza nueva) y se enlaza. Con esto no basta el desplegable del Esquema clave. T5: `prompts/herramientas/tema5/anadir-fuera-resumen-t5.py`.
+- Páginas tachadas o MOD: no se usan; coger la versión actualizada.
+- Solo si la respuesta **no aparece ni en el temario subrayado ni en el esquema** (porque no está en su temario), al final de la explicación se pone: `<b>Fuera de tu temario subrayado y fuera de tu temario esquemas.</b>`
+
 ## 0. Qué tipo de pregunta es (se decide pregunta a pregunta)
 
 | Tipo | Destino |
@@ -87,11 +95,11 @@ Modelo vigente: `prompts/herramientas/oficiales-seras-28-11.js` + un lote `ofici
   - Antes de subir: `node prompts/herramientas/comprobar-citas.js N` en «OK» y revisar que cada cita en rojo empieza y acaba donde empieza y acaba el párrafo en el temario.
 - **Los tres enlaces son obligatorios en el 100 % de las preguntas del tema** (usuario, 28/11/2026: «vincula todas las preguntas con el esquema clave, con el subrayado y con el esquema»), no solo en las nuevas. Comprobar con `node prompts/herramientas/comprobar-enlaces.js N`: debe dar 0 en «sin esquema», «sin subrayado» y «sin esquema clave». Lo que falte se completa en la misma tarea.
   - **Esquema**: párrafo exacto en `prompts/herramientas/temaN/mapa-fijo-tN.json` y `esquemas-datos/mapa-preguntas.js` (sin regenerar entero). **Ninguna pregunta se queda sin enlace**: si el párrafo no está en el esquema, se añade literal desde el temario (modelo `prompts/herramientas/oficiales-seras-parrafos.js`) sin descolocar los enlaces existentes. Antes de decir que un texto no está, buscarlo también repartido en varios párrafos.
-  - **Subrayado**: `expres-subrayado/tN-preg-extra.json` y `datos-tN.js`. Si falta el artículo, recortarlo del PDF con `expres-subrayado-anadir-piezas.py` (usar `/c/Users/ruben/bin/py`), revisar la imagen y añadir la pieza a `datos-tN.js`. Páginas tachadas o MOD no se usan. Los protocolos usan su propia pieza (en T1: `q-ad`, `q-7`, `q-13`), no el número de artículo. Si no está en el PDF subrayado, decirlo.
+  - **Subrayado**: `expres-subrayado/tN-preg-extra.json` y `datos-tN.js`. Si falta el artículo, recortarlo del PDF con `expres-subrayado-anadir-piezas.py` (usar `/c/Users/ruben/bin/py`), revisar la imagen y añadir la pieza a `datos-tN.js`. Páginas tachadas o MOD no se usan. Los protocolos usan su propia pieza (en T1: `q-ad`, `q-7`, `q-13`), no el número de artículo. Si no está en el PDF subrayado pero sí en el PDF del temario, recortarlo y añadirlo (ver «Ninguna pregunta se excluye»).
     La pieza se asigna **por la ficha o artículo de cada pregunta**, nunca «por mayoría» ni por número de artículo a secas (en protocolos y preámbulos manda a la norma equivocada). Las preguntas de preámbulos y disposiciones suelen quedarse sin pieza: revisarlas.
   - **Esquema clave**: ver el apartado siguiente.
 - **Si el tema no tiene esquema clave nuevo (`repaso-tN-esquema-clave-nuevo.html`), o solo un borrador, se hace** (con `prompts/PROMPT_ESQUEMA_CLAVE.md`) **y se enlazan todas sus preguntas.** No basta con decir que no existe.
-- Si falta el esquema o el subrayado de una norma y no se puede crear desde su temario, decirlo.
+- Si falta el esquema o el subrayado de una norma y no se puede crear desde su temario, decirlo. En ese caso, poner el aviso «Fuera de tu temario…» y no excluir la pregunta.
 
 ### Esquema clave con TODAS las preguntas enlazadas (método del T26, 28/11/2026)
 
