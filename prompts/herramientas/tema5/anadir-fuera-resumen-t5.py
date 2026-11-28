@@ -12,9 +12,12 @@ M = json.load(open(B + 'prompts/temario-limpio/tema5/fuera-resumen-paginas.json'
 LETRA = {'SIS': 's', 'VIS': 'v', 'CV': 'c', 'EUR': 'e', 'AEC': 'a', '977': 'n'}
 NOM = {'s': 'SIS · Rgto. 2018/1861', 'v': 'VIS · Rgto. 767/2008', 'c': 'Código de visados · Rgto. 810/2009', 'e': 'Eurodac · Rgto. 2024/1358', 'a': 'Orden AEC/240/2011', 'n': 'RD 977/2011 y normas del VIS'}
 d = pymupdf.open(PDF)
+# {"limpio": true} = la respuesta solo está en el PDF «Normativa completa» (no en el escaneado); su pieza es pág. + 9000
+PDF2 = 'C:/Users/ruben/Desktop/OFICIAL 2026-27/ACTUALIZACIONES/TEMARIO COMPLETO PDF 2026/TEMA 5 - Bases de Datos Europeas (Normativa completa).pdf'
+d2 = pymupdf.open(PDF2)
 porpag = collections.defaultdict(list)
 for i, q in M.items():
-    porpag[q['p']].append(q)
+    porpag[q['p'] + (9000 if q.get('limpio') else 0)].append(q)
 pid = {}; nuevas = []
 for p in sorted(porpag):
     qs = porpag[p]
@@ -22,12 +25,12 @@ for p in sorted(porpag):
     k = f'{l}-{p}'; pid[p] = k
     ruta = B + f'expres-subrayado/img/t5/{k}.jpg'
     if not os.path.exists(ruta):
-        pg = d[p - 1]; dpi = int(1075 / pg.rect.width * 72)
+        pg = d2[p - 9001] if p > 9000 else d[p - 1]; dpi = int(1075 / pg.rect.width * 72)
         pm = pg.get_pixmap(dpi=dpi); im = Image.frombytes('RGB', (pm.w, pm.h), pm.samples)
         im.save(ruta, quality=68, optimize=True)
     wh = list(Image.open(ruta).size)
     arts = sorted({q['art'] for q in qs if q['art']}, key=lambda a: (int(''.join(c for c in a if c.isdigit()) or 0), a))
-    nombre = f'{NOM[l]} · pág. {p} de tu PDF (fuera del resumen)' + (f' · Arts. {", ".join(arts)}' if arts else '')
+    nombre = f'{NOM[l]} · pág. {p % 9000} de tu PDF{" «Normativa completa»" if p > 9000 else ""} (fuera del resumen)' + (f' · Arts. {", ".join(arts)}' if arts else '')
     nuevas.append({'id': k, 'nombre': nombre, 'img': k + '.jpg', 'wh': wh, 'm': {}, 'fr': 1})
 F = B + 'expres-subrayado/datos-t5.js'
 s = open(F, encoding='utf-8').read()
@@ -43,7 +46,7 @@ for l, re_ in (('a', 'AEC/240'), ('n', '977/2011')):
 PE = B + 'expres-subrayado/t5-preg-extra.json'
 pe = json.load(open(PE, encoding='utf-8'))
 for i_, q in M.items():
-    D['preg'][i_] = pid[q['p']]; pe[i_] = pid[q['p']]
+    D['preg'][i_] = pid[q['p'] + (9000 if q.get('limpio') else 0)]; pe[i_] = D['preg'][i_]
 D['cob']['e'] = len(D['preg'])
 open(F, 'w', encoding='utf-8', newline='\n').write('(window.EXSUB=window.EXSUB||{})[5]=' + json.dumps(D, ensure_ascii=False, separators=(',', ':')) + ';\n')
 json.dump(pe, open(PE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
