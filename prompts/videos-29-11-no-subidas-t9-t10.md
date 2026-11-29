@@ -35,9 +35,9 @@ Los 7 vídeos de los temas 7 y 8 adjuntados ya llevaban « OK» (subidos el 28/1
 
 Además hubo repetidas detectadas antes de insertar (enunciado ya presente en la app o dos veces en los vídeos).
 
-## Revisar en preguntas ANTIGUAS (no tocadas)
+## Preguntas antiguas revisadas (29/11/2026)
 
-- 9-150: da como correcta que el mando de cada Ejército se ejerce bajo el JEMAD; el art. 13.2 dice Ministro de Defensa.
-- 9-186 y 9-1: citan artículos que no corresponden (36, 32) y la respuesta de 9-186 no cuadra con el art. 29.b.
-- 10-149 y 10-270: artículos 112 y 183, que no están en el temario (llevan el aviso «Fuera de tu temario…»).
-- 67 preguntas del T9 y 6 del T10 anteriores no tienen la norma en lila.
+- 134 corregidas o rehechas con la cita literal (corregir-antiguas-t9-t10.json). Cambia la respuesta en 9-21, 9-150 y 9-186.
+- Eliminadas 6: 9-59 (ninguna opción completa), 9-106 y 9-172 (opciones discutibles), 9-216 («todas» con una frase que no es fundamento), 9-248 (dos correctas), 10-227 (la «incorrecta» solo se distingue por una omisión).
+- No están en el temario (llevan el aviso): 9-60, 9-84, 9-246, 10-149, 10-270.
+- A vigilar: 9-247 pregunta quién «aprueba» la Directiva; el art. 6.3.a dice «formular».
