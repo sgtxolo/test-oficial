@@ -1,0 +1,2734 @@
+[
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 0,
+  "f": 1,
+  "pregunta": "Código Civil. Además de las de naturaleza voluntaria, ¿cuál es una medida de apoyo para el ejercicio de la capacidad jurídica de las personas que lo precisen?:",
+  "opciones": [
+   "La curatela.",
+   "La guarda de hecho.",
+   "El defensor judicial.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "citas": "C:250",
+  "lila": "Art. 250 · Código Civil",
+  "rojo": "Las medidas de apoyo para el ejercicio de la capacidad jurídica de las personas que lo precisen son, además de las de naturaleza voluntaria, la guarda de hecho, la curatela y el defensor judicial.<br>La función de las medidas de apoyo consistirá en asistir a la persona con discapacidad en el ejercicio de su capacidad jurídica en los ámbitos en los que sea preciso, respetando su voluntad, deseos y preferencias.<br>Las medidas de apoyo de naturaleza voluntaria son las establecidas por la persona con discapacidad, en las que designa quién debe prestarle apoyo y con qué alcance. Cualquier medida de apoyo voluntaria podrá ir acompañada de las salvaguardas necesarias para garantizar en todo momento y ante cualquier circunstancia el respeto a la voluntad, deseos y preferencias de la persona.<br>La guarda de hecho es una medida informal de apoyo que puede existir cuando no haya medidas voluntarias o judiciales que se estén aplicando eficazmente.<br>La curatela es una medida formal de apoyo que se aplicará a quienes precisen el apoyo de modo continuado. Su extensión vendrá determinada en la correspondiente resolución judicial en armonía con la situación y circunstancias de la persona con discapacidad y con sus necesidades de apoyo.<br>El nombramiento de defensor judicial como medida formal de apoyo procederá cuando la necesidad de apoyo se precise de forma ocasional, aunque sea recurrente.<br>Al determinar las medidas de apoyo se procurará evitar situaciones en las que se puedan producir conflictos de intereses o influencia indebida.<br>No podrán ejercer ninguna de las medidas de apoyo quienes, en virtud de una relación contractual, presten servicios asistenciales, residenciales o de naturaleza análoga a la persona que precisa el apoyo.",
+  "exp": "El artículo cita la guarda de hecho, la curatela y el defensor judicial, además de las medidas voluntarias.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "250"
+   }
+  ],
+  "par": "198-2",
+  "cob": 0.94,
+  "cab": "articulo 250",
+  "pz": "a-250",
+  "id": "10-399"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 1,
+  "f": 13,
+  "pregunta": "Código Civil. De las personas jurídicas. Las personas jurídicas pueden adquirir y poseer bienes de todas clases, así como contraer obligaciones y ejercitar acciones civiles o criminales, ¿conforme a qué normativa?:",
+  "opciones": [
+   "Exclusivamente conforme al propio Código Civil.",
+   "Conforme a las leyes y reglas de su constitución.",
+   "Ninguna de las opciones es correcta, debido a que el enunciado de la pregunta es incorrecto.",
+   "Conforme a la Ley Orgánica que regula a las personas jurídicas, su constitución y sus normas organizativas."
+  ],
+  "correcta": 1,
+  "citas": "C:38",
+  "lila": "Art. 38 · Código Civil",
+  "rojo": "Las personas jurídicas pueden adquirir y poseer bienes de todas clases, así como contraer obligaciones y ejercitar acciones civiles o criminales, conforme a las leyes y reglas de su constitución.<br>La Iglesia se regirá en este punto por lo concordado entre ambas potestades, y los establecimientos de instrucción y beneficencia por lo que dispongan las leyes especiales.",
+  "exp": "Se rigen en este punto por las leyes y reglas de su constitución.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "38"
+   }
+  ],
+  "par": "32-0",
+  "cob": 0.96,
+  "cab": "articulo 38",
+  "pz": "a-38",
+  "id": "10-400"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 2,
+  "f": 26,
+  "pregunta": "Código Civil. Ley aplicable a la nulidad, separación y divorcio. Señale la opción CORRECTA:",
+  "opciones": [
+   "La nulidad del matrimonio, pero no sus efectos, se determinará de conformidad con la ley aplicable a su celebración.",
+   "La separación se regirá por las normas internacionales y españolas de Derecho internacional público.",
+   "El divorcio legal se regirá por las normas internacionales y españolas de Derecho internacional público.",
+   "La nulidad del matrimonio y sus efectos se determinarán de conformidad con la ley aplicable a su celebración."
+  ],
+  "correcta": 3,
+  "citas": "C:107",
+  "lila": "Art. 107 · Código Civil",
+  "rojo": "1. La nulidad del matrimonio y sus efectos se determinarán de conformidad con la ley aplicable a su celebración.<br>2. La separación y el divorcio legal se regirán por las normas de la Unión Europea o españolas de Derecho internacional privado.",
+  "exp": "La nulidad y sus efectos siguen la ley aplicable a la celebración; la separación y el divorcio, las normas de la Unión Europea o españolas de Derecho internacional privado.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "107"
+   }
+  ],
+  "par": "100-0",
+  "cob": 0.95,
+  "cab": "articulo 107",
+  "pz": "a-107",
+  "id": "10-401"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 3,
+  "f": 34,
+  "pregunta": "Código Civil. De la curatela. El curador, sin perjuicio de la obligación de rendición periódica de cuentas que en su caso le haya impuesto la autoridad judicial, al cesar en sus funciones deberá rendir ante ella la cuenta general justificada de su administración en el plazo de tres meses, prorrogables por el tiempo que fuere necesario si concurre justa causa. ¿Cuándo prescribe la acción para exigir la rendición de esta cuenta?:",
+  "opciones": [
+   "A los tres años, contados desde la terminación del plazo establecido para efectuar la cuenta.",
+   "Al año, contados desde la terminación de la tutela.",
+   "A los cinco años, contados desde la terminación del plazo establecido para efectuar la cuenta.",
+   "A los tres años, contados desde la terminación de la tutela."
+  ],
+  "correcta": 2,
+  "citas": "C:292",
+  "lila": "Art. 292 · Código Civil",
+  "rojo": "El curador, sin perjuicio de la obligación de rendición periódica de cuentas que en su caso le haya impuesto la autoridad judicial, al cesar en sus funciones deberá rendir ante ella la cuenta general justificada de su administración en el plazo de tres meses, prorrogables por el tiempo que fuere necesario si concurre justa causa.<br>La acción para exigir la rendición de esta cuenta prescribe a los cinco años, contados desde la terminación del plazo establecido para efectuarla.<br>Antes de resolver sobre la aprobación de la cuenta, la autoridad judicial oirá también en su caso al nuevo curador, a la persona a la que se prestó apoyo, o a sus herederos.<br>La aprobación judicial de las cuentas no impedirá el ejercicio de las acciones que recíprocamente puedan asistir al curador y a la persona con discapacidad que recibe el apoyo o a sus causahabientes por razón de la curatela.",
+  "exp": "La acción prescribe a los cinco años desde que termina el plazo para rendir la cuenta.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "292"
+   }
+  ],
+  "par": "240-1",
+  "cob": 0.96,
+  "cab": "articulo 292",
+  "pz": "a-292",
+  "id": "10-402"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 4,
+  "f": 43,
+  "pregunta": "Código Civil. De los alimentos entre parientes. La reclamación de alimentos cuando proceda y sean dos o más los obligados a prestarlos se hará por un orden establecido. ¿Quién ostenta el primer orden de preferencia?:",
+  "opciones": [
+   "El cónyuge.",
+   "El descendiente en grado más próximo.",
+   "El ascendiente en grado más próximo.",
+   "La persona que hubiera sido designada en las disposiciones de última voluntad del alimentista."
+  ],
+  "correcta": 0,
+  "citas": "C:144",
+  "lila": "Art. 144 · Código Civil",
+  "rojo": "La reclamación de alimentos cuando proceda y sean dos o más los obligados a prestarlos se hará por el orden siguiente:<br>1.º Al cónyuge.<br>2.º A los descendientes de grado más próximo.<br>3.º A los ascendientes, también de grado más próximo.<br>4.º A los hermanos, pero estando obligados en último lugar los que sólo sean uterinos o consanguíneos.<br>Entre los descendientes y ascendientes se regulará la gradación por el orden en que sean llamados a la sucesión legítima de la persona que tenga derecho a los alimentos.",
+  "exp": "El primer llamado es el cónyuge.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "144"
+   }
+  ],
+  "par": "107-5",
+  "cob": 0.88,
+  "cab": "articulo 144",
+  "pz": "a-144",
+  "id": "10-403"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 7,
+  "f": 67,
+  "pregunta": "Código Civil. De la adopción y otras formas de protección de menores. ¿Durante qué plazo, desde la notificación de la resolución administrativa por la que se declare la situación de desamparo, podrán oponerse los progenitores que continúen ostentando la patria potestad pero la tengan suspendida a las decisiones que se adopten respecto a la protección del menor?:",
+  "opciones": [
+   "Hasta que el menor cumpla dieciséis años de edad.",
+   "Un año.",
+   "Dos años.",
+   "Tres años."
+  ],
+  "correcta": 2,
+  "citas": "C:172.2",
+  "lila": "Art. 172.2 · Código Civil",
+  "rojo": "2. Durante el plazo de dos años desde la notificación de la resolución administrativa por la que se declare la situación de desamparo, los progenitores que continúen ostentando la patria potestad pero la tengan suspendida conforme a lo previsto en el apartado 1, o los tutores que, conforme al mismo apartado, tengan suspendida la tutela, podrán solicitar a la Entidad Pública que cese la suspensión y quede revocada la declaración de situación de desamparo del menor, si, por cambio de las circunstancias que la motivaron, entienden que se encuentran en condiciones de asumir nuevamente la patria potestad o la tutela.<br>Igualmente, durante el mismo plazo podrán oponerse a las decisiones que se adopten respecto a la protección del menor.<br>Pasado dicho plazo decaerá el derecho de los progenitores o tutores a solicitar u oponerse a las decisiones o medidas que se adopten para la protección del menor. No obstante, podrán facilitar información a la Entidad Pública y al Ministerio Fiscal sobre cualquier cambio de las circunstancias que dieron lugar a la declaración de situación de desamparo.<br>En todo caso, transcurridos los dos años, únicamente el Ministerio Fiscal estará legitimado para oponerse a la resolución de la Entidad Pública.<br>Durante ese plazo de dos años, la Entidad Pública, ponderando la situación y poniéndola en conocimiento del Ministerio Fiscal, podrá adoptar cualquier medida de protección, incluida la propuesta de adopción, cuando exista un pronóstico fundado de imposibilidad definitiva de retorno a la familia de origen.",
+  "exp": "Durante dos años desde la notificación pueden oponerse a las decisiones sobre la protección del menor.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "172"
+   }
+  ],
+  "par": "134-4",
+  "cob": 0.96,
+  "cab": "articulo 172",
+  "pz": "a-172",
+  "id": "10-404"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 9,
+  "f": 88,
+  "pregunta": "Código Civil. De la mayor edad y la emancipación. La emancipación habilita al menor para regir su persona y bienes como si fuera mayor. ¿Cuál de las siguientes acciones podrá llevar a cabo el emancipado menor sin consentimiento de sus progenitores?:",
+  "opciones": [
+   "Enajenar objetos de extraordinario valor.",
+   "Gravar bienes inmuebles y establecimientos mercantiles o industriales.",
+   "Tomar dinero a préstamo.",
+   "Dar dinero a préstamo."
+  ],
+  "correcta": 3,
+  "citas": "C:247",
+  "lila": "Art. 247 · Código Civil",
+  "rojo": "La emancipación habilita al menor para regir su persona y bienes como si fuera mayor; pero hasta que llegue a la mayor edad no podrá el emancipado tomar dinero a préstamo, gravar o enajenar bienes inmuebles y establecimientos mercantiles o industriales u objetos de extraordinario valor sin consentimiento de sus progenitores y, a falta de ambos, sin el de su defensor judicial.<br>El menor emancipado podrá por sí solo comparecer en juicio.<br>Lo dispuesto en este artículo es aplicable también al menor que hubiere obtenido judicialmente el beneficio de la mayor edad.",
+  "exp": "El emancipado no puede, sin consentimiento, tomar dinero a préstamo ni gravar o enajenar los bienes citados; dar dinero a préstamo no figura entre las limitaciones.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "247"
+   }
+  ],
+  "par": "195-0",
+  "cob": 0.96,
+  "cab": "articulo 247",
+  "pz": "a-247",
+  "id": "10-405"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 10,
+  "f": 94,
+  "pregunta": "Código Civil. Del matrimonio. Señale la opción CORRECTA:",
+  "opciones": [
+   "No hay matrimonio sin consentimiento matrimonial. La condición, término o modo del consentimiento se tendrá por puesta.",
+   "Los contrayentes podrá contraer matrimonio por apoderado, a quien tendrá que haber concedido poder especial en forma auténtica, siendo siempre necesaria la asistencia personal del otro contrayente.",
+   "Cuando concurra causa grave suficientemente probada, el Ministro de Justicia podrá autorizar el matrimonio secreto. En este caso, el expediente se tramitará reservadamente, sin la publicación de edictos o proclamas.",
+   "La promesa de matrimonio no produce obligación de contraerlo ni de cumplir lo que se hubiere estipulado para el supuesto de su no celebración. Se admitirá a trámite la demanda en que se pretenda su cumplimiento cuando hubiere intervenido violencia o miedo grave en la promesa."
+  ],
+  "correcta": 2,
+  "citas": "C:54;C:45;C:55;C:42",
+  "lila": "Arts. 42, 45, 54 y 55 · Código Civil",
+  "rojo": "La promesa de matrimonio no produce obligación de contraerlo ni de cumplir lo que se hubiere estipulado para el supuesto de su no celebración.<br>No se admitirá a trámite la demanda en que se pretenda su cumplimiento.<br>No hay matrimonio sin consentimiento matrimonial.<br>La condición, término o modo del consentimiento se tendrá por no puesta.<br>Cuando concurra causa grave suficientemente probada, el Ministro de Justicia podrá autorizar el matrimonio secreto. En este caso, el expediente se tramitará reservadamente, sin la publicación de edictos o proclamas.<br>Uno de los contrayentes podrá contraer matrimonio por apoderado, a quien tendrá que haber concedido poder especial en forma auténtica, siendo siempre necesaria la asistencia personal del otro contrayente.<br>En el poder se determinará la persona con quien ha de celebrarse el matrimonio, con expresión de las circunstancias personales precisas para establecer su identidad, debiendo apreciar su validez el Secretario judicial, Notario, Encargado del Registro Civil o funcionario que tramite el acta o expediente matrimonial previo al matrimonio.<br>El poder se extinguirá por la revocación del poderdante, por la renuncia del apoderado o por la muerte de cualquiera de ellos. En caso de revocación por el poderdante bastará su manifestación en forma auténtica antes de la celebración del matrimonio. La revocación se notificará de inmediato al Secretario judicial, Notario, Encargado del Registro Civil o funcionario que tramite el acta o expediente previo al matrimonio, y si ya estuviera finalizado a quien vaya a celebrarlo.",
+  "exp": "El matrimonio secreto lo autoriza el Ministro de Justicia por causa grave. La condición se tiene por no puesta, solo uno de los contrayentes puede actuar por apoderado y la demanda no se admite.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "42"
+   },
+   {
+    "n": "C",
+    "art": "45"
+   },
+   {
+    "n": "C",
+    "art": "54"
+   },
+   {
+    "n": "C",
+    "art": "55"
+   }
+  ],
+  "par": "36-0",
+  "cob": 0.94,
+  "cab": "articulo 42",
+  "pz": "a-42",
+  "id": "10-406"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 11,
+  "f": 451,
+  "pregunta": "serás Tiempo restante 0:09:57 Código Civil. De las personas jurídicas. Respecto a la regulación de la capacidad civil de las personas jurídicas, señale la opción CORRECTA:",
+  "opciones": [
+   "Todas las opciones son correctas.",
+   "La capacidad civil de las corporaciones se regulará por sus estatutos.",
+   "La capacidad civil de las asociaciones se regulará por las leyes que las hayan creado o reconocido.",
+   "La capacidad civil de las fundaciones se regulará por las reglas de su institución."
+  ],
+  "correcta": 3,
+  "citas": "C:37",
+  "lila": "Art. 37 · Código Civil",
+  "rojo": "La capacidad civil de las corporaciones se regulará por las leyes que las hayan creado o reconocido; la de las asociaciones por sus estatutos, y las de las fundaciones por las reglas de su institución, debidamente aprobadas por disposición administrativa, cuando este requisito fuere necesario.",
+  "exp": "La capacidad de las fundaciones se regula por las reglas de su institución; corporaciones y asociaciones están cambiadas en las otras opciones.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "37"
+   }
+  ],
+  "par": "31-0",
+  "cob": 1,
+  "cab": "articulo 37",
+  "pz": "a-37",
+  "id": "10-407"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 12,
+  "f": 467,
+  "pregunta": "Código Civil. De la celebración del matrimonio. La competencia para constatar mediante acta o expediente el cumplimiento de los requisitos de capacidad de ambos contrayentes y la inexistencia de impedimentos o su dispensa, o cualquier género de obstáculos para contraer matrimonio corresponderá:",
+  "opciones": [
+   "Al Notario del lugar donde se celebre el matrimonio.",
+   "Al Ministro de Culto que elijan los contrayentes.",
+   "Al Secretario judicial del lugar de nacimiento de uno de los contrayentes.",
+   "Al Encargado del Registro Civil del lugar del domicilio de uno de los contrayentes."
+  ],
+  "correcta": 3,
+  "citas": "C:51.1",
+  "lila": "Art. 51.1 · Código Civil",
+  "rojo": "1. La competencia para constatar mediante acta o expediente el cumplimiento de los requisitos de capacidad de ambos contrayentes y la inexistencia de impedimentos o su dispensa, o cualquier género de obstáculos para contraer matrimonio corresponderá al Secretario judicial, Notario o Encargado del Registro Civil del lugar del domicilio de uno de los contrayentes o al funcionario diplomático o consular Encargado del Registro Civil si residiesen en el extranjero.",
+  "exp": "Entre los competentes está el Encargado del Registro Civil del domicilio de uno de los contrayentes.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "51"
+   }
+  ],
+  "par": "45-0",
+  "cob": 1,
+  "cab": "articulo 51",
+  "pz": "a-51",
+  "id": "10-408"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 13,
+  "f": 477,
+  "pregunta": "Código Civil. Medidas provisionales por demanda de nulidad, separación o divorcio. El cónyuge que se proponga demandar la nulidad, separación o divorcio de su matrimonio puede solicitar los efectos y medidas correspondientes. Estos efectos y medidas sólo subsistirán si se presenta la demanda ante el Juez o Tribunal competente dentro de los:",
+  "opciones": [
+   "2 meses siguientes a contar desde que fueron inicialmente adoptados.",
+   "30 días siguientes a contar desde que fueron inicialmente adoptados.",
+   "15 días siguientes a contar desde que fueron inicialmente adoptados.",
+   "3 meses siguientes a contar desde que fueron inicialmente adoptados."
+  ],
+  "correcta": 1,
+  "citas": "C:104",
+  "lila": "Art. 104 · Código Civil",
+  "rojo": "El cónyuge que se proponga demandar la nulidad, separación o divorcio de su matrimonio puede solicitar los efectos y medidas a que se refieren los dos artículos anteriores.<br>Estos efectos y medidas sólo subsistirán si, dentro de los treinta días siguientes a contar desde que fueron inicialmente adoptados, se presenta la demanda ante el Juez o Tribunal competente.",
+  "exp": "Solo subsisten si la demanda se presenta dentro de los treinta días siguientes.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "104"
+   }
+  ],
+  "par": "97-1",
+  "cob": 0.96,
+  "cab": "articulo 104",
+  "pz": "a-104",
+  "id": "10-409"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 14,
+  "f": 485,
+  "pregunta": "Código Civil. De los alimentos entre parientes. Señale la opción CORRECTA:",
+  "opciones": [
+   "La cuantía de los alimentos será proporcionada a las necesidades de quien los da y al caudal o medios de quien los recibe.",
+   "La obligación de dar alimentos será exigible desde que los necesitare, para subsistir, la persona que tenga derecho a percibirlos, pero no se abonarán sino desde la fecha en que la demanda se concluya favorable.",
+   "El obligado a prestar alimentos podrá, a su elección, satisfacerlos, o pagando la pensión que se fije, o recibiendo y manteniendo en su propia casa al que tiene derecho a ellos. Esta elección no será posible o podrá ser rechazada en ciertos casos.",
+   "La obligación de suministrar alimentos cesa con la muerte del obligado, salvo que los prestase en cumplimiento de una sentencia firme."
+  ],
+  "correcta": 2,
+  "citas": "C:149;C:146;C:148;C:150",
+  "lila": "Arts. 146, 148, 149 y 150 · Código Civil",
+  "rojo": "La cuantía de los alimentos será proporcionada al caudal o medios de quien los da y a las necesidades de quien los recibe.<br>La obligación de dar alimentos será exigible desde que los necesitare, para subsistir, la persona que tenga derecho a percibirlos, pero no se abonarán sino desde la fecha en que se interponga la demanda.<br>Se verificará el pago por meses anticipados, y, cuando fallezca el alimentista, sus herederos no estarán obligados a devolver lo que éste hubiese recibido anticipadamente.<br>El Juez, a petición del alimentista o del Ministerio Fiscal, ordenará con urgencia las medidas cautelares oportunas para asegurar los anticipos que haga una Entidad pública u otra persona y proveer a las futuras necesidades.<br>El obligado a prestar alimentos podrá, a su elección, satisfacerlos, o pagando la pensión que se fije, o recibiendo y manteniendo en su propia casa al que tiene derecho a ellos.<br>Esta elección no será posible en cuanto contradiga la situación de convivencia determinada para el alimentista por las normas aplicables o por resolución judicial. También podrá ser rechazada cuando concurra justa causa o perjudique el interés del alimentista menor de edad.<br>La obligación de suministrar alimentos cesa con la muerte del obligado, aunque los prestase en cumplimiento de una sentencia firme.",
+  "exp": "El obligado puede elegir entre pagar la pensión o mantenerlo en su casa, con límites. Las demás alteran la proporcionalidad, la fecha de abono y la extinción por muerte.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "146"
+   },
+   {
+    "n": "C",
+    "art": "148"
+   },
+   {
+    "n": "C",
+    "art": "149"
+   },
+   {
+    "n": "C",
+    "art": "150"
+   }
+  ],
+  "par": "109-0",
+  "cob": 0.94,
+  "cab": "articulo 146",
+  "pz": "a-146",
+  "id": "10-410"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 15,
+  "f": 494,
+  "pregunta": "Código Civil. Ambito de aplicación de los regímenes jurídicos civiles coexistentes en el territorio nacional. Señale la opción CORRECTA:",
+  "opciones": [
+   "La vecindad civil se adquiere por residencia continuada de cinco años, sin declaración en contrario durante este plazo.",
+   "Por la adopción, el adoptado emancipado adquiere la vecindad civil de los adoptantes.",
+   "La vecindad civil se adquiere por residencia continuada durante dos años, salvo que el interesado manifieste no ser esa su voluntad.",
+   "Tienen vecindad civil en territorio de derecho común, o en uno de los de derecho especial o foral, los nacidos de padres que tengan tal vecindad."
+  ],
+  "correcta": 3,
+  "citas": "C:14.2;C:14.5",
+  "lila": "Arts. 14.2 y 14.5 · Código Civil",
+  "rojo": "2. Tienen vecindad civil en territorio de derecho común, o en uno de los de derecho especial o foral, los nacidos de padres que tengan tal vecindad.<br>Por la adopción, el adoptado no emancipado adquiere la vecindad civil de los adoptantes.<br>5. La vecindad civil se adquiere:<br>1.º Por residencia continuada durante dos años, siempre que el interesado manifieste ser esa su voluntad.<br>2.º Por residencia continuada de diez años, sin declaración en contrario durante este plazo.<br>Ambas declaraciones se harán constar en el Registro Civil y no necesitan ser reiteradas.",
+  "exp": "Es literal. La residencia es de diez años sin declaración en contrario o dos con manifestación, y la adopción afecta al no emancipado.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "14"
+   },
+   {
+    "n": "C",
+    "art": "14"
+   }
+  ],
+  "par": "8-1",
+  "cob": 0.89,
+  "cab": "articulo 14",
+  "pz": "a-14",
+  "id": "10-411"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 17,
+  "f": 512,
+  "pregunta": "Código Civil. De las medidas de apoyo a las personas con discapacidad para el ejercicio de su capacidad jurídica. Señale la opción CORRECTA:",
+  "opciones": [
+   "El nombramiento de defensor judicial como medida formal de apoyo procederá cuando la necesidad de apoyo se precise de forma habitual, aunque sea recurrente.",
+   "La guarda de hecho es una medida formal de apoyo que puede existir cuando no haya medidas voluntarias o judiciales que se estén aplicando eficazmente.",
+   "Las medidas de apoyo de naturaleza voluntaria son las establecidas por la persona con discapacidad, en las que designa quién debe prestarle apoyo, determinando el alcance de la misma la autoridad judicial.",
+   "Cualquier medida de apoyo voluntaria podrá ir acompañada de las salvaguardas necesarias para garantizar en todo momento y ante cualquier circunstancia el respeto a la voluntad, deseos y preferencias de la persona."
+  ],
+  "correcta": 3,
+  "citas": "C:250",
+  "lila": "Art. 250 · Código Civil",
+  "rojo": "Las medidas de apoyo para el ejercicio de la capacidad jurídica de las personas que lo precisen son, además de las de naturaleza voluntaria, la guarda de hecho, la curatela y el defensor judicial.<br>La función de las medidas de apoyo consistirá en asistir a la persona con discapacidad en el ejercicio de su capacidad jurídica en los ámbitos en los que sea preciso, respetando su voluntad, deseos y preferencias.<br>Las medidas de apoyo de naturaleza voluntaria son las establecidas por la persona con discapacidad, en las que designa quién debe prestarle apoyo y con qué alcance. Cualquier medida de apoyo voluntaria podrá ir acompañada de las salvaguardas necesarias para garantizar en todo momento y ante cualquier circunstancia el respeto a la voluntad, deseos y preferencias de la persona.<br>La guarda de hecho es una medida informal de apoyo que puede existir cuando no haya medidas voluntarias o judiciales que se estén aplicando eficazmente.<br>La curatela es una medida formal de apoyo que se aplicará a quienes precisen el apoyo de modo continuado. Su extensión vendrá determinada en la correspondiente resolución judicial en armonía con la situación y circunstancias de la persona con discapacidad y con sus necesidades de apoyo.<br>El nombramiento de defensor judicial como medida formal de apoyo procederá cuando la necesidad de apoyo se precise de forma ocasional, aunque sea recurrente.<br>Al determinar las medidas de apoyo se procurará evitar situaciones en las que se puedan producir conflictos de intereses o influencia indebida.<br>No podrán ejercer ninguna de las medidas de apoyo quienes, en virtud de una relación contractual, presten servicios asistenciales, residenciales o de naturaleza análoga a la persona que precisa el apoyo.",
+  "exp": "La salvaguarda de las medidas voluntarias es literal; el defensor judicial es para necesidades ocasionales, la guarda de hecho es informal y el alcance voluntario lo fija la propia persona.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "250"
+   }
+  ],
+  "par": "198-2",
+  "cob": 0.94,
+  "cab": "articulo 250",
+  "pz": "a-250",
+  "id": "10-412"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 18,
+  "f": 521,
+  "pregunta": "Código Civil. La autoridad judicial nombrará curador a quien haya sido propuesto para su nombramiento por la persona que precise apoyo o por la persona en quien esta hubiera delegado, salvo que concurran ciertas circunstancias. En defecto de tal propuesta, la autoridad judicial, ¿a quién nombrará curador en primer orden de prioridad?:",
+  "opciones": [
+   "A la persona o personas que el cónyuge o la pareja conviviente o los progenitores hubieran dispuesto en testamento o documento público.",
+   "Al progenitor o, en su defecto, ascendiente. Si fueren varios, será preferido el que de ellos conviva con la persona que precisa el apoyo.",
+   "Al hijo o descendiente. Si fueran varios, será preferido el que de ellos conviva con la persona que precisa el apoyo.",
+   "Al cónyuge, o a quien se encuentre en una situación de hecho asimilable, siempre que convivan con la persona que precisa el apoyo."
+  ],
+  "correcta": 3,
+  "citas": "C:276",
+  "lila": "Art. 276 · Código Civil",
+  "rojo": "La autoridad judicial nombrará curador a quien haya sido propuesto para su nombramiento por la persona que precise apoyo o por la persona en quien esta hubiera delegado, salvo que concurra alguna de las circunstancias previstas en el párrafo segundo del artículo 272. La autoridad judicial estará también a lo dispuesto en el artículo 275.<br>En defecto de tal propuesta, la autoridad judicial nombrará curador:<br>1.º Al cónyuge, o a quien se encuentre en una situación de hecho asimilable, siempre que convivan con la persona que precisa el apoyo.<br>2.º Al hijo o descendiente. Si fueran varios, será preferido el que de ellos conviva con la persona que precisa el apoyo.<br>3.º Al progenitor o, en su defecto, ascendiente. Si fueren varios, será preferido el que de ellos conviva con la persona que precisa el apoyo.<br>4.º A la persona o personas que el cónyuge o la pareja conviviente o los progenitores hubieran dispuesto en testamento o documento público.<br>5.º A quien estuviera actuando como guardador de hecho.<br>6.º Al hermano, pariente o allegado que conviva con la persona que precisa la curatela.<br>7.º A una persona jurídica en la que concurran las condiciones indicadas en el párrafo segundo del apartado 1 del artículo anterior.<br>La autoridad judicial podrá alterar el orden del apartado anterior, una vez oída la persona que precise apoyo.<br>Cuando, una vez oída, no resultare clara su voluntad, la autoridad judicial podrá alterar el orden legal, nombrando a la persona más idónea para comprender e interpretar su voluntad, deseos y preferencias.",
+  "exp": "En defecto de propuesta, el primero es el cónyuge o quien esté en situación asimilable que conviva.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "276"
+   }
+  ],
+  "par": "224-2",
+  "cob": 0.91,
+  "cab": "articulo 276",
+  "pz": "a-276",
+  "id": "10-413"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 20,
+  "f": 543,
+  "pregunta": "Código Civil. De la tutela. El tutor está obligado a velar por el tutelado y, en particular a informar a la autoridad judicial _________ sobre la situación del menor o incapacitado y rendirle cuenta _________ de su administración:",
+  "opciones": [
+   "Mensualmente / mensual.",
+   "Semestralmente / semestral.",
+   "Trimestralmente / trimestral.",
+   "Anualmente / anual."
+  ],
+  "correcta": 3,
+  "citas": "C:228",
+  "lila": "Art. 228 · Código Civil",
+  "rojo": "El tutor está obligado a velar por el tutelado y, en particular:<br>1.º A velar por él y a procurarle alimentos.<br>2.º A educar al menor y procurarle una formación integral.<br>3.º A promover su mejor inserción en la sociedad.<br>4.º A administrar el patrimonio del menor con la diligencia debida.<br>5.º A informar a la autoridad judicial anualmente sobre la situación del menor y a rendirle cuenta anual de su administración.<br>6.º A oír al menor antes de adoptar decisiones que le afecten.",
+  "exp": "Informa anualmente y rinde cuenta anual.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "228"
+   }
+  ],
+  "par": "176-5",
+  "cob": 0.85,
+  "cab": "articulo 228",
+  "pz": "a-228",
+  "id": "10-414"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 21,
+  "f": 772,
+  "pregunta": "Código Civil. De la curatela. Disposiciones generales. ¿Cada cuánto serán revisadas las medidas de apoyo adoptadas judicialmente?:",
+  "opciones": [
+   "Periódicamente en un plazo máximo de un año.",
+   "Periódicamente en un plazo máximo de tres años.",
+   "Periódicamente en un plazo máximo de seis meses.",
+   "Periódicamente en un plazo máximo de dos años."
+  ],
+  "correcta": 1,
+  "citas": "C:268",
+  "lila": "Art. 268 · Código Civil",
+  "rojo": "Las medidas tomadas por la autoridad judicial en el procedimiento de provisión de apoyos serán proporcionadas a las necesidades de la persona que las precise, respetarán siempre la máxima autonomía de esta en el ejercicio de su capacidad jurídica y atenderán en todo caso a su voluntad, deseos y preferencias.<br>Las medidas de apoyo adoptadas judicialmente serán revisadas periódicamente en un plazo máximo de tres años. No obstante, la autoridad judicial podrá, de manera excepcional y motivada, en el procedimiento de provisión o, en su caso, de modificación de apoyos, establecer un plazo de revisión superior que no podrá exceder de seis años.<br>Sin perjuicio de lo anterior, las medidas de apoyo adoptadas judicialmente se revisarán, en todo caso, ante cualquier cambio en la situación de la persona que pueda requerir una modificación de dichas medidas.",
+  "exp": "El plazo máximo de revisión ordinario es de tres años.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "268"
+   }
+  ],
+  "par": "216-1",
+  "cob": 0.97,
+  "cab": "articulo 268",
+  "pz": "a-268",
+  "id": "10-415"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 22,
+  "f": 793,
+  "pregunta": "Código Civil. De los alimentos entre parientes. Respecto a los alimentos entre parientes, señale la opción INCORRECTA:",
+  "opciones": [
+   "No es renunciable ni transmisible a un tercero el derecho a los alimentos.",
+   "La obligación de suministrar alimentos cesa con la muerte del obligado, salvo que los prestase en cumplimiento de una sentencia firme.",
+   "La obligación de dar alimentos será exigible desde que los necesitare, para subsistir, la persona que tenga derecho a percibirlos, pero no se abonarán sino desde la fecha en que se interponga la demanda.",
+   "La cuantía de los alimentos será proporcionada al caudal o medios de quien los da y a las necesidades de quien los recibe."
+  ],
+  "correcta": 1,
+  "citas": "C:150;C:151;C:148;C:146",
+  "lila": "Arts. 146, 148, 150 y 151 · Código Civil",
+  "rojo": "La cuantía de los alimentos será proporcionada al caudal o medios de quien los da y a las necesidades de quien los recibe.<br>La obligación de dar alimentos será exigible desde que los necesitare, para subsistir, la persona que tenga derecho a percibirlos, pero no se abonarán sino desde la fecha en que se interponga la demanda.<br>Se verificará el pago por meses anticipados, y, cuando fallezca el alimentista, sus herederos no estarán obligados a devolver lo que éste hubiese recibido anticipadamente.<br>El Juez, a petición del alimentista o del Ministerio Fiscal, ordenará con urgencia las medidas cautelares oportunas para asegurar los anticipos que haga una Entidad pública u otra persona y proveer a las futuras necesidades.<br>La obligación de suministrar alimentos cesa con la muerte del obligado, aunque los prestase en cumplimiento de una sentencia firme.<br>No es renunciable ni transmisible a un tercero el derecho a los alimentos. Tampoco pueden compensarse con lo que el alimentista deba al que ha de prestarlos.<br>Pero podrán compensarse y renunciarse las pensiones alimenticias atrasadas, y transmitirse a título oneroso o gratuito el derecho a demandarlas.",
+  "exp": "La obligación cesa con la muerte del obligado aunque los prestase por sentencia firme, no «salvo que».",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "146"
+   },
+   {
+    "n": "C",
+    "art": "148"
+   },
+   {
+    "n": "C",
+    "art": "150"
+   },
+   {
+    "n": "C",
+    "art": "151"
+   }
+  ],
+  "par": "109-0",
+  "cob": 0.93,
+  "cab": "articulo 146",
+  "pz": "a-146",
+  "id": "10-416"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 23,
+  "f": 825,
+  "pregunta": "Código Civil. De la representación legal de los hijos. Los padres que ostenten la patria potestad tienen la representación legal de sus hijos menores no emancipados. Se exceptúan:",
+  "opciones": [
+   "Todas las opciones son correctas.",
+   "Los actos relativos a bienes que estén excluidos de la administración de los padres.",
+   "Los actos en que exista conflicto de intereses entre los padres y el hijo.",
+   "Los actos relativos a los derechos de la personalidad que el hijo, de acuerdo con su madurez, pueda ejercitar por sí mismo."
+  ],
+  "correcta": 0,
+  "citas": "C:162",
+  "lila": "Art. 162 · Código Civil",
+  "rojo": "Los padres que ostenten la patria potestad tienen la representación legal de sus hijos menores no emancipados.<br>Se exceptúan:<br>1.º Los actos relativos a los derechos de la personalidad que el hijo, de acuerdo con su madurez, pueda ejercitar por sí mismo.<br>No obstante, los responsables parentales intervendrán en estos casos en virtud de sus deberes de cuidado y asistencia.<br>2.º Aquellos en que exista conflicto de intereses entre los padres y el hijo.<br>3.º Los relativos a bienes que estén excluidos de la administración de los padres.<br>Para celebrar contratos que obliguen al hijo a realizar prestaciones personales se requiere el previo consentimiento de éste si tuviere suficiente juicio, sin perjuicio de lo establecido en el artículo 158.",
+  "exp": "El artículo exceptúa los tres supuestos.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "162"
+   }
+  ],
+  "par": "125-6",
+  "cob": 0.9,
+  "cab": "articulo 162",
+  "pz": "a-162",
+  "id": "10-417"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 24,
+  "f": 835,
+  "pregunta": "Código Civil. ¿A quiénes la autoridad judicial NO podrá nombrar curadores salvo circunstancias excepcionales debidamente motivadas?:",
+  "opciones": [
+   "A quien por resolución judicial estuviere privado o suspendido en el ejercicio de la patria potestad o, total o parcialmente, de los derechos de guarda y protección.",
+   "A quien tenga conflicto de intereses con la persona que precise apoyo.",
+   "A quien hubiere sido legalmente removido de una tutela, curatela o guarda anterior.",
+   "A quien haya sido excluido por la persona que precise apoyo."
+  ],
+  "correcta": 1,
+  "citas": "C:275.2;C:275.3",
+  "lila": "Arts. 275.2 y 275.3 · Código Civil",
+  "rojo": "2. No podrán ser curadores:<br>1.º Quienes hayan sido excluidos por la persona que precise apoyo.<br>2.º Quienes por resolución judicial estuvieran privados o suspendidos en el ejercicio de la patria potestad o, total o parcialmente, de los derechos de guarda y protección.<br>3.º Quienes hubieren sido legalmente removidos de una tutela, curatela o guarda anterior.<br>3. La autoridad judicial no podrá nombrar curador, salvo circunstancias excepcionales debidamente motivadas, a las personas siguientes:<br>1.º A quien haya sido condenado por cualquier delito que haga suponer fundadamente que no desempeñará bien la curatela.<br>2.º A quien tenga conflicto de intereses con la persona que precise apoyo.<br>3.º Al administrador que hubiese sido sustituido en sus facultades de administración durante la tramitación del procedimiento concursal.<br>4.º A quien le sea imputable la declaración como culpable de un concurso, salvo que la curatela lo sea solamente de la persona.",
+  "exp": "El conflicto de intereses permite el nombramiento solo en circunstancias excepcionales; los otros tres casos son prohibiciones absolutas.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "275"
+   },
+   {
+    "n": "C",
+    "art": "275"
+   }
+  ],
+  "par": "223-8",
+  "cob": 0.89,
+  "cab": "articulo 275",
+  "pz": "a-275",
+  "id": "10-418"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 25,
+  "f": 846,
+  "pregunta": "Código Civil. De las relaciones paterno-filiales. En relación a los bienes de los hijos y de su administración, señale la opción INCORRECTA:",
+  "opciones": [
+   "Los padres no estarán obligados a rendir cuentas de lo que hubiesen consumido en tales atenciones.",
+   "Los padres podrán destinar los del menor que viva con ambos o con uno sólo de ellos, en la parte que le corresponda, al levantamiento de las cargas familiares.",
+   "Pertenece siempre a los padres del hijo no emancipado, siempre que éste conviva con ellos, los frutos de los bienes del hijo no emancipado.",
+   "Pertenecen siempre al hijo no emancipado todo lo que adquiera con su trabajo o industria."
+  ],
+  "correcta": 2,
+  "citas": "C:165",
+  "lila": "Art. 165 · Código Civil",
+  "rojo": "Pertenecen siempre al hijo no emancipado los frutos de sus bienes, así como todo lo que adquiera con su trabajo o industria.<br>No obstante, los padres podrán destinar los del menor que viva con ambos o con uno sólo de ellos, en la parte que le corresponda, al levantamiento de las cargas familiares, y no estarán obligados a rendir cuentas de lo que hubiesen consumido en tales atenciones.<br>Con este fin se entregarán a los padres, en la medida adecuada, los frutos de los bienes que ellos no administren. Se exceptúan los frutos de los bienes a que se refieren los números 1 y 2 del artículo anterior y los de aquellos donados o dejados a los hijos especialmente para su educación o carrera, pero si los padres carecieren de medios podrán pedir al Juez que se les entregue la parte que en equidad proceda.",
+  "exp": "Los frutos de los bienes pertenecen siempre al hijo no emancipado.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "165"
+   }
+  ],
+  "par": "128-2",
+  "cob": 0.97,
+  "cab": "articulo 165",
+  "pz": "a-165",
+  "id": "10-419"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 26,
+  "f": 855,
+  "pregunta": "Código Civil. ¿Cuándo se disuelve el matrimonio?:",
+  "opciones": [
+   "Todas las opciones son correctas.",
+   "Por la interposición de la demanda de divorcio.",
+   "Por la muerte o la declaración de fallecimiento de uno de los cónyuges.",
+   "Por la interposición de la demanda de separación."
+  ],
+  "correcta": 2,
+  "citas": "C:85",
+  "lila": "Art. 85 · Código Civil",
+  "rojo": "El matrimonio se disuelve, sea cual fuere la forma y el tiempo de su celebración, por la muerte o la declaración de fallecimiento de uno de los cónyuges y por el divorcio.",
+  "exp": "Se disuelve por muerte o declaración de fallecimiento y por divorcio, no por las demandas.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "85"
+   }
+  ],
+  "par": "77-0",
+  "cob": 1,
+  "cab": "articulo 85",
+  "pz": "a-85",
+  "id": "10-420"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 28,
+  "f": 4,
+  "pregunta": "Código Civil. De los bienes de los hijos y de su administración. Los padres deberán recabar autorización judicial para repudiar la herencia o legado deferidos al hijo. ¿Cuándo NO será necesaria esta autorización judicial?:",
+  "opciones": [
+   "Para repudiar la herencia o legado deferidos al hijo.",
+   "Si el menor hubiese cumplido dieciséis años y consintiere en documento público.",
+   "Si el menor hubiese cumplido catorce años y consintiere en documento público.",
+   "Si el menor hubiere cumplido dieciséis años, aunque no consintiere en documento público."
+  ],
+  "correcta": 1,
+  "citas": "C:166",
+  "lila": "Art. 166 · Código Civil",
+  "rojo": "Los padres no podrán renunciar a los derechos de que los hijos sean titulares ni enajenar o gravar sus bienes inmuebles, establecimientos mercantiles o industriales, objetos preciosos y valores mobiliarios, salvo el derecho de suscripción preferente de acciones, sino por causas justificadas de utilidad o necesidad y previa la autorización del Juez del domicilio, con audiencia del Ministerio Fiscal.<br>Los padres deberán recabar autorización judicial para repudiar la herencia o legado deferidos al hijo. Si el Juez denegase la autorización, la herencia sólo podrá ser aceptada a beneficio de inventario.<br>No será necesaria autorización judicial si el menor hubiese cumplido dieciséis años y consintiere en documento público, ni para la enajenación de valores mobiliarios siempre que su importe se reinvierta en bienes o valores seguros.",
+  "exp": "No es necesaria si el menor tiene dieciséis años y consiente en documento público.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "166"
+   }
+  ],
+  "par": "129-2",
+  "cob": 0.97,
+  "cab": "articulo 166",
+  "pz": "a-166",
+  "id": "10-422"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 29,
+  "f": 12,
+  "pregunta": "Código Civil. De la tutela. ¿Cuál de los siguientes NO estará legitimado para el ejercicio de las acciones de privación de la patria potestad, promover la remoción del tutor y para la solicitud de nombramiento de tutor de los menores en situación de desamparo?:",
+  "opciones": [
+   "La Entidad Pública.",
+   "El Ministerio Fiscal.",
+   "El Juez de Menores.",
+   "Los llamados al ejercicio de la tutela."
+  ],
+  "correcta": 2,
+  "citas": "C:222",
+  "lila": "Art. 222 · Código Civil",
+  "rojo": "La tutela de los menores que se encuentren en situación de desamparo corresponderá por ministerio de la ley a la entidad pública a la que en el respectivo territorio esté encomendada la protección de menores.<br>No obstante, se procederá al nombramiento de tutor conforme a las reglas ordinarias cuando existan personas físicas que, por sus relaciones con el menor o por otras circunstancias, puedan asumir la tutela en interés de este.<br>En el supuesto del párrafo anterior, previamente a la designación judicial de tutor, o en la misma resolución, deberá acordarse la suspensión o la privación de la patria potestad o la remoción del tutor, en su caso.<br>Estarán legitimados para ejercer las acciones de privación de patria potestad, promover la remoción del tutor y solicitar el nombramiento de tutor de los menores en situación de desamparo, el Ministerio Fiscal, la entidad pública y los llamados al ejercicio de la tutela.",
+  "exp": "Están legitimados el Ministerio Fiscal, la entidad pública y los llamados a la tutela.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "222"
+   }
+  ],
+  "par": "170-3",
+  "cob": 0.96,
+  "cab": "articulo 222",
+  "pz": "a-222",
+  "id": "10-423"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 30,
+  "f": 17,
+  "pregunta": "Código Civil. Del matrimonio. En relación a la disolución del matrimonio, señale la opción CORRECTA:",
+  "opciones": [
+   "Al llegar a la mayoría de edad sólo podrá ejercitar la acción el contrayente menor, salvo que los cónyuges hubieren vivido juntos durante un año después de alcanzada aquélla.",
+   "Al llegar a la mayoría de edad sólo podrá ejercitar la acción el contrayente mayor, salvo que los cónyuges hubieren vivido juntos durante un año después de alcanzada aquélla.",
+   "Si la causa de nulidad fuere la falta de edad, mientras el contrayente sea mayor sólo podrá ejercitar la acción cualquiera de sus padres, tutores o guardadores y, en su caso, el Ministerio Fiscal.",
+   "Si la causa de nulidad fuere la falta de edad, mientras el contrayente sea menor sólo podrá ejercitar la acción cualquiera de sus padres, tutores o guardadores y, en su caso, el Ministerio Fiscal."
+  ],
+  "correcta": 0,
+  "citas": "C:75",
+  "lila": "Art. 75 · Código Civil",
+  "rojo": "Si la causa de nulidad fuere la falta de edad, mientras el contrayente sea menor sólo podrá ejercitar la acción cualquiera de sus padres, tutores o guardadores y, en todo caso, el Ministerio Fiscal.<br>Al llegar a la mayoría de edad sólo podrá ejercitar la acción el contrayente menor, salvo que los cónyuges hubieren vivido juntos durante un año después de alcanzada aquélla.",
+  "exp": "Alcanzada la mayoría de edad solo puede ejercitarla el contrayente que era menor, salvo convivencia de un año.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "75"
+   }
+  ],
+  "par": "68-1",
+  "cob": 0.97,
+  "cab": "articulo 75",
+  "pz": "a-75",
+  "id": "10-424"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 31,
+  "f": 23,
+  "pregunta": "Código Civil. Se entiende por alimentos todo lo que es indispensable para el sustento, habitación, vestido y asistencia médica. Los alimentos comprenden también la educación e instrucción del alimentista mientras sea menor de edad y aun después cuando no haya terminado su formación por causa que no le sea imputable. Entre los alimentos se incluirán los gastos de embarazo y parto, en cuanto no estén cubiertos de otro modo. ¿Quiénes NO están obligados recíprocamente a darse alimentos en toda la extensión señalada anteriormente?:",
+  "opciones": [
+   "Las ascendientes.",
+   "Los hermanos.",
+   "Los cónyuges.",
+   "Los descendientes."
+  ],
+  "correcta": 1,
+  "citas": "C:142;C:143",
+  "lila": "Arts. 142 y 143 · Código Civil",
+  "rojo": "Se entiende por alimentos todo lo que es indispensable para el sustento, habitación, vestido y asistencia médica.<br>Los alimentos comprenden también la educación e instrucción del alimentista mientras sea menor de edad y aun después cuando no haya terminado su formación por causa que no le sea imputable.<br>Entre los alimentos se incluirán los gastos de embarazo y parto, en cuanto no estén cubiertos de otro modo.<br>Están obligados recíprocamente a darse alimentos en toda la extensión que señala el artículo precedente:<br>1.º Los cónyuges.<br>2.º Los ascendientes y descendientes.<br>Los hermanos sólo se deben los auxilios necesarios para la vida, cuando los necesiten por cualquier causa que no sea imputable al alimentista, y se extenderán en su caso a los que precisen para su educación.",
+  "exp": "Los hermanos solo se deben los auxilios necesarios para la vida.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "142"
+   },
+   {
+    "n": "C",
+    "art": "143"
+   }
+  ],
+  "par": "105-1",
+  "cob": 0.9,
+  "cab": "articulo 142",
+  "pz": "a-142",
+  "id": "10-425"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 32,
+  "f": 27,
+  "pregunta": "Código Civil. De los efectos comunes a la nulidad, separación y divorcio. El convenio regulador deberá contener, al menos y siempre que fueran aplicables, una serie de extremos. De los que se citan, señale el INCORRECTO:",
+  "opciones": [
+   "El cuidado de los hijos sujetos a la patria potestad de ambos, el ejercicio de ésta y, en su caso, el régimen de comunicación y estancia de los hijos con el progenitor que viva habitualmente con ellos.",
+   "Si se considera necesario, el régimen de visitas y comunicación de los nietos con sus abuelos, teniendo en cuenta, siempre, el interés de aquéllos.",
+   "La atribución del uso de la vivienda y ajuar familiar.",
+   "La liquidación, cuando proceda, del régimen económico del matrimonio."
+  ],
+  "correcta": 0,
+  "citas": "C:90.1",
+  "lila": "Art. 90.1 · Código Civil",
+  "rojo": "1. El convenio regulador a que se refieren los artículos 81, 82, 83, 86 y 87 deberá contener, al menos y siempre que fueran aplicables, los siguientes extremos:<br>a) El cuidado de los hijos sujetos a la patria potestad de ambos, el ejercicio de ésta y, en su caso, el régimen de comunicación y estancia de los hijos con el progenitor que no viva habitualmente con ellos.<br>b) Si se considera necesario, el régimen de visitas y comunicación de los nietos con sus abuelos, teniendo en cuenta, siempre, el interés de aquéllos.<br>b) bis El destino de los animales de compañía, en caso de que existan, teniendo en cuenta el interés de los miembros de la familia y el bienestar del animal; el reparto de los tiempos de convivencia y cuidado si fuere necesario, así como las cargas asociadas al cuidado del animal.<br>c) La atribución del uso de la vivienda y ajuar familiar.<br>d) La contribución a las cargas del matrimonio y alimentos, así como sus bases de actualización y garantías en su caso.<br>e) La liquidación, cuando proceda, del régimen económico del matrimonio.<br>f) La pensión que conforme al artículo 97 correspondiere satisfacer, en su caso, a uno de los cónyuges.",
+  "exp": "El régimen de comunicación se refiere al progenitor que no viva habitualmente con los hijos.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "90"
+   }
+  ],
+  "par": "82-1",
+  "cob": 0.93,
+  "cab": "articulo 90",
+  "pz": "a-90",
+  "id": "10-426"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 33,
+  "f": 32,
+  "pregunta": "Código Civil. Para que el casado menor de edad pueda enajenar o gravar bienes inmuebles, ¿qué bastará?:",
+  "opciones": [
+   "Si es menor el otro cónyuge, el consentimiento de ambos progenitores.",
+   "Si es mayor el otro cónyuge, el consentimiento de los dos.",
+   "Si es menor el otro cónyuge, el consentimiento de ambos progenitores y el consentimiento de uno de los cónyuges menores.",
+   "Si es mayor el otro cónyuge, su consentimiento."
+  ],
+  "correcta": 1,
+  "citas": "C:248",
+  "lila": "Art. 248 · Código Civil",
+  "rojo": "Para que el casado menor de edad pueda enajenar o gravar bienes inmuebles, establecimientos mercantiles u objetos de extraordinario valor que sean comunes, basta, si es mayor el otro cónyuge, el consentimiento de los dos; si también es menor, se necesitará además el de los progenitores o defensor judicial de uno y otro.",
+  "exp": "Si el otro cónyuge es mayor basta el consentimiento de los dos.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "248"
+   }
+  ],
+  "par": "196-0",
+  "cob": 1,
+  "cab": "articulo 248",
+  "pz": "a-248",
+  "id": "10-427"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 34,
+  "f": 37,
+  "pregunta": "Código Civil. ¿A qué principios deberán ajustarse las medidas de apoyo a las personas mayores de edad o menores emancipados que las precisen para el adecuado ejercicio de su capacidad jurídica?:",
+  "opciones": [
+   "Necesidad y proporcionalidad.",
+   "Transparencia y necesidad.",
+   "Proporcionalidad y legalidad.",
+   "Objetividad y transparencia."
+  ],
+  "correcta": 0,
+  "citas": "C:249",
+  "lila": "Art. 249 · Código Civil",
+  "rojo": "Las medidas de apoyo a las personas mayores de edad o menores emancipadas que las precisen para el adecuado ejercicio de su capacidad jurídica tendrán por finalidad permitir el desarrollo pleno de su personalidad y su desenvolvimiento jurídico en condiciones de igualdad. Estas medidas de apoyo deberán estar inspiradas en el respeto a la dignidad de la persona y en la tutela de sus derechos fundamentales. Las de origen legal o judicial solo procederán en defecto o insuficiencia de la voluntad de la persona de que se trate. Todas ellas deberán ajustarse a los principios de necesidad y proporcionalidad.<br>Las personas que presten apoyo deberán actuar atendiendo a la voluntad, deseos y preferencias de quien lo requiera. Igualmente procurarán que la persona con discapacidad pueda desarrollar su propio proceso de toma de decisiones, informándola, ayudándola en su comprensión y razonamiento y facilitando que pueda expresar sus preferencias. Asimismo, fomentarán que la persona con discapacidad pueda ejercer su capacidad jurídica con menos apoyo en el futuro.<br>En casos excepcionales, cuando, pese a haberse hecho un esfuerzo considerable, no sea posible determinar la voluntad, deseos y preferencias de la persona, las medidas de apoyo podrán incluir funciones representativas. En este caso, en el ejercicio de esas funciones se deberá tener en cuenta la trayectoria vital de la persona con discapacidad, sus creencias y valores, así como los factores que ella hubiera tomado en consideración, con el fin de tomar la decisión que habría adoptado la persona en caso de no requerir representación.<br>La autoridad judicial podrá dictar las salvaguardas que considere oportunas a fin de asegurar que el ejercicio de las medidas de apoyo se ajuste a los criterios resultantes de este precepto y, en particular, atienda a la voluntad, deseos y preferencias de la persona que las requiera.",
+  "exp": "Deben ajustarse a los principios de necesidad y proporcionalidad.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "249"
+   }
+  ],
+  "par": "197-0",
+  "cob": 0.98,
+  "cab": "articulo 249",
+  "pz": "a-249",
+  "id": "10-428"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 35,
+  "f": 41,
+  "pregunta": "Código Civil. De la adopción y otras formas de protección de menores. ¿A quién corresponde la superior vigilancia de la tutela?:",
+  "opciones": [
+   "Al Juez que la haya ordenado.",
+   "A la persona que ejerza la tutela.",
+   "Al Fiscal de Menores.",
+   "Al Ministerio Fiscal."
+  ],
+  "correcta": 3,
+  "citas": "C:174.1",
+  "lila": "Art. 174.1 · Código Civil",
+  "rojo": "1. Incumbe al Ministerio Fiscal la superior vigilancia de la tutela, acogimiento o guarda de los menores a que se refiere esta sección.",
+  "exp": "Incumbe al Ministerio Fiscal.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "174"
+   }
+  ],
+  "par": "139-0",
+  "cob": 1,
+  "cab": "articulo 174",
+  "pz": "a-174",
+  "id": "10-429"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 36,
+  "f": 46,
+  "pregunta": "Código Civil. De la guarda de hecho de las personas con discapacidad. ¿Cuándo se extingue la guarda de hecho?:",
+  "opciones": [
+   "Cuando el guardador demuestre notoria ineptitud para el ejercicio de la misma.",
+   "Cuando el guardador desista de su actuación, en cuyo caso deberá ponerlo previamente en conocimiento del Ministerio Fiscal.",
+   "Cuando la persona a quien se preste apoyo solicite que este se organice de otro modo.",
+   "Cuando, a solicitud de la entidad pública o de quien se interese por ejercer el apoyo de la persona bajo guarda, la autoridad judicial lo considere conveniente."
+  ],
+  "correcta": 2,
+  "citas": "C:267",
+  "lila": "Art. 267 · Código Civil",
+  "rojo": "La guarda de hecho se extingue:<br>1.º Cuando la persona a quien se preste apoyo solicite que este se organice de otro modo.<br>2.º Cuando desaparezcan las causas que la motivaron.<br>3.º Cuando el guardador desista de su actuación, en cuyo caso deberá ponerlo previamente en conocimiento de la entidad pública que en el respectivo territorio tenga encomendada las funciones de promoción de la autonomía y asistencia a las personas con discapacidad.<br>4.º Cuando, a solicitud del Ministerio Fiscal o de quien se interese por ejercer el apoyo de la persona bajo guarda, la autoridad judicial lo considere conveniente.",
+  "exp": "La extinción por petición de la persona apoyada es literal; las demás cambian la entidad pública y el Ministerio Fiscal.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "267"
+   }
+  ],
+  "par": "215-1",
+  "cob": 0.92,
+  "cab": "articulo 267",
+  "pz": "a-267",
+  "id": "10-430"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 37,
+  "f": 50,
+  "pregunta": "Código Civil. De los españoles y los extranjeros. ¿Durante cuánto tiempo la posesión y utilización continuada de la nacionalidad española, con buena fe y basada en un título inscrito en el Registro Civil, es causa de consolidación de la nacionalidad?:",
+  "opciones": [
+   "Cinco años, salvo que se anule el título que la originó.",
+   "Diez años, aunque se anule el título que la originó.",
+   "Cinco años, aunque se anule el título que la originó.",
+   "Diez años, salvo que se anule el título que la originó."
+  ],
+  "correcta": 1,
+  "citas": "C:18",
+  "lila": "Art. 18 · Código Civil",
+  "rojo": "La posesión y utilización continuada de la nacionalidad española durante diez años, con buena fe y basada en un título inscrito en el Registro Civil, es causa de consolidación de la nacionalidad, aunque se anule el título que la originó.",
+  "exp": "Son diez años y produce la consolidación aunque se anule el título.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "18"
+   }
+  ],
+  "par": "12-0",
+  "cob": 1,
+  "cab": "articulo 18",
+  "pz": "a-18",
+  "id": "10-431"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 39,
+  "f": 109,
+  "pregunta": "Código Civil. De la adopción y otras formas de protección de menores. ¿Por qué motivo NO cesará el acogimiento familiar?:",
+  "opciones": [
+   "Por la muerte o declaración de fallecimiento del acogedor o acogedores del menor.",
+   "Por resolución judicial.",
+   "Por la mayoría de edad del menor.",
+   "Por resolución del Ministerio Fiscal."
+  ],
+  "correcta": 3,
+  "citas": "C:173.4",
+  "lila": "Art. 173.4 · Código Civil",
+  "rojo": "4. El acogimiento familiar del menor cesará:<br>a) Por resolución judicial.<br>b) Por resolución de la Entidad Pública, de oficio o a propuesta del Ministerio Fiscal, de los progenitores, tutores, acogedores o del propio menor si tuviera suficiente madurez, cuando se considere necesario para salvaguardar el interés del mismo, oídos los acogedores, el menor, sus progenitores o tutor.<br>c) Por la muerte o declaración de fallecimiento del acogedor o acogedores del menor.<br>d) Por la mayoría de edad del menor.",
+  "exp": "Cesa por resolución judicial, de la Entidad Pública, por muerte o declaración de fallecimiento del acogedor o por mayoría de edad; no por resolución del Ministerio Fiscal.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "173"
+   }
+  ],
+  "par": "137-5",
+  "cob": 0.9,
+  "cab": "articulo 173",
+  "pz": "a-173",
+  "id": "10-432"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 40,
+  "f": 115,
+  "pregunta": "Código Civil. Del matrimonio. En relación a los efectos comunes a la nulidad, separación y divorcio, señale la opción INCORRECTA:",
+  "opciones": [
+   "El Juez, cuando deba adoptar cualquier medida sobre la custodia, el cuidado y la educación de los hijos menores, velará por el cumplimiento de su derecho a ser oídos y emitirá una resolución motivada en el interés superior del menor sobre esta cuestión.",
+   "Se acordará el ejercicio compartido de la guarda y custodia de los hijos cuando así lo soliciten los padres en la propuesta de convenio regulador o cuando ambos lleguen a este acuerdo en el transcurso del procedimiento.",
+   "En la sentencia no podrá acordarse la privación de la patria potestad ya que la separación, la nulidad y el divorcio no eximen a los padres de sus obligaciones para con los hijos.",
+   "Los padres podrán acordar en el convenio regulador o el Juez podrá decidir, en beneficio de los hijos, que la patria potestad sea ejercida total o parcialmente por uno de los cónyuges."
+  ],
+  "correcta": 2,
+  "citas": "C:92.3;C:92.2;C:92.4;C:92.5",
+  "lila": "Arts. 92.2, 92.3, 92.4 y 92.5 · Código Civil",
+  "rojo": "2. El Juez, cuando deba adoptar cualquier medida sobre la custodia, el cuidado y la educación de los hijos menores, velará por el cumplimiento de su derecho a ser oídos y emitirá una resolución motivada en el interés superior del menor sobre esta cuestión.<br>3. En la sentencia se acordará la privación de la patria potestad cuando en el proceso se revele causa para ello.<br>4. Los padres podrán acordar en el convenio regulador o el Juez podrá decidir, en beneficio de los hijos, que la patria potestad sea ejercida total o parcialmente por uno de los cónyuges.<br>5. Se acordará el ejercicio compartido de la guarda y custodia de los hijos cuando así lo soliciten los padres en la propuesta de convenio regulador o cuando ambos lleguen a este acuerdo en el transcurso del procedimiento.",
+  "exp": "La sentencia sí puede acordar la privación de la patria potestad si hay causa.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "92"
+   },
+   {
+    "n": "C",
+    "art": "92"
+   },
+   {
+    "n": "C",
+    "art": "92"
+   },
+   {
+    "n": "C",
+    "art": "92"
+   }
+  ],
+  "par": "84-2",
+  "cob": 0.95,
+  "cab": "articulo 92",
+  "pz": "a-92",
+  "id": "10-433"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 42,
+  "f": 138,
+  "pregunta": "Código Civil. ¿La capacidad civil de cuál de las siguientes personas jurídicas se regulará por las reglas de su institución?:",
+  "opciones": [
+   "De las corporaciones.",
+   "De las instituciones.",
+   "De las asociaciones.",
+   "De las fundaciones."
+  ],
+  "correcta": 3,
+  "citas": "C:37",
+  "lila": "Art. 37 · Código Civil",
+  "rojo": "La capacidad civil de las corporaciones se regulará por las leyes que las hayan creado o reconocido; la de las asociaciones por sus estatutos, y las de las fundaciones por las reglas de su institución, debidamente aprobadas por disposición administrativa, cuando este requisito fuere necesario.",
+  "exp": "Las fundaciones se rigen por las reglas de su institución.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "37"
+   }
+  ],
+  "par": "31-0",
+  "cob": 1,
+  "cab": "articulo 37",
+  "pz": "a-37",
+  "id": "10-434"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 43,
+  "f": 149,
+  "pregunta": "Código Civil. Cuando una persona se encuentre en una situación que exija apoyo para el ejercicio de su capacidad jurídica de modo urgente y carezca de un guardador de hecho, ¿por quién se prestará el apoyo de modo provisional?:",
+  "opciones": [
+   "Por un defensor judicial, nombrado al efecto con carácter de urgencia.",
+   "Por el Ministerio Fiscal que delegará un funcionario a tal cometido con carácter urgente.",
+   "Por la entidad pública que en el respectivo territorio tenga encomendada esta función.",
+   "Por el pariente más próximo del menor que estén en plenas facultades tuitivas."
+  ],
+  "correcta": 2,
+  "citas": "C:253",
+  "lila": "Art. 253 · Código Civil",
+  "rojo": "Cuando una persona se encuentre en una situación que exija apoyo para el ejercicio de su capacidad jurídica de modo urgente y carezca de un guardador de hecho, el apoyo se prestará de modo provisional por la entidad pública que en el respectivo territorio tenga encomendada esta función. La entidad dará conocimiento de la situación al Ministerio Fiscal en el plazo de veinticuatro horas.",
+  "exp": "El apoyo provisional lo presta la entidad pública que tenga encomendada la función.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "253"
+   }
+  ],
+  "par": "201-0",
+  "cob": 1,
+  "cab": "articulo 253",
+  "pz": "a-253",
+  "id": "10-435"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 44,
+  "f": 171,
+  "pregunta": "Código Civil. De los españoles y los extranjeros. La nacionalidad española se adquiere por carta de naturaleza, cuando en el interesado concurran circunstancias excepcionales, otorgada discrecionalmente mediante:",
+  "opciones": [
+   "Orden Ministerial.",
+   "Ley Orgánica u ordinaria.",
+   "Real Decreto.",
+   "Ley de bases."
+  ],
+  "correcta": 2,
+  "citas": "C:21.1",
+  "lila": "Art. 21.1 · Código Civil",
+  "rojo": "1. La nacionalidad española se adquiere por carta de naturaleza, otorgada discrecionalmente mediante Real Decreto, cuando en el interesado concurran circunstancias excepcionales.",
+  "exp": "Se otorga mediante Real Decreto.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "21"
+   }
+  ],
+  "par": "15-0",
+  "cob": 1,
+  "cab": "articulo 21",
+  "pz": "a-21",
+  "id": "10-436"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 45,
+  "f": 180,
+  "pregunta": "Código Civil. De los bienes de los hijos y de su administración. Los padres administrarán los bienes de los hijos con la misma diligencia que los suyos propios, cumpliendo las obligaciones generales de todo administrador y las especiales establecidas en la Ley Hipotecaria. Se exceptúan de la administración paterna:",
+  "opciones": [
+   "Los bienes adquiridos por título gratuito cuando el disponente lo hubiere ordenado de manera expresa.",
+   "Los bienes adquiridos por sucesión en que uno o ambos de los que ejerzan la patria potestad hubieran sido justamente desheredados o no hubieran podido heredar por causa de indignidad.",
+   "Los bienes que el hijo mayor de dieciséis años hubiera adquirido con su trabajo o industria.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "citas": "C:164",
+  "lila": "Art. 164 · Código Civil",
+  "rojo": "Los padres administrarán los bienes de los hijos con la misma diligencia que los suyos propios, cumpliendo las obligaciones generales de todo administrador y las especiales establecidas en la Ley Hipotecaria.<br>Se exceptúan de la administración paterna:<br>1. Los bienes adquiridos por título gratuito cuando el disponente lo hubiere ordenado de manera expresa. Se cumplirá estrictamente la voluntad de éste sobre la administración de estos bienes y destino de sus frutos.<br>2. Los adquiridos por sucesión en que uno o ambos de los que ejerzan la patria potestad hubieran sido justamente desheredados o no hubieran podido heredar por causa de indignidad, que serán administrados por la persona designada por el causante y, en su defecto y sucesivamente, por el otro progenitor o por un administrador judicial especialmente nombrado.<br>3. Los que el hijo mayor de dieciséis años hubiera adquirido con su trabajo o industria. Los actos de administración ordinaria serán realizados por el hijo, que necesitará el consentimiento de los padres para los que excedan de ella.",
+  "exp": "Las tres son excepciones a la administración paterna.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "164"
+   }
+  ],
+  "par": "127-3",
+  "cob": 0.95,
+  "cab": "articulo 164",
+  "pz": "a-164",
+  "id": "10-437"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 46,
+  "f": 358,
+  "pregunta": "Código Civil. Fuentes del derecho. ¿Cuándo entran en vigor las leyes?:",
+  "opciones": [
+   "A los veinte días de su completa publicación en el boletín correspondiente, si en ellas no se dispone otra cosa.",
+   "A los veinte días de su completa publicación en el «Boletín Oficial del Estado», si en ellas no se dispone otra cosa.",
+   "Cuando en ellas se disponga, a los veinte días de su completa publicación en el «Boletín Oficial del Estado».",
+   "En todo caso, a los veinte días de su completa publicación en el «Boletín Oficial del Estado»."
+  ],
+  "correcta": 1,
+  "citas": "C:2.1",
+  "lila": "Art. 2.1 · Código Civil",
+  "rojo": "1. Las leyes entrarán en vigor a los veinte días de su completa publicación en el «Boletín Oficial del Estado», si en ellas no se dispone otra cosa.",
+  "exp": "A los veinte días de su completa publicación en el Boletín Oficial del Estado, salvo disposición distinta.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "2"
+   }
+  ],
+  "par": "1-0",
+  "cob": 1,
+  "cab": "articulo 2",
+  "pz": "a-2",
+  "id": "10-438"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 47,
+  "f": 370,
+  "pregunta": "Código Civil. Se nombrará un defensor judicial de las personas con discapacidad en una serie de casos. Señale el caso INCORRECTO:",
+  "opciones": [
+   "Cuando se hubiere promovido la provisión de medidas judiciales de apoyo a la persona con discapacidad y la autoridad judicial considere necesario proveer a la administración de los bienes hasta que recaiga resolución judicial.",
+   "Cuando, por cualquier causa, quien haya de prestar apoyo no pueda hacerlo, hasta que cese la causa determinante o se designe a otra persona.",
+   "Cuando la persona con discapacidad requiera el establecimiento de medidas de apoyo de carácter ocasional, salvo que sea recurrente.",
+   "Cuando, durante la tramitación de la excusa alegado por el curador, la autoridad judicial lo considere necesario."
+  ],
+  "correcta": 2,
+  "citas": "C:295",
+  "lila": "Art. 295 · Código Civil",
+  "rojo": "Se nombrará un defensor judicial de las personas con discapacidad en los casos siguientes:<br>1.º Cuando, por cualquier causa, quien haya de prestar apoyo no pueda hacerlo, hasta que cese la causa determinante o se designe a otra persona.<br>2.º Cuando exista conflicto de intereses entre la persona con discapacidad y la que haya de prestarle apoyo.<br>3.º Cuando, durante la tramitación de la excusa alegada por el curador, la autoridad judicial lo considere necesario.<br>4.º Cuando se hubiere promovido la provisión de medidas judiciales de apoyo a la persona con discapacidad y la autoridad judicial considere necesario proveer a la administración de los bienes hasta que recaiga resolución judicial.<br>5.º Cuando la persona con discapacidad requiera el establecimiento de medidas de apoyo de carácter ocasional, aunque sea recurrente.<br>Una vez oída la persona con discapacidad, la autoridad judicial nombrará defensor judicial a quien sea más idóneo para respetar, comprender e interpretar la voluntad, deseos y preferencias de aquella.",
+  "exp": "Procede para apoyo ocasional «aunque» sea recurrente, no «salvo que».",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "295"
+   }
+  ],
+  "par": "243-5",
+  "cob": 0.92,
+  "cab": "articulo 295",
+  "pz": "a-295",
+  "id": "10-439"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 49,
+  "f": 383,
+  "pregunta": "Código Civil. De la disolución del matrimonio. El matrimonio se disuelve, sea cual fuere la forma y el tiempo de su celebración:",
+  "opciones": [
+   "Todas las opciones son correctas.",
+   "Por la separación.",
+   "Por decisión motivada de quien haya celebrado el matrimonio.",
+   "Por la muerte o la declaración de fallecimiento de uno de los cónyuges."
+  ],
+  "correcta": 3,
+  "citas": "C:85",
+  "lila": "Art. 85 · Código Civil",
+  "rojo": "El matrimonio se disuelve, sea cual fuere la forma y el tiempo de su celebración, por la muerte o la declaración de fallecimiento de uno de los cónyuges y por el divorcio.",
+  "exp": "Se disuelve por muerte o declaración de fallecimiento y por divorcio; la separación no lo disuelve.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "85"
+   }
+  ],
+  "par": "77-0",
+  "cob": 1,
+  "cab": "articulo 85",
+  "pz": "a-85",
+  "id": "10-440"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 50,
+  "f": 390,
+  "pregunta": "Código Civil. De los alimentos entre parientes. La reclamación de alimentos cuando proceda y sean dos o más los obligados a prestarlos se hará por un orden establecido. Señale el orden CORRECTO:",
+  "opciones": [
+   "1.º Al cónyuge; 2.º A los descendientes de grado más próximo; 3.º A los ascendientes de grado más próximo y 4.º A los hermanos, pero estando obligados en último lugar los que sólo sean uterinos o consanguíneos.",
+   "1.º A los descendientes de grado más próximo; 2.º A los ascendientes de grado más próximo; 3.º A los hermanos, pero estando obligados en último lugar los que sólo sean uterinos o consanguíneos y 4.º Al cónyuge.",
+   "1.º Al cónyuge; 2.º A los descendientes de grado más próximo; 3.º A los ascendientes de grado más próximo y 4.º A los hermanos, pero estando obligados en primer lugar los que sólo sean uterinos o consanguíneos.",
+   "1.º A los descendientes de grado más próximo; 2.º A los ascendientes de grado más próximo; 3.º Al cónyuge y 4.º A los hermanos, pero estando obligados en último lugar los que sólo sean uterinos o consanguíneos."
+  ],
+  "correcta": 0,
+  "citas": "C:144",
+  "lila": "Art. 144 · Código Civil",
+  "rojo": "La reclamación de alimentos cuando proceda y sean dos o más los obligados a prestarlos se hará por el orden siguiente:<br>1.º Al cónyuge.<br>2.º A los descendientes de grado más próximo.<br>3.º A los ascendientes, también de grado más próximo.<br>4.º A los hermanos, pero estando obligados en último lugar los que sólo sean uterinos o consanguíneos.<br>Entre los descendientes y ascendientes se regulará la gradación por el orden en que sean llamados a la sucesión legítima de la persona que tenga derecho a los alimentos.",
+  "exp": "El orden es cónyuge, descendientes, ascendientes y hermanos.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "144"
+   }
+  ],
+  "par": "107-4",
+  "cob": 0.88,
+  "cab": "articulo 144",
+  "pz": "a-144",
+  "id": "10-441"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 51,
+  "f": 400,
+  "pregunta": "Código Civil. ¿Quién NO estará legitimado para ejercer las acciones de privación de patria potestad, promover la remoción del tutor y solicitar el nombramiento de tutor de los menores en situación de desamparo?:",
+  "opciones": [
+   "Los llamados al ejercicio de la tutela.",
+   "El Ministerio Fiscal.",
+   "La entidad pública.",
+   "Quienes tengan un interés legítimo y directo en la constitución de la tutela."
+  ],
+  "correcta": 3,
+  "citas": "C:222",
+  "lila": "Art. 222 · Código Civil",
+  "rojo": "La tutela de los menores que se encuentren en situación de desamparo corresponderá por ministerio de la ley a la entidad pública a la que en el respectivo territorio esté encomendada la protección de menores.<br>No obstante, se procederá al nombramiento de tutor conforme a las reglas ordinarias cuando existan personas físicas que, por sus relaciones con el menor o por otras circunstancias, puedan asumir la tutela en interés de este.<br>En el supuesto del párrafo anterior, previamente a la designación judicial de tutor, o en la misma resolución, deberá acordarse la suspensión o la privación de la patria potestad o la remoción del tutor, en su caso.<br>Estarán legitimados para ejercer las acciones de privación de patria potestad, promover la remoción del tutor y solicitar el nombramiento de tutor de los menores en situación de desamparo, el Ministerio Fiscal, la entidad pública y los llamados al ejercicio de la tutela.",
+  "exp": "La ley no legitima a cualquier persona con interés legítimo para esas acciones.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "222"
+   }
+  ],
+  "par": "170-3",
+  "cob": 0.96,
+  "cab": "articulo 222",
+  "pz": "a-222",
+  "id": "10-442"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 52,
+  "f": 407,
+  "pregunta": "Código Civil. El tutor, sin perjuicio de la obligación de rendición anual de cuentas, al cesar en sus funciones deberá rendir ante la autoridad judicial la cuenta general justificada de su administración, ¿en qué plazo?:",
+  "opciones": [
+   "En el plazo de tres meses, no pudiendo ser prorrogable.",
+   "En el plazo de seis meses, no pudiendo ser prorrogable.",
+   "En el plazo de tres meses, prorrogables por el tiempo que fuere necesario si concurre justa causa.",
+   "En el plazo de tres meses, prorrogables por igual periodo."
+  ],
+  "correcta": 2,
+  "citas": "C:232",
+  "lila": "Art. 232 · Código Civil",
+  "rojo": "El tutor, sin perjuicio de la obligación de rendición anual de cuentas, al cesar en sus funciones deberá rendir ante la autoridad judicial la cuenta general justificada de su administración en el plazo de tres meses, prorrogables por el tiempo que fuere necesario si concurre justa causa.<br>La acción para exigir la rendición de esta cuenta prescribe a los cinco años, contados desde la terminación del plazo establecido para efectuarla.<br>Antes de resolver sobre la aprobación de la cuenta, la autoridad judicial oirá también, en su caso, al nuevo tutor y a la persona que hubiera estado sometida a tutela o a sus herederos.<br>La aprobación judicial de las cuentas no impedirá el ejercicio de las acciones que recíprocamente puedan asistir al tutor y al menor o a sus causahabientes por razón de la tutela.",
+  "exp": "Tres meses prorrogables por el tiempo necesario si concurre justa causa.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "232"
+   }
+  ],
+  "par": "180-0",
+  "cob": 0.95,
+  "cab": "articulo 232",
+  "pz": "a-232",
+  "id": "10-443"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 53,
+  "f": 415,
+  "pregunta": "Código Civil. Respecto de los hijos no emancipados, ¿qué deberes y facultades comprende la patria potestad?:",
+  "opciones": [
+   "Representar a los hijos e hijas y administrar sus bienes.",
+   "Todas las opciones son correctas.",
+   "Decidir el lugar de residencia habitual de la persona menor de edad, que solo podrá ser modificado con el consentimiento de ambos progenitores o, en su defecto, por autorización judicial.",
+   "Velar por los hijos e hijas, tenerlos en su compañía, alimentarlos, educarlos y procurarles una formación integral."
+  ],
+  "correcta": 1,
+  "citas": "C:154",
+  "lila": "Art. 154 · Código Civil",
+  "rojo": "Los hijos e hijas no emancipados están bajo la patria potestad de los progenitores.<br>La patria potestad, como responsabilidad parental, se ejercerá siempre en interés de los hijos e hijas, de acuerdo con su personalidad, y con respeto a sus derechos, su integridad física y mental.<br>Esta función comprende los siguientes deberes y facultades:<br>1.º Velar por ellos, tenerlos en su compañía, alimentarlos, educarlos y procurarles una formación integral.<br>2.º Representarlos y administrar sus bienes.<br>3.º Decidir el lugar de residencia habitual de la persona menor de edad, que solo podrá ser modificado con el consentimiento de ambos progenitores o, en su defecto, por autorización judicial.<br>Si los hijos o hijas tuvieren suficiente madurez deberán ser oídos siempre antes de adoptar decisiones que les afecten sea en procedimiento contencioso o de mutuo acuerdo. En todo caso, se garantizará que puedan ser oídas en condiciones idóneas, en términos que les sean accesibles, comprensibles y adaptados a su edad, madurez y circunstancias, recabando el auxilio de especialistas cuando ello fuera necesario.<br>Los progenitores podrán, en el ejercicio de su función, recabar el auxilio de la autoridad.",
+  "exp": "El artículo recoge las tres facultades.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "154"
+   }
+  ],
+  "par": "117-6",
+  "cob": 0.92,
+  "cab": "articulo 154",
+  "pz": "a-154",
+  "id": "10-444"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 54,
+  "f": 422,
+  "pregunta": "Código Civil. Señale la opción INCORRECTA:",
+  "opciones": [
+   "La filiación puede tener lugar por naturaleza y por adopción. La filiación por naturaleza puede ser matrimonial y no matrimonial. Es matrimonial cuando el padre y la madre están casados entre sí u ostentan análoga relación a la conyugal.",
+   "La filiación matrimonial y la no matrimonial, así como la adoptiva, surten los mismos efectos, conforme a las disposiciones del Código Civil.",
+   "Quedará excluido de la patria potestad y demás funciones tuitivas y no ostentará derechos por ministerio de la Ley respecto del hijo o de sus descendientes, o en sus herencias, el progenitor cuando la filiación haya sido judicialmente determinada contra su oposición.",
+   "Quedará excluido de la patria potestad y demás funciones tuitivas y no ostentará derechos por ministerio de la Ley respecto del hijo o de sus descendientes, o en sus herencias, el progenitor cuando haya sido condenado a causa de las relaciones a que obedezca la generación, según sentencia penal firme."
+  ],
+  "correcta": 0,
+  "citas": "C:108;C:111",
+  "lila": "Arts. 108 y 111 · Código Civil",
+  "rojo": "La filiación puede tener lugar por naturaleza y por adopción. La filiación por naturaleza puede ser matrimonial y no matrimonial. Es matrimonial cuando los progenitores están casados entre sí.<br>La filiación matrimonial y la no matrimonial, así como la adoptiva, surten los mismos efectos, conforme a las disposiciones de este Código.<br>Quedará excluido de la patria potestad y demás funciones tuitivas y no ostentará derechos por ministerio de la Ley respecto del hijo o de sus descendientes, o en sus herencias, el progenitor:<br>1.º Cuando haya sido condenado a causa de las relaciones a que obedezca la generación, según sentencia penal firme.<br>2.º Cuando la filiación haya sido judicialmente determinada contra su oposición.<br>En ambos supuestos el hijo no ostentará el apellido del progenitor en cuestión más que si lo solicita él mismo o su representante legal.<br>Dejarán de producir efecto estas restricciones por determinación del representante legal del hijo aprobada judicialmente, o por voluntad del propio hijo una vez alcanzada la plena capacidad.<br>Quedarán siempre a salvo las obligaciones de velar por los hijos y prestarles alimentos.",
+  "exp": "Es matrimonial cuando los progenitores están casados entre sí; no basta una relación análoga.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "108"
+   },
+   {
+    "n": "C",
+    "art": "111"
+   }
+  ],
+  "par": "101-0",
+  "cob": 0.92,
+  "cab": "articulo 108",
+  "pz": "a-108",
+  "id": "10-445"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 55,
+  "f": 440,
+  "pregunta": "Código Civil. De la tutela. La tutela se ejercerá por un solo tutor, salvo en una serie de casos determinados. Señale cuál NO es uno de ellos:",
+  "opciones": [
+   "Si se designa a alguna persona tutor de los hijos de su hermano y se considera conveniente que ejerza también la tutela el cónyuge del tutor o la persona que se halle en análoga relación de afectividad.",
+   "Cuando, por concurrir circunstancias especiales en la persona del tutelado o en su patrimonio, convenga separar como cargos distintos el de tutor de la persona y el de los bienes.",
+   "Cuando la tutela corresponda al padre y a la madre, será ejercida por ambos conjuntamente de modo análogo a la patria potestad.",
+   "Cuando los progenitores del tutelado hayan designado en testamento o documento público notarial más de un tutor para que ejerzan la tutela conjuntamente."
+  ],
+  "correcta": 2,
+  "citas": "C:218",
+  "lila": "Art. 218 · Código Civil",
+  "rojo": "La tutela se ejercerá por un solo tutor salvo:<br>1.º Cuando, por concurrir circunstancias especiales en la persona del tutelado o en su patrimonio, convenga separar como cargos distintos el de tutor de la persona y el de los bienes, cada uno de los cuales actuará independientemente en el ámbito de su competencia, si bien las decisiones que conciernan a ambos deberán tomarlas conjuntamente.<br>2.º Si se designa a alguna persona tutor de los hijos de su hermano y se considera conveniente que ejerza también la tutela el cónyuge del tutor o la persona que se halle en análoga relación de afectividad.<br>3.º Cuando los progenitores del tutelado hayan designado en testamento o documento público notarial más de un tutor para que ejerzan la tutela conjuntamente.",
+  "exp": "Ese supuesto no figura entre las excepciones al tutor único.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "218"
+   }
+  ],
+  "par": "166-1",
+  "cob": 0.95,
+  "cab": "articulo 218",
+  "pz": "a-218",
+  "id": "10-446"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 57,
+  "f": 9,
+  "pregunta": "Código Civil. De los españoles y extranjeros. Señale la opción CORRECTA:",
+  "opciones": [
+   "La posesión y utilización continuada de la nacionalidad española durante cinco años, con buena fe y basada en un título inscrito en el Registro Civil, es causa de consolidación de la nacionalidad, aunque se anule el título que la originó.",
+   "Todas las opciones son correctas.",
+   "El extranjero menor de dieciocho años adoptado por un español adquiere, desde la adopción, la nacionalidad española de origen.",
+   "El extranjero mayor de dieciocho años, podrá optar por la nacionalidad española de origen en el plazo de un año a partir de la constitución de la adopción."
+  ],
+  "correcta": 2,
+  "citas": "C:19.1;C:19.2;C:18",
+  "lila": "Arts. 18, 19.1 y 19.2 · Código Civil",
+  "rojo": "La posesión y utilización continuada de la nacionalidad española durante diez años, con buena fe y basada en un título inscrito en el Registro Civil, es causa de consolidación de la nacionalidad, aunque se anule el título que la originó.<br>1. El extranjero menor de dieciocho años adoptado por un español adquiere, desde la adopción, la nacionalidad española de origen.<br>2. Si el adoptado es mayor de dieciocho años, podrá optar por la nacionalidad española de origen en el plazo de dos años a partir de la constitución de la adopción.",
+  "exp": "La adopción de un menor atribuye la nacionalidad de origen; la consolidación exige diez años y el adoptado mayor tiene dos años para optar.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "18"
+   },
+   {
+    "n": "C",
+    "art": "19"
+   },
+   {
+    "n": "C",
+    "art": "19"
+   }
+  ],
+  "par": "12-0",
+  "cob": 0.95,
+  "cab": "articulo 18",
+  "pz": "a-18",
+  "id": "10-447"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 58,
+  "f": 17,
+  "pregunta": "Código Civil. Nulidad, separación y disolución del matrimonio. En los casos de error, coacción o miedo grave solamente podrá ejercitar la acción de nulidad:",
+  "opciones": [
+   "Solamente el cónyuge que hubiere sufrido el vicio.",
+   "Ambos cónyuges o cualquiera de ellos.",
+   "El Juez que celebró el matrimonio.",
+   "El Ministerio Fiscal."
+  ],
+  "correcta": 0,
+  "citas": "C:76",
+  "lila": "Art. 76 · Código Civil",
+  "rojo": "En los casos de error, coacción o miedo grave solamente podrá ejercitar la acción de nulidad el cónyuge que hubiera sufrido el vicio.<br>Caduca la acción y se convalida el matrimonio si los cónyuges hubieran vivido juntos durante un año después de desvanecido el error o de haber cesado la fuerza o la causa del miedo.",
+  "exp": "Solo el cónyuge que sufrió el vicio.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "76"
+   }
+  ],
+  "par": "69-0",
+  "cob": 0.96,
+  "cab": "articulo 76",
+  "pz": "a-76",
+  "id": "10-448"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 59,
+  "f": 28,
+  "pregunta": "Código Civil. De las normas jurídicas, su aplicación y eficacia. Las normas se interpretarán según el sentido propio de sus palabras, en relación con... Señale la opción INCORRECTA:",
+  "opciones": [
+   "Antecedentes legislativos.",
+   "Antecedentes históricos.",
+   "Realidad social del tiempo en que fueron publicados.",
+   "Contexto."
+  ],
+  "correcta": 2,
+  "citas": "C:3.1",
+  "lila": "Art. 3.1 · Código Civil",
+  "rojo": "1. Las normas se interpretarán según el sentido propio de sus palabras, en relación con el contexto, los antecedentes históricos y legislativos, y la realidad social del tiempo en que han de ser aplicadas, atendiendo fundamentalmente al espíritu y finalidad de aquellas.",
+  "exp": "La realidad social es la del tiempo en que han de ser aplicadas.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "3"
+   }
+  ],
+  "par": "2-0",
+  "cob": 1,
+  "cab": "articulo 3",
+  "pz": "a-3",
+  "id": "10-449"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 61,
+  "f": 55,
+  "pregunta": "Código Civil. ¿Responderá el curador de los daños que hubiese causado a la persona a la que preste apoyo?:",
+  "opciones": [
+   "Sí, en todo caso.",
+   "No, en ningún caso.",
+   "Sí, cuando medie ignorancia inexcusable por su parte.",
+   "Sí, cuando medie culpa o negligencia por su parte."
+  ],
+  "correcta": 3,
+  "citas": "C:294",
+  "lila": "Art. 294 · Código Civil",
+  "rojo": "El curador responderá de los daños que hubiese causado por su culpa o negligencia a la persona a la que preste apoyo.<br>La acción para reclamar esta responsabilidad prescribe a los tres años contados desde la rendición final de cuentas.",
+  "exp": "Responde por culpa o negligencia.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "294"
+   }
+  ],
+  "par": "242-0",
+  "cob": 0.95,
+  "cab": "articulo 294",
+  "pz": "a-294",
+  "id": "10-450"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 62,
+  "f": 63,
+  "pregunta": "Código Civil. ¿Por qué se regirán las asociaciones de interés particular a las que la ley conceda personalidad propia independiente de la de cada uno de los asociados?:",
+  "opciones": [
+   "Por las disposiciones relativas al contrato de sociedad.",
+   "Por las reglas de su institución.",
+   "Por las leyes que las hayan creado o reconocido.",
+   "Por sus estatutos."
+  ],
+  "correcta": 0,
+  "citas": "C:36;C:35",
+  "lila": "Arts. 35 y 36 · Código Civil",
+  "rojo": "Son personas jurídicas:<br>1.º Las corporaciones, asociaciones y fundaciones de interés público reconocidas por la ley.<br>Su personalidad empieza desde el instante mismo en que, con arreglo a derecho, hubiesen quedado válidamente constituidas.<br>2.º Las asociaciones de interés particular, sean civiles, mercantiles o industriales, a las que la ley conceda personalidad propia, independiente de la de cada uno de los asociados.<br>Las asociaciones a que se refiere el número 2.º del artículo anterior se regirán por las disposiciones relativas al contrato de sociedad, según la naturaleza de éste.",
+  "exp": "Se rigen por las disposiciones del contrato de sociedad.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "35"
+   },
+   {
+    "n": "C",
+    "art": "36"
+   }
+  ],
+  "par": "29-3",
+  "cob": 0.91,
+  "cab": "articulo 35",
+  "pz": "a-35",
+  "id": "10-451"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 66,
+  "f": 320,
+  "pregunta": "Código Civil. De la adopción y otras formas de protección de menores. El Ministerio Fiscal habrá de comprobar, _________, la situación del menor y promoverá ante la Entidad Pública o el Juez, según proceda, las medidas de protección que estime necesarias:",
+  "opciones": [
+   "Al menos trimestralmente.",
+   "Al menos semestralmente.",
+   "Al menos bimensualmente.",
+   "Al menos mensualmente."
+  ],
+  "correcta": 1,
+  "citas": "C:174.2",
+  "lila": "Art. 174.2 · Código Civil",
+  "rojo": "2. A tal fin, la Entidad Pública le dará noticia inmediata de los nuevos ingresos de menores y le remitirá copia de las resoluciones administrativas de formalización de la constitución, variación y cesación de las tutelas, guardas y acogimientos. Igualmente le dará cuenta de cualquier novedad de interés en las circunstancias del menor.<br>El Ministerio Fiscal habrá de comprobar, al menos semestralmente, la situación del menor y promoverá ante la Entidad Pública o el Juez, según proceda, las medidas de protección que estime necesarias.",
+  "exp": "La comprobación es al menos semestral.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "174"
+   }
+  ],
+  "par": "139-2",
+  "cob": 0.98,
+  "cab": "articulo 174",
+  "pz": "a-174",
+  "id": "10-452"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 67,
+  "f": 329,
+  "pregunta": "Código Civil. ¿Cuándo se nombrará un defensor judicial de las personas con discapacidad?:",
+  "opciones": [
+   "Cuando, por cualquier causa, quien haya de prestar apoyo no lo haga con la necesaria diligencia, hasta que cese la causa determinante o se designe a otra persona.",
+   "Cuando, durante la tramitación de la excusa alegado por el curador, la entidad pública lo considere necesario.",
+   "Cuando se hubiere promovido la provisión de medidas judiciales de apoyo a la persona con discapacidad y la autoridad judicial considere necesario proveer a la administración de los bienes hasta que recaiga resolución judicial.",
+   "Cuando la persona con discapacidad requiera el establecimiento de medidas de apoyo de carácter ocasional, salvo que sea recurrente."
+  ],
+  "correcta": 2,
+  "citas": "C:295",
+  "lila": "Art. 295 · Código Civil",
+  "rojo": "Se nombrará un defensor judicial de las personas con discapacidad en los casos siguientes:<br>1.º Cuando, por cualquier causa, quien haya de prestar apoyo no pueda hacerlo, hasta que cese la causa determinante o se designe a otra persona.<br>2.º Cuando exista conflicto de intereses entre la persona con discapacidad y la que haya de prestarle apoyo.<br>3.º Cuando, durante la tramitación de la excusa alegada por el curador, la autoridad judicial lo considere necesario.<br>4.º Cuando se hubiere promovido la provisión de medidas judiciales de apoyo a la persona con discapacidad y la autoridad judicial considere necesario proveer a la administración de los bienes hasta que recaiga resolución judicial.<br>5.º Cuando la persona con discapacidad requiera el establecimiento de medidas de apoyo de carácter ocasional, aunque sea recurrente.<br>Una vez oída la persona con discapacidad, la autoridad judicial nombrará defensor judicial a quien sea más idóneo para respetar, comprender e interpretar la voluntad, deseos y preferencias de aquella.",
+  "exp": "La administración de bienes hasta la resolución es literal; las demás alteran la causa, quién aprecia la necesidad o el carácter recurrente.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "295"
+   }
+  ],
+  "par": "243-4",
+  "cob": 0.92,
+  "cab": "articulo 295",
+  "pz": "a-295",
+  "id": "10-453"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 68,
+  "f": 341,
+  "pregunta": "Código Civil. De los españoles y los extranjeros. ¿Cuál de los siguientes requisitos NO será necesario para que aquellos que hayan perdido la nacionalidad española puedan recuperarla?:",
+  "opciones": [
+   "Declarar ante el encargado del Registro Civil su voluntad de recuperar la nacionalidad española.",
+   "Inscribir la recuperación en el Registro Civil.",
+   "Ser residente legal en España, no siendo de aplicación este requisito para los emigrantes ni para los hijos de éstos.",
+   "Jurar o prometer fidelidad al Rey y obediencia a la Constitución y a las leyes."
+  ],
+  "correcta": 3,
+  "citas": "C:26.1",
+  "lila": "Art. 26.1 · Código Civil",
+  "rojo": "1. Quien haya perdido la nacionalidad española podrá recuperarla cumpliendo los siguientes requisitos:<br>a) Ser residente legal en España. Este requisito no será de aplicación a los emigrantes ni a los hijos de emigrantes. En los demás casos podrá ser dispensado por el Ministro de Justicia cuando concurran circunstancias excepcionales.<br>b) Declarar ante el encargado del Registro Civil su voluntad de recuperar la nacionalidad española.<br>c) Inscribir la recuperación en el Registro Civil.",
+  "exp": "Los requisitos son residencia legal, declaración e inscripción; el juramento no se exige para recuperar.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "26"
+   }
+  ],
+  "par": "20-1",
+  "cob": 0.91,
+  "cab": "articulo 26",
+  "pz": "a-26",
+  "id": "10-454"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 69,
+  "f": 353,
+  "pregunta": "Código Civil. De los requisitos del matrimonio. ¿Quiénes sí pueden contraer matrimonio entre sí?:",
+  "opciones": [
+   "Los parientes en línea recta por consanguinidad.",
+   "Los parientes en línea recta por adopción.",
+   "Los colaterales por consanguinidad hasta el tercer grado.",
+   "Los condenados por haber tenido participación en la muerte imprudente del cónyuge."
+  ],
+  "correcta": 3,
+  "citas": "C:47",
+  "lila": "Art. 47 · Código Civil",
+  "rojo": "Tampoco pueden contraer matrimonio entre sí:<br>1. Los parientes en línea recta por consanguinidad o adopción.<br>2. Los colaterales por consanguinidad hasta el tercer grado.<br>3. Los condenados por haber tenido participación en la muerte dolosa del cónyuge o persona con la que hubiera estado unida por análoga relación de afectividad a la conyugal.",
+  "exp": "El impedimento se refiere a la muerte dolosa, no a la imprudente.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "47"
+   }
+  ],
+  "par": "41-3",
+  "cob": 0.88,
+  "cab": "articulo 47",
+  "pz": "a-47",
+  "id": "10-455"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 70,
+  "f": 361,
+  "pregunta": "Código Civil. Respecto de la filiación y sus efectos, señale la opción INCORRECTA:",
+  "opciones": [
+   "Si la filiación está determinada por ambas líneas, los progenitores de común acuerdo podrán decidir el orden de transmisión de su respectivo primer apellido, antes de la inscripción registral. Si no se ejercita esta opción se transmitirá el apellido del padre.",
+   "La filiación puede tener lugar por naturaleza y por adopción. La filiación por naturaleza puede ser matrimonial y no matrimonial. Es matrimonial cuando los progenitores están casados entre sí.",
+   "La filiación matrimonial y la no matrimonial, así como la adoptiva, surten los mismos efectos, conforme a las disposiciones el presente Código.",
+   "El orden de apellidos inscrito para el mayor de los hijos regirá en las inscripciones de nacimiento posteriores de sus hermanos del mismo vínculo. El hijo, al alcanzar la mayoría de edad, podrá solicitar que se altere el orden de los apellidos."
+  ],
+  "correcta": 0,
+  "citas": "C:109;C:108",
+  "lila": "Arts. 108 y 109 · Código Civil",
+  "rojo": "La filiación puede tener lugar por naturaleza y por adopción. La filiación por naturaleza puede ser matrimonial y no matrimonial. Es matrimonial cuando los progenitores están casados entre sí.<br>La filiación matrimonial y la no matrimonial, así como la adoptiva, surten los mismos efectos, conforme a las disposiciones de este Código.<br>La filiación determina los apellidos con arreglo a lo dispuesto en la ley.<br>Si la filiación está determinada por ambas líneas, los progenitores de común acuerdo podrán decidir el orden de transmisión de su respectivo primer apellido, antes de la inscripción registral. Si no se ejercita esta opción, regirá lo dispuesto en la ley.<br>El orden de apellidos inscrito para el mayor de los hijos regirá en las inscripciones de nacimiento posteriores de sus hermanos del mismo vínculo.<br>El hijo, al alcanzar la mayoría de edad, podrá solicitar que se altere el orden de los apellidos.",
+  "exp": "Si no se ejercita la opción rige lo dispuesto en la ley, no el apellido del padre.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "108"
+   },
+   {
+    "n": "C",
+    "art": "109"
+   }
+  ],
+  "par": "101-0",
+  "cob": 0.94,
+  "cab": "articulo 108",
+  "pz": "a-108",
+  "id": "10-456"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 71,
+  "f": 374,
+  "pregunta": "Código Civil. Del nombramiento de curador. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Mientras la autoridad judicial resuelva acerca de la excusa, el nombrado estará obligado a ejercer su función.",
+   "Las personas jurídicas privadas podrán excusarse del desempeño de la curatela cuando carezcan de medios suficientes para el adecuado desempeño de la curatela o las condiciones de ejercicio de la curatela no sean acordes con sus fines estatutarios.",
+   "El interesado que alegue causa de excusa deberá hacerlo dentro del plazo de quince días a contar desde que tuviera conocimiento del nombramiento. Si la causa fuera sobrevenida podrá hacerlo en cualquier momento.",
+   "No podrá excusarse de las funciones de curador el nombrado en atención a una disposición testamentaria."
+  ],
+  "correcta": 3,
+  "citas": "C:280;C:279",
+  "lila": "Arts. 279 y 280 · Código Civil",
+  "rojo": "Será excusable el desempeño de la curatela si resulta excesivamente gravoso o entraña grave dificultad para la persona nombrada para el ejercicio del cargo. También podrá excusarse el curador de continuar ejerciendo la curatela cuando durante su desempeño le sobrevengan los motivos de excusa.<br>Las personas jurídicas privadas podrán excusarse cuando carezcan de medios suficientes para el adecuado desempeño de la curatela o las condiciones de ejercicio de la curatela no sean acordes con sus fines estatutarios.<br>El interesado que alegue causa de excusa deberá hacerlo dentro del plazo de quince días a contar desde que tuviera conocimiento del nombramiento. Si la causa fuera sobrevenida podrá hacerlo en cualquier momento.<br>Mientras la autoridad judicial resuelva acerca de la excusa, el nombrado estará obligado a ejercer su función. Si no lo hiciera y fuera necesaria una actuación de apoyo, se procederá a nombrar un defensor judicial que sustituya al curador, quedando el sustituido responsable de los gastos ocasionados por la excusa, si esta fuera rechazada.<br>Admitida la excusa, se procederá al nombramiento de nuevo curador.<br>El curador nombrado en atención a una disposición testamentaria que se excuse de la curatela por cualquier causa, perderá lo que en consideración al nombramiento le hubiere dejado el testador.",
+  "exp": "Quien fue nombrado por testamento puede excusarse, perdiendo lo que se le dejó en consideración al nombramiento.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "279"
+   },
+   {
+    "n": "C",
+    "art": "280"
+   }
+  ],
+  "par": "227-3",
+  "cob": 0.95,
+  "cab": "articulo 279",
+  "pz": "a-279",
+  "id": "10-457"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 74,
+  "f": 596,
+  "pregunta": "serás Tiempo restante 0:09:57 Código Civil. De las relaciones paterno-filiares. El Juez, de oficio o a instancia del propio hijo, de cualquier pariente o del Ministerio Fiscal, dictará las medidas necesarias para evitar la sustracción de los hijos menores por alguno de los progenitores o por terceras personas y, en particular:",
+  "opciones": [
+   "Prohibición de salida del territorio nacional, salvo comunicación judicial previa.",
+   "Prohibición de expedición del pasaporte al menor o retirada del mismo si ya se hubiere expedido.",
+   "Todas las opciones son correctas.",
+   "Sometimiento a comunicación judicial previa de cualquier cambio de domicilio del menor."
+  ],
+  "correcta": 1,
+  "citas": "C:158",
+  "lila": "Art. 158 · Código Civil",
+  "rojo": "El Juez, de oficio o a instancia del propio hijo, de cualquier pariente o del Ministerio Fiscal, dictará:<br>1.º Las medidas convenientes para asegurar la prestación de alimentos y proveer a las futuras necesidades del hijo, en caso de incumplimiento de este deber, por sus padres.<br>2.º Las disposiciones apropiadas a fin de evitar a los hijos perturbaciones dañosas en los caso de cambio de titular de la potestad de guarda.<br>3.º Las medidas necesarias para evitar la sustracción de los hijos menores por alguno de los progenitores o por terceras personas y, en particular, las siguientes:<br>a) Prohibición de salida del territorio nacional, salvo autorización judicial previa.<br>b) Prohibición de expedición del pasaporte al menor o retirada del mismo si ya se hubiere expedido.<br>c) Sometimiento a autorización judicial previa de cualquier cambio de domicilio del menor.<br>4.º La medida de prohibición a los progenitores, tutores, a otros parientes o a terceras personas de aproximarse al menor y acercarse a su domicilio o centro educativo y a otros lugares que frecuente, con respecto al principio de proporcionalidad.<br>5.º La medida de prohibición de comunicación con el menor, que impedirá a los progenitores, tutores, a otros parientes o a terceras personas establecer contacto escrito, verbal o visual por cualquier medio de comunicación o medio informático o telemático, con respeto al principio de proporcionalidad.<br>6.º La suspensión cautelar en el ejercicio de la patria potestad y/o en el ejercicio de la guarda y custodia, la suspensión cautelar del régimen de visitas y comunicaciones establecidos en resolución judicial o convenio judicialmente aprobado y, en general, las demás disposiciones que considere oportunas, a fin de apartar al menor de un peligro o de evitarle perjuicios en su entorno familiar o frente a terceras personas.<br>En caso de posible desamparo del menor, el Juzgado comunicará las medidas a la Entidad Pública. Todas estas medidas podrán adoptarse dentro de cualquier proceso judicial o penal o bien en un expediente de jurisdicción voluntaria, en que la autoridad judicial habrá de garantizar la audiencia de la persona menor de edad, pudiendo el Tribunal ser auxiliado por personas externas para garantizar que pueda ejercitarse este derecho por sí misma.",
+  "exp": "La prohibición o retirada del pasaporte es literal; las otras medidas exigen autorización judicial previa, no comunicación.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "158"
+   }
+  ],
+  "par": "121-5",
+  "cob": 0.94,
+  "cab": "articulo 158",
+  "pz": "a-158",
+  "id": "10-458"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 75,
+  "f": 607,
+  "pregunta": "Código Civil. De la filiación y sus efectos. ¿En qué momento el hijo podrá solicitar que se altere el orden de los apellidos?:",
+  "opciones": [
+   "En cualquier momento desde el nacimiento.",
+   "Al cumplir los doce años.",
+   "Al cumplir los catorce años.",
+   "Al alcanzar la mayoría de edad."
+  ],
+  "correcta": 3,
+  "citas": "C:109",
+  "lila": "Art. 109 · Código Civil",
+  "rojo": "La filiación determina los apellidos con arreglo a lo dispuesto en la ley.<br>Si la filiación está determinada por ambas líneas, los progenitores de común acuerdo podrán decidir el orden de transmisión de su respectivo primer apellido, antes de la inscripción registral. Si no se ejercita esta opción, regirá lo dispuesto en la ley.<br>El orden de apellidos inscrito para el mayor de los hijos regirá en las inscripciones de nacimiento posteriores de sus hermanos del mismo vínculo.<br>El hijo, al alcanzar la mayoría de edad, podrá solicitar que se altere el orden de los apellidos.",
+  "exp": "Al alcanzar la mayoría de edad.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "109"
+   }
+  ],
+  "par": "102-3",
+  "cob": 0.93,
+  "cab": "articulo 109",
+  "pz": "a-109",
+  "id": "10-459"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 77,
+  "f": 615,
+  "pregunta": "Código Civil. ¿De conformidad con qué se determinarán la nulidad del matrimonio y sus efectos?:",
+  "opciones": [
+   "De conformidad con las normas de la Unión Europea.",
+   "De conformidad con las normas españolas de Derecho internacional privado.",
+   "De conformidad a las leyes nacionales.",
+   "De conformidad con la ley aplicable a su celebración."
+  ],
+  "correcta": 3,
+  "citas": "C:107.1",
+  "lila": "Art. 107.1 · Código Civil",
+  "rojo": "1. La nulidad del matrimonio y sus efectos se determinarán de conformidad con la ley aplicable a su celebración.",
+  "exp": "Se determinan por la ley aplicable a la celebración.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "107"
+   }
+  ],
+  "par": "100-0",
+  "cob": 1,
+  "cab": "articulo 107",
+  "pz": "a-107",
+  "id": "10-460"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 78,
+  "f": 618,
+  "pregunta": "Código Civil. El acogimiento familiar del menor, ¿cuándo NO cesará?:",
+  "opciones": [
+   "Por la muerte o declaración de fallecimiento del acogedor o acogedores del menor.",
+   "Por la emancipación del menor.",
+   "Por resolución de la Entidad Pública.",
+   "Por resolución judicial."
+  ],
+  "correcta": 1,
+  "citas": "C:173.4",
+  "lila": "Art. 173.4 · Código Civil",
+  "rojo": "4. El acogimiento familiar del menor cesará:<br>a) Por resolución judicial.<br>b) Por resolución de la Entidad Pública, de oficio o a propuesta del Ministerio Fiscal, de los progenitores, tutores, acogedores o del propio menor si tuviera suficiente madurez, cuando se considere necesario para salvaguardar el interés del mismo, oídos los acogedores, el menor, sus progenitores o tutor.<br>c) Por la muerte o declaración de fallecimiento del acogedor o acogedores del menor.<br>d) Por la mayoría de edad del menor.",
+  "exp": "La emancipación no figura entre las causas de cese.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "173"
+   }
+  ],
+  "par": "137-5",
+  "cob": 0.9,
+  "cab": "articulo 173",
+  "pz": "a-173",
+  "id": "10-461"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 79,
+  "f": 622,
+  "pregunta": "Código Civil. De la extinción de la patria potestad. ¿Por qué motivo se acaba la patria potestad?:",
+  "opciones": [
+   "Por la declaración de fallecimiento de uno de los padres.",
+   "Por el incumplimiento grave de las funciones tutelares.",
+   "Por la adopción del hijo.",
+   "Por la muerte de uno de los padres."
+  ],
+  "correcta": 2,
+  "citas": "C:169",
+  "lila": "Art. 169 · Código Civil",
+  "rojo": "La patria potestad se acaba:<br>1.º Por la muerte o la declaración de fallecimiento de los padres o del hijo.<br>2.º Por la emancipación.<br>3.º Por la adopción del hijo.",
+  "exp": "La adopción del hijo es causa; la muerte debe ser de los padres o del hijo.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "169"
+   }
+  ],
+  "par": "132-3",
+  "cob": 0.79,
+  "cab": "articulo 169",
+  "pz": "a-169",
+  "id": "10-462"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 81,
+  "f": 636,
+  "pregunta": "Código Civil. De la tutela. Respecto a la tutela, señale la opción CORRECTA:",
+  "opciones": [
+   "Las funciones tutelares constituyen un derecho, se ejercerán en beneficio del tutelado y estarán bajo la salvaguarda del Ministerio Fiscal.",
+   "Las funciones tutelares constituyen un deber, se ejercerán en beneficio del tutor y estarán bajo la salvaguarda del Ministerio Fiscal.",
+   "Las funciones tutelares constituyen un deber, se ejercerán en beneficio del tutelado y estarán bajo la salvaguarda del Ministerio Fiscal.",
+   "Las funciones tutelares constituyen un deber, se ejercerán en beneficio del tutelado y estarán bajo la salvaguarda de la autoridad judicial."
+  ],
+  "correcta": 3,
+  "citas": "C:200",
+  "lila": "Art. 200 · Código Civil",
+  "rojo": "Las funciones tutelares constituyen un deber, se ejercerán en beneficio del tutelado y estarán bajo la salvaguarda de la autoridad judicial.<br>Las medidas y disposiciones previstas en el artículo 158 podrán ser acordadas también por la autoridad judicial en todos los supuestos de tutela de menores, en cuanto lo requiera el interés de estos.<br>Si se tratara de menores que estén bajo la tutela de una entidad pública, estas medidas solo podrán ser acordadas por la autoridad judicial de oficio o a instancia de dicha entidad, del Ministerio Fiscal o del propio menor. La entidad pública será parte en el procedimiento y las medidas acordadas serán comunicadas a esta, que dará traslado de dicha comunicación al director del centro residencial o a la familia acogedora.",
+  "exp": "Son un deber, en beneficio del tutelado y bajo la salvaguarda de la autoridad judicial.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "200"
+   }
+  ],
+  "par": "148-0",
+  "cob": 0.97,
+  "cab": "articulo 200",
+  "pz": "a-200",
+  "id": "10-464"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 82,
+  "f": 672,
+  "pregunta": "Código Civil. De la tutela, de la curatela y de la guarda de los menores o incapacitados. Se prohíbe al tutor... Señale la opción INCORRECTA:",
+  "opciones": [
+   "Recibir liberalidades del tutelado o de sus causahabientes, siempre que se haya aprobado definitivamente su gestión.",
+   "Representar al tutelado cuando en el mismo acto intervenga en nombre de un tercero y existiera conflicto de intereses.",
+   "Adquirir por título oneroso bienes del tutelado o transmitirle por su parte bienes por igual título.",
+   "Representar al tutelado cuando en el mismo acto intervenga en nombre propio y existiera conflicto de intereses."
+  ],
+  "correcta": 0,
+  "citas": "C:226",
+  "lila": "Art. 226 · Código Civil",
+  "rojo": "Se prohíbe al tutor:<br>1.º Recibir liberalidades del tutelado o de sus causahabientes, mientras no se haya aprobado definitivamente su gestión.<br>2.º Representar al tutelado cuando en el mismo acto intervenga en nombre propio o de un tercero y existiera conflicto de intereses.<br>3.º Adquirir por título oneroso bienes del tutelado o transmitirle por su parte bienes por igual título.",
+  "exp": "La prohibición rige mientras no se haya aprobado definitivamente la gestión.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "226"
+   }
+  ],
+  "par": "174-1",
+  "cob": 0.89,
+  "cab": "articulo 226",
+  "pz": "a-226",
+  "id": "10-465"
+ },
+ {
+  "t": 10,
+  "v": "v08",
+  "i": 84,
+  "f": 16,
+  "pregunta": "Código Civil. Fuentes del derecho. Respecto a las fuentes del derecho, señale la opción INCORRECTA:",
+  "opciones": [
+   "Las normas jurídicas contenidas en los tratados internacionales no serán de aplicación directa en España en tanto no hayan pasado a formar parte del ordenamiento interno mediante su publicación íntegra en el «Boletín Oficial del Estado».",
+   "Carecerán de validez las disposiciones que contradigan otra disposición.",
+   "Las fuentes del ordenamiento jurídico español son la ley, la costumbre y los principios generales del derecho.",
+   "Los Jueces y Tribunales tienen el deber inexcusable de resolver en todo caso los asuntos de que conozcan, ateniéndose al sistema de fuentes establecido."
+  ],
+  "correcta": 1,
+  "citas": "C:1.2;C:1.1;C:1.5;C:1.7",
+  "lila": "Arts. 1.1, 1.2, 1.5 y 1.7 · Código Civil",
+  "rojo": "1. Las fuentes del ordenamiento jurídico español son la ley, la costumbre y los principios generales del derecho.<br>2. Carecerán de validez las disposiciones que contradigan otra de rango superior.<br>5. Las normas jurídicas contenidas en los tratados internacionales no serán de aplicación directa en España en tanto no hayan pasado a formar parte del ordenamiento interno mediante su publicación íntegra en el «Boletín Oficial del Estado».<br>7. Los Jueces y Tribunales tienen el deber inexcusable de resolver en todo caso los asuntos de que conozcan, ateniéndose al sistema de fuentes establecido.",
+  "exp": "Carecen de validez las disposiciones que contradigan otra de rango superior.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "1"
+   },
+   {
+    "n": "C",
+    "art": "1"
+   },
+   {
+    "n": "C",
+    "art": "1"
+   },
+   {
+    "n": "C",
+    "art": "1"
+   }
+  ],
+  "par": "0-1",
+  "cob": 0.93,
+  "cab": "articulo 1",
+  "pz": "a-1",
+  "id": "10-466"
+ },
+ {
+  "t": 10,
+  "v": "v08",
+  "i": 86,
+  "f": 32,
+  "pregunta": "Código Civil. Para que tenga lugar la emancipación por concesión de quienes ejerzan la patria potestad se requieren una serie de requisitos. A este respecto, señale el requisito CORRECTO:",
+  "opciones": [
+   "Todas las opciones son correctas.",
+   "Se requiere que concedan la emancipación quienes ejercen la patria potestad.",
+   "Se requiere que el menor consienta la emancipación.",
+   "Se requiere que el menor tenga 16 años cumplidos."
+  ],
+  "correcta": 0,
+  "citas": "C:241;C:239",
+  "lila": "Arts. 239 y 241 · Código Civil",
+  "rojo": "La emancipación tiene lugar:<br>1.º Por la mayor edad.<br>2.º Por concesión de los que ejerzan la patria potestad.<br>3.º Por concesión judicial.<br>Para que tenga lugar la emancipación por concesión de quienes ejerzan la patria potestad, se requiere que el menor tenga dieciséis años cumplidos y que la consienta. Esta emancipación se otorgará por escritura pública o por comparecencia ante el encargado del Registro Civil.",
+  "exp": "Se exige que la concedan quienes ejercen la patria potestad, que el menor tenga dieciséis años y que consienta.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "239"
+   },
+   {
+    "n": "C",
+    "art": "241"
+   }
+  ],
+  "par": "187-2",
+  "cob": 0.87,
+  "cab": "articulo 239",
+  "pz": "a-239",
+  "id": "10-467"
+ },
+ {
+  "t": 10,
+  "v": "v08",
+  "i": 87,
+  "f": 39,
+  "pregunta": "Código Civil. De los bienes de los hijos y de su administración. Al término de la patria potestad podrán los hijos exigir a los padres la rendición de cuentas de la administración que ejercieron sobre sus bienes hasta entonces. La acción para exigir el cumplimiento de esta obligación, ¿cuándo prescribirá?:",
+  "opciones": [
+   "A los cinco años.",
+   "A los dos años.",
+   "Al año.",
+   "A los tres años."
+  ],
+  "correcta": 3,
+  "citas": "C:168",
+  "lila": "Art. 168 · Código Civil",
+  "rojo": "Al término de la patria potestad podrán los hijos exigir a los padres la rendición de cuentas de la administración que ejercieron sobre sus bienes hasta entonces. La acción para exigir el cumplimiento de esta obligación prescribirá a los tres años.<br>En caso de pérdida o deterioro de los bienes por dolo o culpa grave, responderán los padres de los daños y perjuicios sufridos.",
+  "exp": "Prescribe a los tres años.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "168"
+   }
+  ],
+  "par": "131-0",
+  "cob": 0.97,
+  "cab": "articulo 168",
+  "pz": "a-168",
+  "id": "10-468"
+ },
+ {
+  "t": 10,
+  "v": "v08",
+  "i": 88,
+  "f": 59,
+  "pregunta": "Código Civil. De las normas jurídicas, su aplicación y eficacia. Si al nacer el hijo, o al ser adoptado, los padres tuvieren distinta vecindad civil, ¿qué vecindad tendrá el hijo en primer término?:",
+  "opciones": [
+   "La vecindad civil del lugar de residencia.",
+   "La vecindad civil del lugar del nacimiento.",
+   "La vecindad civil de derecho común.",
+   "La vecindad civil que corresponda a aquél de los dos respecto del cual la filiación haya sido determinada antes."
+  ],
+  "correcta": 3,
+  "citas": "C:14.3",
+  "lila": "Art. 14.3 · Código Civil",
+  "rojo": "3. Si al nacer el hijo, o al ser adoptado, los padres tuvieren distinta vecindad civil, el hijo tendrá la que corresponda a aquél de los dos respecto del cual la filiación haya sido determinada antes; en su defecto, tendrá la del lugar del nacimiento y, en último término, la vecindad de derecho común.<br>Sin embargo, los padres, o el que de ellos ejerza o le haya sido atribuida la patria potestad, podrán atribuir al hijo la vecindad civil de cualquiera de ellos en tanto no transcurran los seis meses siguientes al nacimiento o a la adopción.<br>La privación o suspensión en el ejercicio de la patria potestad, o el cambio de vecindad de los padres, no afectarán a la vecindad civil de los hijos.<br>En todo caso el hijo desde que cumpla catorce años y hasta que transcurra un año después de su emancipación podrá optar bien por la vecindad civil del lugar de su nacimiento, bien por la última vecindad de cualquiera de sus padres. Si no estuviera emancipado, habrá de ser asistido en la opción por el representante legal.",
+  "exp": "En primer término, la del progenitor respecto del cual la filiación se determinó antes.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "14"
+   }
+  ],
+  "par": "8-3",
+  "cob": 0.97,
+  "cab": "articulo 14",
+  "pz": "a-14",
+  "id": "10-469"
+ },
+ {
+  "t": 10,
+  "v": "v08",
+  "i": 89,
+  "f": 66,
+  "pregunta": "Código Civil. De la curatela. El curador con facultades representativas está obligado a hacer inventario del patrimonio de la persona en cuyo favor se ha establecido el apoyo, ¿dentro de qué plazo?:",
+  "opciones": [
+   "Dentro de tres meses, a contar de aquél en que hubiese sido llamado a la tutela.",
+   "Dentro de sesenta días, a contar de aquél en que hubiese tomado posesión de su cargo.",
+   "Dentro de sesenta días, a contar de aquél en que hubiese sido llamado a la tutela.",
+   "Dentro de tres meses, a contar de aquél en que hubiese tomado posesión de su cargo."
+  ],
+  "correcta": 1,
+  "citas": "C:285",
+  "lila": "Art. 285 · Código Civil",
+  "rojo": "El curador con facultades representativas estará obligado a hacer inventario del patrimonio de la persona en cuyo favor se ha establecido el apoyo dentro del plazo de sesenta días, a contar desde aquel en que hubiese tomado posesión de su cargo.<br>El inventario se formará ante el letrado de la Administración de Justicia, con citación de las personas que estime conveniente.<br>El letrado de la Administración de Justicia podrá prorrogar el plazo previsto en el párrafo primero si concurriere causa para ello.<br>El dinero, alhajas, objetos preciosos y valores mobiliarios o documentos que, a juicio del letrado de la Administración de Justicia, no deban quedar en poder del curador serán depositados en un establecimiento destinado a este efecto.<br>Los gastos que las anteriores medidas ocasionen correrán a cargo de los bienes de la persona en cuyo apoyo se haya establecido la curatela.",
+  "exp": "Sesenta días desde la toma de posesión.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "285"
+   }
+  ],
+  "par": "233-0",
+  "cob": 0.94,
+  "cab": "articulo 285",
+  "pz": "a-285",
+  "id": "10-470"
+ },
+ {
+  "t": 10,
+  "v": "v08",
+  "i": 90,
+  "f": 73,
+  "pregunta": "Código Civil. De las medidas provisionales por demanda de nulidad, separación y divorcio. Cuando exista riesgo de sustracción del menor por alguno de los cónyuges o por terceras personas podrán adoptarse las medidas necesarias y, en particular...:",
+  "opciones": [
+   "Prohibición de expedición del pasaporte al menor o retirada del mismo si ya se hubiere expedido.",
+   "Sometimiento a comunicación judicial previa de cualquier cambio de domicilio del menor.",
+   "Prohibición de salida del territorio nacional, salvo comunicación judicial previa.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 0,
+  "citas": "C:103",
+  "lila": "Art. 103 · Código Civil",
+  "rojo": "Admitida la demanda, el Juez, a falta de acuerdo de ambos cónyuges aprobado judicialmente, adoptará, con audiencia de éstos, las medidas siguientes:<br>1.ª Determinar, en interés de los hijos, con cuál de los cónyuges han de quedar los sujetos a la patria potestad de ambos y tomar las disposiciones apropiadas de acuerdo con lo establecido en este Código y, en particular, la forma en que el cónyuge que no ejerza la guarda y custodia de los hijos podrá cumplir el deber de velar por éstos y el tiempo, modo y lugar en que podrá comunicar con ellos y tenerlos en su compañía.<br>Excepcionalmente, los hijos podrán ser encomendados a los abuelos, parientes u otras personas que así lo consintieren y, de no haberlos, a una institución idónea, confiriéndoseles las funciones tutelares que ejercerán bajo la autoridad del juez.<br>Cuando exista riesgo de sustracción del menor por alguno de los cónyuges o por terceras personas podrán adoptarse las medidas necesarias y, en particular, las siguientes:<br>a) Prohibición de salida del territorio nacional, salvo autorización judicial previa.<br>b) Prohibición de expedición del pasaporte al menor o retirada del mismo si ya se hubiere expedido.<br>c) Sometimiento a autorización judicial previa de cualquier cambio de domicilio del menor.<br>1.ª bis Determinar, atendiendo al interés de los miembros de la familia y al bienestar del animal, si los animales de compañía se confían a uno o a ambos cónyuges, la forma en que el cónyuge al que no se hayan confiado podrá tenerlos en su compañía, así como también las medidas cautelares convenientes para conservar el derecho de cada uno.<br>2.ª Determinar, teniendo en cuenta el interés familiar más necesitado de protección, cuál de los cónyuges ha de continuar en el uso de la vivienda familiar y asimismo, previo inventario, los bienes y objetos del ajuar que continúan en ésta y los que se ha de llevar el otro cónyuge, así como también las medidas cautelares convenientes para conservar el derecho de cada uno.<br>3.ª Fijar, la contribución de cada cónyuge a las cargas del matrimonio, incluidas si procede las «litis expensas», establecer las bases para la actualización de cantidades y disponer las garantías, depósitos, retenciones u otras medidas cautelares convenientes, a fin de asegurar la efectividad de lo que por estos conceptos un cónyuge haya de abonar al otro.<br>Se considerará contribución a dichas cargas el trabajo que uno de los cónyuges dedicará a la atención de los hijos comunes sujetos a patria potestad.<br>4.ª Señalar, atendidas las circunstancias, los bienes gananciales o comunes que, previo inventario, se hayan de entregar a uno u otro cónyuge y las reglas que deban observar en la administración y disposición, así como en la obligatoria rendición de cuentas sobre los bienes comunes o parte de ellos que reciban y los que adquieran en lo sucesivo.<br>5.ª Determinar, en su caso, el régimen de administración y disposición de aquellos bienes privativos que por capitulaciones o escritura pública estuvieran especialmente afectados a las cargas del matrimonio.",
+  "exp": "La prohibición del pasaporte es literal; las otras medidas exigen autorización judicial previa, no comunicación.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "103"
+   }
+  ],
+  "par": "96-5",
+  "cob": 0.95,
+  "cab": "articulo 103",
+  "pz": "a-103",
+  "id": "10-471"
+ },
+ {
+  "t": 10,
+  "v": "v08",
+  "i": 91,
+  "f": 79,
+  "pregunta": "Código Civil. De la curatela. Disposiciones generales. La tutela se extingue... Señale la opción INCORRECTA:",
+  "opciones": [
+   "Por la mayoría de edad, emancipación o concesión del beneficio de la mayoría de edad al menor.",
+   "Por la adopción del menor.",
+   "Cuando, habiéndose originado por privación o suspensión de la patria potestad, el titular de esta la recupere, o cuando desaparezca la causa que impedía al titular de la patria potestad ejercitarla de hecho.",
+   "Por muerte o declaración de fallecimiento del tutor."
+  ],
+  "correcta": 3,
+  "citas": "C:231",
+  "lila": "Art. 231 · Código Civil",
+  "rojo": "La tutela se extingue:<br>1.º Por la mayoría de edad, emancipación o concesión del beneficio de la mayoría de edad al menor.<br>2.º Por la adopción del menor.<br>3.º Por muerte o declaración de fallecimiento del menor.<br>4.º Cuando, habiéndose originado por privación o suspensión de la patria potestad, el titular de esta la recupere, o cuando desaparezca la causa que impedía al titular de la patria potestad ejercitarla de hecho.",
+  "exp": "La tutela se extingue por la muerte del menor, no del tutor.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "231"
+   }
+  ],
+  "par": "179-3",
+  "cob": 0.88,
+  "cab": "articulo 231",
+  "pz": "a-231",
+  "id": "10-472"
+ },
+ {
+  "t": 10,
+  "v": "v08",
+  "i": 92,
+  "f": 286,
+  "pregunta": "Código Civil. De los siguientes, ¿cómo NO se adquiere la nacionalidad española?:",
+  "opciones": [
+   "Por residencia en España, en las condiciones señaladas en el Código Civil.",
+   "Por decisión del Gobierno, cuando prevalezcan causas humanitarias o tratados internacionales que le obliguen a ello.",
+   "Mediante la concesión otorgada por el Ministro de Justicia, que podrá denegarla por motivos razonados de orden público o interés nacional.",
+   "Por carta de naturaleza, otorgada discrecionalmente mediante Real Decreto, cuando en el interesado concurran circunstancias excepcionales."
+  ],
+  "correcta": 1,
+  "citas": "C:21.1;C:21.2",
+  "lila": "Arts. 21.1 y 21.2 · Código Civil",
+  "rojo": "1. La nacionalidad española se adquiere por carta de naturaleza, otorgada discrecionalmente mediante Real Decreto, cuando en el interesado concurran circunstancias excepcionales.<br>2. La nacionalidad española también se adquiere por residencia en España, en las condiciones que señala el artículo siguiente y mediante la concesión otorgada por el Ministro de Justicia, que podrá denegarla por motivos razonados de orden público o interés nacional.",
+  "exp": "No existe adquisición por decisión del Gobierno por causas humanitarias.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "21"
+   },
+   {
+    "n": "C",
+    "art": "21"
+   }
+  ],
+  "par": "15-1",
+  "cob": 0.97,
+  "cab": "articulo 21",
+  "pz": "a-21",
+  "id": "10-473"
+ },
+ {
+  "t": 10,
+  "v": "v08",
+  "i": 94,
+  "f": 302,
+  "pregunta": "Código Civil. Respecto de los alimentos entre parientes, señale la opción CORRECTA:",
+  "opciones": [
+   "Cuando recaiga sobre dos o más personas la obligación de dar alimentos, en caso de urgente necesidad y por circunstancias especiales, podrá el Juez obligar a una sola de ellas a que los preste provisionalmente, no pudiendo reclamar de los demás obligados la parte que les corresponda.",
+   "La cuantía de los alimentos será proporcionada al caudal o medios de quien los da y a las necesidades de quien los recibe.",
+   "Cuando recaiga sobre dos o más personas la obligación de dar alimentos, se repartirá entre ellas el pago de la pensión en idéntica cantidad.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 1,
+  "citas": "C:146;C:145",
+  "lila": "Arts. 145 y 146 · Código Civil",
+  "rojo": "Cuando recaiga sobre dos o más personas la obligación de dar alimentos, se repartirá entre ellas el pago de la pensión en cantidad proporcional a su caudal respectivo.<br>Sin embargo, en caso de urgente necesidad y por circunstancias especiales, podrá el Juez obligar a una sola de ellas a que los preste provisionalmente, sin perjuicio de su derecho a reclamar de los demás obligados la parte que les corresponda.<br>Cuando dos o más alimentistas reclamaren a la vez alimentos de una misma persona obligada legalmente a darlos, y ésta no tuviere fortuna bastante para atender a todos, se guardará el orden establecido en el artículo anterior, a no ser que los alimentistas concurrentes fuesen el cónyuge y un hijo sujeto a la patria potestad, en cuyo caso éste será preferido a aquél.<br>La cuantía de los alimentos será proporcionada al caudal o medios de quien los da y a las necesidades de quien los recibe.",
+  "exp": "La proporcionalidad es literal. En urgencia sí cabe reclamar a los demás y el reparto es proporcional al caudal.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "145"
+   },
+   {
+    "n": "C",
+    "art": "146"
+   }
+  ],
+  "par": "108-2",
+  "cob": 0.96,
+  "cab": "articulo 145",
+  "pz": "a-145",
+  "id": "10-474"
+ },
+ {
+  "t": 10,
+  "v": "v08",
+  "i": 95,
+  "f": 313,
+  "pregunta": "Código Civil. Eficacia general de las normas jurídicas. Señale la opción CORRECTA:",
+  "opciones": [
+   "Los actos contrarios a las normas imperativas y a las prohibitivas son anulables, salvo que en ellas se establezca un efecto distinto para el caso de contravención.",
+   "Los actos realizados al amparo del texto de una norma que persigan un resultado prohibido por el ordenamiento jurídico, o contrario a él, se considerarán ejecutados en fraude de ley e impedirán la debida aplicación de la norma que se hubiere tratado de eludir.",
+   "La exclusión voluntaria de la ley aplicable y la renuncia a los derechos en ella reconocidos sólo serán válidas cuando no contraríen el interés o el orden público ni perjudiquen a terceros.",
+   "La ignorancia de las leyes no excusa de su cumplimiento. El error de hecho producirá únicamente aquellos efectos que las leyes determinen."
+  ],
+  "correcta": 2,
+  "citas": "C:6.1;C:6.2;C:6.3;C:6.4",
+  "lila": "Arts. 6.1, 6.2, 6.3 y 6.4 · Código Civil",
+  "rojo": "1. La ignorancia de las leyes no excusa de su cumplimiento. El error de derecho producirá únicamente aquellos efectos que las leyes determinen.<br>2. La exclusión voluntaria de la ley aplicable y la renuncia a los derechos en ella reconocidos sólo serán válidas cuando no contraríen el interés o el orden público ni perjudiquen a terceros.<br>3. Los actos contrarios a las normas imperativas y a las prohibitivas son nulos de pleno derecho, salvo que en ellas se establezca un efecto distinto para el caso de contravención.<br>4. Los actos realizados al amparo del texto de una norma que persigan un resultado prohibido por el ordenamiento jurídico, o contrario a él, se considerarán ejecutados en fraude de ley y no impedirán la debida aplicación de la norma que se hubiere tratado de eludir.",
+  "exp": "La exclusión voluntaria y la renuncia solo valen si no contrarían el interés u orden público ni perjudican a terceros.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "6"
+   },
+   {
+    "n": "C",
+    "art": "6"
+   },
+   {
+    "n": "C",
+    "art": "6"
+   },
+   {
+    "n": "C",
+    "art": "6"
+   }
+  ],
+  "par": "5-1",
+  "cob": 0.95,
+  "cab": "articulo 6",
+  "pz": "a-6",
+  "id": "10-475"
+ },
+ {
+  "t": 10,
+  "v": "v08",
+  "i": 97,
+  "f": 329,
+  "pregunta": "Código Civil. El extranjero que adquiera la nacionalidad española deberá optar, al inscribir la adquisición de la nacionalidad, por una serie de vecindades. Señale la vecindad INCORRECTA:",
+  "opciones": [
+   "La del cónyuge.",
+   "La correspondiente al lugar de residencia.",
+   "La del lugar del nacimiento.",
+   "La vecindad que decida cualquiera de sus progenitores o adoptantes."
+  ],
+  "correcta": 3,
+  "citas": "C:15.1",
+  "lila": "Art. 15.1 · Código Civil",
+  "rojo": "1. El extranjero que adquiera la nacionalidad española deberá optar, al inscribir la adquisición de la nacionalidad, por cualquiera de las vecindades siguientes:<br>a) La correspondiente al lugar de residencia.<br>b) La del lugar del nacimiento.<br>c) La última vecindad de cualquiera de sus progenitores o adoptantes.<br>d) La del cónyuge.<br>Esta declaración de opción se formulará, según los casos, por el propio optante, solo o con los apoyos que la persona con discapacidad, en su caso, precise, o por su representante legal. Cuando la adquisición de la nacionalidad se haga por declaración o a petición del representante legal, la autorización necesaria deberá determinar la vecindad civil por la que se ha de optar.",
+  "exp": "Se admite la última vecindad de cualquiera de los progenitores o adoptantes, no la que estos decidan.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "15"
+   }
+  ],
+  "par": "9-3",
+  "cob": 0.91,
+  "cab": "articulo 15",
+  "pz": "a-15",
+  "id": "10-476"
+ },
+ {
+  "t": 10,
+  "v": "v08",
+  "i": 98,
+  "f": 338,
+  "pregunta": "Código Civil. De las normas jurídicas, su aplicación y eficacia. En relación a las fuentes del ordenamiento jurídico español, señale la opción CORRECTA:",
+  "opciones": [
+   "La costumbre sólo regirá en defecto de ley o principios generales del derecho aplicables, siempre que no sea contraria a la moral o al orden público, y que resulte probada.",
+   "Todas las opciones son correctas.",
+   "Los principios generales del derecho se aplicarán en defecto de ley o costumbre, sin perjuicio de su carácter informador del ordenamiento jurídico.",
+   "La jurisprudencia complementará el ordenamiento jurídico con la doctrina que, de modo reiterado, establezca el Tribunal Supremo y, subsidiariamente, los Tribunales Superiores de Justicia, al interpretar y aplicar la ley, la costumbre y los principios generales del derecho."
+  ],
+  "correcta": 2,
+  "citas": "C:1.4;C:1.3;C:1.6",
+  "lila": "Arts. 1.3, 1.4 y 1.6 · Código Civil",
+  "rojo": "3. La costumbre sólo regirá en defecto de ley aplicable, siempre que no sea contraria a la moral o al orden público, y que resulte probada.<br>Los usos jurídicos que no sean meramente interpretativos de una declaración de voluntad, tendrán la consideración de costumbre.<br>4. Los principios generales del derecho se aplicarán en defecto de ley o costumbre, sin perjuicio de su carácter informador del ordenamiento jurídico.<br>6. La jurisprudencia complementará el ordenamiento jurídico con la doctrina que, de modo reiterado, establezca el Tribunal Supremo al interpretar y aplicar la ley, la costumbre y los principios generales del derecho.",
+  "exp": "El apartado de los principios generales es literal; las otras alteran la costumbre y la jurisprudencia.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "1"
+   },
+   {
+    "n": "C",
+    "art": "1"
+   },
+   {
+    "n": "C",
+    "art": "1"
+   }
+  ],
+  "par": "0-4",
+  "cob": 0.93,
+  "cab": "articulo 1",
+  "pz": "a-1",
+  "id": "10-477"
+ },
+ {
+  "t": 10,
+  "v": "v08",
+  "i": 99,
+  "f": 355,
+  "pregunta": "Código Civil. De los alimentos entre parientes. Respecto de los gastos de embarazo y parto, señale la opción CORRECTA:",
+  "opciones": [
+   "Entre los alimentos no se incluirán los gastos de embarazo y parto.",
+   "Entre los alimentos se incluirán en todo caso los gastos de embarazo y parto.",
+   "Entre los alimentos se incluirán los gastos de embarazo y parto, cuando así lo determine expresamente el convenio regulador correspondiente.",
+   "Entre los alimentos se incluirán los gastos de embarazo y parto, en cuanto no estén cubiertos de otro modo."
+  ],
+  "correcta": 3,
+  "citas": "C:142",
+  "lila": "Art. 142 · Código Civil",
+  "rojo": "Se entiende por alimentos todo lo que es indispensable para el sustento, habitación, vestido y asistencia médica.<br>Los alimentos comprenden también la educación e instrucción del alimentista mientras sea menor de edad y aun después cuando no haya terminado su formación por causa que no le sea imputable.<br>Entre los alimentos se incluirán los gastos de embarazo y parto, en cuanto no estén cubiertos de otro modo.",
+  "exp": "Se incluyen en cuanto no estén cubiertos de otro modo.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "142"
+   }
+  ],
+  "par": "105-2",
+  "cob": 0.94,
+  "cab": "articulo 142",
+  "pz": "a-142",
+  "id": "10-478"
+ },
+ {
+  "t": 10,
+  "v": "v08",
+  "i": 100,
+  "f": 364,
+  "pregunta": "Código Civil. ¿A qué quedan sujetos los menores no emancipados no sujetos a patria potestad?:",
+  "opciones": [
+   "A tutela.",
+   "A curatela.",
+   "A defensor judicial.",
+   "A guarda de hecho."
+  ],
+  "correcta": 0,
+  "citas": "C:199",
+  "lila": "Art. 199 · Código Civil",
+  "rojo": "Quedan sujetos a tutela:<br>1.º Los menores no emancipados en situación de desamparo.<br>2.º Los menores no emancipados no sujetos a patria potestad.",
+  "exp": "Quedan sujetos a tutela.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "199"
+   }
+  ],
+  "par": "147-2",
+  "cob": 0.79,
+  "cab": "articulo 199",
+  "pz": "a-199",
+  "id": "10-479"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 101,
+  "f": 782,
+  "pregunta": "Código Civil. De las normas jurídicas, su aplicación y eficacia. El extranjero que adquiera la nacionalidad española deberá optar, al inscribir la adquisición de la nacionalidad, por cualquiera de las vecindades siguientes... Señale la opción INCORRECTA:",
+  "opciones": [
+   "La del cónyuge.",
+   "Cualquier vecindad que hayan ostentado de sus progenitores o adoptantes.",
+   "La del lugar del nacimiento.",
+   "La correspondiente al lugar de residencia."
+  ],
+  "correcta": 1,
+  "citas": "C:15.1",
+  "lila": "Art. 15.1 · Código Civil",
+  "rojo": "1. El extranjero que adquiera la nacionalidad española deberá optar, al inscribir la adquisición de la nacionalidad, por cualquiera de las vecindades siguientes:<br>a) La correspondiente al lugar de residencia.<br>b) La del lugar del nacimiento.<br>c) La última vecindad de cualquiera de sus progenitores o adoptantes.<br>d) La del cónyuge.<br>Esta declaración de opción se formulará, según los casos, por el propio optante, solo o con los apoyos que la persona con discapacidad, en su caso, precise, o por su representante legal. Cuando la adquisición de la nacionalidad se haga por declaración o a petición del representante legal, la autorización necesaria deberá determinar la vecindad civil por la que se ha de optar.",
+  "exp": "Solo cabe la última vecindad de cualquiera de los progenitores o adoptantes.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "15"
+   }
+  ],
+  "par": "9-3",
+  "cob": 0.91,
+  "cab": "articulo 15",
+  "pz": "a-15",
+  "id": "10-480"
+ },
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 103,
+  "f": 813,
+  "pregunta": "Código Civil. El curador con facultades representativas estará obligado a hacer inventario del patrimonio de la persona en cuyo favor se ha establecido el apoyo. Respecto a lo citado anteriormente, señale la opción CORRECTA:",
+  "opciones": [
+   "Los gastos de la elaboración del inventario correrán a cargo de los bienes de la persona del curador.",
+   "El inventario se hará dentro del plazo de treinta días, a contar desde aquel en que hubiese tomado posesión de su cargo.",
+   "En el caso de que el curador incluya en el inventario los créditos que tenga contra la persona a la que presta apoyo, se entenderá que renuncia a ellos.",
+   "El inventario se formará ante el letrado de la Administración de Justicia, con citación de las personas que estime conveniente."
+  ],
+  "correcta": 3,
+  "citas": "C:285;C:286",
+  "lila": "Arts. 285 y 286 · Código Civil",
+  "rojo": "El curador con facultades representativas estará obligado a hacer inventario del patrimonio de la persona en cuyo favor se ha establecido el apoyo dentro del plazo de sesenta días, a contar desde aquel en que hubiese tomado posesión de su cargo.<br>El inventario se formará ante el letrado de la Administración de Justicia, con citación de las personas que estime conveniente.<br>El letrado de la Administración de Justicia podrá prorrogar el plazo previsto en el párrafo primero si concurriere causa para ello.<br>El dinero, alhajas, objetos preciosos y valores mobiliarios o documentos que, a juicio del letrado de la Administración de Justicia, no deban quedar en poder del curador serán depositados en un establecimiento destinado a este efecto.<br>Los gastos que las anteriores medidas ocasionen correrán a cargo de los bienes de la persona en cuyo apoyo se haya establecido la curatela.<br>En el caso de que el curador no incluya en el inventario los créditos que tenga contra la persona a la que presta apoyo, se entenderá que renuncia a ellos.",
+  "exp": "La formación ante el letrado de la Administración de Justicia es literal; las otras alteran quién paga, el plazo y la renuncia de créditos.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "285"
+   },
+   {
+    "n": "C",
+    "art": "286"
+   }
+  ],
+  "par": "233-1",
+  "cob": 0.94,
+  "cab": "articulo 285",
+  "pz": "a-285",
+  "id": "10-481"
+ },
+ {
+  "t": 10,
+  "v": "v06",
+  "i": 104,
+  "f": 162,
+  "pregunta": "Código Civil. Si al establecer la autocuratela se propone el nombramiento de sustitutos al curador y no se concreta el orden de la sustitución, será preferido el propuesto en el documento _________. Si se proponen varios en el mismo documento, será preferido el propuesto en _________ lugar:",
+  "opciones": [
+   "Anterior / primer.",
+   "Posterior / último.",
+   "Posterior / primer.",
+   "Anterior / último."
+  ],
+  "correcta": 2,
+  "citas": "C:273",
+  "lila": "Art. 273 · Código Civil",
+  "rojo": "Si al establecer la autocuratela se propone el nombramiento de sustitutos al curador y no se concreta el orden de la sustitución, será preferido el propuesto en el documento posterior. Si se proponen varios en el mismo documento, será preferido el propuesto en primer lugar.",
+  "exp": "Documento posterior y, dentro del mismo documento, el propuesto en primer lugar.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "273"
+   }
+  ],
+  "par": "221-0",
+  "cob": 1,
+  "cab": "articulo 273",
+  "pz": "a-273",
+  "id": "10-482"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 105,
+  "f": 100,
+  "pregunta": "Código Civil. De la tutela. Señale la opción CORRECTA:",
+  "opciones": [
+   "Los gastos necesarios de la rendición de cuentas serán a cargo del patrimonio del tutor, quien podrá repercutir los gastos en los bienes del tutelado.",
+   "El tutor, sin perjuicio de la obligación de rendición anual de cuentas, al cesar en sus funciones deberá rendir ante la autoridad judicial la cuenta general justificada de su administración en el plazo de tres meses, prorrogables por el mismo periodo de tiempo.",
+   "El tutor responderá de los daños que hubiese causado al menor por su culpa o negligencia. La acción para reclamar esta responsabilidad prescribe a los cinco años contados desde la rendición final de cuentas.",
+   "La persona que en el ejercicio de una función tutelar sufra daños y perjuicios, sin culpa por su parte, tendrá derecho a la indemnización de estos con cargo a los bienes del tutelado, de no poder obtener por otro medio su resarcimiento."
+  ],
+  "correcta": 3,
+  "citas": "C:230;C:233;C:232;C:234",
+  "lila": "Arts. 230, 232, 233 y 234 · Código Civil",
+  "rojo": "La persona que en el ejercicio de una función tutelar sufra daños y perjuicios, sin culpa por su parte, tendrá derecho a la indemnización de estos con cargo a los bienes del tutelado, de no poder obtener por otro medio su resarcimiento.<br>El tutor, sin perjuicio de la obligación de rendición anual de cuentas, al cesar en sus funciones deberá rendir ante la autoridad judicial la cuenta general justificada de su administración en el plazo de tres meses, prorrogables por el tiempo que fuere necesario si concurre justa causa.<br>La acción para exigir la rendición de esta cuenta prescribe a los cinco años, contados desde la terminación del plazo establecido para efectuarla.<br>Antes de resolver sobre la aprobación de la cuenta, la autoridad judicial oirá también, en su caso, al nuevo tutor y a la persona que hubiera estado sometida a tutela o a sus herederos.<br>La aprobación judicial de las cuentas no impedirá el ejercicio de las acciones que recíprocamente puedan asistir al tutor y al menor o a sus causahabientes por razón de la tutela.<br>Los gastos necesarios de la rendición de cuentas serán a cargo del patrimonio de quien estuvo sometido a tutela.<br>El saldo de la cuenta general devengará el interés legal, a favor o en contra del tutor. Si el saldo es a favor del tutor, el interés legal se devengará desde el requerimiento para el pago, previa restitución de los bienes a su titular. Si es en contra del tutor, devengará el interés legal una vez transcurridos los tres meses siguientes a la aprobación de la cuenta.<br>El tutor responderá de los daños que hubiese causado al menor por su culpa o negligencia.<br>La acción para reclamar esta responsabilidad prescribe a los tres años contados desde la rendición final de cuentas.",
+  "exp": "La indemnización es literal. Los gastos van a cargo de quien estuvo sometido a tutela, la prórroga es por el tiempo necesario y la responsabilidad prescribe a los tres años.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "230"
+   },
+   {
+    "n": "C",
+    "art": "232"
+   },
+   {
+    "n": "C",
+    "art": "233"
+   },
+   {
+    "n": "C",
+    "art": "234"
+   }
+  ],
+  "par": "178-0",
+  "cob": 0.94,
+  "cab": "articulo 230",
+  "pz": "a-230",
+  "id": "10-483"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 106,
+  "f": 630,
+  "pregunta": "Código Civil. Del matrimonio. No incumple el deber de convivencia el cónyuge que sale del domicilio conyugal por una causa razonable y en el plazo de _________ días presenta la demanda de separación o de divorcio:",
+  "opciones": [
+   "Veinte.",
+   "Treinta.",
+   "Sesenta.",
+   "Diez."
+  ],
+  "correcta": 1,
+  "citas": "C:105",
+  "lila": "Art. 105 · Código Civil",
+  "rojo": "No incumple el deber de convivencia el cónyuge que sale del domicilio conyugal por una causa razonable y en el plazo de treinta días presenta la demanda o solicitud a que se refieren los artículos anteriores.",
+  "exp": "El plazo es de treinta días.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "105"
+   }
+  ],
+  "par": "98-0",
+  "cob": 1,
+  "cab": "articulo 105",
+  "pz": "a-105",
+  "id": "10-484"
+ },
+ {
+  "t": 10,
+  "v": "v08",
+  "i": 107,
+  "f": 45,
+  "pregunta": "Código Civil. De la curatela. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Las medidas tomadas por la autoridad judicial en el procedimiento de provisión de apoyos serán proporcionadas a las necesidades de la persona que las precise, respetarán siempre la máxima autonomía de esta en el ejercicio de su capacidad jurídica y atenderán en todo caso a su voluntad, deseos y preferencias.",
+   "Sólo en los casos excepcionales en los que resulte imprescindible por las circunstancias de la persona con discapacidad, la autoridad judicial determinará los actos para los que la persona requiere asistencia del curador en el ejercicio de su capacidad jurídica atendiendo a sus concretas necesidades de apoyo.",
+   "La autoridad judicial establecerá en la resolución que constituya la curatela o en otra posterior las medidas de control que estime oportunas para garantizar el respeto de los derechos, la voluntad y las preferencias de la persona que precisa el apoyo, así como para evitar los abusos, los conflictos de intereses y la influencia indebida.",
+   "Las medidas de apoyo adoptadas judicialmente serán revisadas periódicamente en un plazo máximo de tres años."
+  ],
+  "correcta": 1,
+  "citas": "C:269;C:268;C:270",
+  "lila": "Arts. 268, 269 y 270 · Código Civil",
+  "rojo": "Las medidas tomadas por la autoridad judicial en el procedimiento de provisión de apoyos serán proporcionadas a las necesidades de la persona que las precise, respetarán siempre la máxima autonomía de esta en el ejercicio de su capacidad jurídica y atenderán en todo caso a su voluntad, deseos y preferencias.<br>Las medidas de apoyo adoptadas judicialmente serán revisadas periódicamente en un plazo máximo de tres años. No obstante, la autoridad judicial podrá, de manera excepcional y motivada, en el procedimiento de provisión o, en su caso, de modificación de apoyos, establecer un plazo de revisión superior que no podrá exceder de seis años.<br>Sin perjuicio de lo anterior, las medidas de apoyo adoptadas judicialmente se revisarán, en todo caso, ante cualquier cambio en la situación de la persona que pueda requerir una modificación de dichas medidas.<br>La autoridad judicial constituirá la curatela mediante resolución motivada cuando no exista otra medida de apoyo suficiente para la persona con discapacidad.<br>La autoridad judicial determinará los actos para los que la persona requiere asistencia del curador en el ejercicio de su capacidad jurídica atendiendo a sus concretas necesidades de apoyo.<br>Sólo en los casos excepcionales en los que resulte imprescindible por las circunstancias de la persona con discapacidad, la autoridad judicial determinará en resolución motivada los actos concretos en los que el curador habrá de asumir la representación de la persona con discapacidad.<br>Los actos en los que el curador deba prestar el apoyo deberán fijarse de manera precisa, indicando, en su caso, cuáles son aquellos donde debe ejercer la representación. El curador actuará bajo los criterios fijados en el artículo 249.<br>En ningún caso podrá incluir la resolución judicial la mera privación de derechos.<br>La autoridad judicial establecerá en la resolución que constituya la curatela o en otra posterior las medidas de control que estime oportunas para garantizar el respeto de los derechos, la voluntad y las preferencias de la persona que precisa el apoyo, así como para evitar los abusos, los conflictos de intereses y la influencia indebida. También podrá exigir en cualquier momento al curador que, en el ámbito de sus funciones, informe sobre la situación personal o patrimonial de aquella.<br>Sin perjuicio de las revisiones periódicas de estas resoluciones, el Ministerio Fiscal podrá recabar en cualquier momento la información que considere necesaria a fin de garantizar el buen funcionamiento de la curatela.",
+  "exp": "Los casos excepcionales se refieren a los actos en que el curador asume la representación, no a los de asistencia.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "268"
+   },
+   {
+    "n": "C",
+    "art": "269"
+   },
+   {
+    "n": "C",
+    "art": "270"
+   }
+  ],
+  "par": "216-0",
+  "cob": 0.95,
+  "cab": "articulo 268",
+  "pz": "a-268",
+  "id": "10-485"
+ },
+ {
+  "t": 10,
+  "v": "v08",
+  "i": 108,
+  "f": 346,
+  "pregunta": "Código Civil. ¿Quién puede dispensar, a instancia de parte, el impedimento de muerte dolosa del cónyuge anterior?:",
+  "opciones": [
+   "El Juez, mediante resolución previa dictada en expediente de jurisdicción voluntaria.",
+   "Ninguna opción es correcta.",
+   "El Ministro de Justicia.",
+   "El Juez, Alcalde o Funcionario señalado en el Código Civil del municipio donde se celebre el matrimonio."
+  ],
+  "correcta": 0,
+  "citas": "C:48",
+  "lila": "Art. 48 · Código Civil",
+  "rojo": "El Juez podrá dispensar, con justa causa y a instancia de parte, mediante resolución previa dictada en expediente de jurisdicción voluntaria, los impedimentos de muerte dolosa del cónyuge o persona con la que hubiera estado unida por análoga relación de afectividad a la conyugal y de parentesco de grado tercero entre colaterales. La dispensa ulterior convalida, desde su celebración, el matrimonio cuya nulidad no haya sido instada judicialmente por alguna de las partes.",
+  "exp": "Dispensa el Juez mediante resolución previa en expediente de jurisdicción voluntaria.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "48"
+   }
+  ],
+  "par": "42-0",
+  "cob": 1,
+  "cab": "articulo 48",
+  "pz": "a-48",
+  "id": "10-486"
+ }
+]

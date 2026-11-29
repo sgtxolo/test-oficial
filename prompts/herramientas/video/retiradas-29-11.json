@@ -1,0 +1,182 @@
+[
+ {
+  "t": 10,
+  "v": "v05",
+  "i": 27,
+  "f": 873,
+  "pregunta": "Código Civil. Los padres que ostenten la patria potestad tienen la representación legal de sus hijos menores no emancipados. Se exceptúan:",
+  "opciones": [
+   "Todas las opciones son correctas.",
+   "Los actos relativos a los derechos de la personalidad que el hijo, de acuerdo con su madurez, pueda ejercitar por sí mismo. En este caso los progenitores no podrán intervenir en virtud de sus deberes de asistencia.",
+   "Los actos relativos a bienes que estén amparados por la administración de los padres.",
+   "Aquellos actos en que exista conflicto de intereses entre los padres y el hijo."
+  ],
+  "correcta": 3,
+  "citas": "C:162",
+  "lila": "Art. 162 · Código Civil",
+  "rojo": "Los padres que ostenten la patria potestad tienen la representación legal de sus hijos menores no emancipados.<br>Se exceptúan:<br>1.º Los actos relativos a los derechos de la personalidad que el hijo, de acuerdo con su madurez, pueda ejercitar por sí mismo.<br>No obstante, los responsables parentales intervendrán en estos casos en virtud de sus deberes de cuidado y asistencia.<br>2.º Aquellos en que exista conflicto de intereses entre los padres y el hijo.<br>3.º Los relativos a bienes que estén excluidos de la administración de los padres.<br>Para celebrar contratos que obliguen al hijo a realizar prestaciones personales se requiere el previo consentimiento de éste si tuviere suficiente juicio, sin perjuicio de lo establecido en el artículo 158.",
+  "exp": "El conflicto de intereses es una excepción. En los derechos de la personalidad los padres sí intervienen por sus deberes de cuidado y los bienes son los excluidos de su administración.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "162"
+   }
+  ],
+  "par": "125-4",
+  "cob": 0.9,
+  "cab": "articulo 162",
+  "pz": "a-162",
+  "id": "10-421"
+ },
+ {
+  "t": 10,
+  "v": "v07",
+  "i": 80,
+  "f": 626,
+  "pregunta": "Código Civil. De las relaciones paterno-filiales. Si los padres viven separados y no decidieren de común acuerdo, el Juez decidirá, siempre en beneficio de los hijos, al cuidado de qué progenitor quedarán los hijos menores de edad. El Juez oirá, antes de tomar esta medida, a los hijos que tuvieran suficiente juicio y, en todo caso, a los que fueran mayores de:",
+  "opciones": [
+   "Ninguna de las opciones es correcta.",
+   "Dieciséis años.",
+   "Catorce años.",
+   "Dieciocho años."
+  ],
+  "correcta": 0,
+  "citas": "C:159",
+  "lila": "Art. 159 · Código Civil",
+  "rojo": "Si los padres viven separados y no decidieren de común acuerdo, el Juez decidirá, siempre en beneficio de los hijos, al cuidado de qué progenitor quedarán los hijos menores de edad. El Juez oirá, antes de tomar esta medida, a los hijos que tuvieran suficiente juicio y, en todo caso, a los que fueran mayores de doce años.",
+  "exp": "La edad es doce años, que no aparece entre las ofrecidas.",
+  "apartado": "Código Civil",
+  "refs": [
+   {
+    "n": "C",
+    "art": "159"
+   }
+  ],
+  "par": "122-0",
+  "cob": 1,
+  "cab": "articulo 159",
+  "pz": "a-159",
+  "id": "10-463"
+ },
+ {
+  "t": 9,
+  "v": "v02",
+  "i": 37,
+  "f": 39,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. Cultura de Defensa. ¿Quién promoverá el desarrollo de la cultura de defensa con la finalidad de que la sociedad española conozca, valore y se identifique con su historia y con el esfuerzo solidario y efectivo mediante el que las Fuerzas Armadas salvaguardan los intereses nacionales?:",
+  "opciones": [
+   "El Ministerio de Defensa.",
+   "El Gobierno.",
+   "Ninguna de las opciones es correcta.",
+   "El Presidente del Gobierno."
+  ],
+  "correcta": 0,
+  "citas": "L:31",
+  "lila": "Art. 31 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "El Ministerio de Defensa promoverá el desarrollo de la cultura de defensa con la finalidad de que la sociedad española conozca, valore y se identifique con su historia y con el esfuerzo solidario y efectivo mediante el que las Fuerzas Armadas salvaguardan los intereses nacionales. Asimismo, el resto de los poderes públicos contribuirán al logro de este fin.",
+  "exp": "La cultura de defensa la promueve el Ministerio de Defensa.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "n": "L",
+    "art": "31"
+   }
+  ],
+  "par": "31-0",
+  "cob": 1,
+  "cab": "articulo 31 cultura de defensa",
+  "pz": "a-31",
+  "id": "9-330"
+ },
+ {
+  "t": 9,
+  "v": "v03",
+  "i": 82,
+  "f": 213,
+  "pregunta": "Directiva de Defensa Nacional 2020. Directrices de actuación. En el debate político dentro de la OTAN se defenderá una combinación de...:",
+  "opciones": [
+   "Credibilidad y disuasión.",
+   "Disuasión y diálogo.",
+   "Preparación y diálogo.",
+   "Diálogo y credibilidad."
+  ],
+  "correcta": 1,
+  "citas": "D:4.8",
+  "lila": "Apartado 4.8 · Directiva de Defensa Nacional 2020",
+  "rojo": "8. La OTAN, con 70 años de historia, constituye un fundamento importante de nuestra Defensa Colectiva. Nuestra contribución se materializará mediante una aportación solidaria de capacidades y fuerzas a sus estructuras y operaciones e impulsando la adaptación de la Alianza hacia retos de seguridad procedentes de cualquier dirección. En el debate político dentro de la OTAN se defenderá una combinación de disuasión y diálogo, apostando por soluciones que favorezcan la distensión y el establecimiento de foros y medidas de confianza. De igual manera, se buscará el consenso y control político en las actuaciones aliadas.",
+  "exp": "Combinación de disuasión y diálogo.",
+  "apartado": "Directiva de Defensa Nacional 2020",
+  "refs": [
+   {
+    "n": "D",
+    "art": "4"
+   }
+  ],
+  "par": "38-7",
+  "cob": 1,
+  "cab": "apartado 4 directrices de actuacion",
+  "pz": "d-4",
+  "id": "9-373"
+ },
+ {
+  "t": 9,
+  "v": "v04",
+  "i": 89,
+  "f": 18,
+  "pregunta": "Directiva Defensa Nacional 2020. Respecto al escenario estratégico, señale la opción CORRECTA:",
+  "opciones": [
+   "La última década ha presenciado cambios sustanciales en la arquitectura internacional de seguridad, que ha traducido en una erosión notable del orden internacional y en un protagonismo inusitado del recurso a la fuerza.",
+   "También ha cambiado profundamente la relación de los gobiernos con los gobernados.",
+   "Los medios de comunicación y las comunicaciones digitales han contribuido a los cambios sustanciales en la arquitectura internacional de seguridad.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "citas": "D:2:1",
+  "lila": "Apartado 2 · Directiva de Defensa Nacional 2020",
+  "rojo": "La última década ha presenciado cambios sustanciales en la arquitectura internacional de seguridad, que ha traducido en una erosión notable del orden internacional y en un protagonismo inusitado del recurso a la fuerza. También ha cambiado profundamente la relación de los gobiernos con los gobernados. Los medios de comunicación y las comunicaciones digitales han contribuido a que esos cambios tengan lugar.",
+  "exp": "El primer párrafo del apartado 2 recoge las tres ideas.",
+  "apartado": "Directiva de Defensa Nacional 2020",
+  "refs": [
+   {
+    "n": "D",
+    "art": "2"
+   }
+  ],
+  "par": "36-0",
+  "cob": 1,
+  "cab": "apartado 2 el escenario estrategico",
+  "pz": "d-2",
+  "id": "9-380"
+ },
+ {
+  "t": 9,
+  "v": "v04",
+  "i": 96,
+  "f": 137,
+  "pregunta": "Directiva Defensa Nacional 2020. Líneas generales y objetivos de la política de defensa. ¿Cuál es el primer objetivo de la Defensa?:",
+  "opciones": [
+   "Garantizar la soberanía, independencia e integridad de España y el ordenamiento constitucional, de acuerdo con el Código Penal.",
+   "Proteger al conjunto de la sociedad española, su Constitución, y los valores, principios e instituciones que ésta consagra para el pleno ejercicio de los derechos y libertades de toda la ciudadanía.",
+   "Todas las opciones son correctas.",
+   "Garantizar la credibilidad de la Defensa Nacional."
+  ],
+  "correcta": 1,
+  "citas": "D:3.a",
+  "lila": "Apartado 3.a) · Directiva de Defensa Nacional 2020",
+  "rojo": "a) El primer objetivo de la Defensa es proteger al conjunto de la sociedad española, su Constitución, y los valores, principios e instituciones que ésta consagra para el pleno ejercicio de los derechos y libertades de toda la ciudadanía, así como garantizar la soberanía, independencia e integridad de España y el ordenamiento constitucional, de acuerdo con el artículo 8.1 de la Constitución.",
+  "exp": "La protección de la sociedad es el primer objetivo; la referencia es el artículo 8.1 de la Constitución, no el Código Penal, y la credibilidad es un medio.",
+  "apartado": "Directiva de Defensa Nacional 2020",
+  "refs": [
+   {
+    "n": "D",
+    "art": "3"
+   }
+  ],
+  "par": "37-0",
+  "cob": 1,
+  "cab": "apartado 3 lineas generales y objetivos de la politica de defensa",
+  "pz": "d-3",
+  "id": "9-387"
+ }
+]
