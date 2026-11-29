@@ -1,0 +1,2965 @@
+[
+ {
+  "lote": "d14",
+  "i": 0,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "2",
+    "ap": "3"
+   },
+   {
+    "n": "LODP",
+    "art": "2",
+    "ap": "6"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Comisión Mixta Congreso-Senado. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Una vez designado el Defensor del Pueblo se reunirá de nuevo la Comisión Mixta Congreso-Senado para otorgar su conformidad previa al nombramiento de los adjuntos que le sean propuestos por aquél.",
+   "La Comisión se reunirá cuando así lo acuerden conjuntamente el Presidente del Congreso y del Senado.",
+   "En todo caso, se reunirá para proponer a los Plenos de las Cámaras el candidato o candidatos a Defensor del Pueblo.",
+   "Los acuerdos de la Comisión se adoptarán por mayoría absoluta."
+  ],
+  "correcta": 3,
+  "lila": "Art. 2.3 y Art. 2.6 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Art. 2. Tres. Dicha Comisión se reunirá cuando así lo acuerden conjuntamente el Presidente del Congreso y del Senado, y en todo caso, para proponer a los Plenos de las Cámaras el candidato o candidatos a Defensor del Pueblo. Los acuerdos de la Comisión se adoptarán por mayoría simple.<br>Art. 2. Seis. Designado el Defensor del Pueblo se reunirá de nuevo la Comisión Mixta Congreso-Senado para otorgar su conformidad previa al nombramiento de los adjuntos que le sean propuestos por aquél.",
+  "exp": "La Comisión Mixta adopta sus acuerdos por mayoría simple, no absoluta. Las otras tres recogen los apartados 3 y 6 del artículo 2.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "1-2-1",
+  "pz": "a-2",
+  "id": "14-263"
+ },
+ {
+  "lote": "d14",
+  "i": 1,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "8",
+    "ap": "4"
+   },
+   {
+    "n": "LODP",
+    "art": "3",
+    "ap": null
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. ¿Quiénes podrán ser nombrados Adjuntos del Defensor del Pueblo?:",
+  "opciones": [
+   "Cualquier persona mayor de edad que se encuentre en el pleno disfrute de sus derechos sociales.",
+   "Cualquier persona mayor de edad que se encuentre en el pleno disfrute de sus derechos civiles y políticos.",
+   "Cualquier español mayor de edad que se encuentre en el pleno disfrute de sus derechos sociales.",
+   "Cualquier español mayor de edad que se encuentre en el pleno disfrute de sus derechos civiles y políticos."
+  ],
+  "correcta": 3,
+  "lila": "Art. 8.4 y Art. 3 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Art. 8. Cuatro. A los Adjuntos les será de aplicación lo dispuesto para el Defensor del Pueblo en los artículos tercero, sexto y séptimo de la presente Ley.<br>Art. 3. Podrá ser elegido Defensor del Pueblo cualquier español mayor de edad que se encuentre en el pleno disfrute de sus derechos civiles y políticos.",
+  "exp": "A los Adjuntos se les aplica el artículo 3: cualquier español mayor de edad en pleno disfrute de sus derechos civiles y políticos.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "2-0-0",
+  "pz": "a-8",
+  "id": "14-264"
+ },
+ {
+  "lote": "d14",
+  "i": 2,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "8",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. ¿Quién nombrará y separará a los Adjuntos del Defensor del Pueblo?:",
+  "opciones": [
+   "La Comisión Mixta Congreso-Senado.",
+   "El Defensor del Pueblo.",
+   "Las Cortes Generales conjuntamente.",
+   "El Presidente del Consejo."
+  ],
+  "correcta": 1,
+  "lila": "Art. 8.2 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Dos. El Defensor del Pueblo nombrará y separará a sus Adjuntos previa conformidad de las Cámaras en la forma que determinen sus Reglamentos.",
+  "exp": "Los nombra y separa el Defensor del Pueblo, previa conformidad de las Cámaras.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "7-1-0",
+  "pz": "a-8",
+  "id": "14-265"
+ },
+ {
+  "lote": "d14",
+  "i": 3,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "15",
+    "ap": "2"
+   },
+   {
+    "n": "LODP",
+    "art": "15",
+    "ap": "1"
+   },
+   {
+    "n": "LODP",
+    "art": "16",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Del procedimiento. Respecto a la tramitación de quejas, señale la opción CORRECTA:",
+  "opciones": [
+   "Toda queja se presentará firmada por el interesado, con indicación de su nombre, apellidos y domicilio, en escrito razonado en papel común y en el plazo máximo de un año, contado a partir del momento en que ocurrieran los hechos objeto de la misma.",
+   "La correspondencia dirigida al Defensor del Pueblo y que sea remitida desde cualquier centro de detención, internamiento o custodia de las personas podrá ser objeto de censura si pone en riesgo grave la seguridad de los citados establecimientos.",
+   "Todas las actuaciones del Defensor del Pueblo son gratuitas para el interesado y no será preceptiva la asistencia de Letrado ni de Procurador.",
+   "De toda queja se acusará recibo, salvo cuando la norma expresamente determine su no recibo."
+  ],
+  "correcta": 2,
+  "lila": "Art. 15.2 y Art. 15.1 y Art. 16.1 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Art. 15. Dos. Todas las actuaciones del Defensor del Pueblo son gratuitas para el interesado y no será preceptiva la asistencia de Letrado ni de Procurador. De toda queja se acusará recibo.<br>Art. 15. Uno. Toda queja se presentará firmada por el interesado, con indicación de su nombre, apellidos y domicilio, en escrito razonado en papel común y en el plazo máximo de un año, contado a partir del momento en que tuviera conocimiento de los hechos objeto de la misma.<br>Art. 16. Uno. La correspondencia dirigida al Defensor del Pueblo y que sea remitida desde cualquier centro de detención, internamiento o custodia de las personas no podrá ser objeto de censura de ningún tipo.",
+  "exp": "Es literal el artículo 15.2. El plazo cuenta desde que se conocieron los hechos, la correspondencia no admite censura y siempre se acusa recibo.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "14-1",
+  "pz": "a-15",
+  "id": "14-266"
+ },
+ {
+  "lote": "d14",
+  "i": 4,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "10",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Del procedimiento. ¿Quiénes podrán solicitar mediante escrito motivado la intervención del Defensor del Pueblo para la investigación o esclarecimiento de actos, resoluciones y conductas concretas producidas en las Administraciones públicas, que afecten a un ciudadano o grupo de ciudadanos, en el ámbito de sus competencias?:",
+  "opciones": [
+   "Las comisiones de investigación o relacionadas con la defensa general o parcial de los derechos y libertades públicas.",
+   "Los Diputados y Senadores conjuntamente.",
+   "Todas las opciones son correctas.",
+   "Principalmente, cualquier Comisión Mixta Congreso-Senado."
+  ],
+  "correcta": 0,
+  "lila": "Art. 10.2 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Dos. Los Diputados y Senadores individualmente, las comisiones de investigación o relacionadas con la defensa general o parcial de los derechos y libertades públicas y, principalmente, la Comisión Mixta Congreso-Senado de relaciones con el Defensor del Pueblo podrán solicitar, mediante escrito motivado, la intervención del Defensor del Pueblo para la investigación o esclarecimiento de actos, resoluciones y conductas concretas producidas en las Administraciones públicas, que afecten a un ciudadano o grupo de ciudadanos, en el ámbito de sus competencias.",
+  "exp": "Las comisiones de investigación o relacionadas con la defensa de derechos y libertades figuran en el artículo 10.2; los parlamentarios actúan individualmente y la Comisión citada es la de relaciones con el Defensor del Pueblo.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "9-1",
+  "pz": "a-10",
+  "id": "14-267"
+ },
+ {
+  "lote": "d14",
+  "i": 5,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "22",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Del procedimiento. El Defensor del Pueblo podrá solicitar a los poderes públicos todos los documentos que considere necesarios para el desarrollo de su función, incluidos aquellos clasificados con el carácter de secretos de acuerdo con la Ley. En el supuesto de documentos clasificados con el carácter de secreto, la no remisión de dichos documentos, ¿por quién deberá ser acordada?:",
+  "opciones": [
+   "Por el Consejo de Ministros.",
+   "Por la Comisión Mixta Congreso-Senado de relaciones con el Defensor del Pueblo.",
+   "Por el Gobierno.",
+   "Por el Ministro de Justicia."
+  ],
+  "correcta": 0,
+  "lila": "Art. 22.1 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Uno. El Defensor del Pueblo podrá solicitar a los poderes públicos todos los documentos que considere necesarios para el desarrollo de su función, incluidos aquéllos clasificados con el carácter de secretos de acuerdo con la ley. En este último supuesto la no remisión de dichos documentos deberá ser acordada por el Consejo de Ministros y se acompañará una certificación acreditativa del acuerdo denegatorio.",
+  "exp": "La no remisión debe acordarla el Consejo de Ministros.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "21-0-1",
+  "pz": "a-22",
+  "id": "14-268"
+ },
+ {
+  "lote": "d14",
+  "i": 6,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "33",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. ¿Quién será el destinatario del anexo contenido en el informe anual que realizará el Defensor del Pueblo en el que se hará constar la liquidación del presupuesto de la institución en el periodo que corresponda?:",
+  "opciones": [
+   "Las Cortes Generales.",
+   "El Presidente del Gobierno.",
+   "El Congreso de los Diputados.",
+   "El Senado."
+  ],
+  "correcta": 0,
+  "lila": "Art. 33.3 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Tres. El informe contendrá igualmente un anexo, cuyo destinatario serán las Cortes Generales, en el que se hará constar la liquidación del presupuesto de la institución en el periodo que corresponda.",
+  "exp": "El anexo con la liquidación del presupuesto tiene como destinatarias las Cortes Generales.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "32-2",
+  "pz": "a-33",
+  "id": "14-269"
+ },
+ {
+  "lote": "d14",
+  "i": 7,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "25",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Del procedimiento. Cuando el Defensor del Pueblo, en razón del ejercicio de las funciones propias de su cargo, tenga conocimiento de una conducta o hechos presumiblemente delictivos, ¿a quién se lo pondrá en inmediato conocimiento?:",
+  "opciones": [
+   "Al Fiscal General del Estado.",
+   "Al Ministerio Fiscal.",
+   "A la Fiscalía competente.",
+   "Al Juez de Instrucción competente."
+  ],
+  "correcta": 0,
+  "lila": "Art. 25.1 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Uno. Cuando el Defensor del Pueblo, en razón del ejercicio de las funciones propias de su cargo, tenga conocimiento de una conducta o hechos presumiblemente delictivos lo pondrá de inmediato en conocimiento del Fiscal General del Estado.",
+  "exp": "Debe ponerlo de inmediato en conocimiento del Fiscal General del Estado.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "24-0-0",
+  "pz": "a-25",
+  "id": "14-270"
+ },
+ {
+  "lote": "d14",
+  "i": 8,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "1",
+    "ap": null
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. El Defensor del Pueblo dará cuenta de su actividad:",
+  "opciones": [
+   "Al Presidente del Gobierno, previo informe a la Comisión.",
+   "Al Tribunal Constitucional.",
+   "A la Comisión Mixta Congreso-Senado.",
+   "A las Cortes Generales."
+  ],
+  "correcta": 3,
+  "lila": "Art. 1 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "El Defensor del Pueblo es el alto comisionado de las Cortes Generales designado por éstas para la defensa de los derechos comprendidos en el Título I de la Constitución, a cuyo efecto podrá supervisar la actividad de la Administración, dando cuenta a las Cortes Generales. Ejercerá las funciones que le encomienda la Constitución y la presente Ley.",
+  "exp": "Da cuenta a las Cortes Generales.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "0-0-0",
+  "pz": "a-1",
+  "id": "14-271"
+ },
+ {
+  "lote": "d14",
+  "i": 10,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "10",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. ¿Podrá presentar quejas ante el Defensor del Pueblo una autoridad administrativa?:",
+  "opciones": [
+   "Sí, pero no podrá presentar quejas en asuntos relacionados con la Administración a la que sirve.",
+   "Sí, en todo caso.",
+   "Sí, pero no podrá presentar quejas en asuntos de su competencia.",
+   "No, en ningún caso."
+  ],
+  "correcta": 2,
+  "lila": "Art. 10.3 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Tres. No podrá presentar quejas ante el Defensor del Pueblo ninguna autoridad administrativa en asuntos de su competencia.",
+  "exp": "Ninguna autoridad administrativa puede presentar quejas en asuntos de su competencia.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "9-2",
+  "pz": "a-10",
+  "id": "14-272"
+ },
+ {
+  "lote": "d14",
+  "i": 11,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "9",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. ¿A qué actividades se extienden las atribuciones del Defensor del Pueblo?:",
+  "opciones": [
+   "A la actividad de cualquier persona que actúe al servicio de las Administraciones públicas.",
+   "Todas las opciones son correctas.",
+   "A la actividad de las autoridades administrativas y funcionarios.",
+   "A la actividad de los Ministros."
+  ],
+  "correcta": 1,
+  "lila": "Art. 9.2 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Dos. Las atribuciones del Defensor del Pueblo se extienden a la actividad de los ministros, autoridades administrativas, funcionarios y cualquier persona que actúe al servicio de las Administraciones públicas.",
+  "exp": "Las atribuciones alcanzan a ministros, autoridades administrativas, funcionarios y cualquier persona al servicio de las Administraciones.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "8-1",
+  "pz": "a-9",
+  "id": "14-273"
+ },
+ {
+  "lote": "d14",
+  "i": 12,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "13",
+    "ap": null
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Del procedimiento. Cuando el Defensor del Pueblo reciba quejas referidas al funcionamiento de la Administración de Justicia, ¿a quién deberá dirigirlas para que se investigue su realidad?:",
+  "opciones": [
+   "Al Consejo General del Poder Judicial.",
+   "Al Ministerio Fiscal.",
+   "Al Fiscal Jefe de Sala correspondiente.",
+   "Al Fiscal General del Estado."
+  ],
+  "correcta": 1,
+  "lila": "Art. 13 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Cuando el Defensor del Pueblo reciba quejas referidas al funcionamiento de la Administración de Justicia, deberá dirigirlas al Ministerio Fiscal para que éste investigue su realidad y adopte las medidas oportunas con arreglo a la ley, o bien dé traslado de las mismas al Consejo General del Poder Judicial, según el tipo de reclamación de que se trate; todo ello sin perjuicio de la referencia que en su informe general a las Cortes Generales pueda hacer al tema.",
+  "exp": "Las quejas sobre la Administración de Justicia se dirigen al Ministerio Fiscal para que investigue su realidad.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "12-0",
+  "pz": "a-13",
+  "id": "14-274"
+ },
+ {
+  "lote": "d14",
+  "i": 13,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "15",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Tramitación de las quejas. Toda queja se presentará firmada por el interesado, con indicación de su nombre, apellidos y domicilio, en escrito razonado en papel común y en el plazo máximo de ______, contado a partir del momento en que tuviera conocimiento de los hechos objeto de la misma:",
+  "opciones": [
+   "Seis meses.",
+   "Tres meses.",
+   "Un año.",
+   "Un mes."
+  ],
+  "correcta": 2,
+  "lila": "Art. 15.1 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Uno. Toda queja se presentará firmada por el interesado, con indicación de su nombre, apellidos y domicilio, en escrito razonado en papel común y en el plazo máximo de un año, contado a partir del momento en que tuviera conocimiento de los hechos objeto de la misma.",
+  "exp": "El plazo máximo es de un año desde que se conocieron los hechos.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "14-0-0",
+  "pz": "a-15",
+  "id": "14-275"
+ },
+ {
+  "lote": "d14",
+  "i": 15,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "2",
+    "ap": "5"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. En caso de no alcanzarse las mayorías de 3/5 del Congreso y del Senado, se procederá en nueva sesión de la Comisión. En tal caso, una vez alcanzada la mayoría de 3/5 en el Congreso, ¿qué mayoría se requerirá del Senado?:",
+  "opciones": [
+   "Mayoría absoluta.",
+   "Mayoría de 3/5.",
+   "Mayoría simple.",
+   "Mayoría de 2/5."
+  ],
+  "correcta": 0,
+  "lila": "Art. 2.5 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Cinco. Caso de no alcanzarse las mencionadas mayorías, se procederá en nueva sesión de la Comisión, y en el plazo máximo de un mes, a formular sucesivas propuestas. En tales casos, una vez conseguida la mayoría de los tres quintos en el Congreso, la designación quedará realizada al alcanzarse la mayoría absoluta del Senado.",
+  "exp": "En las nuevas propuestas, logrados los tres quintos del Congreso basta la mayoría absoluta del Senado.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "1-4",
+  "pz": "a-2",
+  "id": "14-276"
+ },
+ {
+  "lote": "d14",
+  "i": 16,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "8",
+    "ap": "1"
+   },
+   {
+    "n": "LODP",
+    "art": "8",
+    "ap": "2"
+   },
+   {
+    "n": "LODP",
+    "art": "8",
+    "ap": "4"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Los Adjuntos del Defensor del Pueblo. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Los Adjuntos le sustituirán por su orden, en el ejercicio de las mismas, en los supuestos de imposibilidad temporal salvo en los de cese.",
+   "El Defensor del Pueblo estará auxiliado por un Adjunto Primero y un Adjunto Segundo, en los que podrá delegar sus funciones.",
+   "A los Adjuntos les será de aplicación lo dispuesto para el Defensor del Pueblo en esta Ley respecto a las incompatibilidades.",
+   "El Defensor del Pueblo nombrará y separará a sus Adjuntos. A,) a."
+  ],
+  "correcta": 0,
+  "lila": "Art. 8.1 y Art. 8.2 y Art. 8.4 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Art. 8. Uno. El Defensor del Pueblo estará auxiliado por un Adjunto Primero y un Adjunto Segundo, en los que podrá delegar sus funciones y que le sustituirán por su orden, en el ejercicio de las mismas, en los supuestos de imposibilidad temporal y en los de cese.<br>Art. 8. Dos. El Defensor del Pueblo nombrará y separará a sus Adjuntos previa conformidad de las Cámaras en la forma que determinen sus Reglamentos.<br>Art. 8. Cuatro. A los Adjuntos les será de aplicación lo dispuesto para el Defensor del Pueblo en los artículos tercero, sexto y séptimo de la presente Ley.",
+  "exp": "Los Adjuntos sustituyen al Defensor tanto en la imposibilidad temporal como en los casos de cese. Las otras tres son correctas.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "7-0-0",
+  "pz": "a-8",
+  "id": "14-277"
+ },
+ {
+  "lote": "d14",
+  "i": 17,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "4",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Nombramiento, cese y condiciones. ¿Quiénes acreditan el nombramiento del Defensor del Pueblo?:",
+  "opciones": [
+   "Ninguna de las opciones es correcta.",
+   "Los Presidentes del Congreso y del Senado conjuntamente con sus firmas.",
+   "El Congreso y el Senado, mediante su Comisión Mixta Congreso-Senado de relaciones con el Defensor del Pueblo.",
+   "El Consejo de Ministros, mediante Real Decreto."
+  ],
+  "correcta": 1,
+  "lila": "Art. 4.1 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Uno. Los Presidentes del Congreso y del Senado acreditarán conjuntamente con sus firmas el nombramiento del Defensor del Pueblo que se publicará en el «Boletín Oficial del Estado».",
+  "exp": "Lo acreditan conjuntamente con sus firmas los Presidentes del Congreso y del Senado.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "3-0-0",
+  "pz": "a-4",
+  "id": "14-278"
+ },
+ {
+  "lote": "d14",
+  "i": 18,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "28",
+    "ap": "1"
+   },
+   {
+    "n": "LODP",
+    "art": "28",
+    "ap": "2"
+   },
+   {
+    "n": "LODP",
+    "art": "28",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Contenido de las resoluciones. Señale la opción CORRECTA:",
+  "opciones": [
+   "Si las actuaciones se hubiesen realizado con ocasión de servicios prestados por particulares en virtud de acto administrativo habilitante, el Defensor del Pueblo podrá instar de las autoridades administrativas competentes el ejercicio de sus potestades de inspección y sanción.",
+   "El Defensor del Pueblo si como consecuencia de sus investigaciones llegase al convencimiento de que el cumplimiento riguroso de la norma puede provocar situaciones injustas o perjudiciales para los administrados, podrá sugerir al órgano legislativo competente o a la Administración la modificación de la misma.",
+   "Todas las opciones son correctas.",
+   "El Defensor del Pueblo, aun no siendo competente para modificar o anular los actos y resoluciones de la Administración Pública, podrá, sin embargo, sugerir la modificación de los criterios utilizados para la producción de aquéllos."
+  ],
+  "correcta": 2,
+  "lila": "Art. 28.1 y Art. 28.2 y Art. 28.3 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Art. 28. Uno. El Defensor del Pueblo, aun no siendo competente para modificar o anular los actos y resoluciones de la Administración Pública, podrá, sin embargo, sugerir la modificación de los criterios utilizados para la producción de aquéllos.<br>Art. 28. Dos. Si como consecuencia de sus investigaciones llegase al convencimiento de que el cumplimiento riguroso de la norma puede provocar situaciones injustas o perjudiciales para los administrados, podrá sugerir al órgano legislativo competente o a la Administración la modificación de la misma.<br>Art. 28. Tres. Si las actuaciones se hubiesen realizado con ocasión de servicios prestados por particulares en virtud de acto administrativo habilitante, el Defensor del Pueblo podrá instar de las autoridades administrativas competentes el ejercicio de sus potestades de inspección y sanción.",
+  "exp": "Las tres reproducen los apartados del artículo 28.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "27-1-0",
+  "pz": "a-28",
+  "id": "14-279"
+ },
+ {
+  "lote": "d14",
+  "i": 19,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "4",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. ¿Ante quién tomará posesión de su cargo el Defensor del Pueblo?:",
+  "opciones": [
+   "Ante el Congreso de los Diputados, reunido en Pleno, prestando juramento o promesa de fiel desempeño de su función.",
+   "Ante las Mesas de ambas Cámaras reunidas conjuntamente, prestando juramento o promesa de fiel desempeño de su función.",
+   "Ante el Presidente del Gobierno, prestando juramento o promesa de fiel desempeño de su función.",
+   "Ante el Rey, prestando juramento o promesa de fiel desempeño de su función."
+  ],
+  "correcta": 1,
+  "lila": "Art. 4.2 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Dos. El Defensor del Pueblo tomará posesión de su cargo ante las Mesas de ambas Cámaras reunidas conjuntamente, prestando juramento o promesa de fiel desempeño de su función.",
+  "exp": "Toma posesión ante las Mesas de ambas Cámaras reunidas conjuntamente.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "3-1-0",
+  "pz": "a-4",
+  "id": "14-280"
+ },
+ {
+  "lote": "d14",
+  "i": 20,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "5",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Cese y sustitución. ¿Cuál de las siguientes opciones NO es una causa de cese del Defensor del Pueblo?:",
+  "opciones": [
+   "Por expiración del plazo de su nombramiento.",
+   "Por haber sido condenado, mediante sentencia firme, por delito culposo.",
+   "Por actuar con notoria negligencia en el cumplimiento de las obligaciones y deberes del cargo.",
+   "Por muerte o por incapacidad sobrevenida."
+  ],
+  "correcta": 1,
+  "lila": "Art. 5.1 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Uno. El Defensor del Pueblo cesará por alguna de las siguientes causas: Uno) Por renuncia. Dos) Por expiración del plazo de su nombramiento. Tres) Por muerte o por incapacidad sobrevenida. Cuatro) Por actuar con notoria negligencia en el cumplimiento de las obligaciones y deberes del cargo. Cinco) Por haber sido condenado, mediante sentencia firme, por delito doloso.",
+  "exp": "La causa de cese es la condena firme por delito doloso, no culposo.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "4-5",
+  "pz": "a-5",
+  "id": "14-281"
+ },
+ {
+  "lote": "d14",
+  "i": 21,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "6",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. ¿A quién corresponde la decisión sobre la inculpación, prisión, procesamiento y juicio al Defensor del Pueblo, en razón a las opiniones que formule o a los actos que realice en el ejercicio de las competencias propias de su cargo?:",
+  "opciones": [
+   "A la Sala de lo Penal del Tribunal Supremo.",
+   "Al Pleno del Tribunal Supremo.",
+   "A ningún órgano judicial, debido a que durante el ejercicio de su cargo gozará de inviolabilidad en relación con dichos actos.",
+   "A la Sala de lo Penal de la Audiencia Nacional."
+  ],
+  "correcta": 2,
+  "lila": "Art. 6.2 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Dos. El Defensor del Pueblo gozará de inviolabilidad. No podrá ser detenido, expedientado, multado, perseguido o juzgado en razón a las opiniones que formule o a los actos que realice en el ejercicio de las competencias propias de su cargo.",
+  "exp": "Por las opiniones o actos del ejercicio de su cargo goza de inviolabilidad y no puede ser juzgado.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "5-1",
+  "pz": "a-6",
+  "id": "14-282"
+ },
+ {
+  "lote": "d14",
+  "i": 22,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "6",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Fuera de los actos que realice en el ejercicio de las competencias propias de su cargo, y mientras permanezca en el ejercicio de sus funciones, el Defensor del Pueblo:",
+  "opciones": [
+   "No podrá ser detenido ni retenido sino en caso de flagrante delito.",
+   "Podrá ser detenido, pero no retenido en caso de delito leve.",
+   "Podrá ser detenido o retenido salvo en caso de delito leve.",
+   "No podrá ser detenido ni retenido en el caso de flagrante delito."
+  ],
+  "correcta": 0,
+  "lila": "Art. 6.3 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Tres. En los demás casos, y mientras permanezca en el ejercicio de sus funciones, el Defensor del Pueblo no podrá ser detenido ni retenido sino en caso de flagrante delito, correspondiendo la decisión sobre su inculpación, prisión, procesamiento y juicio exclusivamente a la Sala de lo Penal del Tribunal Supremo.",
+  "exp": "Fuera de esos casos solo puede ser detenido o retenido en caso de flagrante delito.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "5-2-0",
+  "pz": "a-6",
+  "id": "14-283"
+ },
+ {
+  "lote": "d14",
+  "i": 23,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "11",
+    "ap": "2"
+   },
+   {
+    "n": "LODP",
+    "art": "11",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. ¿A quién deberá dirigirse el Defensor del Pueblo en caso de que las Cortes Generales hubiesen sido disueltas o expirado su mandato?:",
+  "opciones": [
+   "A las Diputaciones Permanentes de las Cámaras.",
+   "A los Presidentes del Congreso y del Senado en funciones.",
+   "Al Presidente del Consejo General del Poder Judicial.",
+   "Al Presidente del Tribunal Constitucional."
+  ],
+  "correcta": 0,
+  "lila": "Art. 11.2 y Art. 11.1 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Art. 11. Dos. En las situaciones previstas en el apartado anterior, el Defensor del Pueblo se dirigirá a las Diputaciones Permanentes de las Cámaras.<br>Art. 11. Uno. La actividad del Defensor del Pueblo no se verá interrumpida en los casos en que las Cortes Generales no se encuentren reunidas, hubieren sido disueltas o hubiere expirado su mandato.",
+  "exp": "Se dirige a las Diputaciones Permanentes de las Cámaras.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "10-1-0",
+  "pz": "a-11",
+  "id": "14-284"
+ },
+ {
+  "lote": "d14",
+  "i": 24,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "13",
+    "ap": null
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. ¿A quién deberá dirigir las quejas que reciba el Defensor del Pueblo referidas al funcionamiento de la Administración de Justicia?:",
+  "opciones": [
+   "Al Tribunal Supremo.",
+   "Al Departamento u organismo afectado.",
+   "Al Ministerio Fiscal.",
+   "Al Presidente del Consejo General del Poder Judicial."
+  ],
+  "correcta": 2,
+  "lila": "Art. 13 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Cuando el Defensor del Pueblo reciba quejas referidas al funcionamiento de la Administración de Justicia, deberá dirigirlas al Ministerio Fiscal para que éste investigue su realidad y adopte las medidas oportunas con arreglo a la ley, o bien dé traslado de las mismas al Consejo General del Poder Judicial, según el tipo de reclamación de que se trate; todo ello sin perjuicio de la referencia que en su informe general a las Cortes Generales pueda hacer al tema.",
+  "exp": "Debe dirigirlas al Ministerio Fiscal, que investiga o da traslado al Consejo General del Poder Judicial.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "12-0",
+  "pz": "a-13",
+  "id": "14-285"
+ },
+ {
+  "lote": "d14",
+  "i": 25,
+  "v": "v03",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "33",
+    "ap": "1"
+   },
+   {
+    "n": "LODP",
+    "art": "33",
+    "ap": "3"
+   },
+   {
+    "n": "LODP",
+    "art": "32",
+    "ap": "1"
+   },
+   {
+    "n": "LODP",
+    "art": "32",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Informe a las Cortes. Señale la opción INCORRECTA:",
+  "opciones": [
+   "El informe contendrá igualmente un anexo, cuyo destinatario serán las Cortes Generales.",
+   "Cuando la gravedad o urgencia de los hechos lo aconsejen podrá presentar un informe extraordinario que dirigirá a las Diputaciones Permanentes de las Cámaras si éstas no se encontraran reunidas.",
+   "El Defensor del Pueblo dará cuenta anualmente a las Cortes Generales de la gestión realizada.",
+   "El Defensor del Pueblo en su informe anual dará cuenta del número y tipo de quejas presentadas; de aquellas que hubiesen sido rechazadas y sus causas, así como de las que fueron objeto de investigación, quedando a salvo el resultado de las mismas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 33.1 y Art. 33.3 y Art. 32.1 y Art. 32.2 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Art. 33. Uno. El Defensor del Pueblo en su informe anual dará cuenta del número y tipo de quejas presentadas; de aquellas que hubiesen sido rechazadas y sus causas, así como de las que fueron objeto de investigación y el resultado de las mismas, con especificación de las sugerencias o recomendaciones admitidas por las Administraciones Públicas.<br>Art. 33. Tres. El informe contendrá igualmente un anexo, cuyo destinatario serán las Cortes Generales, en el que se hará constar la liquidación del presupuesto de la institución en el periodo que corresponda.<br>Art. 32. Uno. El Defensor del Pueblo dará cuenta anualmente a las Cortes Generales de la gestión realizada en un informe que presentará ante las mismas cuando se hallen reunidas en periodo ordinario de sesiones.<br>Art. 32. Dos. Cuando la gravedad o urgencia de los hechos lo aconsejen podrá presentar un informe extraordinario que dirigirá a las Diputaciones Permanentes de las Cámaras si éstas no se encontraran reunidas.",
+  "exp": "El informe anual sí recoge el resultado de las quejas investigadas. Las otras tres son correctas.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "32-0",
+  "pz": "a-33",
+  "id": "14-286"
+ },
+ {
+  "lote": "d14",
+  "i": 26,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "2",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. El Defensor del Pueblo es elegido para un período de:",
+  "opciones": [
+   "Seis años.",
+   "Dos años.",
+   "Cinco años.",
+   "Cuatro años."
+  ],
+  "correcta": 2,
+  "lila": "Art. 2.1 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Uno. El Defensor del Pueblo será elegido por las Cortes Generales para un periodo de cinco años, y se dirigirá a las mismas a través de los Presidentes del Congreso y del senado, respectivamente.",
+  "exp": "El periodo es de cinco años.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "1-0-1",
+  "pz": "a-2",
+  "id": "14-287"
+ },
+ {
+  "lote": "d14",
+  "i": 27,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "6",
+    "ap": "1"
+   },
+   {
+    "n": "LODP",
+    "art": "6",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Respecto a la figura del Defensor del Pueblo, señale la opción INCORRECTA:",
+  "opciones": [
+   "Desempañará sus funciones con autonomía y según su criterio.",
+   "No recibirá instrucciones de ninguna Autoridad.",
+   "El Defensor del Pueblo gozará de inviolabilidad.",
+   "El Defensor del Pueblo estará sujeto a mandato imperativo."
+  ],
+  "correcta": 3,
+  "lila": "Art. 6.1 y Art. 6.2 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Art. 6. Uno. El Defensor del Pueblo no estará sujeto a mandato imperativo alguno. No recibirá instrucciones de ninguna Autoridad. Desempeñará sus funciones con autonomía y según su criterio.<br>Art. 6. Dos. El Defensor del Pueblo gozará de inviolabilidad. No podrá ser detenido, expedientado, multado, perseguido o juzgado en razón a las opiniones que formule o a los actos que realice en el ejercicio de las competencias propias de su cargo.",
+  "exp": "El Defensor no está sujeto a mandato imperativo alguno.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "5-0",
+  "pz": "a-6",
+  "id": "14-288"
+ },
+ {
+  "lote": "d14",
+  "i": 28,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "11",
+    "ap": "3"
+   },
+   {
+    "n": "LODP",
+    "art": "10",
+    "ap": "2"
+   },
+   {
+    "n": "LODP",
+    "art": "9",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Iniciación y contenido de la investigación. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Los Diputados y Senadores individualmente, podrán solicitar, la intervención del Defensor del Pueblo para la investigación o esclarecimiento de actos, producidos en las Administraciones públicas, que afecten a un ciudadano o grupo de ciudadanos, en el ámbito de sus competencias.",
+   "La declaración del estado de sitio interrumpirá durante su vigencia la actividad del Defensor del Pueblo.",
+   "La declaración del estado de excepción no interrumpirá el derecho de los ciudadanos de acceder al Defensor del Pueblo, sin perjuicio de lo dispuesto en la Constitución.",
+   "Las atribuciones del Defensor del Pueblo se extienden a la actividad de las autoridades administrativas, funcionarios y cualquier persona que actúe al servicio de las Administraciones públicas."
+  ],
+  "correcta": 1,
+  "lila": "Art. 11.3 y Art. 10.2 y Art. 9.2 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Art. 11. Tres. La declaración de los estados de excepción o de sitio no interrumpirán la actividad del Defensor del Pueblo, ni el derecho de los ciudadanos de acceder al mismo, sin perjuicio de lo dispuesto en el artículo cincuenta y cinco de la Constitución.<br>Art. 10. Dos. Los Diputados y Senadores individualmente, las comisiones de investigación o relacionadas con la defensa general o parcial de los derechos y libertades públicas y, principalmente, la Comisión Mixta Congreso-Senado de relaciones con el Defensor del Pueblo podrán solicitar, mediante escrito motivado, la intervención del Defensor del Pueblo para la investigación o esclarecimiento de actos, resoluciones y conductas concretas producidas en las Administraciones públicas, que afecten a un ciudadano o grupo de ciudadanos, en el ámbito de sus competencias.<br>Art. 9. Dos. Las atribuciones del Defensor del Pueblo se extienden a la actividad de los ministros, autoridades administrativas, funcionarios y cualquier persona que actúe al servicio de las Administraciones públicas.",
+  "exp": "El estado de excepción o de sitio no interrumpe la actividad del Defensor del Pueblo.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "10-2-0",
+  "pz": "a-11",
+  "id": "14-289"
+ },
+ {
+  "lote": "d14",
+  "i": 29,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "12",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. ¿Podrá el Defensor del Pueblo supervisar por sí mismo la actividad de una Comunidad Autónoma en el ámbito de competencias definido por esta Ley?:",
+  "opciones": [
+   "Exclusivamente a instancia de parte de la Comunidad Autónoma respectiva.",
+   "En ningún caso, los órganos similares al Defensor del Pueblo de las Comunidades Autónomas realizarán dicho cometido.",
+   "En todo caso, de oficio o a instancia de parte.",
+   "Previa autorización de la Comunidad Autónoma respectiva."
+  ],
+  "correcta": 2,
+  "lila": "Art. 12.1 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Uno. El Defensor del Pueblo podrá, en todo caso, de oficio o a instancia de parte, supervisar por sí mismo la actividad de la Comunidad Autónoma en el ámbito de competencias definido por esta Ley.",
+  "exp": "Puede hacerlo en todo caso, de oficio o a instancia de parte.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "11-0-0",
+  "pz": "a-12",
+  "id": "14-290"
+ },
+ {
+  "lote": "d14",
+  "i": 30,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "28",
+    "ap": "1"
+   },
+   {
+    "n": "LODP",
+    "art": "28",
+    "ap": "2"
+   },
+   {
+    "n": "LODP",
+    "art": "28",
+    "ap": "3"
+   },
+   {
+    "n": "LODP",
+    "art": "29",
+    "ap": null
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Contenido de las resoluciones. Señale la opción INCORRECTA:",
+  "opciones": [
+   "El Defensor del Pueblo, no siendo competente para modificar o anular los actos y resoluciones de la Administración Pública, no podrá, en ningún caso, sugerir la modificación de los criterios utilizados para la producción de aquéllos.",
+   "Si las actuaciones se hubiesen realizado con ocasión de servicios prestados por particulares en virtud de acto administrativo habilitante, el Defensor del Pueblo podrá instar de las autoridades administrativas competentes el ejercicio de sus potestades de inspección y sanción.",
+   "Si como consecuencia de sus investigaciones llegase al convencimiento de que el cumplimiento riguroso de la norma puede provocar situaciones injustas o perjudiciales para los administrados, podrá sugerir al órgano legislativo competente o a la Administración la modificación de la misma.",
+   "El Defensor del Pueblo está legitimado para interponer los recursos de inconstitucionalidad y de amparo, de acuerdo con lo dispuesto en la Constitución y en la Ley Orgánica del Tribunal Constitucional."
+  ],
+  "correcta": 0,
+  "lila": "Art. 28.1 y Art. 28.2 y Art. 28.3 y Art. 29 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Art. 28. Uno. El Defensor del Pueblo, aun no siendo competente para modificar o anular los actos y resoluciones de la Administración Pública, podrá, sin embargo, sugerir la modificación de los criterios utilizados para la producción de aquéllos.<br>Art. 28. Dos. Si como consecuencia de sus investigaciones llegase al convencimiento de que el cumplimiento riguroso de la norma puede provocar situaciones injustas o perjudiciales para los administrados, podrá sugerir al órgano legislativo competente o a la Administración la modificación de la misma.<br>Art. 28. Tres. Si las actuaciones se hubiesen realizado con ocasión de servicios prestados por particulares en virtud de acto administrativo habilitante, el Defensor del Pueblo podrá instar de las autoridades administrativas competentes el ejercicio de sus potestades de inspección y sanción.<br>Art. 29. El Defensor del Pueblo está legitimado para interponer los recursos de inconstitucionalidad y de amparo, de acuerdo con lo dispuesto en la Constitución y en la Ley Orgánica del Tribunal Constitucional.",
+  "exp": "Aunque no puede modificar ni anular actos, sí puede sugerir la modificación de los criterios utilizados.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "27-0",
+  "pz": "a-28",
+  "id": "14-291"
+ },
+ {
+  "lote": "d14",
+  "i": 31,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "29",
+    "ap": null
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. ¿Para interponer qué recursos estará legitimado el Defensor del Pueblo?:",
+  "opciones": [
+   "Para interponer los recursos de inconstitucionalidad y de amparo.",
+   "Para interponer exclusivamente el recurso de inconstitucionalidad.",
+   "Para interponer los recursos de inconstitucionalidad y de súplica.",
+   "Para interponer los recursos de inconstitucionalidad, de amparo y de súplica."
+  ],
+  "correcta": 0,
+  "lila": "Art. 29 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "El Defensor del Pueblo está legitimado para interponer los recursos de inconstitucionalidad y de amparo, de acuerdo con lo dispuesto en la Constitución y en la Ley Orgánica del Tribunal Constitucional.",
+  "exp": "Está legitimado para los recursos de inconstitucionalidad y de amparo.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "28-0-0",
+  "pz": "a-29",
+  "id": "14-292"
+ },
+ {
+  "lote": "d14",
+  "i": 32,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "24",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. ¿De qué podrá ser objeto la persistencia en una actitud hostil o entorpecedora de la labor de investigación del Defensor del Pueblo por parte de cualquier Organismo, funcionarios, directivo o persona al servicio de la Administración pública?:",
+  "opciones": [
+   "De reprensión.",
+   "De recordatorio de sus deberes legales.",
+   "De un informe especial.",
+   "De sanción."
+  ],
+  "correcta": 2,
+  "lila": "Art. 24.1 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Uno. La persistencia en una actitud hostil o entorpecedora de la labor de investigación del Defensor del Pueblo por parte de cualquier Organismo, funcionarios, directivo o persona al servicio de la Administración pública podrá ser objeto de un informe especial, además de destacarlo en la sección correspondiente de su informe anual.",
+  "exp": "La actitud hostil persistente puede ser objeto de un informe especial.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "23-0",
+  "pz": "a-24",
+  "id": "14-293"
+ },
+ {
+  "lote": "d14",
+  "i": 34,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "7",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. ¿En qué plazo deberá cesar el Defensor del Pueblo en toda situación de incompatibilidad que pudiera afectarle?:",
+  "opciones": [
+   "10 días siguientes a su nombramiento y antes de tomar posesión.",
+   "10 días siguientes a su nombramiento y después de tomar posesión.",
+   "15 siguientes a su nombramiento y antes de tomar posesión.",
+   "15 días siguientes a su nombramiento y después de tomar posesión."
+  ],
+  "correcta": 0,
+  "lila": "Art. 7.2 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Dos. El Defensor del Pueblo deberá cesar, dentro de los diez días siguientes a su nombramiento y antes de tomar posesión, en toda situación de incompatibilidad que pudiera afectarle, entendiéndose en caso contrario que no acepta el nombramiento.",
+  "exp": "Debe cesar en la incompatibilidad en los diez días siguientes al nombramiento y antes de tomar posesión.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "6-1-0",
+  "pz": "a-7",
+  "id": "14-294"
+ },
+ {
+  "lote": "d14",
+  "i": 35,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "20",
+    "ap": "2"
+   },
+   {
+    "n": "LODP",
+    "art": "20",
+    "ap": "1"
+   },
+   {
+    "n": "LODP",
+    "art": "20",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Respecto a la obligación de colaboración de los organismos requeridos, señale la opción INCORRECTA:",
+  "opciones": [
+   "Cuando la queja a investigar afectare a la conducta de las personas al servicio de la Administración, en relación con la función que desempeñan, el Defensor del Pueblo dará cuenta de la misma al afectado y a su inmediato superior u Organismo de quien aquél dependiera.",
+   "El plazo concedido al interesado para responder, y con la aportación de cuantos documentos y testimonios considere oportunos, será el que se le haya fijado, que en ningún caso será inferior a diez días, pudiendo ser prorrogado, a instancia de parte, por la mitad del concedido.",
+   "El Defensor del Pueblo podrá comprobar la veracidad de los mismos y proponer al funcionario afectado una entrevista ampliatoria de datos.",
+   "El afectado responderá por escrito u oralmente, y con la aportación de cuantos documentos y testimonios considere oportunos."
+  ],
+  "correcta": 3,
+  "lila": "Art. 20.2 y Art. 20.1 y Art. 20.3 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Art. 20. Dos. El afectado responderá por escrito, y con la aportación de cuantos documentos y testimonios considere oportunos, en el plazo que se le haya fijado, que en ningún caso será inferior a diez días, pudiendo ser prorrogado, a instancia de parte, por la mitad del concedido.<br>Art. 20. Uno. Cuando la queja a investigar afectare a la conducta de las personas al servicio de la Administración, en relación con la función que desempeñan, el Defensor del Pueblo dará cuenta de la misma al afectado y a su inmediato superior u Organismo de quien aquél dependiera.<br>Art. 20. Tres. El Defensor del Pueblo podrá comprobar la veracidad de los mismos y proponer al funcionario afectado una entrevista ampliatoria de datos. Los funcionarios que se negaren a ello podrán ser requeridos por aquél para que manifiesten por escrito las razones que justifiquen tal decisión.",
+  "exp": "El afectado responde por escrito; no se prevé la respuesta oral.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "19-1",
+  "pz": "a-20",
+  "id": "14-295"
+ },
+ {
+  "lote": "d14",
+  "i": 36,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "5",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. ¿En qué casos la vacante al cargo NO será declarada por el Presidente del Congreso?:",
+  "opciones": [
+   "Muerte.",
+   "Incapacidad sobrevenida.",
+   "Renuncia.",
+   "Expiración del plazo del mandato."
+  ],
+  "correcta": 1,
+  "lila": "Art. 5.2 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Dos. La vacante en el cargo se declarará por el Presidente del Congreso en los casos de muerte, renuncia y expiración del plazo del mandato. En los demás casos se decidirá, por mayoría de las tres quintas partes de los componentes de cada Cámara, mediante debate y previa audiencia del interesado.",
+  "exp": "El Presidente del Congreso declara la vacante por muerte, renuncia o expiración del mandato; la incapacidad la deciden las Cámaras.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "4-6",
+  "pz": "a-5",
+  "id": "14-296"
+ },
+ {
+  "lote": "d14",
+  "i": 37,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "22",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. El Defensor del Pueblo podrá solicitar a los poderes públicos todos los documentos que considere necesarios para el desarrollo de su función, incluidos aquéllos clasificados con el carácter de secretos de acuerdo con la ley. En este último supuesto la no remisión de dichos documentos, ¿por quién deberá ser acordada?:",
+  "opciones": [
+   "Por el Presidente del Gobierno.",
+   "Por el Congreso.",
+   "Por la Comisión Mixta Congreso-Senado encargada de relacionarse con el Defensor del Pueblo.",
+   "Por el Consejo de Ministros."
+  ],
+  "correcta": 3,
+  "lila": "Art. 22.1 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Uno. El Defensor del Pueblo podrá solicitar a los poderes públicos todos los documentos que considere necesarios para el desarrollo de su función, incluidos aquéllos clasificados con el carácter de secretos de acuerdo con la ley. En este último supuesto la no remisión de dichos documentos deberá ser acordada por el Consejo de Ministros y se acompañará una certificación acreditativa del acuerdo denegatorio.",
+  "exp": "La no remisión debe acordarla el Consejo de Ministros.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "21-0-1",
+  "pz": "a-22",
+  "id": "14-297"
+ },
+ {
+  "lote": "d14",
+  "i": 38,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "df",
+    "ap": null
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Disposición final única. ¿Qué se crea como órgano de cooperación técnica y jurídica en el ejercicio de las funciones propias del Mecanismo Nacional de Prevención?:",
+  "opciones": [
+   "Un Consejo Asesor.",
+   "Un Comité Consultivo.",
+   "Una Comisión Interministerial.",
+   "Un Comité Técnico."
+  ],
+  "correcta": 0,
+  "lila": "Disposición final única · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Disposición final única. Mecanismo Nacional de Prevención de la Tortura. Primero. El Defensor del Pueblo ejercerá las funciones del Mecanismo Nacional de Prevención de la Tortura de conformidad con la Constitución, la presente Ley y el Protocolo facultativo de la Convención contra la tortura u otros tratos o penas crueles, inhumanos o degradantes. Segundo. Se crea un Consejo Asesor como órgano de cooperación técnica y jurídica en el ejercicio de las funciones propias del Mecanismo Nacional de Prevención, que será presidido por el Adjunto en el que el Defensor del Pueblo delegue las funciones previstas en esta disposición. El Reglamento determinará su estructura, composición y funcionamiento.",
+  "exp": "Se crea un Consejo Asesor del Mecanismo Nacional de Prevención.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "38-1",
+  "pz": "a-df",
+  "id": "14-298"
+ },
+ {
+  "lote": "d14",
+  "i": 39,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "35",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Las personas que se encuentren al servicio del Defensor del Pueblo, y mientras permanezcan en el mismo, se considerarán como persona al servicio de:",
+  "opciones": [
+   "El Estado.",
+   "Las Cortes.",
+   "El Congreso.",
+   "El Gobierno."
+  ],
+  "correcta": 1,
+  "lila": "Art. 35.1 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Uno. Las personas que se encuentren al servicio del Defensor del Pueblo, y mientras permanezcan en el mismo, se considerarán como persona al servicio de las Cortes.",
+  "exp": "Se consideran personas al servicio de las Cortes.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "34-0-0",
+  "pz": "a-35",
+  "id": "14-299"
+ },
+ {
+  "lote": "d14",
+  "i": 40,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "31",
+    "ap": "3"
+   },
+   {
+    "n": "LODP",
+    "art": "31",
+    "ap": "1"
+   },
+   {
+    "n": "LODP",
+    "art": "31",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Respecto a las notificaciones y comunicaciones, señale la opción CORRECTA:",
+  "opciones": [
+   "El Defensor del Pueblo no informará cuando decida no intervenir.",
+   "El Defensor del Pueblo informará al interesado del resultado de sus investigaciones y gestión así como de la respuesta que hubiese dado la Administración o funcionario implicados en todo caso.",
+   "Todas las opciones son correctas.",
+   "El Defensor del Pueblo comunicará el resultado positivo o negativo de sus investigaciones a la autoridad, funcionario o dependencia administrativa acerca de la cual se haya suscitado."
+  ],
+  "correcta": 3,
+  "lila": "Art. 31.3 y Art. 31.1 y Art. 31.2 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Art. 31. Tres. El Defensor del Pueblo comunicará el resultado positivo o negativo de sus investigaciones a la autoridad, funcionario o dependencia administrativa acerca de la cual se haya suscitado,<br>Art. 31. Uno. El Defensor del Pueblo informará al interesado del resultado de sus investigaciones y gestión así como de la respuesta que hubiese dado la Administración o funcionario implicados, salvo en el caso de que éstas, por su naturaleza, fuesen consideradas como de carácter reservado o declaradas secretas.<br>Art. 31. Dos. Cuando en intervención se hubiere iniciado de acuerdo con lo dispuesto en el apartado dos del artículo diez, el Defensor del Pueblo informará al parlamentario o Comisión competente que lo hubiese solicitado y al término de sus investigaciones, de los resultados alcanzados. Igualmente, cuando decida no intervenir informará razonando su desestimación.",
+  "exp": "Es literal el apartado 3. Si no interviene también informa y no informa de lo reservado o secreto.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "30-2-0",
+  "pz": "a-31",
+  "id": "14-300"
+ },
+ {
+  "lote": "d14",
+  "i": 41,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "10",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Del procedimiento. ¿Quién podrá dirigirse al Defensor del Pueblo?:",
+  "opciones": [
+   "Toda persona natural o jurídica que tenga capacidad de obrar.",
+   "Toda persona jurídica que tenga capacidad de obrar.",
+   "Ninguna de las opciones es correcta.",
+   "Toda persona natural que tenga capacidad de obrar."
+  ],
+  "correcta": 2,
+  "lila": "Art. 10.1 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Uno. Podrá dirigirse al Defensor del Pueblo toda persona natural o jurídica que invoque un interés legítimo, sin restricción alguna. No podrán constituir impedimento para ello la nacionalidad, residencia, sexo, minoría de edad, la incapacidad legal del sujeto, el internamiento en un centro penitenciario o de reclusión o, en general, cualquier relación especial de sujeción o dependencia de una Administración o Poder público.",
+  "exp": "Basta invocar un interés legítimo; no se exige capacidad de obrar.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "9-0",
+  "pz": "a-10",
+  "id": "14-301"
+ },
+ {
+  "lote": "d14",
+  "i": 42,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "15",
+    "ap": "2"
+   },
+   {
+    "n": "LODP",
+    "art": "16",
+    "ap": "1"
+   },
+   {
+    "n": "LODP",
+    "art": "16",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Tramitación de las quejas. Señale la opción CORRECTA:",
+  "opciones": [
+   "De toda queja se acusará recibo, salvo cuando la misma sea manifiestamente infundada o anónima.",
+   "Todas las actuaciones del Defensor del Pueblo son gratuitas para el interesado y no será preceptiva la asistencia de Letrado ni de Procurador.",
+   "La correspondencia dirigida al Defensor del Pueblo y que sea remitida desde cualquier centro de detención, internamiento o custodia de las personas no podrá ser objeto de censura de ningún tipo, salvo que no pueda garantizarse el buen orden de los establecimientos.",
+   "No podrán ser objeto de escucha o interferencia las conversaciones que se produzcan entre el Defensor del Pueblo o sus delegados y las personas que se hallen en cualquier centro de detención, internamiento o custodia, salvo que las mismas sean objeto de delito."
+  ],
+  "correcta": 1,
+  "lila": "Art. 15.2 y Art. 16.1 y Art. 16.2 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Art. 15. Dos. Todas las actuaciones del Defensor del Pueblo son gratuitas para el interesado y no será preceptiva la asistencia de Letrado ni de Procurador. De toda queja se acusará recibo.<br>Art. 16. Uno. La correspondencia dirigida al Defensor del Pueblo y que sea remitida desde cualquier centro de detención, internamiento o custodia de las personas no podrá ser objeto de censura de ningún tipo.<br>Art. 16. Dos. Tampoco podrán ser objeto de escucha o interferencia las conversaciones que se produzcan entre el Defensor del Pueblo o sus delegados y cualquier otra persona de las enumeradas en el apartado anterior.",
+  "exp": "Es literal el artículo 15.2. Siempre se acusa recibo y la prohibición de censura y de escucha no admite excepciones.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "14-1",
+  "pz": "a-15",
+  "id": "14-302"
+ },
+ {
+  "lote": "d14",
+  "i": 43,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "22",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. De acuerdo con la ley el Defensor del Pueblo podrá solicitar a los poderes públicos todos los documentos que considere necesarios para el desarrollo de su función, incluidos los documentos clasificados con carácter....",
+  "opciones": [
+   "Reservado.",
+   "Clasificada.",
+   "Secreto.",
+   "Confidencial."
+  ],
+  "correcta": 2,
+  "lila": "Art. 22.1 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Uno. El Defensor del Pueblo podrá solicitar a los poderes públicos todos los documentos que considere necesarios para el desarrollo de su función, incluidos aquéllos clasificados con el carácter de secretos de acuerdo con la ley. En este último supuesto la no remisión de dichos documentos deberá ser acordada por el Consejo de Ministros y se acompañará una certificación acreditativa del acuerdo denegatorio.",
+  "exp": "Incluye los clasificados con el carácter de secretos.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "21-0-0",
+  "pz": "a-22",
+  "id": "14-303"
+ },
+ {
+  "lote": "d14",
+  "i": 44,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "29",
+    "ap": null
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. De las resoluciones. ¿Para qué recursos está legitimado el Defensor del Pueblo?:",
+  "opciones": [
+   "Para el recurso de amparo y de inconstitucionalidad.",
+   "Para el recurso de revisión y de amparo.",
+   "Para el recurso de inconstitucionalidad, de amparo y de revisión.",
+   "Para el recurso de casación y de amparo."
+  ],
+  "correcta": 0,
+  "lila": "Art. 29 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "El Defensor del Pueblo está legitimado para interponer los recursos de inconstitucionalidad y de amparo, de acuerdo con lo dispuesto en la Constitución y en la Ley Orgánica del Tribunal Constitucional.",
+  "exp": "Recursos de amparo y de inconstitucionalidad.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "28-0-0",
+  "pz": "a-29",
+  "id": "14-304"
+ },
+ {
+  "lote": "d14",
+  "i": 45,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "20",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Cuando la queja a investigar afectare a la conducta de las personas al servicio de la Administración, en relación con la función que desempeñan, el Defensor del Pueblo dará cuenta de la misma al afectado y a su inmediato superior u Organismo de quien aquél dependiera. ¿En qué plazo responderá por escrito el afectado?:",
+  "opciones": [
+   "En el plazo que se le haya fijado, que en ningún caso será inferior a diez días, pudiendo ser prorrogado, a instancia de parte, por el mismo plazo.",
+   "En el plazo que se le haya fijado, que en ningún caso será inferior a diez días, pudiendo ser prorrogado, a instancia de parte, por la mitad del concedido.",
+   "En el plazo que se le haya fijado, que en ningún caso será inferior a veinte días, pudiendo ser prorrogado, a instancia de parte, por el mismo plazo.",
+   "En el plazo que se le haya fijado, que en ningún caso será inferior a veinte días, pudiendo ser prorrogado, a instancia de parte, por la mitad del concedido."
+  ],
+  "correcta": 1,
+  "lila": "Art. 20.2 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Dos. El afectado responderá por escrito, y con la aportación de cuantos documentos y testimonios considere oportunos, en el plazo que se le haya fijado, que en ningún caso será inferior a diez días, pudiendo ser prorrogado, a instancia de parte, por la mitad del concedido.",
+  "exp": "Plazo no inferior a diez días, prorrogable a instancia de parte por la mitad del concedido.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "19-1-0",
+  "pz": "a-20",
+  "id": "14-305"
+ },
+ {
+  "lote": "d14",
+  "i": 46,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "dt",
+    "ap": null
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. ¿En qué plazo el Defensor del Pueblo podrá proponer a las Cortes Generales y en informe razonado aquellas modificaciones que entienda que deben realizarse a la presente Ley Orgánica?:",
+  "opciones": [
+   "A los 5 años de la entrada en vigor de la presente Ley.",
+   "A los 3 años de su publicación en el BOE.",
+   "A los 3 años de la entrada en vigor de la presente Ley.",
+   "A los 5 años de su publicación en el BOE."
+  ],
+  "correcta": 0,
+  "lila": "Disposición transitoria · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Disposición transitoria. A los cinco años de entrada en vigor de la presente Ley, el Defensor del Pueblo podrá proponer a las Cortes Generales y en informe razonado aquellas modificaciones que entienda que deben realizarse a la misma.",
+  "exp": "A los cinco años de la entrada en vigor de la Ley.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "37-0-0",
+  "pz": "a-dt",
+  "id": "14-306"
+ },
+ {
+  "lote": "d14",
+  "i": 47,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "6",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Nombramiento, cese y condiciones. ¿A quién le corresponde la decisión sobre la inculpación, prisión, procesamiento y juicio del Defensor del Pueblo?:",
+  "opciones": [
+   "A la Sala de lo Penal del Tribunal Constitucional.",
+   "A la Sala de lo Penal del Tribunal Supremo.",
+   "A la Sala de lo Penal de la Audiencia Nacional.",
+   "Ninguna de las opciones es correcta."
+  ],
+  "correcta": 1,
+  "lila": "Art. 6.3 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Tres. En los demás casos, y mientras permanezca en el ejercicio de sus funciones, el Defensor del Pueblo no podrá ser detenido ni retenido sino en caso de flagrante delito, correspondiendo la decisión sobre su inculpación, prisión, procesamiento y juicio exclusivamente a la Sala de lo Penal del Tribunal Supremo.",
+  "exp": "Corresponde exclusivamente a la Sala de lo Penal del Tribunal Supremo.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "5-2",
+  "pz": "a-6",
+  "id": "14-307"
+ },
+ {
+  "lote": "d14",
+  "i": 48,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "2",
+    "ap": "1"
+   },
+   {
+    "n": "LODP",
+    "art": "2",
+    "ap": "2"
+   },
+   {
+    "n": "LODP",
+    "art": "2",
+    "ap": "3"
+   },
+   {
+    "n": "LODP",
+    "art": "2",
+    "ap": "6"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Nombramiento, cese y condiciones. Respecto al carácter y elección del Defensor del Pueblo, señale la opción INCORRECTA:",
+  "opciones": [
+   "Designado el Defensor del Pueblo se reunirá la Comisión Mixta Congreso-Senado encargada de relacionarse con el Defensor del Pueblo para otorgar su conformidad previa al nombramiento de los adjuntos que le sean propuestos por el Defensor del Pueblo.",
+   "Se designará en las Cortes Generales una Comisión Mixta Congreso-Senado encargada de relacionarse con el Defensor del Pueblo e informar a los respectivos Plenos en cuantas ocasiones sea necesario.",
+   "El Defensor del Pueblo será elegido por una Comisión Mixta Congreso-Senado y se dirigirá a la misma a través de los Presidentes del Congreso y del Senado, respectivamente.",
+   "La Comisión Mixta Congreso-Senado encargada de relacionarse con el Defensor del Pueblo se reunirá cuando así lo acuerden conjuntamente el Presidente del Congreso y del Senado, y en todo caso, para proponer a los Plenos de las Cámaras el candidato o candidatos a Defensor del Pueblo."
+  ],
+  "correcta": 2,
+  "lila": "Art. 2.1 y Art. 2.2 y Art. 2.3 y Art. 2.6 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Art. 2. Uno. El Defensor del Pueblo será elegido por las Cortes Generales para un periodo de cinco años, y se dirigirá a las mismas a través de los Presidentes del Congreso y del senado, respectivamente.<br>Art. 2. Dos. Se designará en las Cortes Generales una Comisión Mixta Congreso-Senado encargada de relacionarse con el Defensor del Pueblo e informar a los respectivos Plenos en cuantas ocasiones sea necesario.<br>Art. 2. Tres. Dicha Comisión se reunirá cuando así lo acuerden conjuntamente el Presidente del Congreso y del Senado, y en todo caso, para proponer a los Plenos de las Cámaras el candidato o candidatos a Defensor del Pueblo. Los acuerdos de la Comisión se adoptarán por mayoría simple.<br>Art. 2. Seis. Designado el Defensor del Pueblo se reunirá de nuevo la Comisión Mixta Congreso-Senado para otorgar su conformidad previa al nombramiento de los adjuntos que le sean propuestos por aquél.",
+  "exp": "El Defensor es elegido por las Cortes Generales, no por la Comisión Mixta. Las otras tres son correctas.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "1-2-0",
+  "pz": "a-2",
+  "id": "14-308"
+ },
+ {
+  "lote": "d14",
+  "i": 50,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "19",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Del procedimiento. En la fase de comprobación e investigación de una queja o en expediente iniciado de oficio, el Defensor del Pueblo su Adjunto, o la persona en quien él delegue, podrán personarse en cualquier centro de la Administración pública, dependientes de la misma a afectos a un servicio público, para...:",
+  "opciones": [
+   "Hacer o encargar a la policía judicial las investigaciones personales pertinentes.",
+   "Todas las opciones son correctas.",
+   "Proceder a la aprehensión e investigación de los expedientes y documentación necesaria.",
+   "Comprobar cuantos datos fueren menester."
+  ],
+  "correcta": 3,
+  "lila": "Art. 19.2 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Dos. En la fase de comprobación e investigación de una queja o en expediente iniciado de oficio, el Defensor del Pueblo su Adjunto, o la persona en quien él delegue, podrán personarse en cualquier centro de la Administración pública, dependientes de la misma a afectos a un servicio público, para comprobar cuantos datos fueren menester, hacer las entrevistas personales pertinentes o proceder al estudio de los expedientes y documentación necesaria.",
+  "exp": "Puede personarse para comprobar cuantos datos fueren menester; las otras opciones alteran el texto.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "18-1-0",
+  "pz": "a-19",
+  "id": "14-309"
+ },
+ {
+  "lote": "d14",
+  "i": 51,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "4",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Nombramiento, cese y condiciones. ¿Ante quiénes tomará posesión de su cargo el Defensor del Pueblo?:",
+  "opciones": [
+   "Ante las Mesas de ambas Cámaras reunidas conjuntamente, prestando juramento o promesa de fiel desempeño de su función.",
+   "Ante las Cámaras del Congreso y del Senado reunidas conjuntamente, prestando juramento o promesa de fiel desempeño de su función.",
+   "Ante los Presidentes del Consejo y del Senado reunidos conjuntamente, prestando juramento o promesa de fiel desempeño de su función.",
+   "Ante la Comisión Mixta Congreso-Senado reunido en sesión conjunta, prestando juramento o promesa de fiel desempeño de su función."
+  ],
+  "correcta": 0,
+  "lila": "Art. 4.2 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Dos. El Defensor del Pueblo tomará posesión de su cargo ante las Mesas de ambas Cámaras reunidas conjuntamente, prestando juramento o promesa de fiel desempeño de su función.",
+  "exp": "Ante las Mesas de ambas Cámaras reunidas conjuntamente.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "3-1-0",
+  "pz": "a-4",
+  "id": "14-310"
+ },
+ {
+  "lote": "d14",
+  "i": 52,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "26",
+    "ap": null
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Del procedimiento. ¿Contra quién podrá el Defensor del Pueblo, de oficio, ejercitar la acción de responsabilidad sin que sea necesaria la previa reclamación por escrito?:",
+  "opciones": [
+   "Todas las opciones son correctas.",
+   "Contra todas las autoridades del orden gubernativa o administrativo, incluso local.",
+   "Contra todos los agentes civiles del orden gubernativa o administrativo, incluso local.",
+   "Contra todos los funcionarios del orden gubernativa o administrativo, incluso local."
+  ],
+  "correcta": 0,
+  "lila": "Art. 26 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "El Defensor del Pueblo podrá, de oficio, ejercitar la acción de responsabilidad contra todas las autoridades, funcionarios y agentes civiles del orden gubernativo o administrativo, incluso local, sin que sea necesaria en ningún caso la previa reclamación por escrito.",
+  "exp": "La acción alcanza a autoridades, funcionarios y agentes civiles, por lo que todas son correctas.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "25-0",
+  "pz": "a-26",
+  "id": "14-311"
+ },
+ {
+  "lote": "d14",
+  "i": 53,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "23",
+    "ap": null
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. El Defensor del Pueblo podrá dirigirse al afectado haciéndole constar su criterio al respecto cuando las actuaciones practicadas revelen que la queja ha sido originada presumiblemente por:",
+  "opciones": [
+   "Todas las opciones son correctas.",
+   "Abuso.",
+   "Arbitrariedad.",
+   "Discriminación."
+  ],
+  "correcta": 0,
+  "lila": "Art. 23 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Cuando las actuaciones practicadas revelen que la queja ha sido originada presumiblemente por el abuso, arbitrariedad, discriminación, error, negligencia u omisión de un funcionario, el Defensor del Pueblo podrá dirigirse al afectado haciéndole constar su criterio al respecto. Con la misma fecha dará traslado de dicho escrito al superior jerárquico, formulando las sugerencias que considere oportunas.",
+  "exp": "El artículo cita el abuso, la arbitrariedad y la discriminación, entre otras causas.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "22-0",
+  "pz": "a-23",
+  "id": "14-312"
+ },
+ {
+  "lote": "d14",
+  "i": 54,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "15",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Tramitación de las quejas. Señale la opciones INCORRECTA:",
+  "opciones": [
+   "Toda queja se presentará en escrito razonado en papel común.",
+   "Toda queja se presentará en el plazo máximo de un año, contado a partir del momento en que tuviera conocimiento de los hechos objeto de la misma.",
+   "Toda queja se presentará con indicación del nombre del interesado, sus apellidos y domicilio.",
+   "Toda queja se presentará firmada por el interesado o por un representante a su ruego."
+  ],
+  "correcta": 3,
+  "lila": "Art. 15.1 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Uno. Toda queja se presentará firmada por el interesado, con indicación de su nombre, apellidos y domicilio, en escrito razonado en papel común y en el plazo máximo de un año, contado a partir del momento en que tuviera conocimiento de los hechos objeto de la misma.",
+  "exp": "La queja se presenta firmada por el interesado; no se prevé la firma por un representante a su ruego.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "14-0",
+  "pz": "a-15",
+  "id": "14-313"
+ },
+ {
+  "lote": "d14",
+  "i": 55,
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "32",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. ¿Qué informes serán publicados?:",
+  "opciones": [
+   "Los extraordinarios y, en todo caso, los ordinarios.",
+   "Los anuales y, en todo caso, los extraordinarios.",
+   "Los anuales y, en su caso, los extraordinarios.",
+   "Los extraordinarios y, en su caso, los ordinarios."
+  ],
+  "correcta": 2,
+  "lila": "Art. 32.3 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Tres. Los informes anuales y, en su caso los extraordinarios, serán publicados.",
+  "exp": "Se publican los informes anuales y, en su caso, los extraordinarios.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "31-2-0",
+  "pz": "a-32",
+  "id": "14-314"
+ },
+ {
+  "lote": "d14",
+  "i": 56,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "11",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. ¿Qué tipo de informes elaborará el Defensor del Pueblo sobre su actividad como Mecanismo Nacional de Prevención?:",
+  "opciones": [
+   "Especiales.",
+   "Complementarios.",
+   "Específicos.",
+   "Extraordinarios."
+  ],
+  "correcta": 2,
+  "lila": "Art. 11.3 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "3. El Defensor del Pueblo elaborará informes específicos sobre su actividad como Mecanismo Nacional de Prevención. Dichos informes se elevarán a las Cortes Generales, a través de la Comisión Mixta Congreso-Senado de relaciones con el Defensor del Pueblo, y al Subcomité para la Prevención de la Tortura de la Organización de las Naciones Unidas.",
+  "exp": "Son informes específicos.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "49-2",
+  "pz": "b-11",
+  "id": "14-315"
+ },
+ {
+  "lote": "d14",
+  "i": 57,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "20",
+    "ap": "2"
+   },
+   {
+    "n": "RDP",
+    "art": "20",
+    "ap": "1"
+   },
+   {
+    "n": "RDP",
+    "art": "20",
+    "ap": "3"
+   },
+   {
+    "n": "RDP",
+    "art": "20",
+    "ap": "5"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Consejo Asesor del Mecanismo Nacional de Prevención de la Tortura. Respecto a los Vocales del Consejo Asesor, señale la opción CORRECTA:",
+  "opciones": [
+   "Corresponde al Defensor del Pueblo o al Adjunto en quien delegue hacer la designación de los Vocales, así como poner fin a sus funciones.",
+   "Los Vocales del Consejo Asesor no podrán percibir retribución alguna por el ejercicio de sus funciones.",
+   "Los Vocales del Consejo Asesor serán designados para un período de cuatro años y se renovarán cuando sea designado un nuevo Defensor del Pueblo.",
+   "El proceso de designación de los Vocales se iniciará mediante convocatoria pública."
+  ],
+  "correcta": 3,
+  "lila": "Art. 20.2 y Art. 20.1 y Art. 20.3 y Art. 20.5 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "Art. 20. 2. El proceso de designación se iniciará mediante convocatoria pública. Las candidaturas para cubrir los puestos de Vocales a que se refiere el inciso e) del párrafo quinto del artículo 19 se recibirán dentro de los 15 días naturales siguientes a la publicación de la convocatoria y deberán reunir los requisitos formales establecidos en la misma.<br>Art. 20. 1. Los Vocales del Consejo Asesor serán designados para un período de cuatro años y se renovarán por mitades cada dos.<br>Art. 20. 3. Corresponde al Defensor del Pueblo hacer la designación de los Vocales, así como poner fin a sus funciones.<br>Art. 20. 5. Los Vocales del Consejo Asesor no percibirán retribuciones por el ejercicio de sus funciones salvo, en su caso, las que puedan corresponder en aplicación de la normativa sobre indemnizaciones por razón del servicio.",
+  "exp": "El proceso se inicia mediante convocatoria pública. La designación es del Defensor, caben indemnizaciones y se renuevan por mitades cada dos años.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "58-1",
+  "pz": "b-20",
+  "id": "14-316"
+ },
+ {
+  "lote": "d14",
+  "i": 58,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "12",
+    "ap": "5"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. El Defensor del Pueblo podrá recabar, el conocimiento, dirección o tratamiento de cualquier queja o investigación cuyo trámite corresponda a los Adjuntos. ¿A quién tendrá que oír el Defensor del Pueblo?:",
+  "opciones": [
+   "Al Secretario General.",
+   "A los Adjuntos.",
+   "A sus Asesores.",
+   "A la Junta de Coordinación y Régimen Interior."
+  ],
+  "correcta": 3,
+  "lila": "Art. 12.5 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "5. El Defensor del Pueblo podrá recabar, oída la Junta de Coordinación y Régimen Interior, el conocimiento, dirección o tratamiento de cualquier queja o investigación cuyo trámite corresponda a los Adjuntos.",
+  "exp": "Debe oír a la Junta de Coordinación y Régimen Interior.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "50-11-0",
+  "pz": "b-12",
+  "id": "14-317"
+ },
+ {
+  "lote": "d14",
+  "i": 59,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "12",
+    "ap": "4"
+   },
+   {
+    "n": "RDP",
+    "art": "12",
+    "ap": "3"
+   },
+   {
+    "n": "RDP",
+    "art": "12",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Respecto a los Adjuntos del Defensor del Pueblo, señale la opción CORRECTA:",
+  "opciones": [
+   "La admisión definitiva o el rechazo y, en su caso, la resolución última de las quejas formuladas corresponde acordarla, en todo caso, al Defensor del Pueblo.",
+   "El Adjunto en el que el Defensor del Pueblo delegue las funciones del Mecanismo Nacional de Prevención asumirá la presidencia de su Gabinete Técnico.",
+   "Sin perjuicio de lo establecido en el presente Reglamento, el Adjunto Segundo asumirá la coordinación de los servicios dependientes del Defensor del Pueblo, así como el despacho ordinario con el Secretario General. En su defecto, asumirá las expresadas funciones el Adjunto Primero.",
+   "Ninguna de las opciones es correcta."
+  ],
+  "correcta": 3,
+  "lila": "Art. 12.4 y Art. 12.3 y Art. 12.2 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "Art. 12. 4. La admisión definitiva o el rechazo y, en su caso, la resolución última de las quejas formuladas corresponde acordarla al Defensor del Pueblo o al Adjunto en quien delegue o que le sustituya.<br>Art. 12. 3. El Adjunto en el que el Defensor del Pueblo delegue las funciones del Mecanismo Nacional de Prevención asumirá la presidencia de su Consejo asesor.<br>Art. 12. 2. La delimitación de los respectivos ámbitos de funciones de los dos Adjuntos se llevará a cabo por el Defensor del Pueblo, poniéndose en conocimiento de la Comisión Mixta constituida en las Cortes Generales en relación con el citado Defensor. Para ello cada Adjunto se responsabilizará de las áreas que se le atribuyan. Sin perjuicio de lo establecido en el artículo 8 del presente Reglamento, el Adjunto Primero asumirá la coordinación de los servicios dependientes del Defensor del Pueblo, así como el despacho ordinario con el Secretario General. En su defecto, asumirá las expresadas funciones el Adjunto Segundo.",
+  "exp": "La resolución cabe también al Adjunto delegado o sustituto, la presidencia es la del Consejo Asesor y la coordinación es del Adjunto Primero.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "50-8",
+  "pz": "b-12",
+  "id": "14-318"
+ },
+ {
+  "lote": "d14",
+  "i": 60,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "26",
+    "ap": "1"
+   },
+   {
+    "n": "RDP",
+    "art": "26",
+    "ap": "2"
+   },
+   {
+    "n": "RDP",
+    "art": "26",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Respecto al Secretario General, señale la opción CORRECTA:",
+  "opciones": [
+   "La Oficina de Información, a cuyo frente se encontrará el Secretario General, informará a cuantas personas lo soliciten en relación con las competencias del Defensor del Pueblo, y orientará sobre la firma y medio de interponer una queja ante el mismo.",
+   "El Adjunto Primero, en cuanto responsable del Registro, informará al Adjunto segundo, del número y naturaleza de los escritos dirigidos a la Oficina del Defensor del Pueblo, a los efectos que proceda.",
+   "Bajo la directa responsabilidad de uno de los Asesores, se constituirá la Sección de Archivo.",
+   "Todos los escritos dirigidos al Defensor del Pueblo se recibirán a través de la Oficina de Registro, en donde se examinarán y clasificarán."
+  ],
+  "correcta": 3,
+  "lila": "Art. 26.1 y Art. 26.2 y Art. 26.3 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "Art. 26. 1. Dependiendo del Servicio de Régimen Interior, Estudio, Documentación y Publicaciones, existirá un Registro General y una Oficina de Información. Todos los escritos dirigidos al Defensor del Pueblo se recibirán a través de la Oficina de Registro, en donde se examinarán y clasificarán. El Secretario general, en cuanto responsable del Registro, informará al Adjunto Primero y, en su defecto, al Segundo, del número y naturaleza de los escritos dirigidos a la Oficina del Defensor del Pueblo, a los efectos que proceda.<br>Art. 26. 2. Bajo la directa responsabilidad del Secretario general, se constituirá la Sección de Archivo. Se adoptarán las medidas oportunas en orden a la protección y custodia de documentos reservados o secretos, de acuerdo con lo dispuesto por el artículo 22 de la Ley Orgánica y el artículo 30 de este Reglamento.<br>Art. 26. 3. La Oficina de Información, a cuyo frente se encontrará un Asesor, informará a cuantas personas lo soliciten en relación con las competencias del Defensor del Pueblo, y orientará sobre la firma y medio de interponer una queja ante el mismo. La biblioteca, en la que se incluyen los medios de reproducción de documentos, dependerá también de este Servicio.",
+  "exp": "Es literal el apartado 1. La Oficina de Información la dirige un Asesor, el responsable del Registro y del Archivo es el Secretario General.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "64-1",
+  "pz": "b-26",
+  "id": "14-319"
+ },
+ {
+  "lote": "d14",
+  "i": 61,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "23",
+    "ap": "1"
+   },
+   {
+    "n": "RDP",
+    "art": "8",
+    "ap": null
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Del Secretario general. De las siguientes competencias, ¿cuál NO le corresponde al Secretario general?:",
+  "opciones": [
+   "Dirigir los servicios dependientes de la Secretaría general.",
+   "Representar a la Institución.",
+   "Preparar y presentar a la Junta de Coordinación y Régimen Interior las propuestas de selección de los Asesores y demás personal, para su informe y posterior resolución por el Defensor del Pueblo.",
+   "Preparar y elevar a la Junta de Coordinación y Régimen Interior el anteproyecto de Presupuesto."
+  ],
+  "correcta": 1,
+  "lila": "Art. 23.1 y Art. 8 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "Art. 23. 1. Corresponderán al Secretario General las competencias siguientes: a) El gobierno y régimen disciplinario de todo el personal, ejerciendo las competencias no atribuidas específicamente al Defensor del Pueblo, los Adjuntos o la Junta de Coordinación y Régimen Interior. b) Dirigir los servicios dependientes de la Secretaría General. c) Preparar y presentar a la Junta de Coordinación y Régimen Interior las propuestas de selección de los Asesores y demás personal, para su informe y posterior resolución por el Defensor del Pueblo. d) Preparar y elevar a la Junta de Coordinación y Régimen Interior el anteproyecto de Presupuesto. e) Administrar los créditos para gastos del Presupuesto del Defensor del Pueblo. f) Redactar las actas y notificar los acuerdos de la Junta de Coordinación y Régimen Interior. g) Convocar, por indicación del Presidente, el Consejo Asesor del Mecanismo Nacional de Prevención y levantar acta de sus reuniones.<br>Art. 8. Además de las competencias básicas establecidas en la Ley Orgánica, corresponde al Defensor del Pueblo: a) Representar a la Institución. b) Proponer a los Adjuntos, a efecto de que la Comisión Mixta Congreso-Senado de relaciones con el Defensor del Pueblo otorgue su conformidad previa al nombramiento y cese de los mismos. c) Mantener relación directa con las Cortes Generales a través del Presidente del Congreso de los Diputados, y con ambas Cámaras a través de sus respectivos Presidentes. d) Mantener relación directa con el Presidente y Vicepresidentes del Gobierno, los Ministros y Secretarios de Estado y con los Delegados del Gobierno en las Comunidades Autónomas. e) Mantener relación directa con el Tribunal Constitucional y con el Consejo General del Poder Judicial, igualmente a través de sus Presidentes. f) Mantener relación directa con el Fiscal General del Estado. g) Mantener relación directa con los Presidentes de los Consejos Ejecutivos de las Comunidades Autónomas y con los órganos similares al Defensor del Pueblo que se constituyan en dichas Comunidades. h) En cuanto Mecanismo Nacional de Prevención, designar al Presidente del Consejo Asesor, de entre sus Adjuntos, así como a los Vocales que lo integran, de conformidad con el procedimiento establecido en el presente Reglamento. i) Convocar y fijar el orden del día de las reuniones de la Junta de Coordinación y Régimen Interior y dirigir sus deliberaciones. j) Establecer la plantilla y proceder al nombramiento y cese del Secretario General y del personal al servicio de la Institución. k) Aprobar, de acuerdo con las directrices generales fijadas por las Mesas del Congreso y del Senado, el proyecto de presupuesto de la Institución y acordar su remisión al Presidente del Congreso, para su aprobación definitiva por las citadas Mesas e incorporación a los presupuestos de las Cortes Generales. l) Fijar las directrices para la ejecución del presupuesto. m) Ejercer la potestad disciplinaria. n) Aprobar las bases para la selección de personal y la contratación de obras y suministros, con arreglo a lo establecido en los artículos 31 y 42 del presente Reglamento. ñ) Aprobar las instrucciones de orden interno que se dicten para mejor ordenación de los servicios. o) Supervisar el funcionamiento de la Institución.",
+  "exp": "Representar a la Institución corresponde al Defensor del Pueblo.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "46-1",
+  "pz": "b-23",
+  "id": "14-320"
+ },
+ {
+  "lote": "d14",
+  "i": 62,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "22",
+    "ap": null
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. ¿Cuáles son funciones del Consejo Asesor del Mecanismo Nacional de Prevención?:",
+  "opciones": [
+   "Elaborar protocolos para la mejora de los programas de visita y para el seguimiento de las mismas.",
+   "Realizar propuestas sobre visitas a lugares donde se hallen personas privadas de libertad.",
+   "Elaborar programas de formación y cursos de especialización en materia de prevención de la tortura y de los tratos o penas crueles, inhumanos o degradantes.",
+   "Autorizar los informes que elabore el Mecanismo Nacional de Prevención y el Subcomité para la Prevención de la Tortura."
+  ],
+  "correcta": 1,
+  "lila": "Art. 22 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "Serán funciones del Consejo Asesor del Mecanismo Nacional de Prevención las siguientes: a) Realizar propuestas sobre visitas a lugares donde se hallen personas privadas de libertad. b) Realizar propuestas para la mejora de los protocolos de visita y para el seguimiento de las mismas. c) Evacuar los informes que el Defensor del Pueblo le solicite sobre la normativa de relevancia para la situación de las personas privadas de libertad. d) Proponer programas de formación y cursos de especialización en materia de prevención de la tortura y de los tratos o penas crueles, inhumanos o degradantes. e) Realizar el seguimiento de los informes que se elaboren por el Mecanismo Nacional de Prevención y por el Subcomité para la Prevención de la Tortura. f) Aquellos otros asuntos que se sometan a su consideración.",
+  "exp": "Es literal la letra a). El Consejo propone y hace seguimiento; no elabora protocolos o programas ni autoriza informes.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "60-1",
+  "pz": "b-22",
+  "id": "14-321"
+ },
+ {
+  "lote": "d14",
+  "i": 63,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "12",
+    "ap": "2"
+   },
+   {
+    "n": "RDP",
+    "art": "12",
+    "ap": "4"
+   },
+   {
+    "n": "RDP",
+    "art": "12",
+    "ap": "5"
+   },
+   {
+    "n": "RDP",
+    "art": "12",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Respecto a los Adjuntos del Defensor del Pueblo, señale la opción INCORRECTA:",
+  "opciones": [
+   "El Adjunto Segundo asumirá la coordinación de los servicios dependientes del Defensor del Pueblo, así como el despacho ordinario con el Secretario General.",
+   "La admisión definitiva o el rechazo y, en su caso, la resolución última de las quejas formuladas corresponde acordarla al Defensor del Pueblo o al Adjunto en quien delegue o que le sustituya.",
+   "El Defensor del Pueblo podrá recabar, oída la Junta de Coordinación y Régimen Interior, el conocimiento, dirección o tratamiento de cualquier queja o investigación cuyo trámite corresponda a los Adjuntos.",
+   "El Adjunto en el que el Defensor del Pueblo delegue las funciones del Mecanismo Nacional de Prevención asumirá la presidencia de su Consejo asesor."
+  ],
+  "correcta": 0,
+  "lila": "Art. 12.2 y Art. 12.4 y Art. 12.5 y Art. 12.3 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "Art. 12. 2. La delimitación de los respectivos ámbitos de funciones de los dos Adjuntos se llevará a cabo por el Defensor del Pueblo, poniéndose en conocimiento de la Comisión Mixta constituida en las Cortes Generales en relación con el citado Defensor. Para ello cada Adjunto se responsabilizará de las áreas que se le atribuyan. Sin perjuicio de lo establecido en el artículo 8 del presente Reglamento, el Adjunto Primero asumirá la coordinación de los servicios dependientes del Defensor del Pueblo, así como el despacho ordinario con el Secretario General. En su defecto, asumirá las expresadas funciones el Adjunto Segundo.<br>Art. 12. 4. La admisión definitiva o el rechazo y, en su caso, la resolución última de las quejas formuladas corresponde acordarla al Defensor del Pueblo o al Adjunto en quien delegue o que le sustituya.<br>Art. 12. 5. El Defensor del Pueblo podrá recabar, oída la Junta de Coordinación y Régimen Interior, el conocimiento, dirección o tratamiento de cualquier queja o investigación cuyo trámite corresponda a los Adjuntos.<br>Art. 12. 3. El Adjunto en el que el Defensor del Pueblo delegue las funciones del Mecanismo Nacional de Prevención asumirá la presidencia de su Consejo asesor.",
+  "exp": "La coordinación de los servicios la asume el Adjunto Primero y solo en su defecto el Segundo.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "50-8",
+  "pz": "b-12",
+  "id": "14-322"
+ },
+ {
+  "lote": "d14",
+  "i": 64,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "36",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Régimen disciplinario. Respecto a la prescripción de las faltas, señale la opción CORRECTA:",
+  "opciones": [
+   "Las faltas leves prescribirán a los dos meses; las graves, a los seis meses, y las muy graves, al año.",
+   "Las faltas leves prescribirán a los tres meses; las graves, a los seis meses, y las muy graves, al año.",
+   "Las faltas leves prescribirán a los tres meses; las graves, al año, y las muy graves, a los tres años.",
+   "Las faltas leves prescribirán a los seis meses; las graves, al año, y las muy graves, a los tres años."
+  ],
+  "correcta": 0,
+  "lila": "Art. 36.3 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "3. Las faltas leves prescribirán a los dos meses; las graves, a los seis meses, y las muy graves, al año. Los mismos plazos se aplicarán a la prescripción de las sanciones, contados desde el día en que hayan adquirido firmeza las resoluciones que las impongan o en que se quebrantase su cumplimiento.",
+  "exp": "Dos meses las leves, seis meses las graves y un año las muy graves.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "74-2-0",
+  "pz": "b-36",
+  "id": "14-323"
+ },
+ {
+  "lote": "d14",
+  "i": 65,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "2",
+    "ap": "2"
+   },
+   {
+    "n": "RDP",
+    "art": "2",
+    "ap": "1"
+   },
+   {
+    "n": "RDP",
+    "art": "2",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Respecto al Defensor del Pueblo, señale la opción INCORRECTA:",
+  "opciones": [
+   "Gozará de inviolabilidad y no podrá ser detenido, expedientado, multado, perseguido o juzgado en razón a las opiniones que formule o los actos que realice en el ejercicio de las competencias propias de su cargo.",
+   "La decisión sobre la inculpación, prisión, procesamiento y juicio corresponde exclusivamente a la Sala de lo Penal de la Audiencia Nacional.",
+   "La decisión sobre la inculpación, prisión, procesamiento y juicio corresponde exclusivamente a la Sala de lo Penal del Tribunal Supremo.",
+   "Los Adjuntos del Defensor del Pueblo en el cumplimiento de sus funciones gozarán de inviolabilidad y no podrán ser detenidos, expedientados, multados, perseguidos o juzgados en razón a las opiniones que formulen o los actos que realicen en el ejercicio de las competencias propias de su cargo."
+  ],
+  "correcta": 1,
+  "lila": "Art. 2.2 y Art. 2.1 y Art. 2.3 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "Art. 2. 2. En los demás casos, y mientras permanezca en el ejercicio de sus funciones, el Defensor del Pueblo no podrá ser detenido sino en caso de flagrante delito. La decisión sobre la inculpación, prisión, procesamiento y juicio corresponde exclusivamente a la Sala de lo Penal del Tribunal Supremo.<br>Art. 2. 1. El Defensor del Pueblo gozará de inviolabilidad y no podrá ser detenido, expedientado, multado, perseguido o juzgado en razón a las opiniones que formule o los actos que realice en el ejercicio de las competencias propias de su cargo.<br>Art. 2. 3. Las anteriores reglas serán aplicables a los Adjuntos del Defensor del Pueblo en el cumplimiento de sus funciones.",
+  "exp": "La decisión corresponde a la Sala de lo Penal del Tribunal Supremo, no a la de la Audiencia Nacional.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "40-2-0",
+  "pz": "b-2",
+  "id": "14-324"
+ },
+ {
+  "lote": "d14",
+  "i": 66,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "24",
+    "ap": null
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Del Secretario General. ¿En qué servicios estará estructurada la Secretaria General?:",
+  "opciones": [
+   "En tres servicios: el Régimen Económico, el de Régimen Interior, Estudios, Documentación y Publicaciones y el Régimen de Habilitación.",
+   "En tres servicios: el Régimen de Asuntos Económicos, el Régimen Contabilidad y el Régimen de Habilitación.",
+   "En dos servicios: el de Régimen Económico y el de Régimen Interior, Estudios, Documentación y Publicaciones.",
+   "En dos servicios: el Régimen de Asuntos Económicos y el Régimen Contabilidad."
+  ],
+  "correcta": 2,
+  "lila": "Art. 24 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "La Secretaría General estará estructurada en dos servicios: el de Régimen Económico y el de Régimen Interior, Estudios, Documentación y Publicaciones. Un Asesor podrá auxiliar en sus funciones al Secretario general.",
+  "exp": "Son dos servicios: Régimen Económico y Régimen Interior, Estudios, Documentación y Publicaciones.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "62-0-0",
+  "pz": "b-24",
+  "id": "14-325"
+ },
+ {
+  "lote": "d14",
+  "i": 67,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "10",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. ¿A quién le corresponde organizar y dirigir la Secretaría particular del Defensor del Pueblo, realizar los estudios e informes que se le encomienden y ejercer las funciones de protocolo?:",
+  "opciones": [
+   "Al Gabinete Técnico.",
+   "Al Secretario General.",
+   "Al Adjunto en quien él delegue.",
+   "A uno de sus asesores."
+  ],
+  "correcta": 0,
+  "lila": "Art. 10.2 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "2. Corresponde al Gabinete Técnico organizar y dirigir la Secretaría particular del Defensor del Pueblo, realizar los estudios e informes que se le encomienden y ejercer las funciones de protocolo.",
+  "exp": "Son cometidos del Gabinete Técnico.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "48-1",
+  "pz": "b-10",
+  "id": "14-326"
+ },
+ {
+  "lote": "d14",
+  "i": 68,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "21",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. ¿Con qué periodicidad se reunirá el Consejo Asesor del Mecanismo Nacional de Prevención?:",
+  "opciones": [
+   "Una vez al trimestre.",
+   "Al menos, dos veces al año.",
+   "Al menos, dos veces al semestre.",
+   "Anualmente."
+  ],
+  "correcta": 1,
+  "lila": "Art. 21.1 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "1. El Consejo Asesor del Mecanismo Nacional de Prevención se reunirá, al menos, dos veces al año.",
+  "exp": "Al menos dos veces al año.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "59-0-0",
+  "pz": "b-21",
+  "id": "14-327"
+ },
+ {
+  "lote": "d14",
+  "i": 69,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "38",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Régimen disciplinario. ¿Solo por quién podrá imponerse la sanción de suspensión y de separación del servicio?:",
+  "opciones": [
+   "Por el Secretario general.",
+   "Por el Defensor del Pueblo.",
+   "Por el Defensor del Pueblo o el Adjunto quien le sustituya.",
+   "Por el máximo responsable de la Institución a la que pertenezca el presunto responsable."
+  ],
+  "correcta": 1,
+  "lila": "Art. 38.3 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "3. La incoación del expediente y la imposición de las sanciones corresponden al Secretario general. No obstante, las sanciones de suspensión y de separación del servicio sólo podrán imponerse por el Defensor del Pueblo.",
+  "exp": "La suspensión y la separación solo las impone el Defensor del Pueblo.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "76-2-0",
+  "pz": "b-38",
+  "id": "14-328"
+ },
+ {
+  "lote": "d14",
+  "i": 70,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "31",
+    "ap": "4"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. El personal que no reúna las condiciones de funcionario de carrera de las Administraciones públicas, ¿qué carácter tendrá?:",
+  "opciones": [
+   "Personal laboral.",
+   "Funcionario eventual.",
+   "Funcionario temporal.",
+   "Funcionario interino."
+  ],
+  "correcta": 1,
+  "lila": "Art. 31.4 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "4. El resto del personal que no reúna las condiciones de funcionario de carrera de las Administraciones públicas tendrá el carácter de funcionario eventual al servicio del Defensor del Pueblo.",
+  "exp": "Funcionario eventual al servicio del Defensor del Pueblo.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "69-3",
+  "pz": "b-31",
+  "id": "14-329"
+ },
+ {
+  "lote": "d14",
+  "i": 71,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "26",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Del Secretario general. ¿Bajo la directa responsabilidad de quién se constituirá la Sección de Archivo?:",
+  "opciones": [
+   "De Adjunto segundo.",
+   "Del Defensor del Pueblo.",
+   "Del Adjunto primero.",
+   "Del Secretario general."
+  ],
+  "correcta": 3,
+  "lila": "Art. 26.2 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "2. Bajo la directa responsabilidad del Secretario general, se constituirá la Sección de Archivo. Se adoptarán las medidas oportunas en orden a la protección y custodia de documentos reservados o secretos, de acuerdo con lo dispuesto por el artículo 22 de la Ley Orgánica y el artículo 30 de este Reglamento.",
+  "exp": "Bajo la responsabilidad del Secretario general.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "64-3-0",
+  "pz": "b-26",
+  "id": "14-330"
+ },
+ {
+  "lote": "d14",
+  "i": 72,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "1",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Disposiciones generales. ¿Quién ejercerá las funciones de Mecanismo Nacional de Prevención de la Tortura, previstas en el Protocolo facultativo de la Convención contra la tortura y otros tratos o penas crueles, inhumanos o degradantes, y dará cuenta de su actividad a las Cortes Generales y al Subcomité para la Prevención de la Tortura de la Organización de las Naciones Unidas?:",
+  "opciones": [
+   "La Comisión mixta Congreso-Senado de relaciones con el Defensor del Pueblo.",
+   "El Asesor en el que el defensor del pueblo delegue.",
+   "El Adjunto en el que el defensor del pueblo delegue.",
+   "El Defensor del Pueblo."
+  ],
+  "correcta": 3,
+  "lila": "Art. 1.2 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "2. El Defensor del Pueblo ejercerá las funciones de Mecanismo Nacional de Prevención de la Tortura, previstas en el Protocolo facultativo de la Convención contra la tortura y otros tratos o penas crueles, inhumanos o degradantes, hecho en Nueva York el 18 de diciembre de 2002, y dará cuenta de su actividad a las Cortes Generales y al Subcomité para la Prevención de la Tortura de la Organización de las Naciones Unidas.",
+  "exp": "Las funciones de Mecanismo Nacional de Prevención las ejerce el Defensor del Pueblo.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "39-1",
+  "pz": "b-1",
+  "id": "14-331"
+ },
+ {
+  "lote": "d14",
+  "i": 73,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "22",
+    "ap": null
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. De las siguientes opciones, ¿cuál NO es una función del Consejo Asesor del Mecanismo Nacional de Prevención?:",
+  "opciones": [
+   "Evacuar los informes que el Defensor del Pueblo le solicite sobre la normativa de relevancia para la situación de las personas privadas de libertad.",
+   "Proponer programas de formación y cursos de especialización en materia de prevención de la tortura y de los tratos o penas crueles, inhumanos o degradantes.",
+   "Realizar visitas a lugares donde se pudieran encontrar personas privadas de libertad.",
+   "Realizar el seguimiento de los informes que se elaboren por el Mecanismo Nacional de Prevención y por el Subcomité para la Prevención de la Tortura."
+  ],
+  "correcta": 2,
+  "lila": "Art. 22 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "Serán funciones del Consejo Asesor del Mecanismo Nacional de Prevención las siguientes: a) Realizar propuestas sobre visitas a lugares donde se hallen personas privadas de libertad. b) Realizar propuestas para la mejora de los protocolos de visita y para el seguimiento de las mismas. c) Evacuar los informes que el Defensor del Pueblo le solicite sobre la normativa de relevancia para la situación de las personas privadas de libertad. d) Proponer programas de formación y cursos de especialización en materia de prevención de la tortura y de los tratos o penas crueles, inhumanos o degradantes. e) Realizar el seguimiento de los informes que se elaboren por el Mecanismo Nacional de Prevención y por el Subcomité para la Prevención de la Tortura. f) Aquellos otros asuntos que se sometan a su consideración.",
+  "exp": "El Consejo Asesor propone visitas; no las realiza.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "60-3-0",
+  "pz": "b-22",
+  "id": "14-332"
+ },
+ {
+  "lote": "d14",
+  "i": 74,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "23",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Del Secretario General. En caso de vacante, ausencia o enfermedad, ¿por quién será sustituido interinamente el Secretario General?:",
+  "opciones": [
+   "Por el Asesor que designe el Defensor del Pueblo, oída la Junta de Coordinación y Régimen Interior.",
+   "Por el Director que designe el Defensor del Pueblo, oída la Junta de Coordinación y Régimen Interior.",
+   "Por el Adjunto que designe el Defensor del Pueblo, oída la Junta de Coordinación y Régimen Interior.",
+   "Por el Vicesecretario que designe el Defensor del Pueblo, oída la Junta de Coordinación y Régimen Interior."
+  ],
+  "correcta": 1,
+  "lila": "Art. 23.2 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "2. En caso de vacante, ausencia o enfermedad, el Secretario General será sustituido interinamente por el Director que designe el Defensor del Pueblo, oída la Junta de Coordinación y Régimen Interior.",
+  "exp": "Le sustituye el Director que designe el Defensor, oída la Junta.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "61-8-0",
+  "pz": "b-23",
+  "id": "14-333"
+ },
+ {
+  "lote": "d14",
+  "i": 75,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "3",
+    "ap": "2"
+   },
+   {
+    "n": "RDP",
+    "art": "3",
+    "ap": "1"
+   },
+   {
+    "n": "RDP",
+    "art": "5",
+    "ap": "1"
+   },
+   {
+    "n": "RDP",
+    "art": "5",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Disposiciones generales. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Las funciones rectoras y administrativas de la institución del Defensor del Pueblo corresponden a su titular y a los Adjuntos en el ámbito de sus respectivas competencias.",
+   "Los Adjuntos son directamente responsables de su gestión ante el Defensor del Pueblo y ante las Cortes Generales.",
+   "Para el ejercicio de sus funciones el Defensor del Pueblo estará asistido por una Junta de Coordinación y Régimen Interior.",
+   "El Defensor del Pueblo únicamente es responsable de su gestión ante las Cortes Generales."
+  ],
+  "correcta": 1,
+  "lila": "Art. 3.2 y Art. 3.1 y Art. 5.1 y Art. 5.2 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "Art. 3. 2. Los Adjuntos son directamente responsables de su gestión ante el Defensor del Pueblo y ante la Comisión mixta Congreso-Senado de relaciones con el Defensor del Pueblo.<br>Art. 3. 1. El Defensor del Pueblo únicamente es responsable de su gestión ante las Cortes Generales.<br>Art. 5. 1. Las funciones rectoras y administrativas de la institución del Defensor del Pueblo corresponden a su titular y a los Adjuntos en el ámbito de sus respectivas competencias.<br>Art. 5. 2. Para el ejercicio de sus funciones el Defensor del Pueblo estará asistido por una Junta de Coordinación y Régimen Interior.",
+  "exp": "Los Adjuntos responden ante el Defensor del Pueblo y la Comisión Mixta, no ante las Cortes Generales.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "41-1-0",
+  "pz": "b-3",
+  "id": "14-334"
+ },
+ {
+  "lote": "d14",
+  "i": 76,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "10",
+    "ap": "1"
+   },
+   {
+    "n": "RDP",
+    "art": "10",
+    "ap": "2"
+   },
+   {
+    "n": "RDP",
+    "art": "10",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Respecto al Defensor del Pueblo, señale la opción CORRECTA:",
+  "opciones": [
+   "El Defensor del Pueblo podrá estar asistido por un Gabinete Técnico, bajo la dirección de uno de los Asesores que designará y cesará libremente.",
+   "Corresponde al Gabinete Técnico organizar y dirigir la Secretaría particular del Defensor del Pueblo, realizar los estudios e informes que se le encomienden y ejercer las funciones de protocolo.",
+   "El Defensor del Pueblo podrá establecer un Gabinete de Prensa e Información bajo su inmediata dependencia o del Adjunto en quien él delegue, y cualquier otro órgano de asistencia que considere necesario para el ejercicio de sus funciones.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 10.1 y Art. 10.2 y Art. 10.3 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "Art. 10. 1. El Defensor del Pueblo podrá estar asistido por un Gabinete Técnico, bajo la dirección de uno de los Asesores que designará y cesará libremente.<br>Art. 10. 2. Corresponde al Gabinete Técnico organizar y dirigir la Secretaría particular del Defensor del Pueblo, realizar los estudios e informes que se le encomienden y ejercer las funciones de protocolo.<br>Art. 10. 3. El Defensor del Pueblo podrá establecer un Gabinete de Prensa e Información bajo su inmediata dependencia o del Adjunto en quien él delegue, y cualquier otro órgano de asistencia que considere necesario para el ejercicio de sus funciones.",
+  "exp": "Las tres reproducen el artículo 10.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "48-2",
+  "pz": "b-10",
+  "id": "14-335"
+ },
+ {
+  "lote": "d14",
+  "i": 77,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "13",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Los Adjuntos del Defensor del Pueblo. ¿Por quién serán propuestos los Adjuntos del Defensor del Pueblo?:",
+  "opciones": [
+   "Por el Defensor del Pueblo a través del Presidente del Congreso, a efectos de que la Comisión mixta Congreso-Senado encargada de relacionarse con el Defensor del Pueblo otorgue su conformidad previa al nombramiento.",
+   "Por el Defensor del Pueblo a través de las Cortes Generales, a efectos de que la Comisión mixta Congreso-Senado encargada de relacionarse con el Defensor del Pueblo otorgue su conformidad previa al nombramiento.",
+   "Por el Defensor del Pueblo a través de la Comisión mixta Congreso-Senado encargada de relacionarse con el Defensor del Pueblo, a efectos de que las Cortes Generales otorgue su conformidad previa al nombramiento.",
+   "Por el Defensor del Pueblo a través de la Comisión mixta Congreso-Senado encargada de relacionarse con el Defensor del Pueblo, a efectos de que el Congreso otorgue su conformidad previa al nombramiento."
+  ],
+  "correcta": 0,
+  "lila": "Art. 13.1 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "1. Los Adjuntos serán propuestos por el Defensor del Pueblo a través del Presidente del Congreso, a efectos de que la Comisión mixta Congreso-Senado encargada de relacionarse con el Defensor del Pueblo otorgue su conformidad previa al nombramiento.",
+  "exp": "Los propone el Defensor a través del Presidente del Congreso para la conformidad de la Comisión Mixta.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "51-0-0",
+  "pz": "b-13",
+  "id": "14-336"
+ },
+ {
+  "lote": "d14",
+  "i": 78,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "18",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. De la Junta de Coordinación y Régimen Interior. Para el cumplimiento de su función la Junta de Coordinación y Régimen Interior tendrá las competencias de... Señale la opción INCORRECTA:",
+  "opciones": [
+   "Conocer e informar sobre la posible interposición de los recursos de amparo e inconstitucionalidad ante el Tribunal Constitucional.",
+   "Informar sobre las candidaturas a Vocales del Consejo Asesor del Mecanismo Nacional de Prevención.",
+   "Conocer e informar el nombramiento y cese de los Adjuntos.",
+   "Deliberar acerca de las propuestas de obras, servicios y suministros."
+  ],
+  "correcta": 2,
+  "lila": "Art. 18.1 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "1. Para el cumplimiento de su función la Junta de Coordinación y Régimen Interior tendrá las siguientes competencias: a) Informar las cuestiones que afecten a la determinación de la plantilla, así como al nombramiento y cese del personal al servicio de la Institución. b) Conocer e informar sobre la posible interposición de los recursos de amparo e inconstitucionalidad ante el Tribunal Constitucional. c) Conocer e informar cuantos asuntos correspondan a la elaboración del proyecto de presupuesto y de su ejecución, así como de la liquidación del mismo formulada por el Secretario General, antes de su remisión por el Defensor del Pueblo a las Cortes Generales. d) Deliberar acerca de las propuestas de obras, servicios y suministros. e) Asistir al Defensor del Pueblo en el ejercicio de sus competencias en materia de personal y económico-financiera. f) Cooperar con el Defensor del Pueblo en la labor de coordinación de la actividad de las distintas áreas y en la mejor ordenación de los servicios. g) Conocer los proyectos de informes que deben elevarse a las Cortes Generales o al Subcomité para la Prevención de la tortura de la Organización de las Naciones Unidas y asistir al Defensor del Pueblo en la dirección y aprobación de los mismos. h) Conocer e informar el nombramiento y cese del Secretario General. i) Informar sobre las candidaturas a Vocales del Consejo Asesor del Mecanismo Nacional de Prevención. j) Informar y asesorar sobre el proyecto de reforma del presente Reglamento. k) Asesorar al Defensor del Pueblo sobre cuantas cuestiones aquél considere oportuno someter a su consideración.",
+  "exp": "La Junta conoce e informa el nombramiento y cese del Secretario General, no de los Adjuntos.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "56-8",
+  "pz": "b-18",
+  "id": "14-337"
+ },
+ {
+  "lote": "d14",
+  "i": 79,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "19",
+    "ap": "3"
+   },
+   {
+    "n": "RDP",
+    "art": "19",
+    "ap": "4"
+   },
+   {
+    "n": "RDP",
+    "art": "19",
+    "ap": "6"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Consejo Asesor del Mecanismo Nacional de Prevención de la Tortura. Respecto al Consejo Asesor, señale la opción CORRECTA:",
+  "opciones": [
+   "El Defensor del Pueblo asumirá la Presidencia del Consejo Asesor y será sustituido por el Adjunto Segundo en caso de ausencia o vacante.",
+   "Actuará como secretario el Adjunto en quien delegue dicha función el Defensor del Pueblo.",
+   "Ninguna de las opciones es correcta.",
+   "Los Vocales serán designados entre personas que se encuentren en el pleno disfrute de sus derechos políticos, con reconocida trayectoria en la defensa de los Derechos Humanos o en los ámbitos relacionados con el tratamiento a personas privadas de libertad por causas penales."
+  ],
+  "correcta": 2,
+  "lila": "Art. 19.3 y Art. 19.4 y Art. 19.6 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "Art. 19. 3. El Adjunto en el que el Defensor del Pueblo delegue las funciones del Mecanismo Nacional de Prevención de la Tortura asumirá la Presidencia del Consejo y será sustituido por el otro Adjunto en caso de ausencia o vacante.<br>Art. 19. 4. Los Vocales serán designados entre personas mayores de edad, que se encuentren en el pleno disfrute de sus derechos civiles y políticos, con reconocida trayectoria en la defensa de los Derechos Humanos o en los ámbitos relacionados con el tratamiento a personas privadas de libertad por cualquier causa.<br>Art. 19. 6. Actuará como secretario el Secretario General de la Institución.",
+  "exp": "La presidencia es del Adjunto delegado, el secretario es el Secretario General y los vocales requieren derechos civiles y políticos con trayectoria sobre privados de libertad por cualquier causa.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "57-2-0",
+  "pz": "b-19",
+  "id": "14-338"
+ },
+ {
+  "lote": "d14",
+  "i": 80,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "20",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Consejo Asesor del Mecanismo Nacional de Prevención de la Tortura. ¿Dentro de qué plazo se recibirán las candidaturas para cubrir los puestos a Vocales que se elegirán de entre las candidaturas que, a título personal o en representación de organizaciones o asociaciones representativas de la sociedad civil se presenten al Defensor del Pueblo?:",
+  "opciones": [
+   "Dentro de los 10 días hábiles siguientes a la publicación de la convocatoria.",
+   "Dentro de los 15 días naturales siguientes a la publicación de la convocatoria.",
+   "Dentro de los 10 días naturales siguientes a la publicación de la convocatoria.",
+   "Dentro de los 15 días hábiles siguientes a la publicación de la convocatoria."
+  ],
+  "correcta": 1,
+  "lila": "Art. 20.2 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "2. El proceso de designación se iniciará mediante convocatoria pública. Las candidaturas para cubrir los puestos de Vocales a que se refiere el inciso e) del párrafo quinto del artículo 19 se recibirán dentro de los 15 días naturales siguientes a la publicación de la convocatoria y deberán reunir los requisitos formales establecidos en la misma.",
+  "exp": "Quince días naturales siguientes a la publicación de la convocatoria.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "58-1",
+  "pz": "b-20",
+  "id": "14-339"
+ },
+ {
+  "lote": "d14",
+  "i": 82,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "26",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. En cuanto responsable del Registro, ¿quiénes informarán al Adjunto Primero y, en su defecto, al Segundo, del número y naturaleza de los escritos dirigidos a la Oficina del Defensor del Pueblo, a los efectos que proceda?:",
+  "opciones": [
+   "El Vocal designado como Secretario.",
+   "El Asesor que se encuentra al frente de la Oficina de Información.",
+   "El Asesor que se encuentra al frente del Registro General.",
+   "El Secretario general."
+  ],
+  "correcta": 3,
+  "lila": "Art. 26.1 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "1. Dependiendo del Servicio de Régimen Interior, Estudio, Documentación y Publicaciones, existirá un Registro General y una Oficina de Información. Todos los escritos dirigidos al Defensor del Pueblo se recibirán a través de la Oficina de Registro, en donde se examinarán y clasificarán. El Secretario general, en cuanto responsable del Registro, informará al Adjunto Primero y, en su defecto, al Segundo, del número y naturaleza de los escritos dirigidos a la Oficina del Defensor del Pueblo, a los efectos que proceda.",
+  "exp": "Informa el Secretario general como responsable del Registro.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "64-2",
+  "pz": "b-26",
+  "id": "14-340"
+ },
+ {
+  "lote": "d14",
+  "i": 83,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "30",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Presentación, instrucción e investigación de las quejas. ¿Quiénes tendrán conocimiento de los documentos clasificados oficialmente como secretos o reservados?:",
+  "opciones": [
+   "Unicamente el Defensor del Pueblo y los Adjuntos.",
+   "Unicamente el Defensor del Pueblo y, en su caso, los Adjuntos, el Secretario general y los Asesores.",
+   "Unicamente el Defensor del Pueblo.",
+   "Unicamente el Defensor del Pueblo y, en su caso, los Adjuntos y el Secretario general."
+  ],
+  "correcta": 3,
+  "lila": "Art. 30.1 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "1. Únicamente el Defensor del Pueblo y, en su caso, los Adjuntos y el Secretario general tendrán conocimiento de los documentos clasificados oficialmente como secretos o reservados.",
+  "exp": "Solo el Defensor y, en su caso, los Adjuntos y el Secretario general.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "68-0",
+  "pz": "b-30",
+  "id": "14-341"
+ },
+ {
+  "lote": "d14",
+  "i": 84,
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "38",
+    "ap": "1"
+   },
+   {
+    "n": "RDP",
+    "art": "37",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Régimen disciplinario. Respecto a las sanciones por faltas leves, señale la opción INCORRECTA:",
+  "opciones": [
+   "Serán sanciones por faltas leves, las de apercibimiento y suspensión de uno a diez días de empleo y remuneración.",
+   "En las sanciones por faltas leves deberá oírse en todo caso al presunto infractor.",
+   "Las sanciones por faltas leves se impondrán por el superior jerárquico del funcionario.",
+   "La instrucción del expediente sancionador por faltas leves será comunicado en todo caso al presenta infractor."
+  ],
+  "correcta": 3,
+  "lila": "Art. 38.1 y Art. 37.1 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "Art. 38. 1. Las sanciones por faltas leves se impondrán por el superior jerárquico del funcionario, no darán lugar a instrucción de expediente, pero deberá oírse en todo caso al presunto infractor.<br>Art. 37. 1. Las sanciones se impondrán y graduarán de acuerdo con la mayor o menor gravedad de la falta, y serán las siguientes: a) Por faltas leves, las de apercibimiento y suspensión de uno a diez días de empleo y remuneración. b) Por faltas graves, suspensión de empleo y remuneración de hasta seis meses de duración. c) Por faltas muy graves, suspensión de empleo y remuneración o separación del servicio de seis meses a seis años.",
+  "exp": "Las faltas leves no dan lugar a instrucción de expediente.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "76-0",
+  "pz": "b-38",
+  "id": "14-342"
+ },
+ {
+  "lote": "d14",
+  "i": 85,
+  "v": "v06",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "26",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Del Secretario General. ¿De quién dependerá el Registro General y la Oficina de Información?:",
+  "opciones": [
+   "Servicio de Régimen de Asuntos Económicos y el Régimen Contabilidad.",
+   "Servicio de Personal y Asuntos Generales.",
+   "Servicio de Régimen Interior, Estudios, Documentación y Publicaciones.",
+   "Servicio de Régimen Económico."
+  ],
+  "correcta": 2,
+  "lila": "Art. 26.1 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "1. Dependiendo del Servicio de Régimen Interior, Estudio, Documentación y Publicaciones, existirá un Registro General y una Oficina de Información. Todos los escritos dirigidos al Defensor del Pueblo se recibirán a través de la Oficina de Registro, en donde se examinarán y clasificarán. El Secretario general, en cuanto responsable del Registro, informará al Adjunto Primero y, en su defecto, al Segundo, del número y naturaleza de los escritos dirigidos a la Oficina del Defensor del Pueblo, a los efectos que proceda.",
+  "exp": "Dependen del Servicio de Régimen Interior, Estudios, Documentación y Publicaciones.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "64-0-0",
+  "pz": "b-26",
+  "id": "14-343"
+ },
+ {
+  "lote": "d14",
+  "i": 86,
+  "v": "v06",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "12",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. De las siguientes competencias, ¿cuál NO le corresponde a los Adjuntos del Defensor del Pueblo?:",
+  "opciones": [
+   "Colaborar con el Defensor del Pueblo en el ejercicio de sus funciones como Mecanismo Nacional de Prevención.",
+   "Ejercitar las funciones del Defensor del Pueblo en los casos de delegación y sustitución previstos en la Ley Orgánica.",
+   "Colaborar con el Defensor del Pueblo en las relaciones con las Cortes Generales y la Comisión Mixta en ellas constituida al efecto y en la supervisión de las actividades de las Comunidades Autónomas y, dentro de ellas, de la coordinación con los órganos similares que ejerzan sus funciones en este ámbito.",
+   "Aprobar el borrador de informe anual y los de los demás informes que deban elevarse a las Cortes Generales o al Subcomité para la Prevención de la Tortura."
+  ],
+  "correcta": 3,
+  "lila": "Art. 12.1 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "1. Corresponderán a los Adjuntos del Defensor del Pueblo las siguientes competencias: a) Ejercitar las funciones del Defensor del Pueblo en los casos de delegación y sustitución previstos en la Ley Orgánica. b) Dirigir la tramitación, comprobación e investigación de las quejas formuladas y de las actuaciones que se inicien de oficio, proponiendo, en su caso, al Defensor del Pueblo, la admisión a trámite o rechazo de las mismas y las resoluciones que se estimen procedentes, y llevando a cabo las actuaciones, comunicaciones y notificaciones pertinentes. c) Colaborar con el Defensor del Pueblo en las relaciones con las Cortes Generales y la Comisión Mixta en ellas constituida al efecto y en la supervisión de las actividades de las Comunidades Autónomas y, dentro de ellas, de la coordinación con los órganos similares que ejerzan sus funciones en este ámbito. d) Colaborar con el Defensor del Pueblo en el ejercicio de sus funciones como Mecanismo Nacional de Prevención. e) Preparar y proponer al Defensor del Pueblo el borrador de informe anual y los de los demás informes que deban elevarse a las Cortes Generales o al Subcomité para la Prevención de la Tortura. f) Asumir las restantes funciones que se le encomiendan en las leyes y disposiciones reglamentarias vigentes.",
+  "exp": "Los Adjuntos preparan y proponen el borrador de informe anual; no lo aprueban.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "50-5",
+  "pz": "b-12",
+  "id": "14-344"
+ },
+ {
+  "lote": "d14",
+  "i": 88,
+  "v": "v06",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "30",
+    "ap": "5"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. La referencia a documentos reservados en los informes al Congreso y al Senado, ¿por quién será prudentemente apreciada?:",
+  "opciones": [
+   "Por el Defensor del Pueblo.",
+   "Todas las opciones son correctas.",
+   "Por el Secretario General.",
+   "Por los Adjuntos."
+  ],
+  "correcta": 0,
+  "lila": "Art. 30.5 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "5. La referencia a documentos reservados en los informes al Congreso y al Senado será prudentemente apreciada por el Defensor del Pueblo.",
+  "exp": "La aprecia prudentemente el Defensor del Pueblo.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "68-4-0",
+  "pz": "b-30",
+  "id": "14-345"
+ },
+ {
+  "lote": "d14",
+  "i": 89,
+  "v": "v06",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "32",
+    "ap": null
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. ¿Por quién estará compuesto el personal al servicio de la Institución del Defensor del Pueblo?:",
+  "opciones": [
+   "Todas las opciones son correctas.",
+   "Asesores-responsables de área.",
+   "Subalternos.",
+   "Asesores-técnicos."
+  ],
+  "correcta": 0,
+  "lila": "Art. 32 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "El personal al servicio de la Institución del Defensor del Pueblo estará compuesto por los Asesores-responsables de área, Asesores-técnicos, administrativos, auxiliares y subalternos.",
+  "exp": "Las tres categorías figuran en el artículo 32.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "70-0",
+  "pz": "b-32",
+  "id": "14-346"
+ },
+ {
+  "lote": "d14",
+  "i": 90,
+  "v": "v06",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "12",
+    "ap": "1"
+   },
+   {
+    "n": "RDP",
+    "art": "8",
+    "ap": null
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. ¿Cuál de las siguientes funciones NO corresponde al Defensor del Pueblo?:",
+  "opciones": [
+   "Ejercer la potestad disciplinaria.",
+   "Dirigir la tramitación, comprobación e investigación de las quejas formuladas y de las actuaciones que se inicien de oficio.",
+   "Convocar y fijar el orden del día de las reuniones de la Junta de Coordinación y Régimen Interior y dirigir sus deliberaciones.",
+   "Mantener relación directa con el Fiscal General del Estado."
+  ],
+  "correcta": 1,
+  "lila": "Art. 12.1 y Art. 8 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "Art. 12. 1. Corresponderán a los Adjuntos del Defensor del Pueblo las siguientes competencias: a) Ejercitar las funciones del Defensor del Pueblo en los casos de delegación y sustitución previstos en la Ley Orgánica. b) Dirigir la tramitación, comprobación e investigación de las quejas formuladas y de las actuaciones que se inicien de oficio, proponiendo, en su caso, al Defensor del Pueblo, la admisión a trámite o rechazo de las mismas y las resoluciones que se estimen procedentes, y llevando a cabo las actuaciones, comunicaciones y notificaciones pertinentes. c) Colaborar con el Defensor del Pueblo en las relaciones con las Cortes Generales y la Comisión Mixta en ellas constituida al efecto y en la supervisión de las actividades de las Comunidades Autónomas y, dentro de ellas, de la coordinación con los órganos similares que ejerzan sus funciones en este ámbito. d) Colaborar con el Defensor del Pueblo en el ejercicio de sus funciones como Mecanismo Nacional de Prevención. e) Preparar y proponer al Defensor del Pueblo el borrador de informe anual y los de los demás informes que deban elevarse a las Cortes Generales o al Subcomité para la Prevención de la Tortura. f) Asumir las restantes funciones que se le encomiendan en las leyes y disposiciones reglamentarias vigentes.<br>Art. 8. Además de las competencias básicas establecidas en la Ley Orgánica, corresponde al Defensor del Pueblo: a) Representar a la Institución. b) Proponer a los Adjuntos, a efecto de que la Comisión Mixta Congreso-Senado de relaciones con el Defensor del Pueblo otorgue su conformidad previa al nombramiento y cese de los mismos. c) Mantener relación directa con las Cortes Generales a través del Presidente del Congreso de los Diputados, y con ambas Cámaras a través de sus respectivos Presidentes. d) Mantener relación directa con el Presidente y Vicepresidentes del Gobierno, los Ministros y Secretarios de Estado y con los Delegados del Gobierno en las Comunidades Autónomas. e) Mantener relación directa con el Tribunal Constitucional y con el Consejo General del Poder Judicial, igualmente a través de sus Presidentes. f) Mantener relación directa con el Fiscal General del Estado. g) Mantener relación directa con los Presidentes de los Consejos Ejecutivos de las Comunidades Autónomas y con los órganos similares al Defensor del Pueblo que se constituyan en dichas Comunidades. h) En cuanto Mecanismo Nacional de Prevención, designar al Presidente del Consejo Asesor, de entre sus Adjuntos, así como a los Vocales que lo integran, de conformidad con el procedimiento establecido en el presente Reglamento. i) Convocar y fijar el orden del día de las reuniones de la Junta de Coordinación y Régimen Interior y dirigir sus deliberaciones. j) Establecer la plantilla y proceder al nombramiento y cese del Secretario General y del personal al servicio de la Institución. k) Aprobar, de acuerdo con las directrices generales fijadas por las Mesas del Congreso y del Senado, el proyecto de presupuesto de la Institución y acordar su remisión al Presidente del Congreso, para su aprobación definitiva por las citadas Mesas e incorporación a los presupuestos de las Cortes Generales. l) Fijar las directrices para la ejecución del presupuesto. m) Ejercer la potestad disciplinaria. n) Aprobar las bases para la selección de personal y la contratación de obras y suministros, con arreglo a lo establecido en los artículos 31 y 42 del presente Reglamento. ñ) Aprobar las instrucciones de orden interno que se dicten para mejor ordenación de los servicios. o) Supervisar el funcionamiento de la Institución.",
+  "exp": "Dirigir la tramitación e investigación de las quejas es competencia de los Adjuntos.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "50-2",
+  "pz": "b-12",
+  "id": "14-347"
+ },
+ {
+  "lote": "d14",
+  "i": 91,
+  "v": "v06",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "30",
+    "ap": "2"
+   },
+   {
+    "n": "RDP",
+    "art": "30",
+    "ap": "1"
+   },
+   {
+    "n": "RDP",
+    "art": "30",
+    "ap": "3"
+   },
+   {
+    "n": "RDP",
+    "art": "30",
+    "ap": "4"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Respecto a la presentación, instrucción e investigación de las quejas, señale la opción INCORRECTA:",
+  "opciones": [
+   "El Defensor del Pueblo ordenará lo que proceda en orden a la calificación de reservada para los documentos de orden interno.",
+   "Unicamente el Defensor del Pueblo y, en su caso, los Adjuntos y el Secretario general tendrán conocimiento de los documentos clasificados oficialmente como secretos o reservados.",
+   "En ningún caso podrá hacerse referencia al contenido de documentos secretos en los informes del Defensor del Pueblo o en su respuesta a la persona que hubiere presentado la queja o requerido su intervención.",
+   "Los documentos clasificados oficialmente como secretos o reservados serán debidamente custodiados bajo la directa responsabilidad del Secretario general."
+  ],
+  "correcta": 3,
+  "lila": "Art. 30.2 y Art. 30.1 y Art. 30.3 y Art. 30.4 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "Art. 30. 2. Tales documentos serán debidamente custodiados bajo la directa responsabilidad del Defensor del Pueblo.<br>Art. 30. 1. Únicamente el Defensor del Pueblo y, en su caso, los Adjuntos y el Secretario general tendrán conocimiento de los documentos clasificados oficialmente como secretos o reservados.<br>Art. 30. 3. El Defensor del Pueblo ordenará lo que proceda en orden a la calificación de reservada para los documentos de orden interno.<br>Art. 30. 4. En ningún caso podrá hacerse referencia al contenido de documentos secretos en los informes del Defensor del Pueblo o en su respuesta a la persona que hubiere presentado la queja o requerido su intervención.",
+  "exp": "La custodia es bajo la responsabilidad del Defensor del Pueblo.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "68-0",
+  "pz": "b-30",
+  "id": "14-348"
+ },
+ {
+  "lote": "d14",
+  "i": 93,
+  "v": "v06",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "36",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Régimen disciplinario. De la prescripción de la faltas, señale la opción CORRECTA:",
+  "opciones": [
+   "Las faltas leves prescribirán a los seis meses; las graves, al año, y las muy graves, dos años.",
+   "Las faltas leves prescribirán al año; las graves, a los dos años, y las muy graves, a los tres años.",
+   "Las faltas leves prescribirán a los dos meses; las graves, a los seis meses, y las muy graves, al año.",
+   "Las faltas leves prescribirán a los dos meses; las graves y las muy graves, a los seis meses."
+  ],
+  "correcta": 2,
+  "lila": "Art. 36.3 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "3. Las faltas leves prescribirán a los dos meses; las graves, a los seis meses, y las muy graves, al año. Los mismos plazos se aplicarán a la prescripción de las sanciones, contados desde el día en que hayan adquirido firmeza las resoluciones que las impongan o en que se quebrantase su cumplimiento.",
+  "exp": "Dos meses las leves, seis meses las graves y un año las muy graves.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "74-2-0",
+  "pz": "b-36",
+  "id": "14-349"
+ },
+ {
+  "lote": "d14",
+  "i": 94,
+  "v": "v06",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "26",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Del Secretario General. La Oficina de Información, informará a cuantas personas lo soliciten en relación con las competencias del Defensor del Pueblo, y orientará sobre la firma y medio de interponer una queja ante el mismo. ¿Quién estará al frente de la Oficina de información?:",
+  "opciones": [
+   "El Secretario general.",
+   "Un Adjunto.",
+   "Un Asesor.",
+   "Un responsable de área."
+  ],
+  "correcta": 2,
+  "lila": "Art. 26.3 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "3. La Oficina de Información, a cuyo frente se encontrará un Asesor, informará a cuantas personas lo soliciten en relación con las competencias del Defensor del Pueblo, y orientará sobre la firma y medio de interponer una queja ante el mismo. La biblioteca, en la que se incluyen los medios de reproducción de documentos, dependerá también de este Servicio.",
+  "exp": "Al frente de la Oficina de Información hay un Asesor.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "64-4",
+  "pz": "b-26",
+  "id": "14-350"
+ },
+ {
+  "lote": "d14",
+  "i": 95,
+  "v": "v06",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "29",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Respecto a las quejas referidas al funcionamiento de la Administración de Justicia, ¿con quién actuará coordinadamente el Defensor del Pueblo en las actuaciones de oficio?:",
+  "opciones": [
+   "Con el Fiscal General del Estado.",
+   "Con el Presidente de la Audiencia Nacional.",
+   "Con el Presidente de la Abogacía del Estado.",
+   "Con el Secretario de Estado de Seguridad."
+  ],
+  "correcta": 0,
+  "lila": "Art. 29.2 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "2. En las actuaciones de oficio, el Defensor del Pueblo actuará coordinadamente con el Presidente del Consejo General del Poder Judicial y el Fiscal general del Estado, en su caso, a quienes informará del resultado de sus gestiones.",
+  "exp": "Actúa coordinadamente con el Presidente del Consejo General del Poder Judicial y el Fiscal general del Estado.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "67-1-0",
+  "pz": "b-29",
+  "id": "14-351"
+ },
+ {
+  "lote": "d14",
+  "i": 96,
+  "v": "v06",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "18",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. ¿Quién podrá asistir a efectos de información y debidamente convocados por el Defensor del Pueblo a las sesiones de la Junta de Coordinación y Régimen Interior?:",
+  "opciones": [
+   "Los Adjuntos.",
+   "Los responsables de área.",
+   "El Secretario General.",
+   "Asesores-técnicos."
+  ],
+  "correcta": 1,
+  "lila": "Art. 18.2 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "2. A las sesiones de la Junta de Coordinación y Régimen Interior podrán asistir, a efectos de información y debidamente convocados por el Defensor del Pueblo, los responsables de área. Con igual carácter podrán ser convocadas a efectos de información y mejor resolución de los asuntos sometidos a la consideración del Defensor del Pueblo aquellas otras personas que éste considere oportunas.",
+  "exp": "Pueden asistir, convocados por el Defensor, los responsables de área.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "56-12",
+  "pz": "b-18",
+  "id": "14-352"
+ },
+ {
+  "lote": "d14",
+  "i": 97,
+  "v": "v06",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "10",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Del Defensor del pueblo. El Defensor del Pueblo podrá estar asistido por un Gabinete Técnico. ¿Bajo la dirección de quién estará el Gabinete Técnico?:",
+  "opciones": [
+   "De uno de los Asesores que designará y cesará libremente.",
+   "Del Defensor del Pueblo.",
+   "Del Secretario general.",
+   "De uno de los Adjuntos que designará y cesará libremente."
+  ],
+  "correcta": 0,
+  "lila": "Art. 10.1 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "1. El Defensor del Pueblo podrá estar asistido por un Gabinete Técnico, bajo la dirección de uno de los Asesores que designará y cesará libremente.",
+  "exp": "Bajo la dirección de uno de los Asesores, que designa y cesa libremente.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "48-0-0",
+  "pz": "b-10",
+  "id": "14-353"
+ },
+ {
+  "lote": "d14",
+  "i": 98,
+  "v": "v06",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "3",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Disposiciones generales. ¿Ante quién son directamente responsables de su gestión los Adjuntos?:",
+  "opciones": [
+   "Ante el Consejo de ministros.",
+   "Ante el Gobierno.",
+   "Ante las Cortes Generales.",
+   "Ante el Defensor del Pueblo y ante la Comisión mixta Congreso-Senado de relaciones con el Defensor del Pueblo."
+  ],
+  "correcta": 3,
+  "lila": "Art. 3.2 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "2. Los Adjuntos son directamente responsables de su gestión ante el Defensor del Pueblo y ante la Comisión mixta Congreso-Senado de relaciones con el Defensor del Pueblo.",
+  "exp": "Ante el Defensor del Pueblo y la Comisión Mixta.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "41-1-0",
+  "pz": "b-3",
+  "id": "14-354"
+ },
+ {
+  "lote": "d14",
+  "i": 99,
+  "v": "v06",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "10",
+    "ap": "2"
+   },
+   {
+    "n": "RDP",
+    "art": "8",
+    "ap": null
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Del Defensor del Pueblo. De las siguientes opciones, ¿cuál NO le corresponde al Gabinete Técnico?:",
+  "opciones": [
+   "Ejercer las funciones de protocolo.",
+   "Organizar y dirigir la Secretaría particular del Defensor del Pueblo.",
+   "Realizar los estudios e informes que se le encomienden.",
+   "Fijar las directrices para la ejecución del presupuesto."
+  ],
+  "correcta": 3,
+  "lila": "Art. 10.2 y Art. 8 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "Art. 10. 2. Corresponde al Gabinete Técnico organizar y dirigir la Secretaría particular del Defensor del Pueblo, realizar los estudios e informes que se le encomienden y ejercer las funciones de protocolo.<br>Art. 8. Además de las competencias básicas establecidas en la Ley Orgánica, corresponde al Defensor del Pueblo: a) Representar a la Institución. b) Proponer a los Adjuntos, a efecto de que la Comisión Mixta Congreso-Senado de relaciones con el Defensor del Pueblo otorgue su conformidad previa al nombramiento y cese de los mismos. c) Mantener relación directa con las Cortes Generales a través del Presidente del Congreso de los Diputados, y con ambas Cámaras a través de sus respectivos Presidentes. d) Mantener relación directa con el Presidente y Vicepresidentes del Gobierno, los Ministros y Secretarios de Estado y con los Delegados del Gobierno en las Comunidades Autónomas. e) Mantener relación directa con el Tribunal Constitucional y con el Consejo General del Poder Judicial, igualmente a través de sus Presidentes. f) Mantener relación directa con el Fiscal General del Estado. g) Mantener relación directa con los Presidentes de los Consejos Ejecutivos de las Comunidades Autónomas y con los órganos similares al Defensor del Pueblo que se constituyan en dichas Comunidades. h) En cuanto Mecanismo Nacional de Prevención, designar al Presidente del Consejo Asesor, de entre sus Adjuntos, así como a los Vocales que lo integran, de conformidad con el procedimiento establecido en el presente Reglamento. i) Convocar y fijar el orden del día de las reuniones de la Junta de Coordinación y Régimen Interior y dirigir sus deliberaciones. j) Establecer la plantilla y proceder al nombramiento y cese del Secretario General y del personal al servicio de la Institución. k) Aprobar, de acuerdo con las directrices generales fijadas por las Mesas del Congreso y del Senado, el proyecto de presupuesto de la Institución y acordar su remisión al Presidente del Congreso, para su aprobación definitiva por las citadas Mesas e incorporación a los presupuestos de las Cortes Generales. l) Fijar las directrices para la ejecución del presupuesto. m) Ejercer la potestad disciplinaria. n) Aprobar las bases para la selección de personal y la contratación de obras y suministros, con arreglo a lo establecido en los artículos 31 y 42 del presente Reglamento. ñ) Aprobar las instrucciones de orden interno que se dicten para mejor ordenación de los servicios. o) Supervisar el funcionamiento de la Institución.",
+  "exp": "Fijar las directrices del presupuesto corresponde al Defensor del Pueblo.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "46-12",
+  "pz": "b-10",
+  "id": "14-355"
+ },
+ {
+  "lote": "d14",
+  "i": 103,
+  "v": "v06",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "5",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Disposiciones generales. ¿Por quién estará el Defensor del Pueblo asistido para el ejercicio de sus funciones?:",
+  "opciones": [
+   "Por los Adjuntos.",
+   "Por una Junta de Coordinación y Régimen interior.",
+   "Por un Gabinete Técnico.",
+   "Por la Secretaria General."
+  ],
+  "correcta": 1,
+  "lila": "Art. 5.2 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "2. Para el ejercicio de sus funciones el Defensor del Pueblo estará asistido por una Junta de Coordinación y Régimen Interior.",
+  "exp": "Le asiste una Junta de Coordinación y Régimen Interior.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "43-1-0",
+  "pz": "b-5",
+  "id": "14-356"
+ },
+ {
+  "lote": "d14",
+  "i": "m1",
+  "v": "v04",
+  "t": 14,
+  "refs": [
+   {
+    "n": "LODP",
+    "art": "df",
+    "ap": null
+   }
+  ],
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. El Defensor del Pueblo ejercerá las funciones del Mecanismo Nacional de Prevención de la Tortura de conformidad con:",
+  "opciones": [
+   "Todas las opciones son correctas.",
+   "La Constitución.",
+   "La Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo.",
+   "El Protocolo facultativo de la Convención contra la tortura u otros tratos o penas crueles, inhumanos o degradantes."
+  ],
+  "correcta": 0,
+  "lila": "Disposición final única · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Disposición final única. Mecanismo Nacional de Prevención de la Tortura. Primero. El Defensor del Pueblo ejercerá las funciones del Mecanismo Nacional de Prevención de la Tortura de conformidad con la Constitución, la presente Ley y el Protocolo facultativo de la Convención contra la tortura u otros tratos o penas crueles, inhumanos o degradantes. Segundo. Se crea un Consejo Asesor como órgano de cooperación técnica y jurídica en el ejercicio de las funciones propias del Mecanismo Nacional de Prevención, que será presidido por el Adjunto en el que el Defensor del Pueblo delegue las funciones previstas en esta disposición. El Reglamento determinará su estructura, composición y funcionamiento.",
+  "exp": "La disposición final única cita la Constitución, la Ley Orgánica y el Protocolo facultativo.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "par": "38-0",
+  "pz": "a-df",
+  "id": "14-357"
+ },
+ {
+  "lote": "d14",
+  "i": "m3",
+  "v": "v05",
+  "t": 14,
+  "refs": [
+   {
+    "n": "RDP",
+    "art": "29",
+    "ap": "1"
+   },
+   {
+    "n": "RDP",
+    "art": "29",
+    "ap": "2"
+   },
+   {
+    "n": "RDP",
+    "art": "29",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Respecto a la presentación, instrucción e investigación de las quejas, señale la opción CORRECTA:",
+  "opciones": [
+   "Cuando el Defensor del Pueblo reciba quejas referidas al funcionamiento de la Administración de Justicia deberá dirigirlas al Ministerio Fiscal, para que éste investigue su realidad y adopte las medidas oportunas con arreglo a la Ley, o bien dé traslado de las mismas al Consejo General del Poder Judicial, según el tipo de reclamación de que se trate.",
+   "Todas las opciones son correctas.",
+   "En las actuaciones de oficio, el Defensor del Pueblo actuará coordinadamente con el Presidente del Consejo General del Poder Judicial y el Fiscal general del Estado, en su caso, a quienes informará del resultado de sus gestiones.",
+   "De cuantas actuaciones acuerde practicar en relación con la Administración de Justicia y del resultado de las mismas dará cuenta a las Cortes Generales en sus informes periódicos o en el Informe Anual."
+  ],
+  "correcta": 1,
+  "lila": "Art. 29.1 y Art. 29.2 y Art. 29.3 · Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "rojo": "Art. 29. 1. Cuando el Defensor del Pueblo reciba quejas referidas al funcionamiento de la Administración de Justicia deberá dirigirlas al Ministerio Fiscal, para que éste investigue su realidad y adopte las medidas oportunas con arreglo a la Ley, o bien dé traslado de las mismas al Consejo General del Poder Judicial, según el tipo de reclamación de que se trate.<br>Art. 29. 2. En las actuaciones de oficio, el Defensor del Pueblo actuará coordinadamente con el Presidente del Consejo General del Poder Judicial y el Fiscal general del Estado, en su caso, a quienes informará del resultado de sus gestiones.<br>Art. 29. 3. De cuantas actuaciones acuerde practicar en relación con la Administración de Justicia y del resultado de las mismas dará cuenta a las Cortes Generales en sus informes periódicos o en el Informe Anual.",
+  "exp": "Las tres reproducen los apartados del artículo 29.",
+  "apartado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo",
+  "par": "67-0",
+  "pz": "b-29",
+  "id": "14-358"
+ }
+]
