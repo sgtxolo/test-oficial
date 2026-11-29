@@ -1,0 +1,7 @@
+[
+ {"id":"rs-2d","nombre":"Resolución 2005 · II.D Prisión provisional y otras medidas","ini":[30,418],"fin":[30,668],"tras":"f31"},
+ {"id":"rs-a5","nombre":"Resolución 2005 · Anexo I, apartados 5 a 7 (hechos, solicitud, denunciado)","ini":[37,708],"fin":[38,605],"tras":"f40"},
+ {"id":"rs-a9","nombre":"Resolución 2005 · Anexo I, apartados 9 a 12 (agentes, verificación, detención, armas)","ini":[39,150],"fin":[39,815],"tras":"f41"},
+ {"id":"rs-a13","nombre":"Resolución 2005 · Anexo I, apartados 13 a 18 (antecedentes a documentos)","ini":[40,92],"fin":[40,800],"tras":"rs-a9"},
+ {"id":"rs-cont","nombre":"Resolución 2005 · Contenidos mínimos del atestado","ini":[41,80],"fin":[41,505],"tras":"rs-a13"}
+]
