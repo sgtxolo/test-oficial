@@ -1,5 +1,5 @@
-// Preguntas OFICIALES de los vídeos de la academia pasados el 29/11/2026 (temas 9 y 10). Idempotente.
-// Uso (desde la carpeta del proyecto): node prompts/herramientas/oficiales-seras-29-11.js prompts/herramientas/oficiales-seras-29-11-t9.json
+// Preguntas OFICIALES de los vídeos de la academia del 29/11/2026 (temas 11 y 12). Idempotente.
+// Uso (desde la carpeta del proyecto): node prompts/herramientas/oficiales-seras-29-11.js prompts/herramientas/oficiales-seras-29-11-t11.json
 // Cada lote trae: pregunta, opciones, correcta, lila, rojo (párrafo literal del temario), exp, apartado, par (esquema), pz (subrayado), sec (Esquema clave).
 // Salta las de enunciado repetido (en los genéricos, solo si además coinciden las opciones). Guarda en el lote el id asignado.
 require('./esq-virtual.js');

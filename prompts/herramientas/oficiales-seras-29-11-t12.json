@@ -1,0 +1,1449 @@
+[
+ {
+  "lote": "r_l50",
+  "i": 304,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "9",
+    "ap": "2"
+   },
+   {
+    "n": "L50",
+    "art": "9",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. ¿Cuál de las siguientes funciones NO ejercerá el Secretariado del Gobierno, como órgano de asistencia al Ministro de la Presidencia?:",
+  "opciones": [
+   "La tramitación de los actos y disposiciones que el ordenamiento jurídico atribuye a la competencia del Presidente del Gobierno.",
+   "Los trámites relativos a la sanción y promulgación real de las leyes aprobadas por las Cortes Generales y la expedición de los Reales Decretos.",
+   "La tramitación de los actos y disposiciones del Rey cuyo refrendo corresponde al Presidente del Gobierno.",
+   "La asistencia al Ministro-Secretario del Consejo de Ministros."
+  ],
+  "correcta": 3,
+  "lila": "Art. 9.2 y Art. 9.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "2. Asimismo, el Secretariado del Gobierno, como órgano de asistencia al Ministro de la Presidencia, ejercerá las siguientes funciones: a) Los trámites relativos a la sanción y promulgación real de las leyes aprobadas por las Cortes Generales y la expedición de los Reales Decretos. b) La tramitación de los actos y disposiciones del Rey cuyo refrendo corresponde al Presidente del Gobierno. c) La tramitación de los actos y disposiciones que el ordenamiento jurídico atribuye a la competencia del Presidente del Gobierno.<br>a) La asistencia al Ministro-Secretario del Consejo de Ministros.",
+  "exp": "La asistencia al Ministro-Secretario es función de apoyo a los órganos colegiados, no de asistencia al Ministro de la Presidencia.",
+  "apartado": "De los Órganos de Colaboración y Apoyo del Gobierno",
+  "par": "9-1",
+  "pz": "a-9",
+  "id": "12-179"
+ },
+ {
+  "lote": "r_l50",
+  "i": 305,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "10",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. De los órganos de colaboración y apoyo del Gobierno. Los Gabinetes son órganos de apoyo político y técnico:",
+  "opciones": [
+   "Del Presidente del Gobierno, de los Vicepresidentes, de los Ministros, de los Secretarios de Estado y de los Subsecretarios de Estado.",
+   "Del Presidente del Gobierno, de los Vicepresidentes, de los Ministros y de los Secretarios de Estado.",
+   "Del Presidente del Gobierno, de los Vicepresidente y de los Ministros.",
+   "Del Presidente del Gobierno y los Vicepresidentes, en su caso."
+  ],
+  "correcta": 1,
+  "lila": "Art. 10.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. Los Gabinetes son órganos de apoyo político y técnico del Presidente del Gobierno, de los Vicepresidentes, de los Ministros y de los Secretarios de Estado. Los miembros de los Gabinetes realizan tareas de confianza y asesoramiento especial sin que en ningún caso puedan adoptar actos o resoluciones que correspondan legalmente a los órganos de la Administración General del Estado o de las organizaciones adscritas a ella, sin perjuicio de su asistencia o pertenencia a órganos colegiados que adopten decisiones administrativas. Asimismo, los directores de los gabinetes podrán dictar los actos administrativos propios de la jefatura de la unidad que dirigen.",
+  "exp": "Apoyan al Presidente, Vicepresidentes, Ministros y Secretarios de Estado.",
+  "apartado": "De los Órganos de Colaboración y Apoyo del Gobierno",
+  "par": "10-0",
+  "pz": "a-10",
+  "id": "12-180"
+ },
+ {
+  "lote": "r_l50",
+  "i": 306,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "6",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. ¿Por quién será acordada la creación, modificación y supresión de las Comisiones Delegadas del Gobierno?:",
+  "opciones": [
+   "Por el Presidente del Gobierno, mediante Real Decreto.",
+   "Por el Consejo de Ministros mediante Ley, a propuesta del Presidente del Gobierno.",
+   "Por el Consejo de Ministros mediante Real Decreto, a propuesta del Presidente del Gobierno.",
+   "Por el Presidente del Gobierno, mediante Ley."
+  ],
+  "correcta": 2,
+  "lila": "Art. 6.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. La creación, modificación y supresión de las Comisiones Delegadas del Gobierno será acordada por el Consejo de Ministros mediante Real Decreto, a propuesta del Presidente del Gobierno.",
+  "exp": "Consejo de Ministros, mediante Real Decreto, a propuesta del Presidente.",
+  "apartado": "Del Gobierno: Composición y Funcionamiento",
+  "par": "6-0",
+  "pz": "a-6",
+  "id": "12-181"
+ },
+ {
+  "lote": "r_l50",
+  "i": 307,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "26",
+    "ap": null
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Procedimiento de elaboración de normas con rango de Ley y reglamentos. La consulta pública deberá realizarse de tal forma que todos los potenciales destinatarios de la norma tengan la posibilidad de emitir su opinión, para lo cual, ¿qué tiempo deberá proporcionarse?:",
+  "opciones": [
+   "Un tiempo suficiente, que en ningún caso será inferior a veinte días hábiles.",
+   "Un tiempo suficiente, que en ningún caso será inferior a veinte días naturales.",
+   "Un tiempo suficiente, que en ningún caso será inferior a quince días naturales.",
+   "Un tiempo suficiente, que en ningún caso será inferior a quince días hábiles."
+  ],
+  "correcta": 2,
+  "lila": "Art. 26 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "La consulta pública deberá realizarse de tal forma que todos los potenciales destinatarios de la norma tengan la posibilidad de emitir su opinión, para lo cual deberá proporcionarse un tiempo suficiente, que en ningún caso será inferior a quince días naturales.",
+  "exp": "El plazo no puede ser inferior a quince días naturales.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "26-15",
+  "pz": "a-26",
+  "id": "12-182"
+ },
+ {
+  "lote": "r_l50",
+  "i": 308,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "24",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. ¿Qué forma podrán revestir las decisiones del Gobierno de la Nación y de sus miembros?:",
+  "opciones": [
+   "Acuerdos del Presidente del Gobierno.",
+   "Reales decretos adoptados en Comisiones Delegadas del Gobierno.",
+   "Acuerdos adoptados en la Comisión de Secretarios y Subsecretarios de Estado.",
+   "Acuerdos del Consejo de Ministros."
+  ],
+  "correcta": 3,
+  "lila": "Art. 24.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. Las decisiones del Gobierno de la Nación y de sus miembros revisten las formas siguientes: a) Reales Decretos Legislativos y Reales Decretos-leyes, las decisiones que aprueban, respectivamente, las normas previstas en los artículos 82 y 86 de la Constitución. b) Reales Decretos del Presidente del Gobierno, las disposiciones y actos cuya adopción venga atribuida al Presidente. c) Reales Decretos acordados en Consejo de Ministros, las decisiones que aprueben normas reglamentarias de la competencia de éste y las resoluciones que deban adoptar dicha forma jurídica. d) Acuerdos del Consejo de Ministros, las decisiones de dicho órgano colegiado que no deban adoptar la forma de Real Decreto. e) Acuerdos adoptados en Comisiones Delegadas del Gobierno, las disposiciones y resoluciones de tales órganos colegiados. Tales acuerdos revestirán la forma de Orden del Ministro competente o del Ministro de la Presidencia, cuando la competencia corresponda a distintos Ministros. f) Órdenes Ministeriales, las disposiciones y resoluciones de los Ministros. Cuando la disposición o resolución afecte a varios Departamentos revestirá la forma de Orden del Ministro de la Presidencia, dictada a propuesta de los Ministros interesados.",
+  "exp": "Los Acuerdos del Consejo de Ministros son una de las formas legales.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "24-4",
+  "pz": "a-24",
+  "id": "12-183"
+ },
+ {
+  "lote": "r_l50",
+  "i": 309,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "10",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. ¿Quién determina las retribuciones de los miembros de los Gabinetes?:",
+  "opciones": [
+   "El Ministro de la Presidencia.",
+   "El Presidente del Gobierno.",
+   "El Consejo de Ministros.",
+   "El Gobierno."
+  ],
+  "correcta": 2,
+  "lila": "Art. 10.3 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "3. Las retribuciones de los miembros de los Gabinetes se determinan por el Consejo de Ministros dentro de las consignaciones presupuestarias establecidas al efecto adecuándose, en todo caso, a las retribuciones de la Administración General del Estado.",
+  "exp": "Las retribuciones las determina el Consejo de Ministros.",
+  "apartado": "De los Órganos de Colaboración y Apoyo del Gobierno",
+  "par": "10-4",
+  "pz": "a-10",
+  "id": "12-184"
+ },
+ {
+  "lote": "r_l50",
+  "i": 310,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "25",
+    "ap": "3"
+   },
+   {
+    "n": "L50",
+    "art": "25",
+    "ap": "1"
+   },
+   {
+    "n": "L50",
+    "art": "25",
+    "ap": "2"
+   },
+   {
+    "n": "L50",
+    "art": "25",
+    "ap": "4"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. De la iniciativa legislativa y la potestad reglamentaria del Gobierno. Respecto al Plan Anual Normativo, señale la opción INCORRECTA:",
+  "opciones": [
+   "El Gobierno aprobará anualmente un Plan Normativo que contendrá las iniciativas legislativas o reglamentarias que vayan a ser elevadas para su aprobación en el año siguiente.",
+   "Cuando se eleve para su aprobación por el órgano competente una propuesta normativa que no figurara en la Memoria del Análisis de Impacto Normativo será necesario justificar este hecho en el correspondiente Plan Anual Normativo.",
+   "El Plan Anual Normativo identificará, con arreglo a los criterios que se establezcan reglamentariamente, las normas que habrán de someterse a un análisis sobre los resultados de su aplicación, atendiendo fundamentalmente al coste que suponen para la Administración o los destinatarios y las cargas administrativas impuestas a estos últimos.",
+   "El Ministro de la Presidencia elevará el Plan Anual Normativo al Consejo de Ministros para su aprobación antes del 30 de abril."
+  ],
+  "correcta": 1,
+  "lila": "Art. 25.3 y Art. 25.1 y Art. 25.2 y Art. 25.4 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "3. Cuando se eleve para su aprobación por el órgano competente una propuesta normativa que no figurara en el Plan Anual Normativo al que se refiere el presente artículo será necesario justificar este hecho en la correspondiente Memoria del Análisis de Impacto Normativo.<br>1. El Gobierno aprobará anualmente un Plan Normativo que contendrá las iniciativas legislativas o reglamentarias que vayan a ser elevadas para su aprobación en el año siguiente.<br>2. El Plan Anual Normativo identificará, con arreglo a los criterios que se establezcan reglamentariamente, las normas que habrán de someterse a un análisis sobre los resultados de su aplicación, atendiendo fundamentalmente al coste que suponen para la Administración o los destinatarios y las cargas administrativas impuestas a estos últimos.<br>4. El Plan Anual Normativo estará coordinado por el Ministerio de la Presidencia, con el objeto de asegurar la congruencia de todas las iniciativas que se tramiten y de evitar sucesivas modificaciones del régimen legal aplicable a un determinado sector o área de actividad en un corto espacio de tiempo. El Ministro de la Presidencia elevará el Plan al Consejo de Ministros para su aprobación antes del 30 de abril. Por orden del Ministerio de la Presidencia se aprobarán los modelos que contengan la información a remitir sobre cada iniciativa normativa para su inclusión en el Plan.",
+  "exp": "Se justifica en la Memoria del Análisis de Impacto Normativo la propuesta que no figurara en el Plan; la opción lo invierte.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "25-2",
+  "pz": "a-25",
+  "id": "12-185"
+ },
+ {
+  "lote": "r_l50",
+  "i": 314,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "7",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. ¿Qué órganos superiores de la Administración General del Estado, son directamente responsables de la ejecución de la acción del Gobierno en un sector de actividad específica de un Departamento o de la Presidencia del Gobierno?:",
+  "opciones": [
+   "Los Vicepresidentes.",
+   "Los Subsecretarios de Estado.",
+   "Los Ministros.",
+   "Los Secretarios de Estado."
+  ],
+  "correcta": 3,
+  "lila": "Art. 7.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. Los Secretarios de Estado son órganos superiores de la Administración General del Estado, directamente responsables de la ejecución de la acción del Gobierno en un sector de actividad específica de un Departamento o de la Presidencia del Gobierno.",
+  "exp": "Es la definición de los Secretarios de Estado.",
+  "apartado": "De los Órganos de Colaboración y Apoyo del Gobierno",
+  "par": "7-0",
+  "pz": "a-7",
+  "id": "12-186"
+ },
+ {
+  "lote": "r_l50",
+  "i": 320,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "25",
+    "ap": "4"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. ¿Cuándo elevará el Ministro de la Presidencia el Plan Anual Normativo al Consejo de Ministros para su aprobación?:",
+  "opciones": [
+   "Antes del 31 de enero.",
+   "Antes del 28 de febrero.",
+   "Antes del 31 de marzo.",
+   "Antes del 30 de abril."
+  ],
+  "correcta": 3,
+  "lila": "Art. 25.4 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "4. El Plan Anual Normativo estará coordinado por el Ministerio de la Presidencia, con el objeto de asegurar la congruencia de todas las iniciativas que se tramiten y de evitar sucesivas modificaciones del régimen legal aplicable a un determinado sector o área de actividad en un corto espacio de tiempo. El Ministro de la Presidencia elevará el Plan al Consejo de Ministros para su aprobación antes del 30 de abril. Por orden del Ministerio de la Presidencia se aprobarán los modelos que contengan la información a remitir sobre cada iniciativa normativa para su inclusión en el Plan.",
+  "exp": "Se eleva antes del 30 de abril.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "25-3",
+  "pz": "a-25",
+  "id": "12-187"
+ },
+ {
+  "lote": "r_l50",
+  "i": 322,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "5",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Al Consejo de Ministros, como órgano colegiado del Gobierno, le corresponde el ejercicio de una serie de funciones. Señale la función CORRECTA:",
+  "opciones": [
+   "Declarar los estados de alarma y de excepción y proponer a las Cortes Generales la declaración del estado de sitio.",
+   "Disponer la emisión de Deuda Pública o contraer crédito, cuando haya sido autorizado por una Ley.",
+   "Aprobar la Ley de Presupuestos Generales del Estado.",
+   "Aprobar las leyes y su posterior remisión al Congreso de los Diputados o, en su caso, al Senado."
+  ],
+  "correcta": 1,
+  "lila": "Art. 5.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. Al Consejo de Ministros, como órgano colegiado del Gobierno, le corresponde el ejercicio de las siguientes funciones: g) Disponer la emisión de Deuda Pública o contraer crédito, cuando haya sido autorizado por una Ley. f) Declarar los estados de alarma y de excepción y proponer al Congreso de los Diputados la declaración del estado de sitio. b) Aprobar el Proyecto de Ley de Presupuestos Generales del Estado. a) Aprobar los proyectos de ley y su remisión al Congreso de los Diputados o, en su caso, al Senado.",
+  "exp": "Disponer Deuda Pública o crédito autorizado por Ley es literal; las otras alteran la función.",
+  "apartado": "Del Gobierno: Composición y Funcionamiento",
+  "par": "5-7",
+  "pz": "a-5",
+  "id": "12-188"
+ },
+ {
+  "lote": "r_l50",
+  "i": 323,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "5",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Al Consejo de Ministros, le corresponde el ejercicio de las siguientes funciones:",
+  "opciones": [
+   "Aprobar los reglamentos para el desarrollo y la ejecución de las leyes, previo dictamen del Consejo de Ministros.",
+   "Crear, modificar y suprimir los órganos directivos de los Departamentos Ministeriales.",
+   "Declarar los estados de alarma, excepción y de sitio.",
+   "Disponer la emisión de Deuda Pública o contraer crédito, cuando haya sido autorizado por un Real Decreto."
+  ],
+  "correcta": 1,
+  "lila": "Art. 5.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. Al Consejo de Ministros, como órgano colegiado del Gobierno, le corresponde el ejercicio de las siguientes funciones: i) Crear, modificar y suprimir los órganos directivos de los Departamentos Ministeriales. h) Aprobar los reglamentos para el desarrollo y la ejecución de las leyes, previo dictamen del Consejo de Estado, así como las demás disposiciones reglamentarias que procedan. f) Declarar los estados de alarma y de excepción y proponer al Congreso de los Diputados la declaración del estado de sitio. g) Disponer la emisión de Deuda Pública o contraer crédito, cuando haya sido autorizado por una Ley.",
+  "exp": "Crear, modificar y suprimir órganos directivos es literal; las otras cambian órgano o instrumento.",
+  "apartado": "Del Gobierno: Composición y Funcionamiento",
+  "par": "5-9",
+  "pz": "a-5",
+  "id": "12-189"
+ },
+ {
+  "lote": "r_l50",
+  "i": 324,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "9",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. De los órganos de colaboración y apoyo del Gobierno. El Secretariado del Gobierno, como órgano de asistencia al Ministro de la Presidencia, ejercerá las siguientes funciones:",
+  "opciones": [
+   "Todas las opciones son correctas.",
+   "La tramitación de los actos y disposiciones que el ordenamiento jurídico atribuye a la competencia del Presidente del Gobierno.",
+   "Los trámites relativos a la sanción y promulgación real de las leyes aprobadas por las Cortes Generales y la expedición de los Reales Decretos.",
+   "La tramitación de los actos y disposiciones del Rey cuyo refrendo corresponde al Presidente del Gobierno."
+  ],
+  "correcta": 0,
+  "lila": "Art. 9.2 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "2. Asimismo, el Secretariado del Gobierno, como órgano de asistencia al Ministro de la Presidencia, ejercerá las siguientes funciones: a) Los trámites relativos a la sanción y promulgación real de las leyes aprobadas por las Cortes Generales y la expedición de los Reales Decretos. b) La tramitación de los actos y disposiciones del Rey cuyo refrendo corresponde al Presidente del Gobierno. c) La tramitación de los actos y disposiciones que el ordenamiento jurídico atribuye a la competencia del Presidente del Gobierno.",
+  "exp": "Las tres funciones pertenecen al apartado.",
+  "apartado": "De los Órganos de Colaboración y Apoyo del Gobierno",
+  "par": "9-8",
+  "pz": "a-9",
+  "id": "12-190"
+ },
+ {
+  "lote": "r_l50",
+  "i": 325,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "24",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. De la forma y jerarquía de las disposiciones y resoluciones del Gobierno de la Nación y de sus miembros. ¿Qué acuerdos revestirán la forma de Orden del Ministro competente o del Ministro de la Presidencia, cuando la competencia corresponda a distintos Ministros?:",
+  "opciones": [
+   "Acuerdos adoptados en Comisiones Delegadas del Gobierno.",
+   "Acuerdos del Consejo de Ministros.",
+   "Todas las opciones son incorrectas.",
+   "Acuerdos adoptados en la Comisión General de Secretarios y Subsecretarios."
+  ],
+  "correcta": 0,
+  "lila": "Art. 24.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. Las decisiones del Gobierno de la Nación y de sus miembros revisten las formas siguientes: e) Acuerdos adoptados en Comisiones Delegadas del Gobierno, las disposiciones y resoluciones de tales órganos colegiados. Tales acuerdos revestirán la forma de Orden del Ministro competente o del Ministro de la Presidencia, cuando la competencia corresponda a distintos Ministros.",
+  "exp": "Es la forma de los acuerdos de las Comisiones Delegadas.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "24-5",
+  "pz": "a-24",
+  "id": "12-191"
+ },
+ {
+  "lote": "r_l50",
+  "i": 326,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "6",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. ¿Qué deberá especificar, en todo caso, el Real Decreto de creación de una Comisión Delegada?:",
+  "opciones": [
+   "Los Subsecretarios de Estado que la integran.",
+   "El miembro del Gobierno que asume la Secretaría.",
+   "El régimen interno de funcionamiento y en particular el de convocatorias y suplencias.",
+   "Las funciones que se atribuyen al Presidente de la Comisión."
+  ],
+  "correcta": 2,
+  "lila": "Art. 6.2 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "2. El Real Decreto de creación de una Comisión Delegada deberá especificar, en todo caso: a) El miembro del Gobierno que asume la presidencia de la Comisión. b) Los miembros del Gobierno y, en su caso, Secretarios de Estado que la integran. c) Las funciones que se atribuyen a la Comisión. d) El miembro de la Comisión al que corresponde la Secretaría de la misma. e) El régimen interno de funcionamiento y en particular el de convocatorias y suplencias.",
+  "exp": "Debe especificar el régimen interno de funcionamiento, convocatorias y suplencias.",
+  "apartado": "Del Gobierno: Composición y Funcionamiento",
+  "par": "6-6",
+  "pz": "a-6",
+  "id": "12-192"
+ },
+ {
+  "lote": "r_l50",
+  "i": 327,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "24",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Las decisiones del Gobierno de la Nación y de sus miembros NO revisten las formas de:",
+  "opciones": [
+   "Reales Decretos del Presidente del Gobierno.",
+   "Reales Decretos acordados en Consejo de Ministros.",
+   "Reales Decretos Legislativos y Reales Decretos-leyes.",
+   "Reales Decretos de las Comisiones Delegadas del Gobierno."
+  ],
+  "correcta": 3,
+  "lila": "Art. 24.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. Las decisiones del Gobierno de la Nación y de sus miembros revisten las formas siguientes: a) Reales Decretos Legislativos y Reales Decretos-leyes, las decisiones que aprueban, respectivamente, las normas previstas en los artículos 82 y 86 de la Constitución. b) Reales Decretos del Presidente del Gobierno, las disposiciones y actos cuya adopción venga atribuida al Presidente. c) Reales Decretos acordados en Consejo de Ministros, las decisiones que aprueben normas reglamentarias de la competencia de éste y las resoluciones que deban adoptar dicha forma jurídica. d) Acuerdos del Consejo de Ministros, las decisiones de dicho órgano colegiado que no deban adoptar la forma de Real Decreto. e) Acuerdos adoptados en Comisiones Delegadas del Gobierno, las disposiciones y resoluciones de tales órganos colegiados. Tales acuerdos revestirán la forma de Orden del Ministro competente o del Ministro de la Presidencia, cuando la competencia corresponda a distintos Ministros. f) Órdenes Ministeriales, las disposiciones y resoluciones de los Ministros. Cuando la disposición o resolución afecte a varios Departamentos revestirá la forma de Orden del Ministro de la Presidencia, dictada a propuesta de los Ministros interesados.",
+  "exp": "No existen Reales Decretos de las Comisiones Delegadas.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "24-5",
+  "pz": "a-24",
+  "id": "12-193"
+ },
+ {
+  "lote": "r_l50",
+  "i": 328,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "24",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Son órdenes Ministeriales, las disposiciones y resoluciones de los Ministros. Cuando la disposición o resolución afecte a varios Departamentos, ¿qué forma revestirá?:",
+  "opciones": [
+   "Orden del Ministro de la Presidencia.",
+   "Real Decreto del Consejo de Ministros.",
+   "Orden del Ministro competente.",
+   "Acuerdo Ministerial."
+  ],
+  "correcta": 0,
+  "lila": "Art. 24.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. Las decisiones del Gobierno de la Nación y de sus miembros revisten las formas siguientes: f) Órdenes Ministeriales, las disposiciones y resoluciones de los Ministros. Cuando la disposición o resolución afecte a varios Departamentos revestirá la forma de Orden del Ministro de la Presidencia, dictada a propuesta de los Ministros interesados.",
+  "exp": "Reviste la forma de Orden del Ministro de la Presidencia.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "24-6",
+  "pz": "a-24",
+  "id": "12-194"
+ },
+ {
+  "lote": "r_l50",
+  "i": 330,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "26",
+    "ap": "5"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Procedimiento de elaboración de normas con rango de Ley y reglamentos. Salvo que normativamente se establezca otra cosa, ¿cuándo se emitirán los informes preceptivos?:",
+  "opciones": [
+   "En un plazo de quince días, o de un mes cuando el informe se solicite a otra Administración o a un órgano u Organismo dotado de espacial independencia o autonomía.",
+   "En un plazo de diez días, o de un mes cuando el informe se solicite a otra Administración o a un órgano u Organismo dotado de espacial independencia o autonomía.",
+   "En un plazo de cinco días, o de quince cuando el informe se solicite a otra Administración o a un órgano u Organismo dotado de espacial independencia o autonomía.",
+   "En un plazo de diez días, o de un quince cuando el informe se solicite a otra Administración o a un órgano u Organismo dotado de espacial independencia o autonomía."
+  ],
+  "correcta": 1,
+  "lila": "Art. 26.5 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "Salvo que normativamente se establezca otra cosa, los informes preceptivos se emitirán en un plazo de diez días, o de un mes cuando el informe se solicite a otra Administración o a un órgano u Organismo dotado de especial independencia o autonomía.",
+  "exp": "Diez días, o un mes si se pide a otra Administración u organismo independiente.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "26-29",
+  "pz": "a-26",
+  "id": "12-195"
+ },
+ {
+  "lote": "r_l50",
+  "i": 331,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "5",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. El Consejo de Ministros es:",
+  "opciones": [
+   "Un órgano de apoyo del Gobierno.",
+   "Todas las opciones son correctas.",
+   "Un órgano de colaboración del Gobierno.",
+   "Un órgano colegiado del Gobierno."
+  ],
+  "correcta": 3,
+  "lila": "Art. 5.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. Al Consejo de Ministros, como órgano colegiado del Gobierno, le corresponde el ejercicio de las siguientes funciones:",
+  "exp": "El Consejo de Ministros es un órgano colegiado del Gobierno.",
+  "apartado": "Del Gobierno: Composición y Funcionamiento",
+  "par": "5-0",
+  "pz": "a-5",
+  "id": "12-196"
+ },
+ {
+  "lote": "r_l50",
+  "i": 333,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "25",
+    "ap": "4"
+   },
+   {
+    "n": "L50",
+    "art": "25",
+    "ap": "1"
+   },
+   {
+    "n": "L50",
+    "art": "25",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Respecto del Plan Anual Normativo, señale la opción INCORRECTA:",
+  "opciones": [
+   "El Plan Anual Normativo identificará, con arreglo a los criterios que se establezcan reglamentariamente, las normas que habrán de someterse a un análisis sobre los resultados de su aplicación, atendiendo fundamentalmente al coste que suponen para la Administración o los destinatarios y las cargas administrativas impuestas a estos últimos.",
+   "El Ministro de la Presidencia elevará el Plan al Consejo de Ministros para su aprobación antes del 31 de marzo.",
+   "El Plan Anual Normativo estará coordinado por el Ministerio de la Presidencia, con el objeto de asegurar la congruencia de todas las iniciativas que se tramiten y de evitar sucesivas modificaciones del régimen legal aplicable a un determinado sector o área de actividad en un corto espacio de tiempo.",
+   "El Gobierno aprobará anualmente un Plan Normativo que contendrá las iniciativas legislativas o reglamentarias que vayan a ser elevadas para su aprobación en el año siguiente."
+  ],
+  "correcta": 1,
+  "lila": "Art. 25.4 y Art. 25.1 y Art. 25.2 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "4. El Plan Anual Normativo estará coordinado por el Ministerio de la Presidencia, con el objeto de asegurar la congruencia de todas las iniciativas que se tramiten y de evitar sucesivas modificaciones del régimen legal aplicable a un determinado sector o área de actividad en un corto espacio de tiempo. El Ministro de la Presidencia elevará el Plan al Consejo de Ministros para su aprobación antes del 30 de abril. Por orden del Ministerio de la Presidencia se aprobarán los modelos que contengan la información a remitir sobre cada iniciativa normativa para su inclusión en el Plan.<br>1. El Gobierno aprobará anualmente un Plan Normativo que contendrá las iniciativas legislativas o reglamentarias que vayan a ser elevadas para su aprobación en el año siguiente.<br>2. El Plan Anual Normativo identificará, con arreglo a los criterios que se establezcan reglamentariamente, las normas que habrán de someterse a un análisis sobre los resultados de su aplicación, atendiendo fundamentalmente al coste que suponen para la Administración o los destinatarios y las cargas administrativas impuestas a estos últimos.",
+  "exp": "El Plan se eleva antes del 30 de abril, no del 31 de marzo.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "25-3",
+  "pz": "a-25",
+  "id": "12-197"
+ },
+ {
+  "lote": "r_l50",
+  "i": 335,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "9",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. ¿De cuál de los siguientes NO será órgano de apoyo el Secretariado del Gobierno?:",
+  "opciones": [
+   "De las Comisiones Delegadas del Consejo de Ministros.",
+   "De la Comisión General de Secretarios de Estado y Subsecretarios.",
+   "De las Comisiones Delegadas del Gobierno.",
+   "Del Consejo de Ministros."
+  ],
+  "correcta": 0,
+  "lila": "Art. 9.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. El Secretariado del Gobierno, como órgano de apoyo del Consejo de Ministros, de las Comisiones Delegadas del Gobierno y de la Comisión General de Secretarios de Estado y Subsecretarios, ejercerá las siguientes funciones:",
+  "exp": "Apoya a las Comisiones Delegadas del Gobierno, no a unas «del Consejo de Ministros».",
+  "apartado": "De los Órganos de Colaboración y Apoyo del Gobierno",
+  "par": "9-0",
+  "pz": "a-9",
+  "id": "12-198"
+ },
+ {
+  "lote": "r_l50",
+  "i": 336,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "26",
+    "ap": "6"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Procedimiento de elaboración de normas con rango de Ley y reglamentos. ¿Cuándo podrá omitirse el trámite de audiencia e información pública?:",
+  "opciones": [
+   "En los estados de alarma, excepción o de sitio.",
+   "Cuando lo considere necesario el Consejo de Estado.",
+   "Sólo podrá omitirse cuando existan graves razones de interés personal.",
+   "Podrá omitirse cuando existan graves razones de interés público."
+  ],
+  "correcta": 3,
+  "lila": "Art. 26.6 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "El trámite de audiencia e información pública sólo podrá omitirse cuando existan graves razones de interés público, que deberán justificarse en la Memoria del Análisis de Impacto Normativo. Asimismo, no será de aplicación a las disposiciones presupuestarias o que regulen los órganos, cargos y autoridades del Gobierno o de las organizaciones dependientes o vinculadas a éstas.",
+  "exp": "Solo cabe omitirlo por graves razones de interés público.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "26-36",
+  "pz": "a-26",
+  "id": "12-199"
+ },
+ {
+  "lote": "r_l50",
+  "i": 337,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "26",
+    "ap": "7"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Procedimiento de elaboración de normas con rango de Ley y reglamentos. ¿Cuándo se recabará el dictamen del Consejo de Estado u órgano consultivo equivalente?:",
+  "opciones": [
+   "Cuando no sea preceptivo pero se considere oportuno.",
+   "Cuando existan graves razones de interés público.",
+   "Cuando fuera preceptivo o se considere conveniente.",
+   "Cuando la propuesta normativa afectara a la organización administrativa del Gobierno."
+  ],
+  "correcta": 2,
+  "lila": "Art. 26.7 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "7. Se recabará el dictamen del Consejo de Estado u órgano consultivo equivalente cuando fuera preceptivo o se considere conveniente.",
+  "exp": "Cuando sea preceptivo o se considere conveniente.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "26-37",
+  "pz": "a-26",
+  "id": "12-200"
+ },
+ {
+  "lote": "r_l50",
+  "i": 937,
+  "v": "v15",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "24",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. De la iniciativa legislativa y la potestad reglamentaria del Gobierno. Las decisiones del Gobierno de la Nación y de sus miembros revisten una serie de formas. Señale cuál se trata de una de las formas citadas anteriormente:",
+  "opciones": [
+   "Acuerdos del Consejo de Ministros, las decisiones de dicho órgano colegiado que deban adoptar la forma de Real Decreto.",
+   "Acuerdos adoptados en Comisiones Delegadas del Gobierno, las disposiciones y resoluciones de tales órganos colegiados. Tales acuerdos revestirán la forma de Orden del Ministro competente o del Ministro de la Presidencia, cuando la competencia corresponda a distintos Ministros.",
+   "Reales Decretos acordados en Consejo de Ministros, las decisiones que aprueben normas legislativas de la competencia de éste y las resoluciones que deban adoptar forma de ley.",
+   "Órdenes Ministeriales, las disposiciones y resoluciones de los Ministros. Cuando la disposición o resolución afecte a varios Departamentos revestirá la forma de Orden del Ministro correspondiente, dictada a propuesta de los Ministros interesados."
+  ],
+  "correcta": 1,
+  "lila": "Art. 24.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. Las decisiones del Gobierno de la Nación y de sus miembros revisten las formas siguientes: a) Reales Decretos Legislativos y Reales Decretos-leyes, las decisiones que aprueban, respectivamente, las normas previstas en los artículos 82 y 86 de la Constitución. b) Reales Decretos del Presidente del Gobierno, las disposiciones y actos cuya adopción venga atribuida al Presidente. c) Reales Decretos acordados en Consejo de Ministros, las decisiones que aprueben normas reglamentarias de la competencia de éste y las resoluciones que deban adoptar dicha forma jurídica. d) Acuerdos del Consejo de Ministros, las decisiones de dicho órgano colegiado que no deban adoptar la forma de Real Decreto. e) Acuerdos adoptados en Comisiones Delegadas del Gobierno, las disposiciones y resoluciones de tales órganos colegiados. Tales acuerdos revestirán la forma de Orden del Ministro competente o del Ministro de la Presidencia, cuando la competencia corresponda a distintos Ministros. f) Órdenes Ministeriales, las disposiciones y resoluciones de los Ministros. Cuando la disposición o resolución afecte a varios Departamentos revestirá la forma de Orden del Ministro de la Presidencia, dictada a propuesta de los Ministros interesados.",
+  "exp": "Es literal sobre los acuerdos de Comisiones Delegadas; las otras cambian la forma o el contenido.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "24-5",
+  "pz": "a-24",
+  "id": "12-201"
+ },
+ {
+  "lote": "r_l50",
+  "i": 338,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "5",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Al Consejo de Ministros, como órgano colegiado del Gobierno, le corresponde el ejercicio de las funciones:",
+  "opciones": [
+   "Aprobar los reglamentos para el desarrollo y la ejecución de las leyes, previo dictamen del Consejo de Ministros, así como las demás disposiciones reglamentarias que procedan.",
+   "Crear, modificar y suprimir los órganos directivos de los Departamentos Ministeriales.",
+   "Declarar el estado de alarma, y proponer al Congreso de los Diputados la declaración de los estados de excepción y sitio.",
+   "Disponer la emisión de crédito o contraer Deuda Pública, cuando haya sido autorizado por una Ley."
+  ],
+  "correcta": 1,
+  "lila": "Art. 5.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. Al Consejo de Ministros, como órgano colegiado del Gobierno, le corresponde el ejercicio de las siguientes funciones: i) Crear, modificar y suprimir los órganos directivos de los Departamentos Ministeriales. h) Aprobar los reglamentos para el desarrollo y la ejecución de las leyes, previo dictamen del Consejo de Estado, así como las demás disposiciones reglamentarias que procedan. f) Declarar los estados de alarma y de excepción y proponer al Congreso de los Diputados la declaración del estado de sitio. g) Disponer la emisión de Deuda Pública o contraer crédito, cuando haya sido autorizado por una Ley.",
+  "exp": "Crear, modificar y suprimir órganos directivos es literal; las otras alteran el texto.",
+  "apartado": "Del Gobierno: Composición y Funcionamiento",
+  "par": "5-9",
+  "pz": "a-5",
+  "id": "12-202"
+ },
+ {
+  "lote": "r_l50",
+  "i": 339,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "2",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. De las siguientes opciones, ¿cuál NO le corresponde al Presidente del Gobierno?:",
+  "opciones": [
+   "Proponer al Rey el nombramiento y separación de los Vicepresidentes y de los Ministros.",
+   "Proponer al Rey la convocatoria de un referéndum consultivo, previa autorización del Congreso de los Diputados.",
+   "Interponer el recurso de amparo.",
+   "Dirigir la política de defensa y ejercer respecto de las Fuerzas Armadas las funciones previstas en la legislación reguladora de la defensa nacional y de la organización militar."
+  ],
+  "correcta": 2,
+  "lila": "Art. 2.2 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "2. En todo caso, corresponde al Presidente del Gobierno: a) Representar al Gobierno. b) Establecer el programa político del Gobierno y determinar las directrices de la política interior y exterior y velar por su cumplimiento. c) Proponer al Rey, previa deliberación del Consejo de Ministros, la disolución del Congreso, del Senado o de las Cortes Generales. d) Plantear ante el Congreso de los Diputados, previa deliberación del Consejo de Ministros, la cuestión de confianza. e) Proponer al Rey la convocatoria de un referéndum consultivo, previa autorización del Congreso de los Diputados. f) Dirigir la política de defensa y ejercer respecto de las Fuerzas Armadas las funciones previstas en la legislación reguladora de la defensa nacional y de la organización militar. g) Convocar, presidir y fijar el orden del día de las reuniones del Consejo de Ministros, sin perjuicio de lo previsto en el artículo 62.g) de la Constitución. h) Refrendar, en su caso, los actos del Rey y someterle, para su sanción, las leyes y demás normas con rango de ley, de acuerdo con lo establecido en los artículos 64 y 91 de la Constitución. i) Interponer el recurso de inconstitucionalidad. j) Crear, modificar y suprimir, por Real Decreto, los Departamentos Ministeriales, así como las Secretarías de Estado, Asimismo, le corresponde la aprobación de la estructura orgánica de la Presidencia del Gobierno. k) Proponer al Rey el nombramiento y separación de los Vicepresidentes y de los Ministros. l) Resolver los conflictos de atribuciones que puedan surgir entre los diferentes Ministerios. m) Impartir instrucciones a los demás miembros del Gobierno. n) Ejercer cuantas otras atribuciones le confieran la Constitución y las leyes.",
+  "exp": "El Presidente interpone el recurso de inconstitucionalidad; el de amparo no figura.",
+  "apartado": "Del Presidente, Vicepresidente y los Ministros",
+  "par": "2-10",
+  "pz": "a-2",
+  "id": "12-203"
+ },
+ {
+  "lote": "r_l50",
+  "i": 340,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "24",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. De la iniciativa legislativa y la potestad reglamentaria del Gobierno. Las decisiones del Gobierno de la Nación y de sus miembros revisten una serie de formas. Señale cuál NO se trata de una de las formas citadas anteriormente:",
+  "opciones": [
+   "Órdenes Ministeriales.",
+   "Reales Decretos acordados en Comisiones Delegadas del Gobierno.",
+   "Reales Decretos acordados en Consejo de Ministros.",
+   "Reales Decretos del Presidente del Gobierno."
+  ],
+  "correcta": 1,
+  "lila": "Art. 24.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. Las decisiones del Gobierno de la Nación y de sus miembros revisten las formas siguientes: a) Reales Decretos Legislativos y Reales Decretos-leyes, las decisiones que aprueban, respectivamente, las normas previstas en los artículos 82 y 86 de la Constitución. b) Reales Decretos del Presidente del Gobierno, las disposiciones y actos cuya adopción venga atribuida al Presidente. c) Reales Decretos acordados en Consejo de Ministros, las decisiones que aprueben normas reglamentarias de la competencia de éste y las resoluciones que deban adoptar dicha forma jurídica. d) Acuerdos del Consejo de Ministros, las decisiones de dicho órgano colegiado que no deban adoptar la forma de Real Decreto. e) Acuerdos adoptados en Comisiones Delegadas del Gobierno, las disposiciones y resoluciones de tales órganos colegiados. Tales acuerdos revestirán la forma de Orden del Ministro competente o del Ministro de la Presidencia, cuando la competencia corresponda a distintos Ministros. f) Órdenes Ministeriales, las disposiciones y resoluciones de los Ministros. Cuando la disposición o resolución afecte a varios Departamentos revestirá la forma de Orden del Ministro de la Presidencia, dictada a propuesta de los Ministros interesados.",
+  "exp": "No hay Reales Decretos acordados en Comisiones Delegadas.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "24-5",
+  "pz": "a-24",
+  "id": "12-204"
+ },
+ {
+  "lote": "r_l50",
+  "i": 341,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "27",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Tramitación urgente de iniciativas normativas en el ámbito de la Administración General del Estado. La tramitación por vía de urgencia implicará que... Señale la opción INCORRECTA:",
+  "opciones": [
+   "Los plazos previstos para la realización de los trámites del procedimiento de elaboración, establecidos en ésta o en otra norma, se reducirán a la mitad de su duración.",
+   "No será preciso el trámite de audiencia pública.",
+   "La falta de emisión de un dictamen o informe preceptivo en plazo no impedirá la continuación del procedimiento, sin perjuicio de su eventual incorporación y consideración cuando se reciba.",
+   "El trámite de información pública será de siete días."
+  ],
+  "correcta": 1,
+  "lila": "Art. 27.2 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "2. La tramitación por vía de urgencia implicará que: a) Los plazos previstos para la realización de los trámites del procedimiento de elaboración, establecidos en ésta o en otra norma, se reducirán a la mitad de su duración. Si, en aplicación de la normativa reguladora de los órganos consultivos que hubieran de emitir dictamen, fuera necesario un acuerdo para requerirlo en dicho plazo, se adoptará por el órgano competente; y si fuera el Consejo de Ministros, se recogerá en el acuerdo previsto en el apartado 1 de este artículo. b) No será preciso el trámite de consulta pública previsto en el artículo 26.2, sin perjuicio de la realización de los trámites de audiencia pública o de información pública sobre el texto a los que se refiere el artículo 26.6, cuyo plazo de realización será de siete días. c) La falta de emisión de un dictamen o informe preceptivo en plazo no impedirá la continuación del procedimiento, sin perjuicio de su eventual incorporación y consideración cuando se reciba.",
+  "exp": "No es preciso el trámite de consulta pública; la audiencia pública se mantiene, con siete días.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "27-6",
+  "pz": "a-27",
+  "id": "12-205"
+ },
+ {
+  "lote": "r_l50",
+  "i": 342,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "7",
+    "ap": "2"
+   },
+   {
+    "n": "L50",
+    "art": "7",
+    "ap": "1"
+   },
+   {
+    "n": "L50",
+    "art": "7",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Respecto de los Secretarios de Estado, señale la opción CORRECTA:",
+  "opciones": [
+   "Cuando estén adscritos a la Presidencia del Gobierno, actúan bajo la dirección del Presidente.",
+   "Los Secretarios de Estado son órganos directivos de la Administración General del Estado, directamente responsables de la ejecución de la acción del Gobierno en un sector de actividad específica de un Departamento o de la Presidencia del Gobierno.",
+   "Actúan bajo la dirección del Secretario de Estado del Departamento al que pertenezcan.",
+   "Las competencias de los Secretarios de Estado son las que se determinan en el Real Decreto de Organización y Funcionamiento de la Administración General del Estado."
+  ],
+  "correcta": 0,
+  "lila": "Art. 7.2 y Art. 7.1 y Art. 7.3 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "2. Actúan bajo la dirección del titular del Departamento al que pertenezcan. Cuando estén adscritos a la Presidencia del Gobierno, actúan bajo la dirección del Presidente.<br>1. Los Secretarios de Estado son órganos superiores de la Administración General del Estado, directamente responsables de la ejecución de la acción del Gobierno en un sector de actividad específica de un Departamento o de la Presidencia del Gobierno.<br>3. Las competencias de los Secretarios de Estado son las que se determinan en la Ley de Organización y Funcionamiento de la Administración General del Estado.",
+  "exp": "Adscritos a la Presidencia actúan bajo la dirección del Presidente.",
+  "apartado": "De los Órganos de Colaboración y Apoyo del Gobierno",
+  "par": "7-1",
+  "pz": "a-7",
+  "id": "12-206"
+ },
+ {
+  "lote": "r_l50",
+  "i": 343,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "5",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. ¿Cómo serán las deliberaciones del Consejo de Ministros?:",
+  "opciones": [
+   "Reservadas.",
+   "Secretas.",
+   "Públicas.",
+   "Clasificados."
+  ],
+  "correcta": 1,
+  "lila": "Art. 5.3 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "3. Las deliberaciones del Consejo de Ministros serán secretas.",
+  "exp": "Las deliberaciones son secretas.",
+  "apartado": "Del Gobierno: Composición y Funcionamiento",
+  "par": "5-13",
+  "pz": "a-5",
+  "id": "12-207"
+ },
+ {
+  "lote": "r_l50",
+  "i": 345,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "5",
+    "ap": "1"
+   },
+   {
+    "n": "L50",
+    "art": "1",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Respecto del Gobierno, señale la opción INCORRECTA:",
+  "opciones": [
+   "Dirige la política interior y exterior.",
+   "Dirige la Administración civil y militar y la defensa del Estado.",
+   "Podrá declarar los estados de alarma y de excepción y proponer a las Cortes Generales la declaración del estado de sitio.",
+   "Ejerce la función ejecutiva y la potestad reglamentaria de acuerdo con la Constitución y las leyes."
+  ],
+  "correcta": 2,
+  "lila": "Art. 5.1 y Art. 1.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "Art. 5. 1. Al Consejo de Ministros, como órgano colegiado del Gobierno, le corresponde el ejercicio de las siguientes funciones: f) Declarar los estados de alarma y de excepción y proponer al Congreso de los Diputados la declaración del estado de sitio.<br>Art. 1. 1. El Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado. Ejerce la función ejecutiva y la potestad reglamentaria de acuerdo con la Constitución y las leyes.",
+  "exp": "La propuesta del estado de sitio se hace al Congreso de los Diputados, no a las Cortes Generales.",
+  "apartado": "Del Gobierno: Composición y Funcionamiento",
+  "par": "5-6",
+  "pz": "a-5",
+  "id": "12-208"
+ },
+ {
+  "lote": "r_l50",
+  "i": 346,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "1",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. ¿Cómo se reúnen los miembros del Gobierno?:",
+  "opciones": [
+   "En Consejo de los Diputados.",
+   "En Comisión de Secretarios de Estado.",
+   "En Comisión General de Secretarios de Estado y Subsecretarios.",
+   "En Consejo de Ministros y Comisiones Delegadas del Gobierno."
+  ],
+  "correcta": 3,
+  "lila": "Art. 1.3 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "3. Los miembros del Gobierno se reúnen en Consejo de Ministros y en Comisiones Delegadas del Gobierno.",
+  "exp": "En Consejo de Ministros y en Comisiones Delegadas del Gobierno.",
+  "apartado": "Del Gobierno: Composición y Funcionamiento",
+  "par": "1-2",
+  "pz": "a-1",
+  "id": "12-209"
+ },
+ {
+  "lote": "r_l50",
+  "i": 347,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "7",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Los órganos superiores de la Administración General del Estado, directamente responsables de la ejecución de la acción del Gobierno en un sector de actividad específica de un Departamento o de la Presidencia del Gobierno son:",
+  "opciones": [
+   "Los Gabinetes.",
+   "Los Secretarios de Estado.",
+   "Los Subsecretarios de Estado.",
+   "Los Ministros."
+  ],
+  "correcta": 1,
+  "lila": "Art. 7.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. Los Secretarios de Estado son órganos superiores de la Administración General del Estado, directamente responsables de la ejecución de la acción del Gobierno en un sector de actividad específica de un Departamento o de la Presidencia del Gobierno.",
+  "exp": "Son los Secretarios de Estado.",
+  "apartado": "De los Órganos de Colaboración y Apoyo del Gobierno",
+  "par": "7-0",
+  "pz": "a-7",
+  "id": "12-210"
+ },
+ {
+  "lote": "r_l50",
+  "i": 348,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "4",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Del Gobierno, su composición organización y funciones. Los Ministros, como titulares de sus Departamentos, tienen competencia y responsabilidad en la esfera específica de su actuación, y les corresponde el ejercicio de una serie de funciones. Señale cuál NO se trata de una de las funciones citadas anteriormente:",
+  "opciones": [
+   "Ejercer la potestad reglamentaria en las materias propias de su Departamento.",
+   "Desarrollar la acción del Gobierno en el ámbito de su Departamento, de conformidad con los acuerdos adoptados en Consejo de Ministros o con las directrices del Presidente del Gobierno.",
+   "Refrendar, en todo caso, los actos del Rey en materia de su competencia.",
+   "Ejercer cuantas otras competencias les atribuyan las leyes, las normas de organización y funcionamiento del Gobierno y cualesquiera otras disposiciones."
+  ],
+  "correcta": 2,
+  "lila": "Art. 4.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. Los Ministros, como titulares de sus Departamentos, tienen competencia y responsabilidad en la esfera específica de su actuación, y les corresponde el ejercicio de las siguientes funciones: a) Desarrollar la acción del Gobierno en el ámbito de su Departamento, de conformidad con los acuerdos adoptados en Consejo de Ministros o con las directrices del Presidente del Gobierno. b) Ejercer la potestad reglamentaria en las materias propias de su Departamento. c) Ejercer cuantas otras competencias les atribuyan las leyes, las normas de organización y funcionamiento del Gobierno y cualesquiera otras disposiciones. d) Refrendar, en su caso, los actos del Rey en materia de su competencia.",
+  "exp": "El refrendo es «en su caso», no «en todo caso».",
+  "apartado": "Del Presidente, Vicepresidente y los Ministros",
+  "par": "4-4",
+  "pz": "a-4",
+  "id": "12-211"
+ },
+ {
+  "lote": "r_l50",
+  "i": 349,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "6",
+    "ap": "2"
+   },
+   {
+    "n": "L50",
+    "art": "6",
+    "ap": "1"
+   },
+   {
+    "n": "L50",
+    "art": "6",
+    "ap": "3"
+   },
+   {
+    "n": "L50",
+    "art": "6",
+    "ap": "5"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Del Gobierno, su composición organización y funciones. Respecto a las Comisiones Delegadas del Gobierno, señale la opción CORRECTA:",
+  "opciones": [
+   "La creación, modificación y supresión de las Comisiones Delegadas del Gobierno será acordada por el Consejo de Ministros mediante Real Decreto, a propuesta del miembro del Gobierno que ejerza la presidencia de la Comisión.",
+   "Podrán ser convocados a las reuniones de las Comisiones Delegadas los titulares o miembros de aquellos otros órganos superiores y directivos de la Administración General del Estado que se estime conveniente.",
+   "El Real Decreto de creación de una Comisión Delegada deberá especificar, en todo caso, el miembro del Gobierno que asume la presidencia de la Comisión.",
+   "Las deliberaciones de las Comisiones Delegadas del Gobierno serán reservadas."
+  ],
+  "correcta": 2,
+  "lila": "Art. 6.2 y Art. 6.1 y Art. 6.3 y Art. 6.5 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "2. El Real Decreto de creación de una Comisión Delegada deberá especificar, en todo caso: a) El miembro del Gobierno que asume la presidencia de la Comisión.<br>1. La creación, modificación y supresión de las Comisiones Delegadas del Gobierno será acordada por el Consejo de Ministros mediante Real Decreto, a propuesta del Presidente del Gobierno.<br>3. No obstante lo dispuesto en el apartado anterior, podrán ser convocados a las reuniones de las Comisiones Delegadas los titulares de aquellos otros órganos superiores y directivos de la Administración General del Estado que se estime conveniente.<br>5. Las deliberaciones de las Comisiones Delegadas del Gobierno serán secretas.",
+  "exp": "El Real Decreto especifica quién preside. La propuesta es del Presidente, asisten titulares y las deliberaciones son secretas.",
+  "apartado": "Del Gobierno: Composición y Funcionamiento",
+  "par": "6-1",
+  "pz": "a-6",
+  "id": "12-212"
+ },
+ {
+  "lote": "r_l50",
+  "i": 351,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "1",
+    "ap": "3"
+   },
+   {
+    "n": "L50",
+    "art": "1",
+    "ap": "2"
+   },
+   {
+    "n": "L50",
+    "art": "1",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Del Gobierno, su composición organización y funciones. Respecto del Gobierno, señale la opción INCORRECTA:",
+  "opciones": [
+   "El Gobierno se compone del Presidente, del Vicepresidente o Vicepresidentes, en su caso, y de los Ministros.",
+   "Los miembros del Gobierno se reúnen en Consejo de Gobierno y en Comisiones Delegadas de Ministros.",
+   "El Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado.",
+   "El Gobierno ejerce la función ejecutiva y la potestad reglamentaria de acuerdo con la Constitución y las leyes."
+  ],
+  "correcta": 1,
+  "lila": "Art. 1.3 y Art. 1.2 y Art. 1.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "3. Los miembros del Gobierno se reúnen en Consejo de Ministros y en Comisiones Delegadas del Gobierno.<br>2. El Gobierno se compone del Presidente, del Vicepresidente o Vicepresidentes, en su caso, y de los Ministros.<br>1. El Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado. Ejerce la función ejecutiva y la potestad reglamentaria de acuerdo con la Constitución y las leyes.",
+  "exp": "Se reúnen en Consejo de Ministros y Comisiones Delegadas del Gobierno.",
+  "apartado": "Del Gobierno: Composición y Funcionamiento",
+  "par": "1-0",
+  "pz": "a-1",
+  "id": "12-213"
+ },
+ {
+  "lote": "r_l50",
+  "i": 352,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "8",
+    "ap": "3"
+   },
+   {
+    "n": "L50",
+    "art": "8",
+    "ap": "4"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Respecto a la Comisión General de Secretarios de Estado y Subsecretarios, señale la opción CORRECTA:",
+  "opciones": [
+   "La Comisión podrá adoptar decisiones o acuerdos por delegación del Gobierno.",
+   "En caso de ausencia, vacante o enfermedad del titular de la Secretaría de la Comisión General de Secretarios de Estado y Subsecretarios, actuará como Secretario el Director del Secretariado del Gobierno.",
+   "La Secretaría de la Comisión General de Secretarios de Estado y Subsecretarios será ejercida por el Ministro de la Presidencia.",
+   "Las deliberaciones de la Comisión General de Secretarios de Estado y Subsecretarios serán secretas."
+  ],
+  "correcta": 1,
+  "lila": "Art. 8.3 y Art. 8.4 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "3. La Secretaría de la Comisión General de Secretarios de Estado y Subsecretarios será ejercida por el Subsecretario de la Presidencia. En caso de ausencia, vacante o enfermedad, actuará como Secretario el Director del Secretariado del Gobierno.<br>4. Las deliberaciones de la Comisión General de Secretarios de Estado y Subsecretarios serán reservadas. En ningún caso la Comisión podrá adoptar decisiones o acuerdos por delegación del Gobierno.",
+  "exp": "En ausencia del Secretario actúa el Director del Secretariado del Gobierno.",
+  "apartado": "De los Órganos de Colaboración y Apoyo del Gobierno",
+  "par": "8-3",
+  "pz": "a-8",
+  "id": "12-214"
+ },
+ {
+  "lote": "r_l50",
+  "i": 353,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "26",
+    "ap": null
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Procedimiento de elaboración de normas con rango de Ley y reglamentos. La consulta pública deberá realizarse de tal forma que todos los potenciales destinatarios de la norma tengan la posibilidad de emitir su opinión, para lo cual deberá proporcionarse un tiempo suficiente, que en ningún caso será inferior a:",
+  "opciones": [
+   "A diez días naturales.",
+   "A quince días hábiles.",
+   "A quince días naturales.",
+   "A diez días hábiles."
+  ],
+  "correcta": 2,
+  "lila": "Art. 26 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "La consulta pública deberá realizarse de tal forma que todos los potenciales destinatarios de la norma tengan la posibilidad de emitir su opinión, para lo cual deberá proporcionarse un tiempo suficiente, que en ningún caso será inferior a quince días naturales.",
+  "exp": "El plazo no puede ser inferior a quince días naturales.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "26-15",
+  "pz": "a-26",
+  "id": "12-215"
+ },
+ {
+  "lote": "r_l50",
+  "i": 354,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "10",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Señale la opción INCORRECTA. Los Gabinetes son órganos de apoyo político y técnico:",
+  "opciones": [
+   "De los Subsecretarios de Estado.",
+   "Del Presidente del Gobierno.",
+   "De los Vicepresidentes.",
+   "De los Secretarios de Estado."
+  ],
+  "correcta": 0,
+  "lila": "Art. 10.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. Los Gabinetes son órganos de apoyo político y técnico del Presidente del Gobierno, de los Vicepresidentes, de los Ministros y de los Secretarios de Estado. Los miembros de los Gabinetes realizan tareas de confianza y asesoramiento especial sin que en ningún caso puedan adoptar actos o resoluciones que correspondan legalmente a los órganos de la Administración General del Estado o de las organizaciones adscritas a ella, sin perjuicio de su asistencia o pertenencia a órganos colegiados que adopten decisiones administrativas. Asimismo, los directores de los gabinetes podrán dictar los actos administrativos propios de la jefatura de la unidad que dirigen.",
+  "exp": "Los Subsecretarios no cuentan con Gabinete.",
+  "apartado": "De los Órganos de Colaboración y Apoyo del Gobierno",
+  "par": "10-0",
+  "pz": "a-10",
+  "id": "12-216"
+ },
+ {
+  "lote": "r_l50",
+  "i": 355,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "26",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Procedimiento de elaboración de normas con rango de Ley y reglamentos. El centro directivo competente elaborará con carácter preceptivo una Memoria del Análisis de Impacto Normativo, que deberá contener:",
+  "opciones": [
+   "Todas las opciones son correctas.",
+   "Oportunidad de la propuesta y alternativas de regulación estudiadas, lo que deberá incluir una justificación de la necesidad de la nueva norma frente a la alternativa de no aprobar ninguna regulación.",
+   "Análisis sobre la adecuación de la norma propuesta al orden de distribución de competencias.",
+   "Contenido y análisis jurídico, con referencia al Derecho nacional y de la Unión Europea, que incluirá el listado pormenorizado de las normas que quedarán derogadas como consecuencia de la entrada en vigor de la norma."
+  ],
+  "correcta": 0,
+  "lila": "Art. 26.3 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "3. El centro directivo competente elaborará con carácter preceptivo una Memoria del Análisis de Impacto Normativo, que deberá contener los siguientes apartados: a) Oportunidad de la propuesta y alternativas de regulación estudiadas, lo que deberá incluir una justificación de la necesidad de la nueva norma frente a la alternativa de no aprobar ninguna regulación. b) Contenido y análisis jurídico, con referencia al Derecho nacional y de la Unión Europea, que incluirá el listado pormenorizado de las normas que quedarán derogadas como consecuencia de la entrada en vigor de la norma. c) Análisis sobre la adecuación de la norma propuesta al orden de distribución de competencias.",
+  "exp": "Los tres contenidos citados forman parte de la Memoria.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "26-18",
+  "pz": "a-26",
+  "id": "12-217"
+ },
+ {
+  "lote": "r_l50",
+  "i": 356,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "24",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Señale la opción INCORRECTA. Las decisiones del Gobierno de la Nación y de sus miembros podrán revestir las formas siguientes:",
+  "opciones": [
+   "Reales Decretos Legislativos.",
+   "Reales Decretos de las Comisiones Delegadas del Gobierno.",
+   "Reales Decretos-leyes.",
+   "Reales Decretos del Presidente del Gobierno."
+  ],
+  "correcta": 1,
+  "lila": "Art. 24.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. Las decisiones del Gobierno de la Nación y de sus miembros revisten las formas siguientes: a) Reales Decretos Legislativos y Reales Decretos-leyes, las decisiones que aprueban, respectivamente, las normas previstas en los artículos 82 y 86 de la Constitución. b) Reales Decretos del Presidente del Gobierno, las disposiciones y actos cuya adopción venga atribuida al Presidente. c) Reales Decretos acordados en Consejo de Ministros, las decisiones que aprueben normas reglamentarias de la competencia de éste y las resoluciones que deban adoptar dicha forma jurídica. d) Acuerdos del Consejo de Ministros, las decisiones de dicho órgano colegiado que no deban adoptar la forma de Real Decreto. e) Acuerdos adoptados en Comisiones Delegadas del Gobierno, las disposiciones y resoluciones de tales órganos colegiados. Tales acuerdos revestirán la forma de Orden del Ministro competente o del Ministro de la Presidencia, cuando la competencia corresponda a distintos Ministros. f) Órdenes Ministeriales, las disposiciones y resoluciones de los Ministros. Cuando la disposición o resolución afecte a varios Departamentos revestirá la forma de Orden del Ministro de la Presidencia, dictada a propuesta de los Ministros interesados.",
+  "exp": "No existen Reales Decretos de las Comisiones Delegadas.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "24-5",
+  "pz": "a-24",
+  "id": "12-218"
+ },
+ {
+  "lote": "r_l50",
+  "i": 358,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "28",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. ¿Quién aprobará el informe anual de evaluación?:",
+  "opciones": [
+   "El Presidente del Gobierno, a propuesta del Consejo de Ministros.",
+   "El Consejo de Ministros, a propuesta del Ministerio de la Presidencia.",
+   "El Presidente del Gobierno, a propuesta del Ministerio de la Presidencia.",
+   "El Consejo de Ministros, a propuesta del Presidente del Gobierno."
+  ],
+  "correcta": 1,
+  "lila": "Art. 28.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. El Consejo de Ministros, a propuesta del Ministerio de la Presidencia, aprobará, antes del 30 de abril de cada año, un informe anual en el que se refleje el grado de cumplimiento del Plan Anual Normativo del año anterior, las iniciativas adoptadas que no estaban inicialmente incluidas en el citado Plan, así como las incluidas en anteriores informes de evaluación con objetivos plurianuales que hayan producido al menos parte de sus efectos en el año que se evalúa.",
+  "exp": "Lo aprueba el Consejo de Ministros a propuesta del Ministerio de la Presidencia.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "28-0",
+  "pz": "a-28",
+  "id": "12-219"
+ },
+ {
+  "lote": "r_l50",
+  "i": 359,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "26",
+    "ap": null
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Procedimiento de elaboración de normas con rango de ley y reglamentos. En el caso de que proceda la consulta pública, ¿cuál será el tiempo mínimo que deberá proporcionarse la misma?:",
+  "opciones": [
+   "No menos de quince días.",
+   "Más de veinte días.",
+   "No menos de quince días naturales.",
+   "Más de veinte días naturales."
+  ],
+  "correcta": 2,
+  "lila": "Art. 26 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "La consulta pública deberá realizarse de tal forma que todos los potenciales destinatarios de la norma tengan la posibilidad de emitir su opinión, para lo cual deberá proporcionarse un tiempo suficiente, que en ningún caso será inferior a quince días naturales.",
+  "exp": "No menos de quince días naturales.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "26-15",
+  "pz": "a-26",
+  "id": "12-220"
+ },
+ {
+  "lote": "r_l50",
+  "i": 360,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "8",
+    "ap": "3"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. ¿Quién ejercerá la Secretaría de la Comisión General de Secretarios de Estado y Subsecretarios?:",
+  "opciones": [
+   "El Director del Secretariado del Gobierno.",
+   "El Subsecretario de la Presidencia.",
+   "El Ministro de la Presidencia.",
+   "El Secretario General de la Presidencia."
+  ],
+  "correcta": 1,
+  "lila": "Art. 8.3 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "3. La Secretaría de la Comisión General de Secretarios de Estado y Subsecretarios será ejercida por el Subsecretario de la Presidencia. En caso de ausencia, vacante o enfermedad, actuará como Secretario el Director del Secretariado del Gobierno.",
+  "exp": "La ejerce el Subsecretario de la Presidencia.",
+  "apartado": "De los Órganos de Colaboración y Apoyo del Gobierno",
+  "par": "8-3",
+  "pz": "a-8",
+  "id": "12-221"
+ },
+ {
+  "lote": "r_l50",
+  "i": 361,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "5",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. ¿A quién corresponde declarar los estados de alarma?:",
+  "opciones": [
+   "Al Presidente del Gobierno.",
+   "Al Consejo de Ministros.",
+   "A las Cortes Generales.",
+   "Al Congreso de los Diputados."
+  ],
+  "correcta": 1,
+  "lila": "Art. 5.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. Al Consejo de Ministros, como órgano colegiado del Gobierno, le corresponde el ejercicio de las siguientes funciones: f) Declarar los estados de alarma y de excepción y proponer al Congreso de los Diputados la declaración del estado de sitio.",
+  "exp": "Los declara el Consejo de Ministros.",
+  "apartado": "Del Gobierno: Composición y Funcionamiento",
+  "par": "5-0",
+  "pz": "a-5",
+  "id": "12-222"
+ },
+ {
+  "lote": "r_l50",
+  "i": 362,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "1",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. ¿Por quién se compone el Gobierno?:",
+  "opciones": [
+   "Por el Presidente, el Vicepresidente o Vicepresidentes y, en su caso, los Ministros.",
+   "Por el Presidente, el Vicepresidente o Vicepresidentes, en su caso, y los Ministros.",
+   "Por el Presidente, el Vicepresidente o Vicepresidentes y, en todo caso, los Ministros.",
+   "Todas las opciones son incorrectas."
+  ],
+  "correcta": 1,
+  "lila": "Art. 1.2 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "2. El Gobierno se compone del Presidente, del Vicepresidente o Vicepresidentes, en su caso, y de los Ministros.",
+  "exp": "Presidente, Vicepresidente o Vicepresidentes en su caso, y Ministros.",
+  "apartado": "Del Gobierno: Composición y Funcionamiento",
+  "par": "1-1",
+  "pz": "a-1",
+  "id": "12-223"
+ },
+ {
+  "lote": "r_l50",
+  "i": 364,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "24",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. De la iniciativa legislativa y la potestad reglamentaria del Gobierno. Los reglamentos se ordenarán según una jerarquía establecida. Señale qué reglamento ocupa el primer lugar en la referida jerarquía:",
+  "opciones": [
+   "Acuerdos del Consejo de Ministros.",
+   "Disposiciones aprobadas por Real Decreto del Presidente del Gobierno.",
+   "Acuerdos del Ministerio de la Presidencia.",
+   "Disposiciones aprobadas mediante Orden Ministerial."
+  ],
+  "correcta": 1,
+  "lila": "Art. 24.2 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "2. Los reglamentos se ordenarán según la siguiente jerarquía: 1.º Disposiciones aprobadas por Real Decreto del Presidente del Gobierno o acordado en el Consejo de Ministros. 2.º Disposiciones aprobadas por Orden Ministerial.",
+  "exp": "Ocupan el primer lugar las disposiciones aprobadas por Real Decreto del Presidente o acordado en Consejo de Ministros.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "24-8",
+  "pz": "a-24",
+  "id": "12-224"
+ },
+ {
+  "lote": "r_l50",
+  "i": 365,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "29",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. El Gobierno, respecto de toda su actuación, ¿a qué está sujeto?:",
+  "opciones": [
+   "Al control político del Tribunal Supremo.",
+   "A la Constitución y al resto del ordenamiento jurídico.",
+   "A la jurisdicción contencioso-administrativa.",
+   "A las disposiciones del Tribunal Constitucional en los términos fijados en la presente ley."
+  ],
+  "correcta": 1,
+  "lila": "Art. 29.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. El Gobierno está sujeto a la Constitución y al resto del ordenamiento jurídico en toda su actuación.",
+  "exp": "Está sujeto a la Constitución y al resto del ordenamiento jurídico.",
+  "apartado": "Del Control de los Actos del Gobierno",
+  "par": "29-0",
+  "pz": "a-29",
+  "id": "12-225"
+ },
+ {
+  "lote": "r_l50",
+  "i": 366,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "4",
+    "ap": "1"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. Señale la opción INCORRECTA. Los Ministros, como titulares de sus Departamentos, tienen competencia y responsabilidad en la esfera específica de su actuación, y les corresponde el ejercicio de las siguientes funciones:",
+  "opciones": [
+   "Desarrollar la acción del Gobierno en el ámbito de su Departamento, de conformidad con los acuerdos adoptados en Consejo de Ministros o con las directrices del Presidente del Gobierno.",
+   "Ejercer la potestad reglamentaria en las materias propias de su Departamento.",
+   "Ejercer cuantas otras competencias les atribuyan las leyes, las normas de organización y funcionamiento del Gobierno y cualesquiera otras disposiciones.",
+   "Refrendar, en todo caso, los actos del Rey en materia de su competencia."
+  ],
+  "correcta": 3,
+  "lila": "Art. 4.1 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "1. Los Ministros, como titulares de sus Departamentos, tienen competencia y responsabilidad en la esfera específica de su actuación, y les corresponde el ejercicio de las siguientes funciones: a) Desarrollar la acción del Gobierno en el ámbito de su Departamento, de conformidad con los acuerdos adoptados en Consejo de Ministros o con las directrices del Presidente del Gobierno. b) Ejercer la potestad reglamentaria en las materias propias de su Departamento. c) Ejercer cuantas otras competencias les atribuyan las leyes, las normas de organización y funcionamiento del Gobierno y cualesquiera otras disposiciones. d) Refrendar, en su caso, los actos del Rey en materia de su competencia.",
+  "exp": "El refrendo es «en su caso», no «en todo caso».",
+  "apartado": "Del Presidente, Vicepresidente y los Ministros",
+  "par": "4-4",
+  "pz": "a-4",
+  "id": "12-226"
+ },
+ {
+  "lote": "r_l50",
+  "i": 938,
+  "v": "v16",
+  "t": 12,
+  "refs": [
+   {
+    "n": "L50",
+    "art": "27",
+    "ap": "2"
+   }
+  ],
+  "pregunta": "Ley del Gobierno. De la iniciativa legislativa y la potestad reglamentaria del Gobierno. Respecto a la tramitación urgente de iniciativas normativas en el ámbito de la Administración General del Estado, señale la opción INCORRECTA:",
+  "opciones": [
+   "El Consejo de Ministros, a propuesta del titular del departamento al que corresponda la iniciativa normativa, podrá acordar la tramitación urgente del procedimiento de elaboración y aprobación de anteproyectos de ley, reales decretos legislativos y de reales decretos cuando concurran circunstancias extraordinarias que, no habiendo podido preverse con anterioridad, exijan la aprobación urgente de la norma.",
+   "La tramitación por vía de urgencia implicará que los plazos previstos para la realización de los trámites del procedimiento de elaboración, establecidos en la ley objeto de la pregunta o en otra norma, se reducirán a la mitad de su duración.",
+   "El Consejo de Ministros, a propuesta del titular del departamento al que corresponda la iniciativa normativa, podrá acordar la tramitación urgente del procedimiento de elaboración y aprobación de anteproyectos de ley, reales decretos legislativos y de reales decretos cuando fuere necesario para que la norma entre en vigor en el plazo exigido para la transposición de directivas comunitarias o el establecido en otras leyes o normas de Derecho de la Unión Europea.",
+   "La tramitación por vía de urgencia implicará que la falta de emisión de un dictamen o informe preceptivo en plazo impedirá la continuación del procedimiento, sin perjuicio de su eventual incorporación y consideración cuando se reciba."
+  ],
+  "correcta": 3,
+  "lila": "Art. 27.2 · Ley 50/1997, de 27 de noviembre, del Gobierno",
+  "rojo": "2. La tramitación por vía de urgencia implicará que: a) Los plazos previstos para la realización de los trámites del procedimiento de elaboración, establecidos en ésta o en otra norma, se reducirán a la mitad de su duración. Si, en aplicación de la normativa reguladora de los órganos consultivos que hubieran de emitir dictamen, fuera necesario un acuerdo para requerirlo en dicho plazo, se adoptará por el órgano competente; y si fuera el Consejo de Ministros, se recogerá en el acuerdo previsto en el apartado 1 de este artículo. b) No será preciso el trámite de consulta pública previsto en el artículo 26.2, sin perjuicio de la realización de los trámites de audiencia pública o de información pública sobre el texto a los que se refiere el artículo 26.6, cuyo plazo de realización será de siete días. c) La falta de emisión de un dictamen o informe preceptivo en plazo no impedirá la continuación del procedimiento, sin perjuicio de su eventual incorporación y consideración cuando se reciba.",
+  "exp": "La falta de un informe preceptivo en plazo no impide continuar el procedimiento.",
+  "apartado": "De la Iniciativa Legislativa y la Potestad Reglamentaria",
+  "par": "27-7",
+  "pz": "a-27",
+  "id": "12-227"
+ }
+]
