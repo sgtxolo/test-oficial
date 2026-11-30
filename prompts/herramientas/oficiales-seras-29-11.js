@@ -15,7 +15,7 @@ const banco = JSON.parse(s.slice(ini, fin(ini)));
 const plano = t => String(t).toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '');
 const PREF = /^(del? )?(la |el )?(ley orgánica|convenio|estatuto|carta|acuerdo|tratado|versión consolidada|protocolo)[^.¿?:]*(\.|:)\s*/i;
 const sinPref = t => { let x = String(t).trim(), a; do { a = x; const r = x.replace(PREF, ''); if (r.length > 8) x = r; } while (x !== a); return x; };
-const generico = t => { const r = sinPref(t); return r.length < 150 && /^([^.¿?]{0,100}[.,:]\s*){0,2}(se[ñn]ale|indique|marque) (la )?(opci[oó]ne?s? |respuesta |afirmaci[oó]n )?(que )?(no es |es )?(in)?correcta\W*$/i.test(r); };
+const generico = t => { const r = sinPref(t); return r.length < 150 && /^([^.¿?]{0,100}[.,:]\s*){0,2}(se[ñn]ale|indique|marque) (la )?(opci[oó]ne?s? |respuesta |afirmaci[oó]n )?(que )?(no es |es )?(in)?correcta\W*$/i.test(r) || /se[ñn]ale cu[aá]l[^¿?]*presente (protocolo|ley|norma)[^¿?a-z]*$/i.test(r); };
 const ops = q => q.opciones.map(plano).sort().join('|');
 const previas = Object.values(banco).flat().map(q => ({ id: q.id, p: plano(sinPref(q.pregunta)), o: ops(q) }));
 let puestas = 0; const repetidas = [];

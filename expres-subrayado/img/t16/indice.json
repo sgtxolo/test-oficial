@@ -720,15 +720,6 @@
   ]
  },
  {
-  "id": "b-p24",
-  "nombre": "Protocolo · 2.4 Definiciones",
-  "img": "b-p24.jpg",
-  "wh": [
-   1075,
-   404
-  ]
- },
- {
   "id": "b-p251",
   "nombre": "Protocolo · 2.5.1 Compromisos de la AGE",
   "img": "b-p251.jpg",
@@ -834,6 +825,15 @@
   "wh": [
    1075,
    1050
+  ]
+ },
+ {
+  "id": "b-p24",
+  "nombre": "Protocolo · 2.4 Definiciones",
+  "img": "b-p24.jpg",
+  "wh": [
+   1075,
+   447
   ]
  }
 ]
