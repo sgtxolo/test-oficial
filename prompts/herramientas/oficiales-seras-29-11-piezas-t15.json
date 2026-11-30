@@ -154,5 +154,31 @@
    800
   ],
   "tras": "ntf-an3"
+ },
+ {
+  "id": "ntf-an1",
+  "nombre": "NTF-2/2025 · Anexo I, acta de información de derechos",
+  "ini": [
+   147,
+   84
+  ],
+  "fin": [
+   149,
+   780
+  ],
+  "tras": "f75"
+ },
+ {
+  "id": "ntf-89",
+  "nombre": "NTF-2/2025 · 7 a 9. Formación, derogación y directrices",
+  "ini": [
+   146,
+   84
+  ],
+  "fin": [
+   146,
+   430
+  ],
+  "tras": "ntf-57"
  }
 ]
