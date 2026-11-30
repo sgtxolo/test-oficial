@@ -245,7 +245,7 @@ ${BARRA}
 ${AUDIO}
 ${JS}
 ${COLOR2}
-<script src="clave-voz.js?v=936"></script>
+<script src="clave-voz.js?v=937"></script>
 </body></html>
 `;
 fs.writeFileSync("repaso-t12-esquema-clave-nuevo.html", pagina);

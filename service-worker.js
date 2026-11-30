@@ -1,4 +1,4 @@
-const CACHE_NAME = "oposicion-cache-v936";
+const CACHE_NAME = "oposicion-cache-v937";
 // La versión de arriba solo sirve para que el navegador vea que el service worker ha cambiado.
 // Los ficheros viven en una caché fija (DATOS) que no se tira en cada versión: así un cambio de
 // versión ya no obliga a volver a bajar las tres apps enteras (unos 6 MB comprimidos) en el móvil.
@@ -156,7 +156,7 @@ const APP_SHELL = [
   "./expres-subrayado/clave-fijos.js",
   "./clave-extras.js",
   "./clave-mejoras.js",
-  "./clave-voz.js?v=936",
+  "./clave-voz.js?v=937",
   "./test-debilidades.js",
   "./clave-marcas.js",
   "./clave-espejo.js",

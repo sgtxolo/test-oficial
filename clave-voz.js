@@ -15,6 +15,7 @@
   var css = document.createElement("style");
   css.textContent =
     "body{padding-bottom:190px}" +
+    "h2,h3{cursor:pointer}.vz-ir{display:inline-block;margin-left:6px;font:800 12px system-ui;border:0;border-radius:99px;background:#16a34a;color:#fff;padding:3px 10px;cursor:pointer;vertical-align:1px}" +
     /* velo amarillo muy suave + marco naranja: los colores de tu subrayado se siguen viendo */
     ".leyendo,h3.leyendo,tr.leyendo>td,tr.leyendo>th{background:rgba(255,236,0,.16)!important}" +
     "h2.leyendo{background:#fff3a0!important;color:#17324d!important}" +
@@ -28,7 +29,7 @@
     "#aud select{flex:1;min-width:0;min-height:36px;border:0;border-radius:8px;font:600 13px system-ui;padding:0 4px}" +
     "#vz-est{max-width:900px;margin:0 auto;font-size:12px;opacity:.9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}" +
     "@media (orientation:landscape) and (max-height:520px){body{padding-bottom:120px}#aud button{min-height:44px}#vz-est{display:none}#aud .f{margin-bottom:3px}}" +
-    "@media print{#aud{display:none!important}body{padding-bottom:0}}";
+    "@media print{#aud,.vz-ir{display:none!important}body{padding-bottom:0}}";
   document.head.appendChild(css);
 
   var barra = document.getElementById("aud");
@@ -216,7 +217,19 @@
   $("vz-as").onclick = function () { prepara(); articulo(1); };
   $("vz-modo").onchange = function () { var el = items[i] && items[i].el, art = items[i] ? items[i].art : 0, estaba = sonando; para(); items = []; recoge(); i = 0; c = 0; for (var n = 0; n < items.length; n++) if (items[n].el === el || (art && items[n].art >= art)) { i = n; break; } previo = null; if (estaba) sigue(); else { desmarca(); estado(items.length + " lecturas en este modo. Pulsa ▶."); } guarda(); };
   $("vz-vel").onchange = $("vz-voz").onchange = function () { guarda(); if (sonando) sigue(); };
+  /* tocar el título de un artículo (o su botón «▶ Escuchar») empieza a leer ahí, aunque no se haya pulsado antes ▶ */
+  function desde(cab) {
+    prepara(); var n = -1;
+    for (var k = 0; k < items.length; k++) { var x = items[k].el; if (x === cab || (cab.compareDocumentPosition(x) & 4)) { n = k; break; } }
+    if (n < 0) { estado("Desde aquí no hay nada que leer en este modo."); return; }
+    i = n; c = 0; reintento = 0; sigue();
+  }
+  Array.prototype.forEach.call(document.querySelectorAll("h2,h3"), function (h) {
+    var b = document.createElement("button"); b.type = "button"; b.className = "vz-ir"; b.textContent = "▶ Escuchar"; b.title = "Leer desde aquí"; h.appendChild(b);
+  });
   document.addEventListener("click", function (ev) {
+    var cab = ev.target.closest("h2,h3");
+    if (cab && !ev.target.closest("a,button:not(.vz-ir),select,.qa")) { desde(cab); return; }
     if (!usado || ev.target.closest("#aud,a,button,select,.qa,.leyenda")) return;
     var el = ev.target.closest("li,tr,h2,h3"); if (!el) return;
     for (var n = 0; n < items.length; n++) { var x = items[n].el; if (x === el || (x.parentNode === el && x.classList.contains("vtx"))) { ve(n); if (!sonando) sigue(); return; } }
