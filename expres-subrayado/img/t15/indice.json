@@ -1921,5 +1921,32 @@
    1075,
    768
   ]
+ },
+ {
+  "id": "i1-medio",
+  "nombre": "Instrucción 1/2025 · Anexo II, medidas de los niveles bajo (denunciado), medio y alto",
+  "img": "i1-medio.jpg",
+  "wh": [
+   1075,
+   1106
+  ]
+ },
+ {
+  "id": "i1-extremo",
+  "nombre": "Instrucción 1/2025 · Anexo II, medidas del nivel extremo y con menores",
+  "img": "i1-extremo.jpg",
+  "wh": [
+   1075,
+   633
+  ]
+ },
+ {
+  "id": "i1-menores",
+  "nombre": "Instrucción 1/2025 · Anexo III, menores hasta 11 años y mensajes",
+  "img": "i1-menores.jpg",
+  "wh": [
+   1075,
+   1133
+  ]
  }
 ]

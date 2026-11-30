@@ -1,0 +1,1084 @@
+[
+ {
+  "i": "r153:0",
+  "v": "v11",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 165
+   },
+   {
+    "n": "I125",
+    "art": "",
+    "card": 165
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Anexo III. Plan de Seguridad Personalizado (PSP). Respecto a los mensajes importantes que tienen que conocer los menores, señale la opción INCORRECTA:",
+  "opciones": [
+   "Tú no tienes la culpa.",
+   "Acude a un lugar seguro (recuerda el Plan de Seguridad).",
+   "Pide ayuda — palabra clave.",
+   "Ante una situación de peligro, defiéndete."
+  ],
+  "correcta": 3,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "MENSAJES IMPORTANTES QUE TIENEN QUE CONOCER LOS MENORES: - ACUDE A UN LUGAR SEGURO (recuerda el PLAN DE SEGURIDAD). - NO TE METAS EN MEDIO DE UNA SITUACIÓN VIOLENTA. - PIDE AYUDA - PALABRA CLAVE. - TÚ NO TIENES LA CULPA.",
+  "exp": "Entre los mensajes para los menores no figura defenderse; sí acudir a un lugar seguro, pedir ayuda y saber que no tienen la culpa.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "165-0",
+  "pz": "i1-menores",
+  "head": "",
+  "pzFija": true,
+  "id": "15-462"
+ },
+ {
+  "i": "r153:1",
+  "v": "v11",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 165
+   },
+   {
+    "n": "I125",
+    "art": "",
+    "card": 165
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. ¿En qué nivel de riesgo es necesario aconsejar a la víctima la creación de una nueva identidad digital?:",
+  "opciones": [
+   "Riesgo extremo.",
+   "Es una medida aconsejable para todos los niveles de riesgo.",
+   "Riesgo alto.",
+   "Aconsejar la creación de una nueva identidad digital no es una medida policial de protección."
+  ],
+  "correcta": 0,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "- Protección permanente de la víctima hasta que el autor o sus circunstancias dejen de ser una amenaza inminente, realizándose dicha protección de manera presencial por parte del Cuerpo Policial respectivo. - Vigilancia en centros escolares de los hijos e hijas de la víctima a la hora de entrada y salida. - Aconsejar a la víctima la creación de una nueva identidad digital.",
+  "exp": "Es una de las medidas del nivel de riesgo extremo.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "165-0",
+  "pz": "i1-extremo",
+  "head": "",
+  "pzFija": true,
+  "id": "15-463"
+ },
+ {
+  "i": "r153:2",
+  "v": "v11",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 158
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. ¿Qué deberá llevar a cabo el agente encargado de ejecutar las medidas de protección en los Casos de Agresores Persistentes que, además, sean de Especial Relevancia?:",
+  "opciones": [
+   "Realizar una VPER respecto de las otras víctimas Activas en el Sistema VioGén-2, vinculadas al mismo denunciado.",
+   "Todas las opciones son correctas.",
+   "Instar la decisión de la Autoridad Judicial sobre la práctica de una evaluación forense nueva o adicional a la ya existente.",
+   "Contactar con víctimas en situación de Caso Inactivo, cuando haya pasado a esta situación en un lapso temporal superior a 90 días."
+  ],
+  "correcta": 0,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "• Realizar una VPER respecto de las otras víctimas Activas en el Sistema VioGén-2, vinculadas al mismo denunciado. • Contactar con víctimas en situación de Caso Inactivo, cuando haya pasado a esta situación en un lapso temporal inferior a 90 días. Para todo lo anterior, se deberá tener en cuenta lo que se establece con posterioridad sobre Medidas de sensibilización y concienciación para la gestión de Casos de Alta Complejidad.",
+  "exp": "Es literal la primera actuación; el contacto con víctimas de casos inactivos es cuando el lapso es inferior a 90 días.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "158-0",
+  "pz": "f53",
+  "head": "",
+  "id": "15-464"
+ },
+ {
+  "i": "r153:3",
+  "v": "v11",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 144
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. No localización de la víctima. A pesar de realizar las oportunas gestiones para averiguar el paradero de la víctima, ¿cuánto tiempo ha de transcurrir para proceder a la inactivación del Caso?:",
+  "opciones": [
+   "Al menos, un mes desde el último contacto con la víctima.",
+   "Al menos, seis meses desde el último contacto con la víctima.",
+   "Al menos, tres meses desde el último contacto con la víctima.",
+   "Por la no localización de la víctima no procede en ningún caso la inactivación de un Caso."
+  ],
+  "correcta": 2,
+  "lila": "Apartado 7.2.1 · Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "7.2.1 Se procederá a la Inactivación de un Caso cuando, por un periodo de tiempo variable y con independencia del nivel de riesgo asociado, concurra alguna circunstancia que imposibilite o haga innecesaria la protección de una víctima y/o impida de forma efectiva una nueva agresión, tales como: • No localización de la víctima durante, al menos, tres meses desde el último contacto con ésta, a pesar de realizar las oportunas gestiones para averiguar su paradero, y registrando lo actuado en el Sistema VioGén-2. Una vez transcurridos los tres meses, se dará cuenta a la unidad de Policía Judicial correspondiente para que prosigan las gestiones tendentes a su localización. Asimismo, el Sistema VioGén-2 proveerá de un documento editable, en formato “Oficio”, en el que se informe a la Autoridad Judicial y Fiscal de la imposibilidad de proteger a la víctima con motivo de las circunstancias expuestas. A su vez, resultará obligatorio especificar en el Sistema VioGén-2 las causas concretas de la Inactivación, así como las actuaciones y esfuerzos realizados hasta el momento, con el fin de localizar a la víctima. • El fallecimiento de la víctima o del agresor. • La salida al extranjero, salvo que el agente protector considere que esta salida no deba conllevar la Inactivación. • Internamiento en un centro de custodia/establecimiento penitenciario o semejante que imposibilite el acercamiento físico del agresor hacia la víctima. En los supuestos de que un agresor en prisión se comunique con la víctima existiendo medidas judiciales en vigor que conlleven actuaciones por Quebrantamiento, la actuación policial irá dirigida a la reactivación del Caso para la realización de la VPR y posterior Inactivación del Caso, poniendo en conocimiento de la Autoridad Judicial y Fiscal los hechos que motivaron el Quebrantamiento. • Alguna otra circunstancia análoga que imposibilite, o haga innecesaria la protección de la víctima, o impida de forma efectiva una nueva agresión. En todos estos supuestos, resultará obligatorio especificar en el Sistema VioGén-2 las causas concretas de la Inactivación y las actuaciones realizadas, así como su comunicación a la Autoridad Judicial y Fiscal.",
+  "exp": "Al menos tres meses desde el último contacto.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "144-0",
+  "pz": "f48",
+  "head": "",
+  "id": "15-465"
+ },
+ {
+  "i": "r153:4",
+  "v": "v11",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 134
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Después de la primera VPER, y si el caso evoluciona sin incidentes conocidos, ¿cuándo se realizarán las siguientes valoraciones VPER mientras el caso permanezca Activo?:",
+  "opciones": [
+   "Antes de los sesenta días, indistintamente de que existan medidas o penas judiciales en vigor.",
+   "A los sesenta días, cuando existan medidas o penas judiciales en vigor.",
+   "Antes de los noventa días, cuando no existan medidas o penas judiciales en vigor.",
+   "La realización de las subsiguientes VPER son voluntarias, no estando sometidas a una periodicidad establecida."
+  ],
+  "correcta": 2,
+  "lila": "Apartado 6.1 · Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "6.1. Después de la primera VPER realizada en los términos establecidos en el punto 4 del presente Protocolo, y si el caso evoluciona sin incidentes conocidos, se realizarán las siguientes valoraciones VPER mientras el caso permanezca Activo: • Nivel de riesgo Extremo, antes de las setenta y dos horas. • Nivel de riesgo Alto, antes de los siete días. • Nivel de riesgo Medio, antes de los treinta días. • Nivel de riesgo Bajo, antes de los sesenta días cuando existan medidas o penas judiciales en vigor, y antes de los noventa días, cuando NO existan estás medidas.",
+  "exp": "Con riesgo bajo sin medidas judiciales en vigor, antes de los noventa días.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "134-0",
+  "pz": "f47",
+  "head": "",
+  "id": "15-466"
+ },
+ {
+  "i": "r153:5",
+  "v": "v11",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 112
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Estimación inicial de la situación de riesgo (VPR). Señale la opción CORRECTA:",
+  "opciones": [
+   "El Formulario VPR se cumplimentará cuantas veces sea necesario hasta la remisión final del atestado a la autoridad judicial.",
+   "El Formulario VPR lo cumplimentará directamente el personal policial actuante, salvo cuando la víctima disponga de suficiente información y siempre bajo la supervisión de los agentes encargados de su protección.",
+   "La última y definitiva VPR será la única incluida en diligencias y quedará como VPR consolidada en el Sistema VioGén-2, para lo que disponen de un plazo máximo de 48 horas.",
+   "El Sistema VioGén-2, una vez practicada la valoración por medio del Formulario VPR del Caso concreto, asignará automáticamente uno de los siguientes niveles de riesgo: Bajo, Medio, Alto, Muy alto."
+  ],
+  "correcta": 0,
+  "lila": "Apartado 3.7 · Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "3.7. El Formulario VPR se cumplimentará cuantas veces sea necesario hasta la remisión final del atestado a la autoridad judicial. La última y definitiva VPR será la única incluida en diligencias y quedará como VPR consolidada en el Sistema VioGén-2, para lo que disponen de un plazo máximo de 72 horas. La posibilidad de poder realizar una valoración consolidada es una práctica muy útil que permite mejorar la calidad de las valoraciones del riesgo, reduciendo el número de Indicadores No se sabe.",
+  "exp": "Es literal. El formulario no lo cumplimenta la víctima, el plazo es de 72 horas y no existe el nivel muy alto.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "112-0",
+  "pz": "f45",
+  "head": "",
+  "id": "15-467"
+ },
+ {
+  "i": "r153:6",
+  "v": "v11",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 94
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Siempre que se tenga conocimiento de un delito de violencia de género, la actividad policial se dirigirá a investigar los hechos y elaborar el correspondiente atestado, así como a obtener la información necesaria para el correcto cumplimiento de lo requerido en este Protocolo, especialmente en lo referido al conocimiento sobre los antecedentes de todo tipo sobre el autor, especialmente si se trata de:",
+  "opciones": [
+   "Un Caso con nivel de riesgo Extremo.",
+   "Un Caso con renuncia, voluntaria y manifiesta, de la víctima a las medidas de protección.",
+   "Agresores persistentes.",
+   "Casos de especial relevancia."
+  ],
+  "correcta": 2,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "Los antecedentes de todo tipo sobre el autor, especialmente si se trata de agresores persistentes. f. Los antecedentes y circunstancias de todo tipo referidas al entorno del agresor. g. Las circunstancias personales, familiares, sociales, económicas y laborales de la víctima. h. La retirada de las denuncias, reanudación de la convivencia y/o desistimiento o renuncia de la víctima a su protección, así como cualquier otra circunstancia que pueda afectar a su seguridad. Toda esta información es imprescindible para poder concretar el nivel de riesgo de que se produzca una nueva agresión contra la víctima, así como para determinar y articular las medidas policiales de protección personalizadas que deben ser adoptadas, para ella y los menores a su cargo.",
+  "exp": "Especialmente si se trata de agresores persistentes.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "94-0",
+  "pz": "f45",
+  "head": "",
+  "id": "15-468"
+ },
+ {
+  "i": "r153:7",
+  "v": "v11",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 94
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. En el marco de este Protocolo, ¿qué se entenderá por el Proceso dimanante del resultado de la evaluación del riesgo que persigue el objetivo de reducir las posibilidades de una nueva agresión mediante la adopción de las medidas preventivas y de protección adecuadas, con el fin de salvaguardar la seguridad de la víctima?:",
+  "opciones": [
+   "Gestión del Riesgo.",
+   "Nivel de riesgo.",
+   "Evaluación del riesgo.",
+   "Capacidad de riesgo."
+  ],
+  "correcta": 0,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "Gestión del riesgo: Proceso dimanante del resultado de la evaluación del riesgo que persigue el objetivo de reducir las posibilidades de una nueva agresión mediante la adopción de las medidas preventivas y de protección adecuadas, con el fin de salvaguardar la seguridad de la víctima.",
+  "exp": "Es la definición de gestión del riesgo.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "94-0",
+  "pz": "f45",
+  "head": "",
+  "id": "15-469"
+ },
+ {
+  "i": "r153:8",
+  "v": "v11",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 144
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Se procederá a la Inactivación de un Caso cuando, por un periodo de tiempo variable y con independencia del nivel de riesgo asociado, concurra alguna circunstancia que imposibilite o haga innecesaria la protección de una víctima y/o impida de forma efectiva una nueva agresión, tales como... Señale la opción INCORRECTA:",
+  "opciones": [
+   "La salida al extranjero, salvo que la autoridad judicial considere que esta salida no deba conllevar la Inactivación.",
+   "Internamiento en un centro de custodia/establecimiento penitenciario o semejante que imposibilite el acercamiento físico del agresor hacia la víctima.",
+   "El fallecimiento de la víctima o del agresor.",
+   "Alguna otra circunstancia análoga que imposibilite, o haga innecesaria la protección de la víctima, o impida de forma efectiva una nueva agresión."
+  ],
+  "correcta": 0,
+  "lila": "Apartado 7.2.1 · Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "7.2.1 Se procederá a la Inactivación de un Caso cuando, por un periodo de tiempo variable y con independencia del nivel de riesgo asociado, concurra alguna circunstancia que imposibilite o haga innecesaria la protección de una víctima y/o impida de forma efectiva una nueva agresión, tales como: • No localización de la víctima durante, al menos, tres meses desde el último contacto con ésta, a pesar de realizar las oportunas gestiones para averiguar su paradero, y registrando lo actuado en el Sistema VioGén-2. Una vez transcurridos los tres meses, se dará cuenta a la unidad de Policía Judicial correspondiente para que prosigan las gestiones tendentes a su localización. Asimismo, el Sistema VioGén-2 proveerá de un documento editable, en formato “Oficio”, en el que se informe a la Autoridad Judicial y Fiscal de la imposibilidad de proteger a la víctima con motivo de las circunstancias expuestas. A su vez, resultará obligatorio especificar en el Sistema VioGén-2 las causas concretas de la Inactivación, así como las actuaciones y esfuerzos realizados hasta el momento, con el fin de localizar a la víctima. • El fallecimiento de la víctima o del agresor. • La salida al extranjero, salvo que el agente protector considere que esta salida no deba conllevar la Inactivación. • Internamiento en un centro de custodia/establecimiento penitenciario o semejante que imposibilite el acercamiento físico del agresor hacia la víctima. En los supuestos de que un agresor en prisión se comunique con la víctima existiendo medidas judiciales en vigor que conlleven actuaciones por Quebrantamiento, la actuación policial irá dirigida a la reactivación del Caso para la realización de la VPR y posterior Inactivación del Caso, poniendo en conocimiento de la Autoridad Judicial y Fiscal los hechos que motivaron el Quebrantamiento. • Alguna otra circunstancia análoga que imposibilite, o haga innecesaria la protección de la víctima, o impida de forma efectiva una nueva agresión. En todos estos supuestos, resultará obligatorio especificar en el Sistema VioGén-2 las causas concretas de la Inactivación y las actuaciones realizadas, así como su comunicación a la Autoridad Judicial y Fiscal.",
+  "exp": "La excepción la valora el agente protector, no la autoridad judicial.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "144-0",
+  "pz": "f48",
+  "head": "",
+  "id": "15-470"
+ },
+ {
+  "i": "r153:9",
+  "v": "v11",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 161
+   },
+   {
+    "n": "I125",
+    "art": "",
+    "card": 159
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Señale la definición INCORRECTA:",
+  "opciones": [
+   "Caso de alta complejidad: Casos que debido a sus características especiales (como su especial relevancia, menores en situación de riesgo, agresores persistentes, entre otros), presentan una elevado probabilidad de reincidencia de nuevas agresiones e incluso de agresiones letales a las víctimas.",
+   "Casos resistentes: Aquellos que, tras haber sido denunciados o condenados por hechos de violencia de género con otras víctimas, continúan ejerciendo estas conductas violentas, tanto con nuevas víctimas como de manera reiterada con la misma mujer.",
+   "Gestión del riesgo: Proceso dimanante del resultado de la evaluación del riesgo que persigue el objetivo de reducir las posibilidades de una nueva agresión mediante la adopción de las medidas preventivas y de protección adecuadas, con el fin de salvaguardar la seguridad de la víctima.",
+   "Factor de riesgo: Circunstancia específica relacionada con la víctima, el agresor o su entorno que incrementa la probabilidad de que ocurra una nueva agresión o violencia."
+  ],
+  "correcta": 1,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "- Los agresores que han victimizado de manera persistente a diferentes mujeres se distinguen por su alto nivel de peligrosidad. Sin embargo, esta peligrosidad puede no ser percibida por la víctima, quien, en muchos casos, cree tener la capacidad de controlar o anticiparse al comportamiento del agresor. - Los agresores persistentes pueden escalar en sus conductas violentas a partir de las agresiones a otras mujeres, lo que les permite evolucionar rápidamente en sus estrategias de control y acoso. - En el contexto familiar, los aprendizajes directos o indirectos de conductas violentas pueden perjudicar seriamente el desarrollo psicoevolutivo y psicosocial de los menores. - Las víctimas deben informar de cualquier incidente que ocurra con el agresor, para poder ajustar los niveles de riesgo y protección según sea necesario.<br>Se considerarán Casos Resistentes aquellos en los que, debido a las circunstancias, características particulares o la situación de la víctima, el personal policial enfrenta serias dificultades para desarrollar las tareas de auxilio y protección necesarias para limitar la posibilidad de una nueva agresión. En este contexto pueden diferenciarse dos supuestos: • Cuando la víctima, aunque no renuncia de manera expresa a su protección, dificulta el desarrollo de las medidas de seguridad llevadas a cabo por parte del personal policial para asegurar su protección. • Cuando la víctima renuncia voluntaria y reiteradamente a su protección de manera explícita, lo que impide que el personal policial pueda llevar a cabo las medidas de protección necesarias.",
+  "exp": "Esa definición corresponde a los agresores persistentes; los casos resistentes son aquellos en los que hay serias dificultades para proteger a la víctima.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "94-0",
+  "pz": "f53",
+  "head": "",
+  "id": "15-471"
+ },
+ {
+  "i": "r153:10",
+  "v": "v11",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 102
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Respecto al traspaso de actuaciones y reasignación de Casos entre diferentes Cuerpos y/o unidades policiales, señale la opción CORRECTA:",
+  "opciones": [
+   "Se realizarán mediante auto judicial a la mayor brevedad posible.",
+   "Se utilizará el Sistema VioGén-2 a la mayor brevedad posible.",
+   "Se solicitará autorización judicial previa, y hasta que no haya resolución no podrá ser reasignado el caso.",
+   "Se utilizará el Sistema VioGén-2, debiendo ser documentado inmediatamente."
+  ],
+  "correcta": 1,
+  "lila": "Apartado 2.5 · Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "2.5. El traspaso de actuaciones y reasignación de Casos entre diferentes Cuerpos y/o unidades policiales, se utilizará el Sistema VioGén-2 a la mayor brevedad posible a través del módulo correspondiente. Así, la unidad policial que pretenda reasignar el Caso a otra, conforme a los criterios establecidos en el Sistema, llevará a cabo las comprobaciones necesarias, en coordinación con la unidad receptora, al objeto de confirmar que continuará el seguimiento del Caso y la protección de la víctima.",
+  "exp": "Se utiliza el Sistema VioGén-2 a la mayor brevedad posible.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "102-0",
+  "pz": "f45",
+  "head": "",
+  "id": "15-472"
+ },
+ {
+  "i": "r153:11",
+  "v": "v11",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 116
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Estimación inicial de la situación de riesgo. Resultado de la valoración global. ¿Cómo se denomina la diligencia en la que el propio Sistema destaca el Caso por considerarlo potencialmente letal, informando a la Autoridad judicial en este sentido y recomendando la práctica de evaluaciones adicionales en el ámbito judicial?:",
+  "opciones": [
+   "Diligencia de Potencial Lesivo.",
+   "Diligencia de Menores a Cargo.",
+   "Diligencia de Caso con Agresor Persistente.",
+   "Diligencia de Caso de Especial Relevancia."
+  ],
+  "correcta": 3,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "b) En su caso, diligencias adicionales que pueden ser de los siguientes tipos: i. Diligencia de Caso de Especial Relevancia en la que el propio Sistema destaca el Caso por considerarlo potencialmente letal, informando a la Autoridad judicial en este sentido y recomendando la práctica de evaluaciones adicionales en el ámbito judicial. ii. Diligencia de Menores en Riesgo, en la que el propio Sistema destaca el Caso por incluir menores a cargo de la víctima que, en base a una combinación de indicadores concretos marcados, podrían encontrarse en situación de riesgo de sufrir violencia directa, por lo que se informa a la Autoridad Judicial en este sentido y se recomienda la práctica de evaluaciones adicionales en el ámbito judicial, en un contexto más amplio. iii. Diligencia de Caso con Agresor Persistente, donde el Sistema destaca el Caso como tal e indicando a la Autoridad Judicial y Fiscal que el denunciado del Caso concreto dispone de registros previos de violencia contra otras mujeres, junto con elementos de peligrosidad concretos y si el caso actual se encuentra activo.",
+  "exp": "Es la diligencia de Caso de Especial Relevancia.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "116-0",
+  "pz": "f45",
+  "head": "",
+  "id": "15-473"
+ },
+ {
+  "i": "r153:12",
+  "v": "v11",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 120
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. ¿En cuál de los siguientes Casos la primera VPER se llevará a cabo una vez se desarrolle la primera actuación judicial, del tipo que sea, en la que se resuelva la solicitud de orden de alejamiento y/o medida de protección, en todo caso en un plazo máximo de 15 días tras la VPR?:",
+  "opciones": [
+   "Para los Casos en niveles de riesgo Medio, Alto y Extremo.",
+   "Para los casos de riesgo Bajo, Medio y Alto.",
+   "Para los Casos con Agresor Persistente de riesgo Alto y Extremo.",
+   "Para todos los Casos."
+  ],
+  "correcta": 0,
+  "lila": "Apartado 4.3 · Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "4.3. Para los Casos en niveles de riesgo Medio, Alto y Extremo, la primera VPER se llevará a cabo una vez se desarrolle la primera actuación judicial, del tipo que sea, en la que se resuelva la solicitud de orden de alejamiento y/o medida de protección, en todo caso en un plazo máximo de 15 días tras la VPR.",
+  "exp": "Niveles medio, alto y extremo.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "120-0",
+  "pz": "f47",
+  "head": "",
+  "id": "15-474"
+ },
+ {
+  "i": "r153:14",
+  "v": "v11",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 142
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. ¿En qué situación se encuentra un Caso que, debido a factores o circunstancias específicas durante su evaluación y gestión, su Inactivación entra en un periodo de demora durante el que se realizarán acciones de supervisión concretas?:",
+  "opciones": [
+   "Caso pendiente.",
+   "Caso supervisado.",
+   "Caso en espera.",
+   "Caso en demora."
+  ],
+  "correcta": 1,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "3. CASOS SUPERVISADOS: Aquellos en los que, debido a factores o circunstancias específicas durante su evaluación y gestión, su Inactivación entra en un periodo de demora durante el que se realizarán acciones de supervisión concretas.",
+  "exp": "Es la definición de caso supervisado.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "142-0",
+  "pz": "f47",
+  "head": "",
+  "id": "15-475"
+ },
+ {
+  "i": "r153:15",
+  "v": "v11",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 146
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Si una víctima registrada en el Sistema VioGén-2 en Situación de Caso Inactivo presenta una nueva denuncia contra el mismo autor, el Caso se Reactivará cumplimentándose:",
+  "opciones": [
+   "Una VPER-S.",
+   "Si la denuncia es contra el mismo autor, no es necesaria la cumplimentación de ninguna valoración de riesgo.",
+   "Una VPR.",
+   "Una VPER-C."
+  ],
+  "correcta": 2,
+  "lila": "Apartado 7.3.1 · Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "7.3.1 Si una víctima registrada en el Sistema VioGén-2 en Situación de Caso Inactivo presenta una nueva denuncia contra el mismo autor, o se constata el quebrantamiento de una Medida o Pena acordada por la Autoridad Judicial, el Caso se Reactivará cumplimentándose una nueva VPR, e informando a la Autoridad Judicial y Fiscal de todas las actuaciones practicadas. Una vez Activado el Caso nuevamente, se gestionará conforme a lo establecido en el presente Protocolo, extremándose las medidas de protección para evitar nuevas agresiones y actualizar lo que corresponda en el PSP y las medidas asociadas al nuevo nivel de riesgo.",
+  "exp": "Se reactiva cumplimentando una nueva VPR.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "146-0",
+  "pz": "f49",
+  "head": "",
+  "id": "15-476"
+ },
+ {
+  "i": "r153:16",
+  "v": "v11",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 159
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Señale cuál de los siguientes Casos está considerado como un Caso resistente:",
+  "opciones": [
+   "Cuando la víctima haya expresado su intención de romper la relación y el autor se encuentre en libertad sin medidas de alejamiento interpuestos judicialmente.",
+   "Cuando la conducta del autor es de especial relevancia: planes o amenazas dirigidas a hacer daño a la víctima, celos exagerados o sospechas de infidelidad, antecedentes violentos del agresor o adicciones graves.",
+   "Cuando la víctima renuncia voluntaria y reiteradamente a su protección de manera explícita, lo que impide que el personal policial pueda llevar a cabo las medidas de protección necesarias.",
+   "Cuando la víctima dificulta el desarrollo de las medidas de seguridad llevadas a cabo por parte del personal policial para asegurar su protección, salvo que renuncie a la misma de forma expresa o tácita."
+  ],
+  "correcta": 2,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "Se considerarán Casos Resistentes aquellos en los que, debido a las circunstancias, características particulares o la situación de la víctima, el personal policial enfrenta serias dificultades para desarrollar las tareas de auxilio y protección necesarias para limitar la posibilidad de una nueva agresión. En este contexto pueden diferenciarse dos supuestos: • Cuando la víctima, aunque no renuncia de manera expresa a su protección, dificulta el desarrollo de las medidas de seguridad llevadas a cabo por parte del personal policial para asegurar su protección. • Cuando la víctima renuncia voluntaria y reiteradamente a su protección de manera explícita, lo que impide que el personal policial pueda llevar a cabo las medidas de protección necesarias.",
+  "exp": "La renuncia voluntaria y reiterada de la víctima es uno de los dos supuestos de caso resistente.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "159-0",
+  "pz": "f53",
+  "head": "",
+  "id": "15-477"
+ },
+ {
+  "i": "r153:17",
+  "v": "v11",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 113
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Estimación inicial de la situación de riesgo. Señale la opción INCORRECTA:",
+  "opciones": [
+   "En cada uno de los niveles de riesgo resultantes se adoptarán de inmediato las medidas de prevención y protección de la mujer víctima y las personas menores que de ella dependan y de aseguramiento y control sobre el agresor que están previstas en este Protocolo.",
+   "El resultado de la valoración global se comunicará a la Autoridad Judicial y Fiscal mediante el informe que genera el propio Sistema. Dicho Informe, con todo su contenido, se incluirá en el Atestado policial.",
+   "El resultado de la valoración proporcionado por el Sistema VioGén-2 podrá ser modificado al alza o a la baja al final de cada valoración completa y a la vista de la clasificación automática por el personal policial si, a su juicio, y atendiendo a indicios que no se reflejen en los indicadores de riesgo del formulario de valoración, consideran que ello resulta necesario para una mejor protección de la víctima.",
+   "El Sistema VioGén-2, una vez practicada la valoración por medio del Formulario VPR del Caso concreto, asignará automáticamente uno de los siguientes niveles de riesgo: Bajo, Medio, Alto o Extremo."
+  ],
+  "correcta": 2,
+  "lila": "Apartado 3.8 · Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "3.8. El Sistema VioGén-2, una vez practicada la valoración por medio del Formulario VPR del Caso concreto, asignará automáticamente uno de los siguientes niveles de riesgo: • Bajo. • Medio. • Alto. • Extremo. El resultado de la valoración proporcionado por el Sistema VioGén-2 podrá ser modificado al alza al final de cada valoración completa y a la vista de la clasificación automática por el personal policial si, a su juicio, y atendiendo a indicios que no se reflejen en los indicadores de riesgo del formulario de valoración, consideran que ello resulta necesario para una mejor protección de la víctima. En cada uno de los niveles de riesgo resultantes se adoptarán de inmediato las medidas de prevención y protección de la mujer víctima y las personas menores que de ella dependan y de aseguramiento y control sobre el agresor que están previstas en este Protocolo.",
+  "exp": "El resultado solo puede modificarse al alza.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "113-0",
+  "pz": "f45",
+  "head": "",
+  "id": "15-478"
+ },
+ {
+  "i": "r153:18",
+  "v": "v12",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 94
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. En el marco de este Protocolo, ¿qué se entenderá por la circunstancia específica relacionada con la víctima, el agresor o su entorno que incrementa la probabilidad de que ocurra una nueva agresión o violencia?:",
+  "opciones": [
+   "Nivel de riesgo.",
+   "Factor de riesgo.",
+   "Menor en riesgo.",
+   "Gestión del riesgo."
+  ],
+  "correcta": 1,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "Factor de riesgo: Circunstancia específica relacionada con la víctima, el agresor o su entorno que incrementa la probabilidad de que ocurra una nueva agresión o violencia.",
+  "exp": "Es la definición de factor de riesgo.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "94-0",
+  "pz": "f45",
+  "head": "",
+  "id": "15-479"
+ },
+ {
+  "i": "r153:19",
+  "v": "v12",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 94
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. ¿En qué niveles de riesgo se distribuyen los Casos?:",
+  "opciones": [
+   "Extremo, alto, medio y bajo.",
+   "No apreciado, bajo, medio, alto y extremo.",
+   "Bajo, medio, alto y muy alto.",
+   "No apreciado, bajo, medio y alto."
+  ],
+  "correcta": 0,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "Por último, con el objetivo de conseguir un acercamiento más ajustado al riesgo detectado por el Sistema, en este Protocolo desaparece el Nivel de riesgo No Apreciado, por lo que los Casos se distribuyen en cuatro niveles de riesgo (Bajo, Medio, Alto y Extremo). A este respecto, el nivel Bajo se subclasifica, a efectos de gestión del riesgo, en dos niveles en virtud de la existencia o no de medidas judiciales en vigor. Con esta acción, también desaparece la aparente discordancia entre el propio concepto y su significado en lo referido a no apreciar riesgo y la realidad posterior, donde en algunos casos se registran agresiones que pueden llegar a ser graves.",
+  "exp": "Los casos se distribuyen en bajo, medio, alto y extremo.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "94-0",
+  "pz": "f45",
+  "head": "",
+  "id": "15-480"
+ },
+ {
+  "i": "r153:20",
+  "v": "v12",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 112
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Estimación inicial de la situación de riesgo (VPR). La última y definitiva VPR será la única incluida en diligencias y quedará como VPR consolidada en el Sistema VioGén-2, para lo que disponen, ¿de qué plazo máximo?:",
+  "opciones": [
+   "Una semana.",
+   "72 horas.",
+   "Veinticuatro horas.",
+   "5 días."
+  ],
+  "correcta": 1,
+  "lila": "Apartado 3.7 · Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "3.7. El Formulario VPR se cumplimentará cuantas veces sea necesario hasta la remisión final del atestado a la autoridad judicial. La última y definitiva VPR será la única incluida en diligencias y quedará como VPR consolidada en el Sistema VioGén-2, para lo que disponen de un plazo máximo de 72 horas. La posibilidad de poder realizar una valoración consolidada es una práctica muy útil que permite mejorar la calidad de las valoraciones del riesgo, reduciendo el número de Indicadores No se sabe.",
+  "exp": "El plazo máximo es de 72 horas.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "112-0",
+  "pz": "f45",
+  "head": "",
+  "id": "15-481"
+ },
+ {
+  "i": "r153:21",
+  "v": "v12",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 126
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Proceso de gestión de la seguridad y plan de seguridad personalizado de las víctimas en el Sistema VioGén2. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Si tras la primera actuación judicial se acordara alguna medida de alejamiento/orden de protección, esta será comunicada expresamente tanto a la víctima como al autor.",
+   "Con ocasión de la realización de la VPR realizada por el personal policial especializado, o antes si dicho personal lo considera más adecuado, se acordará con la víctima un Plan de Seguridad Personalizado (PSP).",
+   "Todas las medidas policiales de protección contenidas en el Anexo II, asignadas por niveles de riesgo, son de obligado cumplimiento.",
+   "En la primera VPER se informará de nuevo a la víctima de la adopción, por parte de la autoridad judicial de, en su caso, medida judicial/orden de protección, su contenido y alcance, así como los recursos asistenciales y de atención a víctimas de los que dispone en su demarcación."
+  ],
+  "correcta": 1,
+  "lila": "Apartado 5.3 · Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "5.3. Con ocasión de la primera VPER realizada por el personal policial especializado, o antes si dicho personal lo considera más adecuado, se acordará con la víctima un Plan de Seguridad Personalizado (PSP), disponible a través del Sistema VioGén-2 y contenido en el Anexo III del presente Protocolo. El PSP tiene como objetivo principal ajustar la correcta percepción del riesgo de la víctima, fomentando su participación en su propia protección y la de los menores a su cargo. Además, incluirá pautas y medidas específicas para garantizar su protección básica, tanto en su entorno habitual como en materia de ciberseguridad.",
+  "exp": "El plan se acuerda con ocasión de la primera VPER, no de la VPR.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "126-0",
+  "pz": "f47",
+  "head": "",
+  "id": "15-482"
+ },
+ {
+  "i": "r153:22",
+  "v": "v12",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 134
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Después de la primera VPER y si el caso (nivel de riesgo alto) evoluciona sin incidentes conocidos, se realizarán las siguientes valoraciones VPER mientras el caso permanezca Activo:",
+  "opciones": [
+   "Antes de las setenta y dos horas.",
+   "Antes de los cinco días.",
+   "Antes de los treinta días.",
+   "Antes de los siete días."
+  ],
+  "correcta": 3,
+  "lila": "Apartado 6.1 · Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "6.1. Después de la primera VPER realizada en los términos establecidos en el punto 4 del presente Protocolo, y si el caso evoluciona sin incidentes conocidos, se realizarán las siguientes valoraciones VPER mientras el caso permanezca Activo: • Nivel de riesgo Extremo, antes de las setenta y dos horas. • Nivel de riesgo Alto, antes de los siete días. • Nivel de riesgo Medio, antes de los treinta días. • Nivel de riesgo Bajo, antes de los sesenta días cuando existan medidas o penas judiciales en vigor, y antes de los noventa días, cuando NO existan estás medidas.",
+  "exp": "Con riesgo alto, antes de los siete días.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "134-0",
+  "pz": "f47",
+  "head": "",
+  "id": "15-483"
+ },
+ {
+  "i": "r153:23",
+  "v": "v12",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 141
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Situación de los Casos en el Sistema VioGén-2. Señale la opción CORRECTA:",
+  "opciones": [
+   "Se denominan casos relevantes aquellos en los que, debido a factores o circunstancias específicas durante su evaluación y gestión, su Inactivación entra en un periodo de demora durante el que se realizarán acciones de supervisión concretas.",
+   "Un Caso Inactivo puede activarse en cualquier momento si devienen nuevos hechos sobre el mismo o las circunstancias varían y así lo aconsejan.",
+   "Con carácter general, los Casos permanecerán Activos cuando se acrediten medidas judiciales en vigor o el nivel de riesgo sea Bajo, Medio, Alto o Extremo.",
+   "De denominan casos supervisados aquellos bajo seguimiento y control policial directo, siendo de aplicación las medidas policiales de protección correspondientes al nivel de riesgo y Plan de Seguridad Personalizado."
+  ],
+  "correcta": 1,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "2. CASOS INACTIVOS: Aquellos que, después de haber estado Activos en el Sistema, ya no precisan estar sometidos a control policial directo por concurrir las medidas de Inactivación previstas en este Protocolo. Un Caso Inactivo puede activarse en cualquier momento si devienen nuevos hechos sobre el mismo o las circunstancias varían y así lo aconsejan.",
+  "exp": "Es literal. Los de demora son supervisados, los de control directo son activos y se mantienen activos con riesgo medio, alto o extremo.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "141-0",
+  "pz": "f47",
+  "head": "",
+  "id": "15-484"
+ },
+ {
+  "i": "r153:24",
+  "v": "v12",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 149
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. La Supervisión de Casos, previa a la Inactivación en el Sistema VioGén-2, alude a la necesidad de supervisar temporalmente algunos Casos por sus cualidades excepcionales, cuando concurra alguno de los siguientes criterios:",
+  "opciones": [
+   "Aquellos que, en algún momento a lo largo del último año, hayan sido evaluados como de Especial Relevancia / Menores en Riesgo.",
+   "Aquellos que, en los últimos tres meses, hayan obtenido en algún momento una valoración del nivel de riesgo Medio, Alto o Extremo mediante cualquier formulario del Sistema VioGén-2.",
+   "Aquellos que, durante los seis primeros meses tras la primera denuncia en el Sistema, hayan registrado, al menos, dos denuncias posteriores.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "La Supervisión de Casos, previa a la Inactivación en el Sistema VioGén-2, alude a la necesidad de supervisar temporalmente algunos Casos por sus cualidades excepcionales, cuando concurra alguno de los siguientes criterios: • Aquellos que, en algún momento a lo largo del último año, hayan sido evaluados como de Especial Relevancia / Menores en Riesgo. • Aquellos que, en los últimos tres meses, hayan obtenido en algún momento una valoración del nivel de riesgo Medio, Alto o Extremo mediante cualquier formulario del Sistema VioGén-2. • Aquellos que, durante los seis primeros meses tras la primera denuncia en el Sistema, hayan registrado, al menos, dos denuncias posteriores.",
+  "exp": "Los tres son criterios de supervisión.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "149-0",
+  "pz": "f50",
+  "head": "",
+  "id": "15-485"
+ },
+ {
+  "i": "r153:25",
+  "v": "v12",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 159
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. ¿Cómo se denominan aquellos Casos en los que, debido a las circunstancias, características particulares o la situación de la víctima, el personal policial enfrenta serias dificultades para desarrollar las tareas de auxilio y protección necesarias para limitar la posibilidad de una nueva agresión?:",
+  "opciones": [
+   "Casos de especial relevancia.",
+   "Casos persistentes.",
+   "Casos resistentes.",
+   "Casos graves."
+  ],
+  "correcta": 2,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "Se considerarán Casos Resistentes aquellos en los que, debido a las circunstancias, características particulares o la situación de la víctima, el personal policial enfrenta serias dificultades para desarrollar las tareas de auxilio y protección necesarias para limitar la posibilidad de una nueva agresión. En este contexto pueden diferenciarse dos supuestos: • Cuando la víctima, aunque no renuncia de manera expresa a su protección, dificulta el desarrollo de las medidas de seguridad llevadas a cabo por parte del personal policial para asegurar su protección. • Cuando la víctima renuncia voluntaria y reiteradamente a su protección de manera explícita, lo que impide que el personal policial pueda llevar a cabo las medidas de protección necesarias.",
+  "exp": "Es la definición de casos resistentes.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "159-0",
+  "pz": "f53",
+  "head": "",
+  "id": "15-486"
+ },
+ {
+  "i": "r153:26",
+  "v": "v12",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 160
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Señale aquel Caso que, por sus características, incrementa significativamente su nivel de gravedad:",
+  "opciones": [
+   "Tentativas de suicidio.",
+   "Ejercicio de violencia o intimidación.",
+   "Consumo de sustancias dañinas.",
+   "Multirreincidencia."
+  ],
+  "correcta": 3,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "A continuación, se exponen aquellos Casos que, por sus características, incrementa significativamente su nivel de gravedad: %ª Multirreincidencia: Situaciones en las que el agresor ha sido denunciado o condenado previamente por hechos similares, ya sea con la misma o diferentes víctimas. Este perfil implica un alto riesgo de persistencia en la conducta violenta, incrementando de forma significativa el peligro para las víctimas. %ª Violencia grave o muy grave: Casos en los que la violencia ejercida ha sido de extrema severidad, atentando gravemente a la integridad de la víctima. Estas acciones, que denotan un alto nivel de peligrosidad, exigen una respuesta inmediata y efectiva por parte del personal policial.",
+  "exp": "La multirreincidencia es un factor agravante.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "160-0",
+  "pz": "f53",
+  "head": "",
+  "id": "15-487"
+ },
+ {
+  "i": "r153:27",
+  "v": "v12",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 159
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Gestión del riesgo de casos de alta complejidad. Respecto a los casos resistentes, la actuación policial incluirá:",
+  "opciones": [
+   "Comunicación a la Autoridad Judicial y Fiscal, informando de forma expresa la concurrencia de estas circunstancias.",
+   "Medidas que promuevan el contacto de otras instituciones, como las OAVD (ámbito Justicia), Servicios Sociales o asistenciales con la víctima.",
+   "La emisión de un documento editable en formato oficio, que será elevado a la Autoridad Judicial y Fiscal con el fin de comunicar la falta reiterada de colaboración de la víctima en su protección, indicando que se procederá a Inactivar el Caso.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "La actuación policial ante estos casos incluirá: • Comunicación a la Autoridad Judicial y Fiscal, informando de forma expresa la concurrencia de estas circunstancias. • Medidas que promuevan el contacto de otras instituciones, como las OAVD (ámbito Justicia), Servicios Sociales o asistenciales. con la víctima • La emisión de un documento editable en formato oficio, que será elevado a la Autoridad Judicial y Fiscal con el fin de comunicar la falta reiterada de colaboración de la víctima en su protección, indicando que se procederá a Inactivar el Caso, en los términos del epígrafe 7.2 sobre Reglas de Inactivación Excepcional de Casos de esta Instrucción; y que se ha informado a la víctima sobre su nivel de riesgo, las medidas necesarias para su autoprotección y la permanente disponibilidad del personal policial encargado de su protección.",
+  "exp": "Las tres actuaciones figuran en el apartado.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "159-0",
+  "pz": "f53",
+  "head": "",
+  "id": "15-488"
+ },
+ {
+  "i": "r153:29",
+  "v": "v12",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 161
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. En el marco del presente Protocolo, ¿qué se entenderá por aquellos agresores que, tras haber sido denunciados o condenados por hechos de violencia de género con otras víctimas, continúan ejerciendo estas conductas violentas, tanto con nuevas víctimas como de manera reiterada con la misma mujer?:",
+  "opciones": [
+   "Agresores resistentes.",
+   "Agresores persistentes.",
+   "Agresores reiterativos.",
+   "Agresores relevantes."
+  ],
+  "correcta": 1,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "- Los agresores que han victimizado de manera persistente a diferentes mujeres se distinguen por su alto nivel de peligrosidad. Sin embargo, esta peligrosidad puede no ser percibida por la víctima, quien, en muchos casos, cree tener la capacidad de controlar o anticiparse al comportamiento del agresor. - Los agresores persistentes pueden escalar en sus conductas violentas a partir de las agresiones a otras mujeres, lo que les permite evolucionar rápidamente en sus estrategias de control y acoso. - En el contexto familiar, los aprendizajes directos o indirectos de conductas violentas pueden perjudicar seriamente el desarrollo psicoevolutivo y psicosocial de los menores. - Las víctimas deben informar de cualquier incidente que ocurra con el agresor, para poder ajustar los niveles de riesgo y protección según sea necesario.",
+  "exp": "Son los agresores persistentes.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "161-0",
+  "pz": "f53",
+  "head": "",
+  "id": "15-489"
+ },
+ {
+  "i": "r153:30",
+  "v": "v12",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 107
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Estimación inicial de la situación de riesgo (VPR). Señale la opción CORRECTA:",
+  "opciones": [
+   "Es importante que las personas actuantes obtengan información suficiente y de calidad para valorar todos los indicadores de riesgo que aparecen en el formulario, no pudiéndose valorar ningún indicador como \"No se sabe\".",
+   "El Formulario VPR podrá ser cumplimentado directamente por la víctima, bajo la estricta supervisión del personal policial actuante, y sólo cuando se recoja información suficiente y contrastada de todas las fuentes disponibles sobre el supuesto concreto.",
+   "Para la primera valoración policial del riesgo, tras el Alta de Caso, las personas evaluadoras utilizarán el Formulario de Valoración Policial del Riesgo (VPR), que contempla factores e indicadores de riesgo de reincidencia, violencia grave y letal.",
+   "La primera valoración policial del riesgo será realizada por el personal policial que corresponda al domicilio de la víctima."
+  ],
+  "correcta": 2,
+  "lila": "Apartado 3.2 · Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "3.2. Para esta primera evaluación, tras el Alta de Caso, las personas evaluadoras utilizarán el Formulario de Valoración Policial del Riesgo (VPR), que contempla factores e indicadores de riesgo de reincidencia, violencia grave y letal. En función del nivel de riesgo con el que se clasifique el Caso se adoptarán unas medidas de protección proporcionadas al mismo.",
+  "exp": "Es literal. Se procura reducir los indicadores «No se sabe», nunca lo cumplimenta la víctima y lo realiza quien instruye las diligencias.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "107-0",
+  "pz": "f45",
+  "head": "",
+  "id": "15-490"
+ },
+ {
+  "i": "r153:31",
+  "v": "v12",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 113
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. El Sistema VioGén-2, una vez practicada la valoración por medio del Formulario VPR del Caso concreto, asignará automáticamente un nivel de riesgo. ¿Podrá ser modificado el resultado de la valoración proporcionado por dicho Sistema?:",
+  "opciones": [
+   "No, el resultado es invariable.",
+   "Sí, podrá ser modificado al alza por el personal policial.",
+   "Sí, podrá ser modificado al alza o a la baja por el personal policial.",
+   "Sí, podrá ser modificado a la baja por el personal policial."
+  ],
+  "correcta": 1,
+  "lila": "Apartado 3.8 · Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "3.8. El Sistema VioGén-2, una vez practicada la valoración por medio del Formulario VPR del Caso concreto, asignará automáticamente uno de los siguientes niveles de riesgo: • Bajo. • Medio. • Alto. • Extremo. El resultado de la valoración proporcionado por el Sistema VioGén-2 podrá ser modificado al alza al final de cada valoración completa y a la vista de la clasificación automática por el personal policial si, a su juicio, y atendiendo a indicios que no se reflejen en los indicadores de riesgo del formulario de valoración, consideran que ello resulta necesario para una mejor protección de la víctima. En cada uno de los niveles de riesgo resultantes se adoptarán de inmediato las medidas de prevención y protección de la mujer víctima y las personas menores que de ella dependan y de aseguramiento y control sobre el agresor que están previstas en este Protocolo.",
+  "exp": "Solo puede modificarse al alza.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "113-0",
+  "pz": "f45",
+  "head": "",
+  "id": "15-491"
+ },
+ {
+  "i": "r153:32",
+  "v": "v12",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 120
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Para los Casos en niveles de riesgo Medio, Alto y Extremo, la primera VPER se llevará a cabo una vez se desarrolle la primera actuación judicial, del tipo que sea, en la que se resuelva la solicitud de orden de alejamiento y/o medida de protección, en todo caso, ¿en qué plazo máximo?:",
+  "opciones": [
+   "En un plazo máximo de siete días tras la VPR.",
+   "En un plazo máximo de 15 días tras la VPR.",
+   "En un plazo máximo de 24 horas tras la VPR.",
+   "En un plazo máximo de cuarenta y ocho horas tras la VPR."
+  ],
+  "correcta": 1,
+  "lila": "Apartado 4.3 · Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "4.3. Para los Casos en niveles de riesgo Medio, Alto y Extremo, la primera VPER se llevará a cabo una vez se desarrolle la primera actuación judicial, del tipo que sea, en la que se resuelva la solicitud de orden de alejamiento y/o medida de protección, en todo caso en un plazo máximo de 15 días tras la VPR.",
+  "exp": "Máximo 15 días tras la VPR.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "120-0",
+  "pz": "f47",
+  "head": "",
+  "id": "15-492"
+ },
+ {
+  "i": "r153:33",
+  "v": "v12",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 134
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Después de la primera VPER realizada, y si el caso evoluciona sin incidentes conocidos, se realizarán las siguientes valoraciones VPER mientras el caso permanezca Activo:",
+  "opciones": [
+   "Nivel de riesgo Medio, antes de los sesenta días.",
+   "Nivel de riesgo Bajo, cuando existan medidas o penas judiciales en vigor, antes de los noventa días.",
+   "Nivel de riesgo Alto, antes de los siete días.",
+   "Nivel de riesgo Extremo, antes de las cuarenta y ocho horas."
+  ],
+  "correcta": 2,
+  "lila": "Apartado 6.1 · Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "6.1. Después de la primera VPER realizada en los términos establecidos en el punto 4 del presente Protocolo, y si el caso evoluciona sin incidentes conocidos, se realizarán las siguientes valoraciones VPER mientras el caso permanezca Activo: • Nivel de riesgo Extremo, antes de las setenta y dos horas. • Nivel de riesgo Alto, antes de los siete días. • Nivel de riesgo Medio, antes de los treinta días. • Nivel de riesgo Bajo, antes de los sesenta días cuando existan medidas o penas judiciales en vigor, y antes de los noventa días, cuando NO existan estás medidas.",
+  "exp": "Riesgo alto, antes de los siete días.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "134-0",
+  "pz": "f47",
+  "head": "",
+  "id": "15-493"
+ },
+ {
+  "i": "r153:34",
+  "v": "v12",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 144
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Se procederá a la Inactivación de un Caso cuando, por un periodo de tiempo variable y con independencia del nivel de riesgo asociado, concurra alguna circunstancia que imposibilite o haga innecesaria la protección de una víctima y/o impida de forma efectiva una nueva agresión, tal como:",
+  "opciones": [
+   "La salida al extranjero de la víctima o del agresor, en todo caso.",
+   "El fallecimiento de la víctima o del agresor.",
+   "No localización de la víctima durante, al menos, un mes desde el último contacto con ésta.",
+   "Internamiento del agresor en un centro de rehabilitación o semejante que dificulte el acercamiento físico del agresor hacia la víctima."
+  ],
+  "correcta": 1,
+  "lila": "Apartado 7.2.1 · Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "7.2.1 Se procederá a la Inactivación de un Caso cuando, por un periodo de tiempo variable y con independencia del nivel de riesgo asociado, concurra alguna circunstancia que imposibilite o haga innecesaria la protección de una víctima y/o impida de forma efectiva una nueva agresión, tales como: • No localización de la víctima durante, al menos, tres meses desde el último contacto con ésta, a pesar de realizar las oportunas gestiones para averiguar su paradero, y registrando lo actuado en el Sistema VioGén-2. Una vez transcurridos los tres meses, se dará cuenta a la unidad de Policía Judicial correspondiente para que prosigan las gestiones tendentes a su localización. Asimismo, el Sistema VioGén-2 proveerá de un documento editable, en formato “Oficio”, en el que se informe a la Autoridad Judicial y Fiscal de la imposibilidad de proteger a la víctima con motivo de las circunstancias expuestas. A su vez, resultará obligatorio especificar en el Sistema VioGén-2 las causas concretas de la Inactivación, así como las actuaciones y esfuerzos realizados hasta el momento, con el fin de localizar a la víctima. • El fallecimiento de la víctima o del agresor. • La salida al extranjero, salvo que el agente protector considere que esta salida no deba conllevar la Inactivación. • Internamiento en un centro de custodia/establecimiento penitenciario o semejante que imposibilite el acercamiento físico del agresor hacia la víctima. En los supuestos de que un agresor en prisión se comunique con la víctima existiendo medidas judiciales en vigor que conlleven actuaciones por Quebrantamiento, la actuación policial irá dirigida a la reactivación del Caso para la realización de la VPR y posterior Inactivación del Caso, poniendo en conocimiento de la Autoridad Judicial y Fiscal los hechos que motivaron el Quebrantamiento. • Alguna otra circunstancia análoga que imposibilite, o haga innecesaria la protección de la víctima, o impida de forma efectiva una nueva agresión. En todos estos supuestos, resultará obligatorio especificar en el Sistema VioGén-2 las causas concretas de la Inactivación y las actuaciones realizadas, así como su comunicación a la Autoridad Judicial y Fiscal.",
+  "exp": "Es literal. La salida al extranjero admite excepción, la no localización exige tres meses y el internamiento debe imposibilitar el acercamiento.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "144-0",
+  "pz": "f48",
+  "head": "",
+  "id": "15-494"
+ },
+ {
+  "i": "r153:35",
+  "v": "v12",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 150
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Procedimiento de actuación en los casos supervisados. Para todos los casos, excepto Especial Relevancia, ¿cuál será el periodo mínimo inicial de Supervisión?:",
+  "opciones": [
+   "Será de seis meses, prorrogable por tres meses.",
+   "Será de un mes, prorrogable a otro mes.",
+   "Será de tres meses, prorrogable a un mes.",
+   "Será de tres meses, prorrogable a otros tres meses."
+  ],
+  "correcta": 3,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "Los Casos que cumplan alguno de los criterios referidos serán considerados Casos Supervisados y se procederá de la siguiente manera hasta la Inactivación ordinaria: • Realización de una valoración periódica del riesgo (VPER) en el momento en el que el Caso pase a estar Supervisado. • Para todos los casos, excepto Especial Relevancia, el periodo mínimo inicial de Supervisión será de tres meses, prorrogable a otros tres meses a juicio del personal policial especializado en función de la evolución del Caso u otras circunstancias que así lo aconsejen. • En los supuestos de Casos de Especial Relevancia, el periodo mínimo inicial de Supervisión será de tres meses, prorrogable a otros dos periodos de tres meses cada uno y según lo indicado en el punto 7.4.1., precisando de una entrevista personal con la víctima en la primera VPER. En estos Casos, al finalizar los tres primeros meses se realizará otra VPER y un contacto con el denunciado para conocer y valorar si su situación supone un riesgo para la víctima en algún sentido, salvo que resulte imposible o desaconsejable, anotando esta circunstancia en el Sistema VioGén-2. El segundo periodo de prórroga para los Casos de Especial Relevancia se establecerá solo a juicio del personal policial especializado en función de la evolución del Caso u otras circunstancias que así lo aconsejen. • En el supuesto de registrarse una nueva denuncia durante el tiempo de Supervisión, el Caso pasará a la situación de Activo conforme a las reglas generales. • Las medidas de protección a aplicar serán las correspondientes al nivel de riesgo obtenido en cada momento. • Para Inactivar de manera ordinaria el Caso, una vez finalizado el periodo Supervisado, según corresponda, debe contarse con una VPER con nivel de riesgo Bajo y realizarse la Inactivación tras una entrevista con la víctima, salvo imposibilidad de ésta. En el caso de no poder realizarse la entrevista se dejará constancia en el Sistema VioGén-2.",
+  "exp": "Tres meses prorrogables a otros tres.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "150-0",
+  "pz": "f51",
+  "head": "",
+  "id": "15-495"
+ },
+ {
+  "i": "r153:36",
+  "v": "v12",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 165
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. ¿A partir de qué nivel de riesgo es obligatoria la entrevista personal con la víctima como medida policial de protección?:",
+  "opciones": [
+   "Nivel de riesgo bajo.",
+   "Nivel de riesgo alto.",
+   "Nivel de riesgo medio.",
+   "Nivel de riesgo no apreciado."
+  ],
+  "correcta": 2,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "MEDIO PARA LA VÍCTIMA: - Entrevista personal con la víctima. - Si procede, efectuar traslado de la víctima para su ingreso en un centro de acogida. - Vigilancia ocasional y aleatoria de la víctima en domicilio, lugar de trabajo y centros escolares de los menores en horarios de entrada y salida. - Acompañamiento a la víctima en actuaciones de carácter judicial, asistencial o administrativo, cuando se considere que puede existir algún tipo de riesgo para ella. - Recomendar a la víctima el bloqueo de perfiles que puedan ser usados por el agresor para acceder a su perfil o contactar con ella. Denunciar a través de las propias redes sociales cualquier mensaje ofensivo o sospechoso, realizando previamente la salvaguarda de los datos digitales de los citados mensajes.",
+  "exp": "La entrevista personal es medida obligatoria desde el nivel medio.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "165-0",
+  "pz": "i1-medio",
+  "head": "",
+  "pzFija": true,
+  "id": "15-496"
+ },
+ {
+  "i": "r153:sv79",
+  "v": "v11",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 120
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Respecto a la Evolución del Nivel de Riesgo (VPER), señale la opción CORRECTA:",
+  "opciones": [
+   "El Formulario de Evolución del Riesgo (VPER), se utilizará cuando se produzca un hecho significativo, como una nueva denuncia (reincidencia policial) o un quebrantamiento de medidas por el agresor.",
+   "Excepcionalmente, y sólo para los Casos de Especial Relevancia con niveles de riesgo Bajo y Medio, cuyo Informe VPR lleva aparejado una diligencia adicional, la primera VPER se llevará a cabo cuando hayan transcurrido, al menos, 7 días desde la VPR.",
+   "El nivel de riesgo Extremo no podrá ser reevaluado con antelación a juicio del personal policial especializado, atendiendo a lo que en este Protocolo está referido sobre la gestión del riesgo para Casos de Alta Complejidad por su Especial Relevancia.",
+   "Para los Casos en niveles de riesgo Medio, Alto y Extremo, la primera VPER se llevará a cabo una vez se desarrolle la primera actuación judicial, del tipo que sea, en la que se resuelva la solicitud de orden de alejamiento y/o medida de protección, en todo caso en un plazo máximo de 15 días tras la VPR."
+  ],
+  "correcta": 3,
+  "lila": "Apartado 4.3 · Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "4.3. Para los Casos en niveles de riesgo Medio, Alto y Extremo, la primera VPER se llevará a cabo una vez se desarrolle la primera actuación judicial, del tipo que sea, en la que se resuelva la solicitud de orden de alejamiento y/o medida de protección, en todo caso en un plazo máximo de 15 días tras la VPR.",
+  "exp": "Es literal el apartado 4.3; las demás alteran el uso de la VPER, los niveles de especial relevancia o la reevaluación del riesgo extremo.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "120-0",
+  "pz": "f47",
+  "head": "",
+  "id": "15-497"
+ },
+ {
+  "i": "r153:s270",
+  "v": "v11",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 112
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. Estimación inicial de la situación de riesgo. La última y definitiva VPR será la única incluida en diligencias y quedará como VPR consolidada en el Sistema VioGén-2, para lo que disponen de ______:",
+  "opciones": [
+   "Un plazo máximo de 24 horas.",
+   "Un plazo mínimo de 48 horas.",
+   "Un plazo máximo de 48 horas.",
+   "Un plazo máximo de 72 horas."
+  ],
+  "correcta": 3,
+  "lila": "Apartado 3.7 · Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "3.7. El Formulario VPR se cumplimentará cuantas veces sea necesario hasta la remisión final del atestado a la autoridad judicial. La última y definitiva VPR será la única incluida en diligencias y quedará como VPR consolidada en el Sistema VioGén-2, para lo que disponen de un plazo máximo de 72 horas. La posibilidad de poder realizar una valoración consolidada es una práctica muy útil que permite mejorar la calidad de las valoraciones del riesgo, reduciendo el número de Indicadores No se sabe.",
+  "exp": "El plazo máximo es de 72 horas.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "112-0",
+  "pz": "f45",
+  "head": "",
+  "id": "15-498"
+ },
+ {
+  "i": "r153:s279",
+  "v": "v12",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I125",
+    "art": "",
+    "card": 142
+   }
+  ],
+  "pregunta": "Protocolo para la valoración y gestión policial del nivel de riesgo de Violencia de Género. ¿En cuál de las siguientes situaciones pueden encontrarse los Casos?:",
+  "opciones": [
+   "Activos, inactivos y en espera.",
+   "Supervisados, activos e inactivos.",
+   "Activos, inactivos y en curso.",
+   "En espera, activos, inactivos y supervisados."
+  ],
+  "correcta": 1,
+  "lila": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "rojo": "3. CASOS SUPERVISADOS: Aquellos en los que, debido a factores o circunstancias específicas durante su evaluación y gestión, su Inactivación entra en un periodo de demora durante el que se realizarán acciones de supervisión concretas.",
+  "exp": "Los casos pueden estar activos, inactivos o supervisados.",
+  "apartado": "Instrucción 1/2025 de la Secretaría de Estado de Seguridad (Protocolo VioGén-2)",
+  "par": "142-0",
+  "pz": "f47",
+  "head": "",
+  "id": "15-499"
+ }
+]

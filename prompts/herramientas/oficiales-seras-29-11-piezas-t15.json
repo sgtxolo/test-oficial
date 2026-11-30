@@ -1,7 +1,106 @@
 [
- {"id":"rs-2d","nombre":"Resolución 2005 · II.D Prisión provisional y otras medidas","ini":[30,418],"fin":[30,668],"tras":"f31"},
- {"id":"rs-a5","nombre":"Resolución 2005 · Anexo I, apartados 5 a 7 (hechos, solicitud, denunciado)","ini":[37,708],"fin":[38,605],"tras":"f40"},
- {"id":"rs-a9","nombre":"Resolución 2005 · Anexo I, apartados 9 a 12 (agentes, verificación, detención, armas)","ini":[39,150],"fin":[39,815],"tras":"f41"},
- {"id":"rs-a13","nombre":"Resolución 2005 · Anexo I, apartados 13 a 18 (antecedentes a documentos)","ini":[40,92],"fin":[40,800],"tras":"rs-a9"},
- {"id":"rs-cont","nombre":"Resolución 2005 · Contenidos mínimos del atestado","ini":[41,80],"fin":[41,505],"tras":"rs-a13"}
+ {
+  "id": "rs-2d",
+  "nombre": "Resolución 2005 · II.D Prisión provisional y otras medidas",
+  "ini": [
+   30,
+   418
+  ],
+  "fin": [
+   30,
+   668
+  ],
+  "tras": "f31"
+ },
+ {
+  "id": "rs-a5",
+  "nombre": "Resolución 2005 · Anexo I, apartados 5 a 7 (hechos, solicitud, denunciado)",
+  "ini": [
+   37,
+   708
+  ],
+  "fin": [
+   38,
+   605
+  ],
+  "tras": "f40"
+ },
+ {
+  "id": "rs-a9",
+  "nombre": "Resolución 2005 · Anexo I, apartados 9 a 12 (agentes, verificación, detención, armas)",
+  "ini": [
+   39,
+   150
+  ],
+  "fin": [
+   39,
+   815
+  ],
+  "tras": "f41"
+ },
+ {
+  "id": "rs-a13",
+  "nombre": "Resolución 2005 · Anexo I, apartados 13 a 18 (antecedentes a documentos)",
+  "ini": [
+   40,
+   92
+  ],
+  "fin": [
+   40,
+   800
+  ],
+  "tras": "rs-a9"
+ },
+ {
+  "id": "rs-cont",
+  "nombre": "Resolución 2005 · Contenidos mínimos del atestado",
+  "ini": [
+   41,
+   80
+  ],
+  "fin": [
+   41,
+   505
+  ],
+  "tras": "rs-a13"
+ },
+ {
+  "id": "i1-medio",
+  "nombre": "Instrucción 1/2025 · Anexo II, medidas de los niveles bajo (denunciado), medio y alto",
+  "ini": [
+   76,
+   120
+  ],
+  "fin": [
+   76,
+   732
+  ],
+  "tras": "q76"
+ },
+ {
+  "id": "i1-extremo",
+  "nombre": "Instrucción 1/2025 · Anexo II, medidas del nivel extremo y con menores",
+  "ini": [
+   77,
+   98
+  ],
+  "fin": [
+   77,
+   448
+  ],
+  "tras": "i1-medio"
+ },
+ {
+  "id": "i1-menores",
+  "nombre": "Instrucción 1/2025 · Anexo III, menores hasta 11 años y mensajes",
+  "ini": [
+   82,
+   118
+  ],
+  "fin": [
+   82,
+   745
+  ],
+  "tras": "i1-extremo"
+ }
 ]
