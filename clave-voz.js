@@ -15,9 +15,10 @@
   var css = document.createElement("style");
   css.textContent =
     "body{padding-bottom:190px}" +
-    ".leyendo,h2.leyendo,h3.leyendo,tr.leyendo>td,tr.leyendo>th{background:#ffe600!important;color:#000!important}" +
-    ".leyendo{outline:3px solid #f59e0b;outline-offset:1px;border-radius:3px}" +
-    ".leyendo b,.leyendo mark,.leyendo strong,.leyendo span.vb,.leyendo span.tm,.leyendo span.am,.leyendo span.art{background:transparent!important;color:#000!important}" +
+    /* velo amarillo muy suave + marco naranja: los colores de tu subrayado se siguen viendo */
+    ".leyendo,h3.leyendo,tr.leyendo>td,tr.leyendo>th{background:rgba(255,236,0,.16)!important}" +
+    "h2.leyendo{background:#fff3a0!important;color:#17324d!important}" +
+    ".leyendo{outline:3px solid #f59e0b;outline-offset:2px;border-radius:3px}" +
     "span.vtx.leyendo{display:inline;-webkit-box-decoration-break:clone;box-decoration-break:clone}" +
     "#aud{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#0f2438;color:#fff;padding:6px 8px;display:block;font:14px system-ui,Segoe UI,Arial,sans-serif;box-shadow:0 -2px 10px rgba(0,0,0,.3)}" +
     "#aud .f{display:flex;gap:6px;align-items:stretch;max-width:900px;margin:0 auto 5px}" +
