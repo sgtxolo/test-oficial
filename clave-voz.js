@@ -15,7 +15,7 @@
   var css = document.createElement("style");
   css.textContent =
     "body{padding-bottom:190px}" +
-    "h2,h3{cursor:pointer}.vz-ir{display:inline-block;margin-left:6px;font:800 12px system-ui;border:0;border-radius:99px;background:#16a34a;color:#fff;padding:3px 10px;cursor:pointer;vertical-align:1px}" +
+    ".vz-ir{display:inline-block;margin:0 8px 0 0;min-height:34px;font:800 13px system-ui;border:2px solid #fff;border-radius:99px;background:#15803d;color:#fff;padding:4px 12px;cursor:pointer;vertical-align:middle;touch-action:manipulation}" +
     /* velo amarillo muy suave + marco naranja: los colores de tu subrayado se siguen viendo */
     ".leyendo,h3.leyendo,tr.leyendo>td,tr.leyendo>th{background:rgba(255,236,0,.16)!important}" +
     "h2.leyendo{background:#fff3a0!important;color:#17324d!important}" +
@@ -40,7 +40,7 @@
     '<button id="vz-s" title="Línea siguiente">▶<small>línea</small></button><button id="vz-as" title="Artículo siguiente">⏭<small>artículo</small></button></div>' +
     '<div class="f"><select id="vz-modo"><option value="todo">Todo el esquema</option><option value="clave">Solo lo que más cae</option><option value="qa">Preguntas y respuestas</option></select>' +
     '<select id="vz-vel"><option value="0.85">Lento</option><option value="1" selected>Normal</option><option value="1.15">Algo rápido</option><option value="1.3">Rápido</option><option value="1.5">Muy rápido</option></select>' +
-    '<select id="vz-voz" title="Voz"></select></div><div id="vz-est">Pulsa ▶. Luego puedes tocar cualquier línea para leer desde ahí.</div>';
+    '<select id="vz-voz" title="Voz"></select></div><div id="vz-est">Pulsa ▶, o el botón verde «▶ Escuchar» de un artículo.</div>';
   var $ = function (x) { return document.getElementById(x); };
   if (!synth || !window.SpeechSynthesisUtterance) { $("vz-est").textContent = "Este navegador no tiene voz: ábrelo en Chrome, Edge o Safari."; return; }
 
@@ -217,22 +217,25 @@
   $("vz-as").onclick = function () { prepara(); articulo(1); };
   $("vz-modo").onchange = function () { var el = items[i] && items[i].el, art = items[i] ? items[i].art : 0, estaba = sonando; para(); items = []; recoge(); i = 0; c = 0; for (var n = 0; n < items.length; n++) if (items[n].el === el || (art && items[n].art >= art)) { i = n; break; } previo = null; if (estaba) sigue(); else { desmarca(); estado(items.length + " lecturas en este modo. Pulsa ▶."); } guarda(); };
   $("vz-vel").onchange = $("vz-voz").onchange = function () { guarda(); if (sonando) sigue(); };
-  /* tocar el título de un artículo (o su botón «▶ Escuchar») empieza a leer ahí, aunque no se haya pulsado antes ▶ */
+  /* SOLO el botón verde «▶ Escuchar» cambia de sitio: tocar el texto no hace nada (así no salta sin querer al desplazarse).
+     Siempre lee el artículo del botón; si en el modo elegido no tiene nada, pasa a «Todo el esquema» en vez de irse a otro. */
+  function dentro(cab, el) {
+    if (el === cab) return true;
+    var cabs = Array.prototype.slice.call(document.querySelectorAll(cab.tagName === "H2" ? "h2" : "h2,h3")), sig = cabs[cabs.indexOf(cab) + 1];
+    return !!(cab.compareDocumentPosition(el) & 4) && (!sig || !!(el.compareDocumentPosition(sig) & 4));
+  }
+  function primero(cab) { for (var k = 0; k < items.length; k++) if (dentro(cab, items[k].el)) return k; return -1; }
   function desde(cab) {
-    prepara(); var n = -1;
-    for (var k = 0; k < items.length; k++) { var x = items[k].el; if (x === cab || (cab.compareDocumentPosition(x) & 4)) { n = k; break; } }
-    if (n < 0) { estado("Desde aquí no hay nada que leer en este modo."); return; }
-    i = n; c = 0; reintento = 0; sigue();
+    prepara(); var n = primero(cab), cambiado = false;
+    if (n < 0 && $("vz-modo").value !== "todo") { para(); $("vz-modo").value = "todo"; items = []; recoge(); n = primero(cab); cambiado = true; }
+    if (n < 0) { estado("Ahí no hay nada que leer."); return; }
+    i = n; c = 0; reintento = 0; previo = null; sigue();
+    if (cambiado) estado("Ese artículo no tenía nada en el modo anterior: leo «Todo el esquema».");
   }
   Array.prototype.forEach.call(document.querySelectorAll("h2,h3"), function (h) {
-    var b = document.createElement("button"); b.type = "button"; b.className = "vz-ir"; b.textContent = "▶ Escuchar"; b.title = "Leer desde aquí"; h.appendChild(b);
-  });
-  document.addEventListener("click", function (ev) {
-    var cab = ev.target.closest("h2,h3");
-    if (cab && !ev.target.closest("a,button:not(.vz-ir),select,.qa")) { desde(cab); return; }
-    if (!usado || ev.target.closest("#aud,a,button,select,.qa,.leyenda")) return;
-    var el = ev.target.closest("li,tr,h2,h3"); if (!el) return;
-    for (var n = 0; n < items.length; n++) { var x = items[n].el; if (x === el || (x.parentNode === el && x.classList.contains("vtx"))) { ve(n); if (!sonando) sigue(); return; } }
+    var b = document.createElement("button"); b.type = "button"; b.className = "vz-ir"; b.textContent = "▶ Escuchar"; b.setAttribute("aria-label", "Escuchar desde " + h.textContent.trim());
+    b.onclick = function (ev) { ev.preventDefault(); desde(h); };
+    h.insertBefore(b, h.firstChild);
   });
   document.addEventListener("visibilitychange", function () { if (document.visibilityState === "visible" && sonando) sigue(); else if (document.visibilityState === "hidden") guarda(); });
   window.addEventListener("pagehide", function () { guarda(); corta(); });
