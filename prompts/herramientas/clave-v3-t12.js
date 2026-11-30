@@ -132,9 +132,8 @@ const scripts = [...viejo.matchAll(/<script>[\s\S]*?<\/script>/g)].map(m => m[0]
 let AUDIO = scripts.find(s => s.includes("speechSynthesis"));
 const COLOR = scripts.find(s => s.includes("COLORES-INICIO"));
 if (!AUDIO || !COLOR) throw new Error("no encuentro los scripts del esquema anterior");
-const corte = "function limpia(t){return t";
-if (!AUDIO.includes(corte)) throw new Error("limpia() ha cambiado");
-AUDIO = AUDIO.replace(corte, () => corte + ".replace(/(🎯|❓)[^0-9]*[0-9]+( preg\\.)?/g,'').replace(/×[0-9]+|SELLO EXAMEN|\\bR[0-9]+\\b/g,'')");
+const iM = AUDIO.indexOf("// ---- Cuando la app"); if (iM < 0) throw new Error("no está el bloque del marco");
+AUDIO = "<script>\n" + AUDIO.slice(iM);
 const COLOR2 = COLOR.replace('.cq-quiz', '.cq-quiz,.om,.bt,.qa');
 const BARRA = viejo.slice(viejo.indexOf('<div id="aud">'), viejo.indexOf("</div>", viejo.indexOf('<div id="aud">')) + 6);
 
@@ -195,7 +194,13 @@ for (const q of banco) {
   const f = q.opciones[q.correcta].trim(), k = words(f).join(" "); if (vistas.has(k)) continue; vistas.add(k);
   falsas.push([(((q.explicacion || "").match(/ref-norma">([^<]*)/) || [])[1] || "").split(/ de la | · /)[0], f]);
 }
-const QA = {}; banco.forEach(q => { const ok = q.opciones[q.correcta].trim(); QA[q.id] = [q.pregunta.replace(/^(Ley (50\/1997[^.]*|del Gobierno)\.\s*)+/i, "").trim(), ok, esFalsa(q) && !/^(todas|ningun)/i.test(ok) ? 1 : 0, /^(todas|todos|ambas)/i.test(ok) ? q.opciones.filter((o, i) => i !== q.correcta).join(" · ") : ""]; });
+/* respuestas autosuficientes (en el coche no se ven las opciones): «A y B» → sus textos */
+const QA = {}; banco.forEach(q => {
+  let ok = q.opciones[q.correcta].trim(), extra = "";
+  if (/^(las? )?((respuestas?|opciones?) )?[abcd][)]?( ?(,| y| e) ?[abcd][)]?)+(?![a-záéíóú])/i.test(ok)) { const l = [...ok.split(/ son | es /i)[0].matchAll(/(?<![a-záéíóú])([abcd])(?![a-záéíóú])/gi)].map(x => "abcd".indexOf(x[1].toLowerCase())).filter(k => k !== q.correcta && q.opciones[k]); if (l.length > 1) ok = (/incorrect|fals/i.test(ok) ? "Eran incorrectas: " : "Eran correctas: ") + l.map(k => q.opciones[k].trim()).join(" Y también: "); }
+  else if (/^(todas|todos|ambas|ambos)[^.]*(incorrect|fals)|^ningun/i.test(ok)) ok += " Las descartadas eran: " + q.opciones.filter((o, i) => i !== q.correcta).join(" · ");
+  else if (/^(todas|todos|ambas|ambos)/i.test(ok)) extra = q.opciones.filter((o, i) => i !== q.correcta).join(" · ");
+  QA[q.id] = [q.pregunta.replace(/^(Ley (50.1997[^.]*|del Gobierno)[.] *)+/i, "").trim(),ok, esFalsa(q) && !/^(todas|ningun|ambas|las |[abcd] y )/i.test(q.opciones[q.correcta].trim()) ? 1 : 0, extra]; });
 const todos = banco.map(q => q.id);
 const EXTRA = `<style>
 .e,.r,.q{display:inline-block;font-size:9.5px;font-weight:800;border-radius:99px;padding:0 5px;vertical-align:1px}
@@ -211,6 +216,7 @@ th b,th strong{font-weight:700}
 const JS = `<script>
 (function(){
  var QA=${JSON.stringify(QA).replace(/</g, "\\u003c")},SEC=${JSON.stringify(SEC).replace(/</g, "\\u003c")},F=${JSON.stringify(falsas).replace(/</g, "\\u003c")};
+ window.CLAVE_VOZ_QA={QA:QA,SEC:SEC};
  function e(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML;}
  function una(id){var q=QA[id];return '<p>'+e(q[0])+' <span class="a">→ '+(q[2]?'FALSO: ':'')+e(q[1])+(q[3]?' ('+e(q[3])+')':'')+'</span></p>';}
  function caja(tras,html){var s=tras.nextElementSibling;if(s&&s.className==='qa'){s.remove();}else{var d=document.createElement('div');d.className='qa';d.innerHTML=html;tras.after(d);}if(window.__reset)window.__reset();}
@@ -239,6 +245,7 @@ ${BARRA}
 ${AUDIO}
 ${JS}
 ${COLOR2}
+<script src="clave-voz.js"></script>
 </body></html>
 `;
 fs.writeFileSync("repaso-t12-esquema-clave-nuevo.html", pagina);
