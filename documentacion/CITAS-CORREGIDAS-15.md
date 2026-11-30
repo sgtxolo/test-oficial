@@ -115,5 +115,6 @@ Protocolo de actuación de las Fuerzas y Cuerpos de Seguridad y de coordinación
 - 15-223: dos opciones difieren del texto y habría que elegir.
 - 15-263: el plazo de 24 horas del informe de la intervención no aparece en el temario.
 
-## Aviso aparte (no corregida)
-- 15-65: marca «Seis meses», pero el art. 16 de la LO 1/2004 dice «en el plazo de un año».
+## 15-65 (corregida después, a petición del usuario)
+- Respuesta: B «Seis meses.» → A «Un año.»
+- Motivo: el art. 16 de la LO 1/2004 dice «en el plazo de un año».
