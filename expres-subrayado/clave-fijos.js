@@ -24,7 +24,7 @@ window.EXSUBCLAVE_REPASO = {
   16: "repaso-t16-esquema-clave-nuevo.html",   // 22/11/2026: Esquema clave T16 nuevo (listas y cuadros, audio, trampas, rápidas y mejoras comunes)
   15: "repaso-t15-esquema-clave-nuevo.html",   // 22/11/2026: Esquema clave T15 nuevo (listas y cuadros, audio, trampas, rápidas y mejoras comunes)
   14: "repaso-t14-esquema-clave-nuevo.html",   // 22/11/2026: Esquema clave T14 nuevo (listas y cuadros, audio, trampas, rápidas y mejoras comunes)
-  12: "repaso-t12-esquema-clave-nuevo.html",   // 22/11/2026: Esquema clave T12 nuevo (listas y cuadros, audio, trampas, rápidas y mejoras comunes)
+  12: "repaso-t12-esquema-clave-nuevo.html",   // 30/11/2026: rehecho con marcas del temario + banco oficial, sin IA (clave-v3-t12.js); el anterior: repaso-t12-anterior.html
   11: "repaso-t11-esquema-clave-nuevo.html",   // 22/11/2026: Esquema clave T11 nuevo (listas y cuadros, audio, trampas, rápidas y mejoras comunes)
   10: "repaso-t10-esquema-clave-nuevo.html",   // 22/11/2026: Esquema clave T10 nuevo (listas y cuadros, audio, trampas, rápidas y mejoras comunes)
   9: "repaso-t9-esquema-clave-nuevo.html",   // 22/11/2026: Esquema clave T9 nuevo (listas y cuadros, audio, trampas, rápidas y mejoras comunes)

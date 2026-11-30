@@ -1,6 +1,6 @@
-/* PILOTO Esquema clave v3 · Tema 12 (criterio del 30/11/2026): marcas del temario (sello de examen, EXOF, ✱, EX, R) + banco OFICIAL. Sin preguntas de IA.
+/* Esquema clave v3 · Tema 12 (criterio del 30/11/2026): marcas del temario (sello de examen, EXOF, ✱, EX, R) + banco OFICIAL. Sin preguntas de IA.
    Texto literal de prompts/temario-limpio/tema12/ley50.txt (exposición de motivos: temario.txt), con los colores del subrayado que trae expres/t12.js.
-   Salida: repaso-t12-piloto.html (no sustituye a nada). Informe de cobertura por consola. Uso: node prompts/herramientas/clave-v3-t12.js */
+   Salida: repaso-t12-esquema-clave-nuevo.html (botón ⭐; el anterior queda en repaso-t12-anterior.html) y clave-tests/t12-esq.js. Informe de cobertura por consola. Uso: node prompts/herramientas/clave-v3-t12.js */
 const fs = require("fs"), path = require("path");
 process.chdir(path.resolve(__dirname, "..", ".."));
 
@@ -126,7 +126,7 @@ for (const [k, v] of [...Object.entries(MARCAS), ...Object.entries(R)]) {
 }
 
 /* 5. Página: diseño del esquema clave anterior (cuadros, colores, recuadros, audio) con el contenido nuevo */
-const viejo = fs.readFileSync("repaso-t12-esquema-clave-nuevo.html", "utf8");
+const viejo = fs.readFileSync("repaso-t12-anterior.html", "utf8");
 const CSS_VIEJO = viejo.match(/<style>[\s\S]*?<\/style>/)[0];
 const scripts = [...viejo.matchAll(/<script>[\s\S]*?<\/script>/g)].map(m => m[0]);
 let AUDIO = scripts.find(s => s.includes("speechSynthesis"));
@@ -205,6 +205,7 @@ const EXTRA = `<style>
 .qa{border:1.5px solid #7e22ce;border-radius:8px;background:#faf5ff;padding:4px 10px;margin:3px 0;font-size:11.8px}.qa p{margin:3px 0}.qa .a{font-weight:800;color:#1d3fa8}
 .top{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.top .bt{font-size:13px;padding:4px 12px;margin:0}
 th b,th strong{font-weight:700}
+@media (max-width:700px){body{font-size:15px;line-height:1.45;-webkit-text-size-adjust:100%;text-size-adjust:100%}table{font-size:13.5px}h3{font-size:14.5px}.bt{font-size:12px}}
 @media print{.bt,.qa,.top{display:none!important}}
 </style>`;
 const JS = `<script>
@@ -220,9 +221,15 @@ const JS = `<script>
   if(b.id==='btnT'){caja(b.parentNode,F.map(function(f){return '<p><strong>'+e(f[0])+'</strong> · FALSO: <span class="a">'+e(f[1])+'</span></p>';}).join(''));}
   if(b.id==='btnP')window.print();
  },true);
+ /* #q=ID (botón ⭐ de la app): va a la línea de esa pregunta */
+ function ir(){var m=/[#&]q=([0-9a-z-]+)/.exec(location.hash);if(!m)return;
+  var s=Array.prototype.find.call(document.querySelectorAll('[data-q]'),function(x){return x.dataset.q.split(',').indexOf(m[1])>=0;});if(!s)return;
+  var el=s.closest('li,tr,h3')||s;document.querySelectorAll('.leyendo').forEach(function(x){x.classList.remove('leyendo')});el.classList.add('leyendo');
+  if(window.parent!==window)parent.postMessage({claveScroll:el.getBoundingClientRect().top+window.pageYOffset},'*');else el.scrollIntoView({block:'center'});}
+ window.addEventListener('load',function(){setTimeout(ir,700);});window.addEventListener('hashchange',ir);
 })();
 </script>`;
-const pagina = `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tema 12 · Esquema clave (versión nueva de prueba)</title>
+const pagina = `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tema 12 · Esquema clave</title>
 ${CSS_VIEJO}${EXTRA}</head><body>
 <h1>Tema 12 · ESQUEMA CLAVE — Gobierno (Ley 50/1997, de 27 de noviembre, del Gobierno)</h1>
 <div class="leyenda">Entra lo que lleva <b>marca en tu temario</b> o <b>pregunta del banco oficial</b>. Letra negra con fondo = tu subrayado · <mark>letra roja</mark> lo que ha sido respuesta · <span class="am">recuadro rojo</span> límites y negaciones · <span class="ex">SELLO EXAMEN</span> <span class="ex">EXOF</span> <span class="as">✱</span> <span class="e">EX</span> <span class="r">R1</span> tus marcas · <span class="q rj">×4</span> veces preguntado (rojo: 3 o más, sello o EXOF)</div>
@@ -234,6 +241,8 @@ ${JS}
 ${COLOR2}
 </body></html>
 `;
-fs.writeFileSync("repaso-t12-piloto.html", pagina);
+fs.writeFileSync("repaso-t12-esquema-clave-nuevo.html", pagina);
+/* el botón ⭐ «Ver en el esquema clave» de la app solo sale en las preguntas que están aquí (las del banco oficial) */
+fs.writeFileSync("clave-tests/t12-esq.js", "/* generado por prompts/herramientas/clave-v3-t12.js; no editar a mano */\n(window.CLAVE_ESQ=window.CLAVE_ESQ||{})[12]=" + JSON.stringify([...enlazadas]) + ";\n");
 console.log("artículos " + arts.length + " · líneas " + nUnid + " · cuadros " + nCuadros + " · preguntas " + banco.length + " · enlazadas " + enlazadas.size + " · falsas " + falsas.length);
 console.log("sin referencia:", sinRef.length, "| sin enlazar:", banco.filter(q => !enlazadas.has(q.id)).map(q => q.id).join(" "), "| dudosas:", dudosas.length);

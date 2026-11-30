@@ -4,7 +4,8 @@
 const fs = require("fs"), path = require("path");
 process.chdir(path.resolve(__dirname, "..", ".."));
 const T = +process.argv[2];
-if (![11, 12].includes(T)) throw new Error("uso: node clave-enlazar-t11-t12.js 11|12");
+if (T === 12) { console.log("T12: el esquema clave se rehace entero con node prompts/herramientas/clave-v3-t12.js"); process.exit(0); }
+if (T !== 11) throw new Error("uso: node clave-enlazar-t11-t12.js 11");
 const auto = fs.readFileSync("prompts/herramientas/clave-auto.js", "utf8");
 const corta = (x, y) => { const i = auto.indexOf(x), j = auto.indexOf(y, i); if (i < 0 || j < 0) throw new Error("clave-auto.js: " + x); return auto.slice(i, j); };
 const { linea } = new Function(corta("const esc = ", "/* ---- trocea") + corta('const L = "ABCD";', "const claveArt") + "return {linea};")();
