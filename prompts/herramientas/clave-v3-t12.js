@@ -32,6 +32,8 @@ const tem = fs.readFileSync("prompts/temario-limpio/tema12/temario.txt", "utf8")
 const ip = tem.search(/Tres principios configuran/);
 if (ip >= 0) { const fin = tem.indexOf("Desde estos planteamientos", ip); arts.unshift({ k: "pre", t: "Exposición de motivos · Tres principios", ap: [{ n: "", t: tem.slice(ip, fin > ip ? fin : ip + 700).trim(), sub: [] }] }); }
 
+for (const a of arts) for (const p of a.ap) { const n = {}; p.sub.forEach((x, i) => { x.k = x.l ? x.l + "'".repeat(n[x.l] = (n[x.l] === undefined ? 0 : n[x.l] + 1)) : "·" + i; }); }
+
 /* 3. Colores del subrayado (Exprés) */
 global.window = {}; eval(fs.readFileSync("expres/t12.js", "utf8"));
 const CLS = { "m-autoridad": "v", "m-plazo": "n", "m-accion": "p", "m-destacable": "o", "m-personalizado": "y" };
@@ -52,7 +54,7 @@ for (const ficha of fichas) {
   }
 }
 const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-function pinta(k, t) {
+function pinta(k, t, respuestas, roja) {
   const usado = new Array(t.length).fill(null);
   for (const [s, c] of [...(colores[k] || [])].sort((a, b) => b[0].length - a[0].length)) {
     let i = t.indexOf(s);
@@ -63,8 +65,9 @@ function pinta(k, t) {
     }
   }
   for (let i = 1; i < t.length - 1; i++) if (t[i] === " " && !usado[i] && usado[i - 1] && usado[i - 1] === usado[i + 1]) usado[i] = usado[i - 1];
+  if (roja) for (const r of respuestas || []) { const x = r.trim().replace(/[.;:]+$/, "").toLowerCase(); if (x.length < 6 || x.length > 110 || x.length > t.length * 0.8) continue; const i = t.toLowerCase().indexOf(x); if (i >= 0) usado.fill("M", i, i + x.length); }
   let out = "", i = 0;
-  while (i < t.length) { let j = i; while (j < t.length && usado[j] === usado[i]) j++; const s = esc(t.slice(i, j)); out += usado[i] ? '<b class="' + usado[i] + '">' + s + "</b>" : s; i = j; }
+  while (i < t.length) { let j = i; while (j < t.length && usado[j] === usado[i]) j++; const s = esc(t.slice(i, j)); out += usado[i] === "M" ? "<mark>" + s + "</mark>" : usado[i] ? '<b class="' + usado[i] + '">' + s + "</b>" : s; i = j; }
   return out;
 }
 
@@ -96,8 +99,9 @@ for (const q of banco) {
         letras = ap.sub.filter(s => s.l && ops.some(o => cubre(o, s.t) >= 0.6 || cubre(s.t, o) >= 0.7));
         if (!letras.length && !(ap.t && cubre(q.opciones[q.correcta], ap.t) >= 0.7)) letras = ap.sub;
       }
-      if (letras.length) { const una = l || letras.length === 1;   // si toca varias letras, la pregunta cuenta en el apartado, no en cada letra
-        marca(uk(a, ap.n, ""), una ? null : q.id); letras.forEach(s => { marca(uk(a, ap.n, s.l || "·" + ap.sub.indexOf(s)), una ? q.id : null); textos.push(s.t); }); }
+      if (letras.length) { if (l && letras.length > 1) { const mx = Math.max(...letras.map(x => cubre(q.opciones[q.correcta], x.t))); if (mx > 0) letras = letras.filter(x => cubre(q.opciones[q.correcta], x.t) === mx); }
+        const una = letras.length === 1;   // si toca varias letras, la pregunta cuenta en el apartado, no en cada letra
+        marca(uk(a, ap.n, ""), una ? null : q.id); letras.forEach(s => { marca(uk(a, ap.n, s.k), una ? q.id : null); textos.push(s.t); }); }
       else marca(uk(a, ap.n, ""), q.id);
       textos.push(ap.t, art.t); puestas++;
     }
@@ -115,73 +119,121 @@ for (const [k, v] of [...Object.entries(MARCAS), ...Object.entries(R)]) {
     marca(uk(a, ap.n, ""));
     const subs = l ? ap.sub.filter(s => s.l === l) : (p || !k.includes(".") && k !== "26" ? ap.sub : []);
     if (l && !subs.length) throw new Error("marca sin letra " + k);
-    subs.forEach(s => marca(uk(a, ap.n, s.l || "·" + ap.sub.indexOf(s))));
+    subs.forEach(s => marca(uk(a, ap.n, s.k)));
   }
   const donde = l ? uk(a, aps[0].n, l) : p ? uk(a, p, "") : a;
   (marcaUnidad[donde] = marcaUnidad[donde] || []).push(...v.split(" "));
 }
 
-/* 5. Página */
+/* 5. Página: diseño del esquema clave anterior (cuadros, colores, recuadros, audio) con el contenido nuevo */
+const viejo = fs.readFileSync("repaso-t12-esquema-clave-nuevo.html", "utf8");
+const CSS_VIEJO = viejo.match(/<style>[\s\S]*?<\/style>/)[0];
+const scripts = [...viejo.matchAll(/<script>[\s\S]*?<\/script>/g)].map(m => m[0]);
+let AUDIO = scripts.find(s => s.includes("speechSynthesis"));
+const COLOR = scripts.find(s => s.includes("COLORES-INICIO"));
+if (!AUDIO || !COLOR) throw new Error("no encuentro los scripts del esquema anterior");
+const corte = "function limpia(t){return t";
+if (!AUDIO.includes(corte)) throw new Error("limpia() ha cambiado");
+AUDIO = AUDIO.replace(corte, () => corte + ".replace(/(🎯|❓)[^0-9]*[0-9]+( preg\\.)?/g,'').replace(/×[0-9]+|SELLO EXAMEN|\\bR[0-9]+\\b/g,'')");
+const COLOR2 = COLOR.replace('.cq-quiz', '.cq-quiz,.om,.bt,.qa');
+const BARRA = viejo.slice(viejo.indexOf('<div id="aud">'), viejo.indexOf("</div>", viejo.indexOf('<div id="aud">')) + 6);
+
 const NOMBRE = { S: ["ex", "SELLO EXAMEN"], O: ["ex", "EXOF"], A: ["as", "✱"], E: ["e", "EX"] };
 const insig = m => (m || []).map(x => '<span class="' + (NOMBRE[x] ? NOMBRE[x][0] : "r") + '">' + (NOMBRE[x] ? NOMBRE[x][1] : x) + "</span>").join(" ");
-const cuenta = ids => ids.filter(i => !MIAS.has(i)).length;
-const nivel = (m, n) => (m || []).some(x => x === "S" || x === "O") || n >= 3 ? "rojo" : "ama";
-const veces = n => n ? ' <span class="q">×' + n + "</span>" : "";
-let h = "", nUnid = 0; const falsas = []; const enlazadas = new Set();
-const TIT = [["pre", "Exposición de motivos"], ["1", "Título I · Gobierno: composición, órganos y apoyo"], ["11", "Título II · Estatuto de miembros, Secretarios de Estado y Directores de Gabinete"], ["17", "Títulos III y IV · Funcionamiento, delegación y Gobierno en funciones"], ["22", "Título V · Iniciativa legislativa y potestad reglamentaria"], ["29", "Título VI y disposiciones · Control del Gobierno"]];
+const cuenta = ids => [...new Set(ids)].filter(i => !MIAS.has(i)).length;
+const nivel = (m, n) => (m || []).some(x => x === "S" || x === "O") || n >= 3;
+const porId = new Map(banco.map(q => [q.id, q]));
+const enlazadas = new Set(); const falsas = []; let nUnid = 0, nCuadros = 0;
+/* texto de una unidad: colores del subrayado + letra roja en lo que ha sido respuesta + marcas + veces */
+function unidad(art, texto, ids, marcas, nivelRojo) {
+  ids.forEach(i => enlazadas.add(i)); nUnid++;
+  const n = cuenta(ids);
+  let t = pinta(art.k, texto, ids.map(i => porId.get(i)).filter(q => q && !esFalsa(q)).map(q => q.opciones[q.correcta]), nivelRojo || n >= 2);
+  return t + (marcas && marcas.length ? " " + insig(marcas) : "") + (n ? ' <span class="q' + (nivel(marcas, n) ? " rj" : "") + '" data-q="' + ids.join(",") + '">×' + n + "</span>" : (ids.length ? '<span data-q="' + ids.join(",") + '"></span>' : ""));
+}
+const TIT = { pre: "12.1 · LEY 50/1997, DEL GOBIERNO · Exposición de motivos y Gobierno (arts. 1-6)", "7": "12.2 · Órganos de colaboración y apoyo (arts. 7-10)", "11": "12.3 · Estatuto de los miembros del Gobierno, Secretarios de Estado y Directores de Gabinete (arts. 11-16)", "17": "12.4 · Funcionamiento, delegación y Gobierno en funciones (arts. 17-21)", "22": "12.5 · Iniciativa legislativa y potestad reglamentaria (arts. 22-28)", "29": "12.6 · Control del Gobierno y disposiciones adicionales" };
+const TABLA_ART = new Set(["12", "15", "16", "18", "25", "29"]);
+const SEC = {}; let h = "";
+const boton = (clave, ids) => ids.length ? ' <a class="bt" target="_top" href="test-oficial-conocimiento.html#repasar=' + ids.join(",") + '&v=1">🎯 ' + ids.length + '</a> <button class="bt pr" data-k="' + clave + '">❓ P&amp;R ' + ids.length + "</button>" : "";
 for (const art of arts) {
   const ks = [...sel.keys()].filter(k => k.startsWith(art.k + "|")); if (!ks.length) continue;
-  const t = TIT.find(x => x[0] === art.k); if (t) h += "<h2>" + t[1] + "</h2>\n";
-  const idsArt = new Set(ks.flatMap(k => [...sel.get(k).q]));
+  if (TIT[art.k]) h += "<h2>" + TIT[art.k] + "</h2>\n";
+  const idsArt = [...new Set(ks.flatMap(k => [...sel.get(k).q]))]; SEC[art.k] = { t: art.t, ids: idsArt };
   const mArt = marcaUnidad[art.k] || [];
-  h += "<h3>" + esc(art.t) + " " + insig(mArt) + (idsArt.size ? ' <span class="q">' + cuenta([...idsArt]) + " preg.</span>" : "") + "</h3>\n<ul>\n";
-  for (const ap of art.ap) {
-    const g = sel.get(uk(art.k, ap.n, "")); if (!g) continue;
+  h += "<h3>" + esc(art.t) + " " + insig(mArt) + boton(art.k, idsArt) + "</h3>\n";
+  const aps = art.ap.filter(ap => sel.has(uk(art.k, ap.n, ""))).map(ap => {
+    const g = sel.get(uk(art.k, ap.n, ""));
+    const subs = ap.sub.filter(s => sel.has(uk(art.k, ap.n, s.k))).map(s => ({ s, ids: [...sel.get(uk(art.k, ap.n, s.k)).q], m: marcaUnidad[uk(art.k, ap.n, s.k)] }));
     const mAp = ap.n ? marcaUnidad[uk(art.k, ap.n, "")] : null;
-    const subs = ap.sub.map((s, i) => ({ s, k: uk(art.k, ap.n, s.l || "·" + i) })).filter(x => sel.has(x.k));
-    const todosIds = [...g.q];
-    const nAp = cuenta([...new Set([...todosIds, ...subs.flatMap(x => [...sel.get(x.k).q])])]);
-    todosIds.forEach(i => enlazadas.add(i)); nUnid++;
-    h += '<li class="' + nivel([...mArt, ...(mAp || [])], nAp) + '" data-q="' + todosIds.join(",") + '">' + (ap.n ? "<strong>" + ap.n + ".</strong> " : "") + pinta(art.k, ap.t) + " " + insig(mAp) + veces(cuenta(todosIds));
-    if (subs.length) {
-      h += "\n<ul>\n" + subs.map(({ s, k }) => { const ids = [...sel.get(k).q]; ids.forEach(i => enlazadas.add(i)); nUnid++; const ms = marcaUnidad[k]; return '<li class="' + nivel([...mArt, ...(mAp || []), ...(ms || [])], cuenta(ids)) + '" data-q="' + ids.join(",") + '">' + (s.l ? "<strong>" + s.l + ")</strong> " : "") + pinta(art.k, s.t) + " " + insig(ms) + veces(cuenta(ids)) + "</li>"; }).join("\n") + "\n</ul>";
-      const om = ap.sub.filter(s => s.l).length - subs.filter(x => x.s.l).length; if (om > 0) h += '<span class="om">(' + om + " letra" + (om > 1 ? "s" : "") + " sin marca ni pregunta)</span>";
-    }
-    h += "</li>\n";
+    const rojo = nivel([...mArt, ...(mAp || [])], cuenta([...g.q, ...subs.flatMap(x => x.ids)]));
+    const om = ap.sub.filter(s => s.l).length - subs.filter(x => x.s.l).length;
+    const num = ap.n ? "<strong>" + ap.n + ".</strong> " : "";
+    return { ap, subs, num, rojo, cab: unidad(art, ap.t, [...g.q], mAp, rojo), om: om > 0 ? ' <span class="om">(' + om + " letra" + (om > 1 ? "s" : "") + " sin marca ni pregunta)</span>" : "" };
+  });
+  if (TABLA_ART.has(art.k) && aps.length >= 2 && aps.every(x => !x.subs.length)) {
+    nCuadros++;
+    h += '<table>\n<tr><th style="width:9%">Apdo.</th><th>Regla</th></tr>\n' + aps.map(x => "<tr><td><strong>" + (x.ap.n || "—") + "</strong></td><td>" + x.cab + "</td></tr>").join("\n") + "\n</table>\n"; continue;
   }
-  h += "</ul>\n";
+  let lista = [];
+  const cierra = () => { if (lista.length) { h += "<ul>\n" + lista.join("\n") + "\n</ul>\n"; lista = []; } };
+  for (const x of aps) {
+    const fila = y => ({ l: y.s.l, t: unidad(art, y.s.t, y.ids, y.m, x.rojo || nivel(y.m, cuenta(y.ids))) });
+    if (x.subs.filter(y => y.s.l).length >= 3) {
+      cierra(); nCuadros++;
+      h += '<table>\n<tr><th colspan="2">' + x.num + x.cab + x.om + "</th></tr>\n" + x.subs.map(fila).map(f => f.l ? '<tr><td style="width:6%"><strong>' + f.l + ")</strong></td><td>" + f.t + "</td></tr>" : '<tr><td colspan="2">' + f.t + "</td></tr>").join("\n") + "\n</table>\n";
+    } else lista.push("<li>" + x.num + x.cab + (x.subs.length ? "\n<ul>\n" + x.subs.map(fila).map(f => "<li>" + (f.l ? "<strong>" + f.l + ")</strong> " : "") + f.t + "</li>").join("\n") + "\n</ul>" : "") + x.om + "</li>");
+  }
+  cierra();
 }
+/* cuadro final: plazos (repite a propósito; datos literales de la ley) */
+const PLAZOS = [["12.2 bis", "Presencia equilibrada en Vicepresidencias y Ministerios", "cada sexo, mínimo el <b class=\"n\">cuarenta por ciento</b>"], ["23", "Entrada en vigor de normas con nuevas obligaciones", "<b class=\"n\">2 de enero</b> o <b class=\"n\">1 de julio</b>"], ["25.4", "Aprobación del Plan Anual Normativo", "<b class=\"n\">antes del 30 de abril</b>"], ["26.2", "Consulta pública", "nunca inferior a <mark>quince días naturales</mark>"], ["26.5", "Informes preceptivos", "<mark>diez días</mark>; <mark>un mes</mark> si se piden a otra Administración u organismo de especial independencia"], ["26.5", "Informes urgentes", "no superior a la <b class=\"n\">mitad</b>"], ["26.5", "Aprobación previa de Hacienda (se entiende concedida)", "<b class=\"n\">15 días</b>"], ["26.6", "Audiencia e información públicas", "<mark>15 días hábiles</mark>; reducible a <mark>siete días hábiles</mark>"], ["27.2", "Tramitación urgente", "plazos a la <b class=\"n\">mitad</b>; audiencia o información pública, <b class=\"n\">siete días</b>"], ["28.1", "Informe anual de evaluación", "<b class=\"n\">antes del 30 de abril</b> de cada año"]];
+nCuadros++;
+h += '<h2>COMPARATIVAS · plazos y cifras del tema</h2>\n<table>\n<tr><th style="width:10%">Art.</th><th style="width:45%">Qué</th><th>Plazo o cifra</th></tr>\n' + PLAZOS.map(p => "<tr><td><strong>" + p[0] + "</strong></td><td>" + p[1] + "</td><td>" + p[2] + "</td></tr>").join("\n") + "\n</table>\n";
 const vistas = new Set();
 for (const q of banco) {
   if (!esFalsa(q) || /^(todas|ningun)/i.test(q.opciones[q.correcta])) continue;
   const f = q.opciones[q.correcta].trim(), k = words(f).join(" "); if (vistas.has(k)) continue; vistas.add(k);
-  const ref = (((q.explicacion || "").match(/ref-norma">([^<]*)/) || [])[1] || "").split(/ de la | · /)[0];
-  falsas.push("<li><strong>" + esc(ref) + "</strong> · FALSO: <mark>" + esc(f) + "</mark></li>");
+  falsas.push([(((q.explicacion || "").match(/ref-norma">([^<]*)/) || [])[1] || "").split(/ de la | · /)[0], f]);
 }
-const pagina = `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PILOTO · Esquema clave T12 · marcas + banco oficial</title><style>
-body{font:15px/1.45 "Segoe UI",system-ui,sans-serif;color:#111;background:#fff;max-width:900px;margin:0 auto;padding:12px}
-h1{font-size:1.25em;margin:0 0 6px}h2{background:#14532d;color:#fff;font-size:1.05em;padding:6px 10px;border-radius:6px;margin:14px 0 6px}
-h3{font-size:1em;background:#ecfdf5;border-left:5px solid #16a34a;padding:4px 8px;margin:10px 0 4px;break-after:avoid}
-ul{list-style:none;padding:0;margin:0}li{margin:3px 0;padding:1px 0 1px 8px;border-left:5px solid #facc15}li.rojo{border-left-color:#dc2626}li ul{margin:3px 0 0 6px}
-strong{font-weight:800}b{font-weight:600;border-radius:3px;padding:0 1px}b.v{background:#bbf7d0}b.n{background:#bfdbfe}b.p{background:#e9d5ff}b.o{background:#fed7aa}b.y{background:#fef08a}mark{background:none;color:#c8102e;font-weight:700}
-span.ex,span.as,span.e,span.r,span.q{display:inline-block;font-size:.72em;font-weight:800;border-radius:10px;padding:0 6px;vertical-align:middle}
-span.ex{background:#dc2626;color:#fff}span.as{border:1.5px solid #2563eb;color:#2563eb}span.e{border:1.5px solid #db2777;color:#db2777}span.r{background:#334155;color:#fff}span.q{background:#f1f5f9;color:#475569}
-.om{font-size:.75em;color:#64748b}.ley{font-size:.85em;background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:6px 10px}
-button{font:inherit;padding:6px 12px;border-radius:8px;border:1px solid #cbd5e1;background:#f8fafc;margin:10px 6px 0 0;cursor:pointer}#trampas{display:none}
-@media (prefers-color-scheme:dark){}@media print{body{font-size:11.5px;max-width:none;padding:0}button,#trampas{display:none!important}h2,h3,b,span,li{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
-</style></head><body>
-<h1>Tema 12 · ESQUEMA CLAVE (PILOTO) · Ley 50/1997, del Gobierno</h1>
-<div class="ley">Entra lo que lleva <b>marca en tu temario</b> o <b>pregunta del banco oficial</b>. Barra <b style="background:#fecaca">roja</b>: sello de examen, EXOF o 3 o más preguntas · barra <b class="y">amarilla</b>: ✱, EX, R o 1-2 preguntas. <span class="q">×2</span> = veces preguntado. Colores del texto = tu subrayado.</div>
-<button onclick="window.print()">🖨 Imprimir</button><button onclick="var t=document.getElementById('trampas');t.style.display=t.style.display==='block'?'none':'block'">⚠ Opciones falsas que han preguntado (${falsas.length})</button>
+const QA = {}; banco.forEach(q => { const ok = q.opciones[q.correcta].trim(); QA[q.id] = [q.pregunta.replace(/^(Ley (50\/1997[^.]*|del Gobierno)\.\s*)+/i, "").trim(), ok, esFalsa(q) && !/^(todas|ningun)/i.test(ok) ? 1 : 0, /^(todas|todos|ambas)/i.test(ok) ? q.opciones.filter((o, i) => i !== q.correcta).join(" · ") : ""]; });
+const todos = banco.map(q => q.id);
+const EXTRA = `<style>
+.e,.r,.q{display:inline-block;font-size:9.5px;font-weight:800;border-radius:99px;padding:0 5px;vertical-align:1px}
+.e{border:1.5px solid #db2777;color:#db2777}.r{background:#334155;color:#fff}.q{background:#eef2f6;color:#475569}.q.rj{background:#c8102e;color:#fff}.om{font-size:10px;color:#777}
+.ex{background:#fff}
+.bt{display:inline-block;font:700 10.5px system-ui;border:1.5px solid #1d4ed8;color:#1d4ed8;background:#fff;border-radius:99px;padding:0 7px;margin-left:5px;text-decoration:none;cursor:pointer}.bt.pr{border-color:#7e22ce;color:#7e22ce}
+.qa{border:1.5px solid #7e22ce;border-radius:8px;background:#faf5ff;padding:4px 10px;margin:3px 0;font-size:11.8px}.qa p{margin:3px 0}.qa .a{font-weight:800;color:#1d3fa8}
+.top{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.top .bt{font-size:13px;padding:4px 12px;margin:0}
+th b,th strong{font-weight:700}
+@media print{.bt,.qa,.top{display:none!important}}
+</style>`;
+const JS = `<script>
+(function(){
+ var QA=${JSON.stringify(QA).replace(/</g, "\\u003c")},SEC=${JSON.stringify(SEC).replace(/</g, "\\u003c")},F=${JSON.stringify(falsas).replace(/</g, "\\u003c")};
+ function e(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML;}
+ function una(id){var q=QA[id];return '<p>'+e(q[0])+' <span class="a">→ '+(q[2]?'FALSO: ':'')+e(q[1])+(q[3]?' ('+e(q[3])+')':'')+'</span></p>';}
+ function caja(tras,html){var s=tras.nextElementSibling;if(s&&s.className==='qa'){s.remove();}else{var d=document.createElement('div');d.className='qa';d.innerHTML=html;tras.after(d);}if(window.__reset)window.__reset();}
+ document.addEventListener('click',function(ev){
+  var b=ev.target.closest('button.bt');if(!b)return;ev.stopPropagation();
+  if(b.dataset.k){caja(b.closest('h3'),SEC[b.dataset.k].ids.map(una).join(''));return;}
+  if(b.id==='btnQ'){var h='';for(var k in SEC)if(SEC[k].ids.length)h+='<p><strong>'+e(SEC[k].t)+'</strong></p>'+SEC[k].ids.map(una).join('');caja(b.parentNode,h);}
+  if(b.id==='btnT'){caja(b.parentNode,F.map(function(f){return '<p><strong>'+e(f[0])+'</strong> · FALSO: <span class="a">'+e(f[1])+'</span></p>';}).join(''));}
+  if(b.id==='btnP')window.print();
+ },true);
+})();
+</script>`;
+const pagina = `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tema 12 · Esquema clave (versión nueva de prueba)</title>
+${CSS_VIEJO}${EXTRA}</head><body>
+<h1>Tema 12 · ESQUEMA CLAVE — Gobierno (Ley 50/1997, de 27 de noviembre, del Gobierno)</h1>
+<div class="leyenda">Entra lo que lleva <b>marca en tu temario</b> o <b>pregunta del banco oficial</b>. Letra negra con fondo = tu subrayado · <mark>letra roja</mark> lo que ha sido respuesta · <span class="am">recuadro rojo</span> límites y negaciones · <span class="ex">SELLO EXAMEN</span> <span class="ex">EXOF</span> <span class="as">✱</span> <span class="e">EX</span> <span class="r">R1</span> tus marcas · <span class="q rj">×4</span> veces preguntado (rojo: 3 o más, sello o EXOF)</div>
+<div class="top"><a class="bt" target="_top" href="test-oficial-conocimiento.html#repasar=${todos.join(",")}&v=1">🧠 Test del esquema (${todos.length})</a><button class="bt pr" id="btnQ">❓ Preguntas y respuestas (${todos.length})</button><button class="bt" id="btnT">⚠ Opciones falsas (${falsas.length})</button><button class="bt" id="btnP">🖨 Imprimir</button></div>
 ${h}
-<div id="trampas"><h2>Opciones falsas de «señale la incorrecta» (banco oficial)</h2><ul>
-${falsas.join("\n")}
-</ul></div></body></html>
+${BARRA}
+${AUDIO}
+${JS}
+${COLOR2}
+</body></html>
 `;
 fs.writeFileSync("repaso-t12-piloto.html", pagina);
-console.log("artículos " + arts.length + " · líneas " + nUnid + " · preguntas " + banco.length + " · enlazadas " + enlazadas.size + " · falsas " + falsas.length);
-console.log("sin referencia:", sinRef.length, sinRef.join(" | "));
-console.log("sin enlazar:", banco.filter(q => !enlazadas.has(q.id)).map(q => q.id).join(" "));
-console.log("respuesta que no se ve en su texto (revisar): " + dudosas.length + "\n" + dudosas.join("\n"));
-const total = arts.reduce((n, a) => n + a.ap.reduce((m, p) => m + 1 + p.sub.length, 0), 0); console.log("unidades de la ley " + total + " · incluidas " + sel.size);
-console.log("fuera:", arts.filter(a => ![...sel.keys()].some(k => k.startsWith(a.k + "|"))).map(a => a.k).join(" "), "| colores por artículo:", Object.keys(colores).length);
+console.log("artículos " + arts.length + " · líneas " + nUnid + " · cuadros " + nCuadros + " · preguntas " + banco.length + " · enlazadas " + enlazadas.size + " · falsas " + falsas.length);
+console.log("sin referencia:", sinRef.length, "| sin enlazar:", banco.filter(q => !enlazadas.has(q.id)).map(q => q.id).join(" "), "| dudosas:", dudosas.length);
