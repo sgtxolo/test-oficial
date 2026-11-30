@@ -72,4 +72,4 @@ for (const t of temas) {
 fs.writeFileSync(FL, JSON.stringify(L, null, 1));
 console.log('añadidas', puestas, '· repetidas', repetidas.length, JSON.stringify(repetidas));
 console.log(temas.map(t => 'T' + t + ' ' + hechas.filter(q => q.t === t)[0].id + ' → ' + hechas.filter(q => q.t === t).pop().id).join(' · '));
-console.log('sin esquema', hechas.filter(q => !q.par).map(q => q.id).join(), '| sin subrayado', hechas.filter(q => !q.pz).map(q => q.id + ':' + q.refs[0].n + q.refs[0].art).join());
+console.log('sin esquema', hechas.filter(q => !q.par).map(q => q.id).join(), '| sin subrayado', hechas.filter(q => !q.pz).map(q => q.id).join());
