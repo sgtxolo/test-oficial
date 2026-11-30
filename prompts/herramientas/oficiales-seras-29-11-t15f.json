@@ -1,0 +1,544 @@
+[
+ {
+  "i": "r156:0",
+  "v": "v15",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I521",
+    "art": "",
+    "card": 213
+   }
+  ],
+  "pregunta": "Protocolo de primer contacto policial con víctimas de violencia de género en situación de desprotección (protocolo cero). Anexo. Guía de actuación del protocolo cero en violencia de género. La fuerza actuante debe prestar especial atención a una serie de indicadores y escenarios de riesgo. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Observe e interésese por conocer si de su observación o de las manifestaciones de la víctima o terceras personas se deduce que la víctima piensa que el agresor es capaz de agredirla con mucha violencia o incluso matarla.",
+   "Interésese por conocer si de la información obtenida durante la actuación se deduce que la víctima ha expresado al agresor en algún momento su intención de romper la relación.",
+   "Preste atención a si durante esta, u otra intervención policial previa, se han registrado faltas de respeto o conductas desafiantes hacia el personal policial actuante por parte del presunto agresor.",
+   "Observe si de las manifestaciones u otras informaciones se desprende la existencia de algún tipo de conducta de control y/o acoso por el presunto agresor, de su entorno, así como del contexto familiar de la víctima."
+  ],
+  "correcta": 1,
+  "lila": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "rojo": "Interésese por conocer si de la información obtenida durante la actuación se deduce que la víctima ha expresado al agresor su intención de romper la relación recientemente. Observe e interésese por conocer si de su observación o de las manifestaciones de la víctima o terceras personas se deduce que la víctima piensa que el agresor es capaz de agredirla con mucha violencia o incluso matarla. Constate la posible existencia de menores a cargo de la víctima y, en su caso, preste atención a si hay algún elemento que indique que estos han sufrido amenazas a la integridad física por parte del presunto agresor, y/o la víctima teme por su seguridad. Por otra parte, por favor, interésese por conocer si los presuntos hechos se han producido en presencia de los menores.",
+  "exp": "La guía se refiere a que haya expresado esa intención recientemente, no en algún momento.",
+  "apartado": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "par": "213-0",
+  "pz": "f60",
+  "head": "",
+  "id": "15-579"
+ },
+ {
+  "i": "r156:1",
+  "v": "v15",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I521",
+    "art": "",
+    "card": 194
+   }
+  ],
+  "pregunta": "Protocolo de primer contacto policial con víctimas de violencia de género en situación de desprotección (protocolo cero). Primer contacto policial con víctimas de violencia de género. Antes de abandonar el lugar de la intervención, quienes actúan en primera instancia, ¿de qué deberán informar a la víctima?:",
+  "opciones": [
+   "De la recomendación de interposición de denuncia.",
+   "De los teléfonos y recursos próximos disponibles.",
+   "De las medidas de autoprotección mínimas que se establecen en el anexo del presente protocolo.",
+   "De la activación del presente protocolo."
+  ],
+  "correcta": 1,
+  "lila": "Apartado 1.6 · Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "rojo": "1.6. Antes de abandonar el lugar de la intervención, quienes actúan en primera instancia deberán informar a la víctima de los teléfonos y recursos próximos disponibles. En especial de aquéllos que ofrecen atención inmediata y confidencialidad.",
+  "exp": "Se informa de los teléfonos y recursos próximos disponibles.",
+  "apartado": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "par": "194-0",
+  "pz": "f59",
+  "head": "",
+  "id": "15-580"
+ },
+ {
+  "i": "r156:2",
+  "v": "v15",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I521",
+    "art": "",
+    "card": 189
+   }
+  ],
+  "pregunta": "Protocolo de primer contacto policial con víctimas de violencia de género en situación de desprotección (protocolo cero). Primer contacto policial con víctimas de violencia de género. Durante el proceso de intervención policial se deberán tener en cuenta, especialmente, todos los aspectos relacionados con:",
+  "opciones": [
+   "La seguridad de la víctima y la detención del autor.",
+   "La localización del autor y su puesta a disposición judicial.",
+   "La seguridad de la víctima y la preservación del objeto del delito, en el caso de que lo hubiera.",
+   "La seguridad de la víctima y de menores, en el caso de que los hubiera. (R."
+  ],
+  "correcta": 3,
+  "lila": "Apartado 1.1 · Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "rojo": "1.1. Durante el proceso de intervención policial se deberán tener en cuenta, especialmente, todos los aspectos relacionados con la seguridad de la víctima y de menores, en el caso de que los hubiera.",
+  "exp": "La seguridad de la víctima y de menores.",
+  "apartado": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "par": "189-0",
+  "pz": "f58",
+  "head": "",
+  "id": "15-581"
+ },
+ {
+  "i": "r156:3",
+  "v": "v15",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I521",
+    "art": "",
+    "card": 201
+   }
+  ],
+  "pregunta": "Protocolo de primer contacto policial con víctimas de violencia de género en situación de desprotección (protocolo cero). Formación para actuantes en primera instancia. Las Fuerzas y Cuerpos de Seguridad proporcionarán la formación necesaria para que ______ adquiera los conocimientos necesarios para este tipo de intervenciones:",
+  "opciones": [
+   "Todo el personal.",
+   "El personal perteneciente a las unidades de Seguridad Ciudadana.",
+   "El personal perteneciente a las unidades de Seguridad Ciudadana y Policía Judicial.",
+   "El personal perteneciente a los cuadros de Mando."
+  ],
+  "correcta": 1,
+  "lila": "Apartado 3.1 · Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "rojo": "3.1. Las Fuerzas y Cuerpos de Seguridad proporcionarán la formación necesaria para que el personal perteneciente a las unidades de Seguridad Ciudadana adquiera los conocimientos necesarios para este tipo de intervenciones.",
+  "exp": "La formación es para el personal de las unidades de Seguridad Ciudadana.",
+  "apartado": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "par": "201-0",
+  "pz": "f58",
+  "head": "",
+  "id": "15-582"
+ },
+ {
+  "i": "r156:4",
+  "v": "v15",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I521",
+    "art": "",
+    "card": 181
+   }
+  ],
+  "pregunta": "Protocolo de primer contacto policial con víctimas de violencia de género en situación de desprotección (protocolo cero). El presente Protocolo articula acciones operativas y procedimientos documentales específicos durante la primera actuación policial y las posteriores diligencias en dependencias policiales. ¿Para qué supuestos están orientadas especialmente?:",
+  "opciones": [
+   "Para los supuestos de victimización reiterada o persistente.",
+   "Para los supuestos de víctimas especialmente vulnerables.",
+   "Para los supuestos de ausencia de denuncia de la víctima.",
+   "Para los supuestos de reanudación de la convivencia o rechazo de las medidas de protección."
+  ],
+  "correcta": 2,
+  "lila": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "rojo": "A. Este Protocolo articula acciones operativas y procedimientos documentales específicos durante la primera actuación policial y las posteriores diligencias en dependencias policiales, orientadas especialmente para los supuestos de ausencia de denuncia de la víctima. El objetivo es incrementar la calidad y cantidad de información disponible para el personal de las Fuerzas y Cuerpos de Seguridad encargado de realizar las evaluaciones policiales del riesgo sobre los hechos y circunstancias relacionados con sucesos de violencia de género, evitando así la pérdida de información imprescindible para este fin.",
+  "exp": "Para los supuestos de ausencia de denuncia.",
+  "apartado": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "par": "181-0",
+  "pz": "f56",
+  "head": "",
+  "id": "15-583"
+ },
+ {
+  "i": "r156:5",
+  "v": "v15",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I521",
+    "art": "",
+    "card": 203
+   }
+  ],
+  "pregunta": "Protocolo de primer contacto policial con víctimas de violencia de género en situación de desprotección (protocolo cero). Anexo. Guía de actuación del protocolo cero en violencia de género. Recuerde que el protocolo cero presta especial atención a dos acciones interconectadas e interrelacionadas. Señale las acciones CORRECTAS:",
+  "opciones": [
+   "La información a la víctima y la intervención policial.",
+   "La intervención en el lugar de los hechos y la actuación posterior.",
+   "La información a la víctima y la actuación posterior.",
+   "La intervención en el lugar de los hechos y la información a la víctima."
+  ],
+  "correcta": 1,
+  "lila": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "rojo": "RECUERDE QUE EL PROTOCOLO CERO PRESTA ESPECIAL ATENCIÓN A DOS ACCIONES INTERCONECTADAS E INTERRELACIONADAS: LA INTERVENCIÓN EN EL LUGAR DE LOS HECHOS Y LA ACTUACIÓN POSTERIOR EN DEPENDENCIAS POLICALES.",
+  "exp": "La intervención en el lugar de los hechos y la actuación posterior.",
+  "apartado": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "par": "203-0",
+  "pz": "f59",
+  "head": "",
+  "id": "15-584"
+ },
+ {
+  "i": "r156:6",
+  "v": "v15",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I521",
+    "art": "",
+    "card": 210
+   }
+  ],
+  "pregunta": "Protocolo de primer contacto policial con víctimas de violencia de género en situación de desprotección (protocolo cero). Anexo. Guía de actuación del protocolo cero en violencia de género. Según se establece en el presente anexo, ¿cuál es el momento más peligroso para la víctima?:",
+  "opciones": [
+   "Cuando el presunto autor establece contacto visual con la fuerza policial actuante.",
+   "Cuando el presunto autor descubre que la víctima podría intentar terminar la relación.",
+   "Cuando el presunto autor desubre que la víctima establece contacto policial.",
+   "Cuando el presunto autor es puesto en libertad tras la primera vista judicial."
+  ],
+  "correcta": 1,
+  "lila": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "rojo": "7. Tenga en cuenta que el momento más peligroso es cuando el presunto autor descubre que la víctima podría intentar terminar la relación.",
+  "exp": "Cuando descubre que la víctima podría intentar terminar la relación.",
+  "apartado": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "par": "210-0",
+  "pz": "f58",
+  "head": "",
+  "id": "15-585"
+ },
+ {
+  "i": "r156:7",
+  "v": "v15",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I521",
+    "art": "",
+    "card": 207
+   }
+  ],
+  "pregunta": "Protocolo de primer contacto policial con víctimas de violencia de género en situación de desprotección (protocolo cero). Anexo. Guía de actuación del protocolo cero en violencia de género. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Solicite información de la víctima en un entorno privado, alejada tanto de menores como de cualquier otra persona. Aproveche también para conocer si precisa de recursos asistenciales específicos.",
+   "Intente obtener información a través de todas las fuentes disponibles mediante las manifestaciones de las personas presentes y de su observación (víctima, testigos, presunto agresor, otros).",
+   "Tenga cuidado al obtener la información, priorizando la seguridad de la víctima y de menores. Tenga también en cuenta que la preocupación de la víctima por su propia seguridad puede afectar a su capacidad para proporcionar la información necesaria.",
+   "Preste atención al entorno y a las personas que están presentes. No confíe en experiencias de situaciones parecidas o similares, cada caso conlleva una complejidad distinta y dinámica."
+  ],
+  "correcta": 3,
+  "lila": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "rojo": "4. Preste atención al entorno y a las personas que están presentes. Confíe en la experiencia de situaciones similares.",
+  "exp": "La guía pide confiar en la experiencia de situaciones similares.",
+  "apartado": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "par": "207-0",
+  "pz": "f58",
+  "head": "",
+  "id": "15-586"
+ },
+ {
+  "i": "r156:8",
+  "v": "v15",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I521",
+    "art": "",
+    "card": 213
+   }
+  ],
+  "pregunta": "Protocolo de primer contacto policial con víctimas de violencia de género en situación de desprotección (protocolo cero). Anexo. Guía de actuación del protocolo cero en violencia de género. Señale la opción INCORRECTA:",
+  "opciones": [
+   "No abandone el lugar sin informar a la víctima de la activación del presente protocolo, en especial en aquellos casos en los que la víctima presenta indicios de haber sufrido violencia física o psicológica.",
+   "Intente conocer si hay menores afectados o en situación de vulnerabilidad.",
+   "Pueden existir otros indicadores o circunstancias que ayudan en la predicción de una nueva agresión. Indíquelo cuando corresponda.",
+   "En ningún momento sugiera el sentido de las respuestas en los supuestos en los que sea recomendable y pertinente realizar alguna pregunta. Realizar las preguntas a cualquier persona informante con habilidad y educación."
+  ],
+  "correcta": 0,
+  "lila": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "rojo": "10. No abandone el lugar sin informar a la víctima de los teléfonos y recursos próximos disponibles. En especial de aquéllos que ofrecen atención inmediata y confidencialidad.",
+  "exp": "Lo que debe comunicarse antes de abandonar el lugar son los teléfonos y recursos disponibles.",
+  "apartado": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "par": "213-0",
+  "pz": "f59",
+  "head": "",
+  "id": "15-587"
+ },
+ {
+  "i": "r156:9",
+  "v": "v15",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I521",
+    "art": "",
+    "card": 181
+   }
+  ],
+  "pregunta": "Protocolo de primer contacto policial con víctimas de violencia de género en situación de desprotección (protocolo cero). Cuestiones preliminares. El presente protocolo articula acciones operativas y procedimientos documentales específicos durante la primera actuación policial y las posteriores diligencias en dependencias policiales, orientadas especialmente para los supuestos de ausencia de denuncia de la víctima. ¿Cuál es el objetivo?:",
+  "opciones": [
+   "Proporcionar una inmediatez en la toma de la declaración de la víctima, así como en la disposición judicial del autor de los hechos.",
+   "Incrementar la calidad y cantidad de información disponible para el personal de las Fuerzas y Cuerpos de Seguridad encargado de realizar las evaluaciones policiales del riesgo.",
+   "Contribuir a una sensación subjetiva y plena de seguridad por parte de la víctima, de tal forma que la misma participe activamente en su propia seguridad, así como en la de sus hijos menores en el caso de tenerlos.",
+   "Coadyuvar, junto con el resto de actores que participan en la lucha contra la violencia de género, a crear un clima de confianza en la víctima, todo ello con el fin de la presentación personal de la denuncia."
+  ],
+  "correcta": 1,
+  "lila": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "rojo": "A. Este Protocolo articula acciones operativas y procedimientos documentales específicos durante la primera actuación policial y las posteriores diligencias en dependencias policiales, orientadas especialmente para los supuestos de ausencia de denuncia de la víctima. El objetivo es incrementar la calidad y cantidad de información disponible para el personal de las Fuerzas y Cuerpos de Seguridad encargado de realizar las evaluaciones policiales del riesgo sobre los hechos y circunstancias relacionados con sucesos de violencia de género, evitando así la pérdida de información imprescindible para este fin.",
+  "exp": "El objetivo es incrementar la calidad y cantidad de información para las evaluaciones del riesgo.",
+  "apartado": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "par": "181-0",
+  "pz": "f56",
+  "head": "",
+  "id": "15-588"
+ },
+ {
+  "i": "r156:10",
+  "v": "v15",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I521",
+    "art": "",
+    "card": 213
+   }
+  ],
+  "pregunta": "Protocolo de primer contacto policial con víctimas de violencia de género en situación de desprotección (protocolo cero). Anexo. Según se establece en la guía de actuación del protocolo cero en violencia de género, no abandone el lugar sin:",
+  "opciones": [
+   "Informar a la víctima de la activación del presente protocolo.",
+   "Informar a la víctima de los teléfonos y recursos próximos disponibles.",
+   "Dejar constancia escrita de las actuaciones practicadas.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 1,
+  "lila": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "rojo": "10. No abandone el lugar sin informar a la víctima de los teléfonos y recursos próximos disponibles. En especial de aquéllos que ofrecen atención inmediata y confidencialidad.",
+  "exp": "No se abandona el lugar sin informar de los teléfonos y recursos próximos.",
+  "apartado": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "par": "213-0",
+  "pz": "f59",
+  "head": "",
+  "id": "15-589"
+ },
+ {
+  "i": "r156:11",
+  "v": "v15",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I521",
+    "art": "",
+    "card": 186
+   }
+  ],
+  "pregunta": "Protocolo de primer contacto policial con víctimas de violencia de género en situación de desprotección (protocolo cero). Cuestiones preliminares. ¿Quién proveerá los cambios que correspondan para garantizar el correcto registro de los supuestos de activación del Protocolo de Valoración Policial del Riesgo mediante el Protocolo Cero?:",
+  "opciones": [
+   "El Sistema SIRA].",
+   "Las Direcciones Generales de la Guardia Civil y de la Policía, respectivamente.",
+   "El Sistema VioGén.",
+   "La Dirección General Técnica de la Delegación del Gobierno contra la Violencia de Género."
+  ],
+  "correcta": 2,
+  "lila": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "rojo": "F. El Sistema VioGén, alojado en el seno de la SES y su Dirección Técnica en el Servicio Central de Violencia de Género perteneciente a la Dirección General de Coordinación y Estudios, proveerá los cambios que correspondan para garantizar el correcto registro de los supuestos de activación del Protocolo de Valoración Policial del Riesgo mediante el Protocolo Cero. El Sistema VioGén alojará toda la información y documentación necesaria a disposición de los distintos Cuerpos de Seguridad integrados en VioGén con la finalidad de facilitar e incrementar el conocimiento y actuación conforme al Protocolo Cero. Persiguiendo la misma finalidad, las FFCCSSE favorecerán el conocimiento de este Protocolo a los Cuerpos de Policía Local de su demarcación.",
+  "exp": "El Sistema VioGén.",
+  "apartado": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "par": "186-0",
+  "pz": "f57",
+  "head": "",
+  "id": "15-590"
+ },
+ {
+  "i": "r156:12",
+  "v": "v15",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I521",
+    "art": "",
+    "card": 203
+   }
+  ],
+  "pregunta": "Protocolo de primer contacto policial con víctimas de violencia de género en situación de desprotección (protocolo cero). Anexo. Guía de actuación del protocolo cero en violencia de género. Recuerde que el protocolo cero presta especial atención a dos acciones interconectadas e interrelacionadas, como lo es la intervención en el lugar de los hechos y...:",
+  "opciones": [
+   "La información a la víctima.",
+   "La actuación posterior.",
+   "La disposición judicial del presunto autor.",
+   "La confección del atestado."
+  ],
+  "correcta": 1,
+  "lila": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "rojo": "RECUERDE QUE EL PROTOCOLO CERO PRESTA ESPECIAL ATENCIÓN A DOS ACCIONES INTERCONECTADAS E INTERRELACIONADAS: LA INTERVENCIÓN EN EL LUGAR DE LOS HECHOS Y LA ACTUACIÓN POSTERIOR EN DEPENDENCIAS POLICALES.",
+  "exp": "La segunda acción es la actuación posterior en dependencias policiales.",
+  "apartado": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "par": "203-0",
+  "pz": "f59",
+  "head": "",
+  "id": "15-591"
+ },
+ {
+  "i": "r156:13",
+  "v": "v15",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I521",
+    "art": "",
+    "card": 178
+   }
+  ],
+  "pregunta": "Protocolo de primer contacto policial con víctimas de violencia de género en situación de desprotección (protocolo cero). ¿Qué se pretende mediante la presente norma?:",
+  "opciones": [
+   "Describir las pautas policiales operativas y documentales en el tratamiento específico de ciertos casos de violencia de género, ya sea en el lugar de la intervención como en dependencias policiales, así como recomendaciones de seguridad para quienes intervengan en primer lugar.",
+   "Poner en marcha el referido Protocolo Cero, orientado a canalizar de manera adecuada la información relativa a minimizar el riesgo de las víctimas en situación de posible desprotección y que manifiestan su deseo de no denunciar hechos que pueden ser constitutivos de un delito en el marco de la violencia de género.",
+   "Impartir instrucciones sobre aspectos formativos que se deben implementar por parte de las FFCCSE para la adecuada actualización del personal policial que regularmente realiza este tipo de actuaciones.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "rojo": "1. Poner en marcha el referido Protocolo Cero, orientado a canalizar de manera adecuada la información relativa a minimizar el riesgo de las víctimas en situación de posible desprotección y que manifiestan su deseo de no denunciar hechos que pueden ser constitutivos de un delito en el marco de la violencia de género.",
+  "exp": "Las tres son los fines de la Instrucción.",
+  "apartado": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "par": "178-0",
+  "pz": "f55",
+  "head": "",
+  "id": "15-592"
+ },
+ {
+  "i": "r156:14",
+  "v": "v15",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I521",
+    "art": "",
+    "card": 196
+   }
+  ],
+  "pregunta": "Protocolo de primer contacto policial con víctimas de violencia de género en situación de desprotección (protocolo cero). Actuaciones documentales en dependencias policiales. En el momento adecuado, durante el proceso de recepción de la denuncia/conocimiento del hecho por violencia de género por parte de los agentes actuantes, con los datos obtenidos de identificación de la víctima y del presunto agresor, ¿qué será preceptivo?:",
+  "opciones": [
+   "La puesta en conocimiento judicial del hecho ocurrido, así como de que se halla ante un caso enmarcado en el presente Protocolo.",
+   "La consulta en el sistema SIRAJ para determinar si la víctima tuviere una orden de protección en vigor relacionada con el mismo autor de los hechos.",
+   "La consulta al Sistema VioGén para determinar si alguno de ellos estuviese dado de alta previamente en el Sistema.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 2,
+  "lila": "Apartado 2.1 · Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "rojo": "2.1. En el momento adecuado, durante el proceso de recepción de la denuncia/conocimiento del hecho por violencia de género por parte de los agentes actuantes, con los datos obtenidos de identificación de la víctima y del presunto agresor, será preceptiva la consulta al Sistema VioGén para determinar si alguno de ellos estuviese dado de alta previamente en el Sistema.",
+  "exp": "Es preceptiva la consulta al Sistema VioGén.",
+  "apartado": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "par": "196-0",
+  "pz": "f58",
+  "head": "",
+  "id": "15-593"
+ },
+ {
+  "i": "r156:15",
+  "v": "v15",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I521",
+    "art": "",
+    "card": 208
+   }
+  ],
+  "pregunta": "Protocolo de primer contacto policial con víctimas de violencia de género en situación de desprotección (protocolo cero). Anexo. Guía de actuación del protocolo cero en violencia de género. Señale la opción CORRECTA:",
+  "opciones": [
+   "En el caso de que la intervención policial se desarrolle en un domicilio preste atención al entorno para conocer en qué medida le puede aportar información útil y valiosa.",
+   "Preste atención al entorno y a las personas que están presentes. No confíe en la experiencia de situaciones similares, cada caso es tiene una complejidad individual.",
+   "Tenga en cuenta que el momento más peligroso es cuando el presunto autor descubre que la víctima ha tomado contacto policial.",
+   "Pueden existir otros indicadores o circunstancias que ayudan en la predicción de una nueva agresión. Indíquelo inmediatamente."
+  ],
+  "correcta": 0,
+  "lila": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "rojo": "5. En el caso de que la intervención policial se desarrolle en un domicilio preste atención al entorno para conocer en qué medida le puede aportar información útil y valiosa.",
+  "exp": "Es literal. Hay que confiar en la experiencia, el momento más peligroso es cuando descubre la intención de romper y los otros indicadores se indican cuando corresponda.",
+  "apartado": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "par": "208-0",
+  "pz": "f58",
+  "head": "",
+  "id": "15-594"
+ },
+ {
+  "i": "r156:s55",
+  "v": "v15",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I521",
+    "art": "",
+    "card": 185
+   }
+  ],
+  "pregunta": "Protocolo de primer contacto policial con víctimas de violencia de género en situación de desprotección (protocolo cero). Es imprescindible durante los procedimientos del Protocolo Cero, la ______ del personal de FFCCS interviniente:",
+  "opciones": [
+   "Intervención experta, proactiva y confidencial.",
+   "Intervención experta, proactiva y rápida.",
+   "Intervención inmediata, experta y activa.",
+   "Intervención experta, proactiva y rigurosa."
+  ],
+  "correcta": 3,
+  "lila": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "rojo": "E. La intervención experta, proactiva y rigurosa del personal de FFCCS interviniente es imprescindible durante los procedimientos del Protocolo Cero. A tal fin, los Cuerpos de Seguridad deberán llevar a cabo las acciones formativas que estimen convenientes destinadas al personal de las unidades de Seguridad Ciudadana, de modo que antes de la actuación tengan presentes todos los aspectos relevantes del Protocolo sobre los que van a ser consultados posteriormente por la Instrucción de las diligencias, así como la importancia que puede tener para la seguridad de las víctimas los aspectos técnico-operativos que se desarrollen.",
+  "exp": "Debe ser experta, proactiva y rigurosa.",
+  "apartado": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "par": "185-0",
+  "pz": "f57",
+  "head": "",
+  "id": "15-595"
+ },
+ {
+  "i": "r156:s93",
+  "v": "v15",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I521",
+    "art": "",
+    "card": 191
+   }
+  ],
+  "pregunta": "Protocolo de primer contacto policial con víctimas de violencia de género en situación de desprotección (protocolo cero). La Guía de Actuación del Protocolo Cero en Violencia de Género describe acciones muy específicas durante el primer contacto policial con víctimas de violencia de género mediante una serie de ejes. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Las actuaciones operativas y documentales enmarcadas en este Protocolo Cero están especialmente indicadas para los supuestos en los que el personal policial ha sido informado por la víctima de su negativa a denunciar formalmente en dependencias policiales, o tengan indicios de ello.",
+   "La fuerza actuante deberá prestar especial atención a las manifestaciones de las personas que se hallen en el lugar de los hechos, especialmente de los testigos oculares del hecho, conforme a los indicadores y escenarios de riesgo recogidos en la Guía de Actuación anexada en esta instrucción.",
+   "Durante la intervención policial, quienes actúan deberán valorar el momento más adecuado, si resulta oportuno, para oír a la víctima en lo que quiera manifestar y en su caso aclarar respecto a las circunstancias que motivaron los presuntos hechos delictivos.",
+   "En el caso de existir menores a cargo de la víctima, el personal policial deberá constatar si los presuntos hechos se han producido en su presencia y si en esta u otra ocasión han sufrido agresiones y/o amenazas directas o indirectas."
+  ],
+  "correcta": 1,
+  "lila": "Apartado 1.3 · Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "rojo": "1.3. La fuerza actuante deberá prestar especial atención a las manifestaciones de las personas que se hallen en el lugar de los hechos, especialmente de la víctima, conforme a los indicadores y escenarios de riesgo recogidos en la Guía de Actuación anexada en esta instrucción. En este sentido, dispondrán de un documento de trabajo elaborado al efecto denominado Guía de Actuación del Protocolo Cero en Violencia de Género.",
+  "exp": "La atención es a las personas presentes, especialmente a la víctima, no a los testigos.",
+  "apartado": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "par": "191-0",
+  "pz": "f58",
+  "head": "",
+  "id": "15-596"
+ },
+ {
+  "i": "r156:s203",
+  "v": "v15",
+  "t": 15,
+  "refs": [
+   {
+    "n": "I521",
+    "art": "",
+    "card": 196
+   },
+   {
+    "n": "I521",
+    "art": "",
+    "card": 197
+   },
+   {
+    "n": "I521",
+    "art": "",
+    "card": 198
+   }
+  ],
+  "pregunta": "Protocolo de primer contacto policial con víctimas de violencia de género en situación de desprotección (protocolo cero). Actuaciones documentales en dependencias policiales. Señale la opción CORRECTA:",
+  "opciones": [
+   "En el momento adecuado, durante el proceso de recepción de la denuncia/conocimiento del hecho por violencia de género por parte de los agentes actuantes, con los datos obtenidos de identificación de la víctima y del presunto agresor, será preceptiva la consulta al Sistema VioGén para determinar si alguno de ellos estuviese dado de alta previamente en el Sistema.",
+   "Si la víctima y el presunto agresor estuvieran previamente en el Sistema, en el contexto de un mismo Caso (donde agresor y víctima coinciden), ya sea en el supuesto de un quebrantamiento de medidas cautelares / penales o fuera de este supuesto, al no existir medidas judiciales en vigor, deberán cuidarse todos los aspectos que faciliten la realización de una valoración minimizando la opción de \"no se sabe\" en el formulario de valoración policial del riesgo.",
+   "En los supuestos en los que la víctima se persone en dependencias policiales con posterioridad a la activación del presente Protocolo con el ánimo de prestar declaración, cambiando así su intención inicial, puede ocurrir que lo manifestado espontáneamente y su declaración policial pueda diferir en aspectos accesorios, incluir matizaciones o presentar contradicciones en aspectos esenciales y nucleares vinculados a los indicadores de riesgo, lo que exigirá que la valoración de riesgo tenga en cuenta todos los elementos.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Apartado 2.1 y Apartado 2.2 y Apartado 2.3 · Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "rojo": "2.1. En el momento adecuado, durante el proceso de recepción de la denuncia/conocimiento del hecho por violencia de género por parte de los agentes actuantes, con los datos obtenidos de identificación de la víctima y del presunto agresor, será preceptiva la consulta al Sistema VioGén para determinar si alguno de ellos estuviese dado de alta previamente en el Sistema.<br>2.2. Si ambos estuvieran previamente en el Sistema, en el contexto de un mismo Caso (donde agresor y víctima coinciden), ya sea en el supuesto de un quebrantamiento de medidas cautelares / penales o fuera de este supuesto, al no existir medidas judiciales en vigor, deberán cuidarse todos los aspectos que faciliten la realización de una valoración<br>2.3. En los supuestos en los que la víctima se persone en dependencias policiales con posterioridad a la activación de este Protocolo con el ánimo de prestar declaración, cambiando así su intención inicial, puede ocurrir que lo manifestado espontáneamente y su declaración policial pueda diferir en aspectos accesorios, incluir matizaciones o presentar contradicciones en aspectos esenciales y nucleares vinculados a los indicadores de riesgo, lo que exigirá que la valoración de riesgo tenga en cuenta todos los elementos. Para estos supuestos conviene recordar que: por un lado, la valoración del riesgo no acredita los hechos denunciados en modo alguno debido a que su objetivo es únicamente estimar probabilísticamente el riesgo de una nueva agresión; y por otro, quién realice la valoración policial del riesgo debe decidir si un indicador debe estar o no presente, debiendo considerar toda la información disponible de las distintas fuentes a su alcance conforme a lo explicitado en la Instrucción SES 4/2019.",
+  "exp": "Las tres reproducen las actuaciones documentales.",
+  "apartado": "Instrucción 5/2021 de la Secretaría de Estado de Seguridad (Protocolo Cero)",
+  "par": "198-0",
+  "pz": "f58",
+  "head": "",
+  "id": "15-597"
+ }
+]
