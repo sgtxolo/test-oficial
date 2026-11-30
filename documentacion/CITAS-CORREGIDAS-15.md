@@ -118,3 +118,69 @@ Protocolo de actuación de las Fuerzas y Cuerpos de Seguridad y de coordinación
 ## 15-65 (corregida después, a petición del usuario)
 - Respuesta: B «Seis meses.» → A «Un año.»
 - Motivo: el art. 16 de la LO 1/2004 dice «en el plazo de un año».
+
+# Segunda tanda (cita en rojo)
+
+## 15-23
+Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género. Formación inicial y permanente del profesorado. Las Administraciones educativas adoptarán las medidas necesarias para que en los planes de formación inicial y permanente del profesorado se incluya:
+
+- Respuesta: B «Una formación específica en materia de desigualdad.» → B «Una formación específica en materia de igualdad.»
+- opción B: «Una formación específica en materia de desigualdad.» → «Una formación específica en materia de igualdad.»
+- Motivo: El art. 7 dice «formación específica en materia de igualdad».
+
+## 15-42
+Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género. Observatorio Estatal de Violencia sobre la Mujer. Se determinarán reglamentariamente sus funciones, su régimen de funcionamiento y su composición, en la que NO se garantizará, la participación de:
+
+- Respuesta: D «Las organizaciones empresariales y sindicales más representativas.» → A «El Ministerio Fiscal.»
+- Motivo: El art. 30 sí garantiza la participación de las organizaciones empresariales y sindicales; el Ministerio Fiscal es el que no figura.
+
+## 15-120
+Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género. Derecho a la atención integral. Las mujeres víctimas de violencia de género tienen derecho a servicios sociales de atención, de emergencia, de apoyo y acogida y de recuperación integral. La organización de estos servicios por parte de las comunidades autónomas y las Corporaciones Locales responderá a los principios de:
+
+- Respuesta: A «Atención urgente.» → C «Especialización de prestaciones.»
+- Motivo: El art. 19.1 dice «especialización de prestaciones»; no dice «atención urgente».
+
+## 15-171
+Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género. Medidas de sensibilización, prevención y detección. En el ámbito educativo. Participación en los consejos escolares. De las siguientes opciones, marque la CORRECTA:
+
+- Respuesta: A «Se adoptarán las medidas precisas para que los Consejos Escolares impulsen la adopción de medidas educativas que fomenten la igualdad y el afecto entre hombres y mujeres.» → A «Se adoptarán las medidas precisas para que los Consejos Escolares impulsen la adopción de medidas educativas que fomenten la igualdad real y efectiva entre hombres y mujeres.»
+- opción A: «Se adoptarán las medidas precisas para que los Consejos Escolares impulsen la adopción de medidas educativas que fomenten la igualdad y el afecto entre hombres y mujeres.» → «Se adoptarán las medidas precisas para que los Consejos Escolares impulsen la adopción de medidas educativas que fomenten la igualdad real y efectiva entre hombres y mujeres.»
+- Motivo: El art. 8 dice «la igualdad real y efectiva».
+
+## 15-226
+Ley Orgánica 1/2004, de 28 de diciembre, de medidas de protección integral contra la violencia de género. Principios y valores del sistema educativo. La Educación Infantil:
+
+- Respuesta: C «Contribuirá a desarrollar en el alumnado su capacidad para adquirir habilidades en la resolución pacífica de conflictos y para comprender y respetar la igualdad entre sexos.» → B «Contribuirá a desarrollar en la infancia el aprendizaje en la resolución pacífica de conflictos.»
+- Motivo: La Educación Infantil contribuye a desarrollar en la infancia la resolución pacífica de conflictos (art. 4.2).
+
+## 15-245
+(Ley Orgánica 1/2004) Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género. Planes de sensibilización, prevención y detección. Los poderes públicos, en el marco de sus competencias, impulsarán sendas campañas de información y sensibilización específicas con el fin de la [blank] de violencia de género.
+
+- Respuesta: B «Erradicar.» → D «Prevenir.»
+- Motivo: El art. 3.2 dice «con el fin de prevenir la violencia de género».
+
+## 15-254
+Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género. Se mejorarán las comunicaciones entre los órganos jurisdiccionales competentes y las Fuerzas y Cuerpos de Seguridad mediante el establecimiento de un _____________________, con la finalidad de permitir la recíproca y urgente comunicación de aquellas incidencias que puedan afectar a la seguridad de la víctima, se fundamentará en las bases que se exponen.
+
+- Respuesta: B «Sistema eficaz de intercambio de información.» → A «Sistema ágil de intercambio de información.»
+- Motivo: El Protocolo dice «sistema ágil de intercambio de información».
+
+## 15-261
+Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género. Principios y valores del sistema educativo. La Educación Primaria:
+
+- Respuesta: D «Contribuirá a desarrollar en el alumnado la capacidad para relacionarse con los demás de forma pacífica y para conocer, valorar y respetar la igualdad de oportunidades de hombres y mujeres.» → C «Contribuirá a desarrollar en el alumnado su capacidad para adquirir habilidades en la resolución pacífica de conflictos y para comprender y respetar la igualdad entre sexos.»
+- Motivo: Esa frase es la de la Educación Primaria (art. 4.3); la marcada era la de la Secundaria Obligatoria.
+
+## 15-106
+Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género. La difusión de informaciones relativas a la violencia sobre la mujer ___________ con la correspondiente objetividad informativa, la defensa de los derechos humanos, la libertad y dignidad de las mujeres víctimas de violencia y de sus hijos.
+
+- Respuesta: A «Priorizará.» → C «Garantizará.»
+- Motivo: El art. 14 dice que la difusión de informaciones «garantizará» la defensa de los derechos humanos, la libertad y la dignidad.
+
+## Sin cita en rojo o dudosas (no cambiadas)
+- 15-63: la presidencia de la Comisión Interministerial no aparece en el temario (sin cita en rojo).
+- 15-105: el temario no fija periodicidad anual para las campañas (sin cita en rojo).
+- 15-127: ninguna opción dice «planes de colaboración» (sin cita en rojo).
+- 15-5: marca B, pero la opción C también es parte del art. 1.1.
+- 15-19: la A («atención personal») tampoco es un principio del art. 19.1, además de la marcada.
+- 15-123: la B («especialización de prestaciones») tampoco figura en el art. 19.2, además de la marcada.
