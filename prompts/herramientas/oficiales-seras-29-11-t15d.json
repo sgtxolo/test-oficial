@@ -1,0 +1,1215 @@
+[
+ {
+  "i": "r154:0",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 222
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. La Oficina Judicial comunicará de forma inmediata a Cometa la resolución que hubiere acordado la implantación del Sistema de Seguimiento. En la comunicación de la resolución judicial que se remita a Cometa, será necesario hacer constar, para proceder a la instalación, la siguiente información, referida a todas las personas investigadas/encausadas/condenadas y a las víctimas, en el caso de que fueran varias:",
+  "opciones": [
+   "Dirección postal de residencia actualizada.",
+   "Teléfonos de contacto.",
+   "Todas las opciones son correctas.",
+   "Distancia y otros lugares determinados como zonas de prohibición de aproximación."
+  ],
+  "correcta": 2,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "La Oficina Judicial comunicará de forma inmediata a Cometa la resolución que hubiere acordado la implantación del Sistema de Seguimiento, por medios electrónicos, debiendo acusar recibo de la resolución y de su contenido. En la comunicación de la resolución judicial que se remita a Cometa, será necesario hacer constar, para proceder a la instalación, la siguiente información, referida a todas las personas investigadas/encausadas/condenadas y a las víctimas, en el caso de que fueran varias: DNI/NIE o pasaporte, nombre y apellidos completos, dirección postal de residencia actualizada, lugar de trabajo, direcciones incluidas en la prohibición de aproximación a las víctimas incluidas las menores de edad, teléfonos de contacto, así como la distancia y otros lugares determinados como zonas de prohibición de aproximación. Igualmente, se solicita que, en la medida de lo posible, se indique en la comunicación de la resolución judicial si los investigados/encausados/condenados o las víctimas no hablan o no entienden el castellano o la lengua oficial que se utilice en la actuación, así como el idioma en el que pueden ser informados. Cometa deberá dar de alta en el Sistema los datos de las personas investigadas/encausadas/condenadas y de las víctimas, así como de las FFCS responsables de la protección de la víctima y del período estipulado de vigencia de la medida o pena de prohibición de aproximación y, en su caso, del seguimiento por medios telemáticos, de acuerdo con la información proporcionada por el órgano judicial. Recibido el aviso anterior, Cometa procederá inmediatamente a la preparación de los correspondientes equipos a instalar. A continuación, Cometa establecerá contacto personal con la víctima, acordará el momento y el lugar de la instalación del dispositivo para la víctima (DLV), y le aclarará cualquier duda sobre el funcionamiento del sistema. En caso de ser necesario para el seguimiento de la medida o pena de prohibición de aproximación, Cometa recabará otros datos complementarios de las FFCCS responsables de la protección de la víctima.",
+  "exp": "La comunicación debe contener dirección, teléfonos y distancia y lugares de prohibición, entre otros datos.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "222-0",
+  "pz": "f62",
+  "head": "",
+  "id": "15-500"
+ },
+ {
+  "i": "r154:1",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 224
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Instalación de los equipos de detección de proximidad. Señale la opción CORRECTA:",
+  "opciones": [
+   "Siempre se facilitará el DLV posteriormente a la instalación del dispositivo para el investigado/ encausado/ condenado (DLI).",
+   "El DLV se entregará preferentemente en el domicilio de la víctima. Si esto no fuese posible, se hará en sede judicial o en la dependencia policial más próxima a su domicilio, atendiendo a los requerimientos personales de la víctima.",
+   "Es recomendable la anotación en el Sistema de Registros Administrativos de Apoyo a la Administración de Justicia (SIRAJ) y en el Sistema de seguimiento integral en los casos de Violencia de Género (Sistema VioGén) de la instalación del dispositivo.",
+   "En el plazo máximo de 24 horas desde que la autoridad judicial acuerde la medida, el personal de la empresa instaladora procederá a la instalación y entrega del correspondiente equipo a la víctima."
+  ],
+  "correcta": 2,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "Es recomendable la anotación en el Sistema de Registros Administrativos de Apoyo a la Administración de Justicia (SIRAJ) y en el Sistema de seguimiento integral en los casos de Violencia de Género (Sistema VioGén) de la instalación del dispositivo, a los efectos de su conocimiento por los órganos judiciales, el Ministerio Fiscal, las Fuerzas y Cuerpos de Seguridad y otros órganos administrativos, en su caso. Esto permitirá a otros órganos judiciales, incluso del orden jurisdiccional civil, tomar en consideración dicha circunstancia para evitar alarmas injustificadas y las consiguientes actuaciones policiales en caso de citación simultánea a comparecencias judiciales. La víctima dejará constancia por escrito de que le han facilitado el DLV, la guía de uso, que le ha sido explicado su funcionamiento y normas básicas de mantenimiento y que las ha comprendido.",
+  "exp": "Es literal. El dispositivo de la víctima se facilita antes, se atiende a sus sugerencias y el plazo cuenta desde que Cometa recibe la comunicación.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "224-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-501"
+ },
+ {
+  "i": "r154:2",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 226
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Tras la instalación y entrega del correspondiente equipo a la víctima y la colocación del DLI al investigado, encausado o condenado, ¿en qué plazo Cometa comunicará a las FFCCS responsables de la protección de la víctima la instalación del sistema?:",
+  "opciones": [
+   "Inmediatamente.",
+   "A la mayor brevedad, y siempre en el plazo máximo de 24 horas.",
+   "Con carácter inmediato, dentro del plazo de 48 horas.",
+   "En el plazo que determine la resolución que acuerde la medida."
+  ],
+  "correcta": 0,
+  "lila": "Apartado 1.2.3 · Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "1.2.3. Realizadas las actuaciones anteriores, Cometa comunicará inmediatamente a las FFCCS responsables de la protección de la víctima, por vía telemática, la instalación del sistema adjuntando copia firmada de la explicación y comprensión del DLV por la víctima y del DLI por el investigado, encausado o condenado.",
+  "exp": "La comunicación es inmediata.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "226-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-502"
+ },
+ {
+  "i": "r154:4",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 233
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Gestión de avisos. Señale la opción CORRECTA:",
+  "opciones": [
+   "La descarga de la batería del DLI se considera una alerta.",
+   "La entrada en zona de exclusión móvil se considera una alerta, salvo que de las circunstancias del hecho pueda desprenderse que la seguridad de la víctima se halle en peligro, en cuyo caso se considera una alarma.",
+   "La situación de llamada perdida del dispositivo del investigado/ encausado/ condenado se considera una incidencia técnica leve.",
+   "La alarma de entrada en zona de exclusión fija se activará cuando el investigado, encausado o condenado ha entrada en una de las zonas de exclusión que la Autoridad Judicial ha establecido y, por tanto, se ha configurado en el Sistema."
+  ],
+  "correcta": 3,
+  "lila": "Apartado 2.1.2 · Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "2.1.2 Entrada del investigado/ encausado/ condenado en zona de exclusión. A estos efectos, se distinguen: ð· Entrada en zona de exclusión fija: Esta alarma se activará cuando el investigado, encausado o condenado ha entrado en una de las zonas de exclusión que la Autoridad Judicial ha establecido y, por tanto, se ha configurado en el Sistema. Es decir, la distancia entre la posición del investigado, encausado o condenado y los lugares concretos a los que se le prohíbe aproximarse (domicilio, lugar de trabajo, centro escolar, término municipal, etc.), fijados en la resolución judicial, es inferior a la distancia mínima establecida en dicha resolución judicial. ð· Entrada en zona de exclusión móvil: La alarma se activará cuando la distancia entre la posición del investigado/ encausado/condenado y la de la víctima es menor que la establecida en la resolución judicial, como distancia a la que se le prohíbe aproximarse.",
+  "exp": "Es literal la alarma de zona de exclusión fija; las otras califican mal las incidencias.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "233-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-503"
+ },
+ {
+  "i": "r154:5",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 238
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Respecto a la entrada del investigado en zona de exclusión, ¿cuándo se activará el operativo policial de protección?:",
+  "opciones": [
+   "En todo caso, a la mayor brevedad y en el plazo máximo de 24 horas.",
+   "Siempre que sea necesario, cuando se produzca, entre otros, la descarga de la batería del DLI.",
+   "Inmediatamente, cuando el investigado entre en la zona de exclusión.",
+   "Siempre que sea necesario, cuando se produzca, entre otros, la rotura del brazalete."
+  ],
+  "correcta": 2,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "Comunicación a las Fuerzas y Cuerpos de Seguridad Cometa comunicará la incidencia a las FFCCS territorialmente competentes a través de los teléfonos facilitados al efecto (091, 062 y los que correspondan a las policías autonómicas). Cometa mantendrá comunicación permanente con las FFCCS con la finalidad de facilitarles la localización del investigado/ encausado/ condenado y de la víctima. Se activará inmediatamente el operativo policial de protección. Comunicación a la víctima Cometa contactará con la víctima para conocer su estado y localización y facilitarle las orientaciones adecuadas a su situación. Con vistas a poder facilitar a la víctima las orientaciones adecuadas, las FFCCS informarán a Cometa sobre la situación del investigado/encausado/condenado.",
+  "exp": "Con la entrada en zona de exclusión el operativo se activa inmediatamente.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "238-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-504"
+ },
+ {
+  "i": "r154:6",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 239
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Respecto a la aproximación a la víctima y a la zona de exclusión con pérdida de cobertura del sistema de localización, señale la opción CORRECTA:",
+  "opciones": [
+   "Corresponde con una alerta.",
+   "Tan pronto como se recupere la cobertura, Cometa comunicará con carácter inmediato la localización de la víctima y del investigado, encausado o condenado a las FFCCS territorialmente competentes.",
+   "Se activará inmediatamente el operativo policial de protección.",
+   "Cometa deberá comunicar la incidencia a las FFCCS territorialmente competentes."
+  ],
+  "correcta": 1,
+  "lila": "Apartado 2.1.3 · Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "2.1.3. Aproximación a la víctima y a la zona de exclusión con pérdida de cobertura del sistema de localización: En los casos de pérdida temporal de cobertura del sistema de localización, cuando las circunstancias concretas de la situación lo aconsejen, Cometa comunicará la incidencia a las FFCCS territorialmente competentes a través de los teléfonos facilitados al efecto (091, 062 y los que correspondan a las policías autonómicas). Tan pronto como se recupere la cobertura, Cometa comunicará con carácter inmediato a las mismas unidades policiales la localización de la víctima y del investigado, encausado o condenado.",
+  "exp": "Es literal; se trata de una alarma y la comunicación de la incidencia depende de las circunstancias.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "239-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-505"
+ },
+ {
+  "i": "r154:7",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 258
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Según establece el presente Protocolo, ¿en qué sistemas es recomendable la anotación de la retirada del dispositivo?:",
+  "opciones": [
+   "En SIGO, en SIRAJ y en el Sistema VioGén.",
+   "En SIGO y en SIRAJ.",
+   "En el Sistema VioGén y en SIGO.",
+   "En SIRAJ y en el Sistema VioGén."
+  ],
+  "correcta": 3,
+  "lila": "Apartado 3.6 · Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "3.6. Es recomendable la anotación de la retirada del dispositivo en el Sistema de Registros Administrativos de Apoyo a la Administración de Justicia (SIRAJ) y en el Sistema de seguimiento integral en los casos de Violencia de Género (Sistema VioGén).",
+  "exp": "En el SIRAJ y en el Sistema VioGén.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "258-0",
+  "pz": "f66",
+  "head": "",
+  "id": "15-506"
+ },
+ {
+  "i": "r154:8",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 261
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Respecto a la retirada temporal del dispositivo por razones médicas, de seguridad, y de ingreso en prisión o en calabozo, cuando concurran razones de urgencia que obliguen a la retirada inmediata del dispositivo, la unidad policial que intervenga o tenga conocimiento del hecho:",
+  "opciones": [
+   "Comunicará, inmediatamente, al juzgado de guardia, la retirada del dispositivo y el motivo de la misma.",
+   "Comunicará, a la mayor brevedad, al juzgado que dictó la medida, la retirada del dispositivo y el motivo de la misma.",
+   "Comunicará, a la mayor brevedad, al juzgado de guardia, la retirada del dispositivo y el motivo de la misma.",
+   "Comunicará, inmediatamente, al juzgado que dictó la medida, la retirada del dispositivo y el motivo de la misma."
+  ],
+  "correcta": 1,
+  "lila": "Apartado 4.2 · Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "4.2. En los supuestos anteriores, cuando concurran razones de urgencia que obliguen a la retirada inmediata del dispositivo, la unidad policial que intervenga o tenga conocimiento del hecho comunicará, a la mayor brevedad, al juzgado que dictó la medida, la retirada del dispositivo y el motivo de la misma, e informará de ello a Cometa. Cuando cesen las razones que motivaron su retirada, las FFCS lo comunicarán al juzgado que dictó la medida o, en su defecto, al juzgado de guardia, para que acuerde lo que proceda. Si se acordara la reinstalación del dispositivo, el juzgado lo comunicará a Cometa que, en el plazo máximo de 24 horas desde que reciba dicha comunicación, procederá a la instalación del correspondiente equipo.",
+  "exp": "La unidad policial lo comunica a la mayor brevedad al juzgado que dictó la medida.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "261-0",
+  "pz": "f66",
+  "head": "",
+  "id": "15-507"
+ },
+ {
+  "i": "r154:9",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 214
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. La mejora de la seguridad por medio de este Sistema, ¿qué efecto básico busca?:",
+  "opciones": [
+   "Documentar el posible quebrantamiento de la medida o pena de prohibición de aproximación, así como en el contexto de la libertad vigilada, o como norma de conducta o condición de la suspensión de la ejecución de las penas privativas de libertad.",
+   "Todas las opciones son correctas.",
+   "Disuadir al investigado/encausado/condenado del incumplimiento de las prohibiciones impuestas judicialmente.",
+   "Hacer efectivo el derecho de la víctima a su seguridad."
+  ],
+  "correcta": 1,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "La mejora de la seguridad por medio de este Sistema busca tres efectos básicos: • Hacer efectivo el derecho de la víctima a su seguridad. • Documentar el posible quebrantamiento de la medida o pena de prohibición de aproximación, así como en el contexto de la libertad vigilada, o como norma de conducta o condición de la suspensión de la ejecución de las penas privativas de libertad. • Disuadir al investigado/encausado/condenado del incumplimiento de las prohibiciones impuestas judicialmente. El presente Protocolo tiene por finalidad garantizar y homogeneizar la plena operatividad del Sistema, estableciendo pautas generales de actuación y comunicación de quienes intervienen en estas situaciones, así como el conocimiento de su funcionamiento y virtualidad, que facilite la adecuada intervención y protección en cada supuesto concreto.",
+  "exp": "Las tres son los efectos básicos.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "214-0",
+  "pz": "f61",
+  "head": "",
+  "id": "15-508"
+ },
+ {
+  "i": "r154:10",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 220
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Comunicación de la Resolución judicial que acuerde la imposición del dispositivo a las Fuerzas y Cuerpos de Seguridad. ¿En qué plazo comunicará la Oficina Judicial la Resolución a las Fuerzas y Cuerpos de Seguridad territorialmente competentes?:",
+  "opciones": [
+   "Con carácter inmediato y dentro del plazo máximo de 24 horas.",
+   "Inmediatamente.",
+   "A la mayor brevedad posible, y siempre en el plazo máximo de 24 horas.",
+   "Inmediatamente, y siempre dentro del plazo máximo de 48 horas."
+  ],
+  "correcta": 0,
+  "lila": "Apartado 1.1.3 · Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "1.1.3. Comunicación de la Resolución judicial que acuerde la imposición del dispositivo a las Fuerzas y Cuerpos de Seguridad: La Oficina Judicial comunicará la Resolución, con carácter inmediato y dentro del plazo máximo de 24 horas, a las FFCCS territorialmente competentes y a los puntos de recepción centralizada designados en cada territorio, por medios electrónicos, debiendo quedar constancia de su recepción.",
+  "exp": "Con carácter inmediato y dentro del plazo máximo de 24 horas.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "220-0",
+  "pz": "f62",
+  "head": "",
+  "pzFija": true,
+  "id": "15-509"
+ },
+ {
+  "i": "r154:11",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 242
+   },
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 233
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Cuál de los siguientes NO corresponde con una alerta:",
+  "opciones": [
+   "La aproximación del condenado a la zona de exclusión.",
+   "La presión del botón de pánico por parte de la víctima.",
+   "Una incidencia técnica leve en el Sistema.",
+   "La entrada del investigado en zona de exclusión."
+  ],
+  "correcta": 3,
+  "lila": "Apartado 2.2.2 y Apartado 2.1.2 · Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "2.2.2. Aproximación del investigado, encausado o condenado a la zona de exclusión<br>2.1.2 Entrada del investigado/ encausado/ condenado en zona de exclusión. A estos efectos, se distinguen: ð· Entrada en zona de exclusión fija: Esta alarma se activará cuando el investigado, encausado o condenado ha entrado en una de las zonas de exclusión que la Autoridad Judicial ha establecido y, por tanto, se ha configurado en el Sistema. Es decir, la distancia entre la posición del investigado, encausado o condenado y los lugares concretos a los que se le prohíbe aproximarse (domicilio, lugar de trabajo, centro escolar, término municipal, etc.), fijados en la resolución judicial, es inferior a la distancia mínima establecida en dicha resolución judicial. ð· Entrada en zona de exclusión móvil: La alarma se activará cuando la distancia entre la posición del investigado/ encausado/condenado y la de la víctima es menor que la establecida en la resolución judicial, como distancia a la que se le prohíbe aproximarse.",
+  "exp": "La entrada en zona de exclusión es una alarma; las otras tres son alertas.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "233-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-510"
+ },
+ {
+  "i": "r154:12",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 236
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Cuando se produzca una incidencia técnica grave en el Sistema el operativo policial de protección se activará siempre que sea necesario, cuando se produzca:",
+  "opciones": [
+   "La extracción del brazalete, siempre que se produzca la rotura del mismo.",
+   "La descarga de la batería del DLV.",
+   "La rotura del brazalete.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 2,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "Comunicación a las Fuerzas y Cuerpos de Seguridad Cometa comunicará la incidencia y el resultado de la llamada al investigado/ encausado/ condenado a las FFCCS territorialmente competentes a través de los teléfonos facilitados al efecto (091, 062 y los que correspondan a las policías autonómicas). En caso de rotura de brazalete, se intentará establecer comunicación, en primer lugar, con el investigado/ encausado/ condenado para incluir esta información en la comunicación posterior con las FFCCS. El operativo policial de protección se activará siempre que sea necesario, cuando se produzca la rotura del brazalete, la extracción del mismo sin ruptura o la descarga de la batería del DLI. Cuando la resolución de la incidencia requiera un encuentro con el investigado/ encausado/ condenado, Cometa se pondrá en contacto con las FFCCS competentes para determinar si es necesario que aquél se desplace a una dependencia policial para la solución de la incidencia. En tal caso, Cometa comunicará al investigado/ encausado/ condenado a qué dependencia deberá dirigirse. Si el investigado/ encausado/ condenado se negara a colaborar en la resolución de la incidencia, las FFCCS lo comunicarán de inmediato al órgano judicial que acordó el seguimiento por medios telemáticos o, en su defecto, al juzgado de guardia activando en todo caso las medidas policiales de protección que correspondan. Comunicación a la víctima Cometa informará a la víctima sobre la incidencia técnica grave que se haya producido, así como de que se ha puesto en conocimiento de las FFCS, salvo en aquellos supuestos en que la incidencia se restaure en el transcurso de la comunicación a las FFCS. Una vez resuelta la incidencia, Cometa lo pondrá en conocimiento de la víctima y, en el caso de que la incidencia se hubiera comunicado a otras instancias, también pondrá en conocimiento de éstas su resolución.",
+  "exp": "Se activa por la rotura del brazalete, la extracción sin ruptura o la descarga de la batería del DLI.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "236-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-511"
+ },
+ {
+  "i": "r154:13",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 239
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Aproximación a la víctima y a la zona de exclusión con pérdida de cobertura del sistema de localización. En los casos de pérdida temporal de cobertura del sistema de localización, ¿en qué caso Cometa comunicará la incidencia a las FFCCS territorialmente competentes a través de los teléfonos facilitados al efecto?:",
+  "opciones": [
+   "Cuando las circunstancias lo aconsejen.",
+   "Cuando se active el operativo policial.",
+   "En el caso de que no se localice a la víctima.",
+   "En todo caso."
+  ],
+  "correcta": 0,
+  "lila": "Apartado 2.1.3 · Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "2.1.3. Aproximación a la víctima y a la zona de exclusión con pérdida de cobertura del sistema de localización: En los casos de pérdida temporal de cobertura del sistema de localización, cuando las circunstancias concretas de la situación lo aconsejen, Cometa comunicará la incidencia a las FFCCS territorialmente competentes a través de los teléfonos facilitados al efecto (091, 062 y los que correspondan a las policías autonómicas). Tan pronto como se recupere la cobertura, Cometa comunicará con carácter inmediato a las mismas unidades policiales la localización de la víctima y del investigado, encausado o condenado.",
+  "exp": "Cometa comunica la incidencia cuando las circunstancias lo aconsejen.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "239-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-512"
+ },
+ {
+  "i": "r154:14",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 245
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. ¿Cuál de las siguientes NO está incluida entre las incidencias técnicas leves del Sistema?:",
+  "opciones": [
+   "La batería baja del brazalete.",
+   "La llamada perdida de la víctima.",
+   "La descarga de la batería del DLI.",
+   "La separación del brazalete-Dli."
+  ],
+  "correcta": 2,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "Estas incidencias incluyen: separación del brazalete-DLI, batería baja del brazalete, batería baja del DLI, llamada perdida de la víctima, batería baja DLV de la víctima. Con carácter general, la existencia de una incidencia técnica leve no dará lugar a ninguna comunicación inmediata por parte de Cometa. Cometa comunicará, en función de la incidencia, con el inculpado/investigado/condenado o con la víctima para que restauren la incidencia. En el caso de que no respondan a la comunicación, o de que no restauren la incidencia tras haber establecido comunicación, se procederá de conformidad con lo previsto para las incidencias técnicas graves en el apartado 2.1.1.",
+  "exp": "La descarga de la batería del DLI es una incidencia técnica grave.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "245-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-513"
+ },
+ {
+  "i": "r154:15",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 249
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Cuando la víctima presione el botón del pánico, tanto si no se logro la comunicación como si se constata que se encuentra en una situación de peligro, ¿cómo se actuará?:",
+  "opciones": [
+   "Se actuará de conformidad con lo previsto para la aproximación a la víctima y a la zona de exclusión con pérdida de cobertura del sistema de localización.",
+   "Se actuará de conformidad con lo previsto para la entrada del investigado, encausado, condenado en zona de exclusión.",
+   "Se activará el operativo policial en todo caso.",
+   "Se actuará de conformidad con lo previsto para la gestión de las alertas, activando el operativo policial cuando sea necesario."
+  ],
+  "correcta": 1,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "Cometa se pondrá en contacto con la víctima para verificar si se trata de una llamada accidental u obedece a una situación de peligro. Tanto si no se logra la comunicación como si se constata que se encuentra en una situación de peligro, se actuará de conformidad con lo previsto para los casos de alarma en el apartado 2.1.2.",
+  "exp": "Se actúa como en las alarmas de entrada en zona de exclusión.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "249-0",
+  "pz": "f66",
+  "head": "",
+  "id": "15-514"
+ },
+ {
+  "i": "r154:16",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 260
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. La retirada temporal del dispositivo por el ingreso en prisión o en calabozo, será acordada por la autoridad judicial y se realizará por el personal de la empresa instaladora de conformidad con:",
+  "opciones": [
+   "El Protocolo aprobado a tal efecto por la Administración Penitenciaria competente.",
+   "Lo dispuesto en la resolución que la autorice.",
+   "Lo dispuesto por la autoridad o el agente que realice la retirada.",
+   "Lo dispuesto en el Reglamento de Cárceles."
+  ],
+  "correcta": 1,
+  "lila": "Apartado 4.1 · Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "4.1. La retirada temporal del dispositivo por razones médicas, de seguridad, y de ingreso en prisión o en calabozo, será acordada por la autoridad judicial y se realizará por el personal de la empresa instaladora de conformidad con lo dispuesto en la resolución que la autorice. Para su posterior instalación, se procederá igualmente conforme a lo que resuelva la autoridad judicial.",
+  "exp": "La retirada se realiza conforme a lo dispuesto en la resolución que la autorice.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "260-0",
+  "pz": "f66",
+  "head": "",
+  "pzFija": true,
+  "id": "15-515"
+ },
+ {
+  "i": "r154:17",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 218
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Características del Sistema. Para los menores de edad, el uso de los dispositivos, ¿a partir de qué edad está recomendado?:",
+  "opciones": [
+   "Los menores de edad no deben utilizar los dispositivos.",
+   "Para los que tengan suficiente madurez para asumir las responsabilidades inherentes al Sistema.",
+   "A partir de los dieciséis años de edad.",
+   "A partir de los catorce años de edad, siempre que demuestren suficiente madurez."
+  ],
+  "correcta": 1,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "La asunción por este último de las obligaciones derivadas de la prohibición de aproximación, y el completo conocimiento de la responsabilidad en que puede incurrir en caso de incumplimiento, así como la protección y el bienestar de las víctimas, dependerá en gran medida de la comprensión del funcionamiento del sistema, y del requerimiento formal de cumplimiento que se realice en sede judicial, incluyendo la determinación de sus obligaciones, la adecuada identificación de las víctimas y la concreción de los lugares afectados por la prohibición de aproximación, incluso facilitando su situación geográfica siempre y cuando no ponga en riesgo la integridad de la víctima. ð· Para la adecuada protección a las víctimas, es requisito imprescindible que el domicilio y el centro de trabajo del investigado/ encausado/ condenado se encuentren fuera de las zonas de exclusión fijas impuestas en virtud de la prohibición de aproximación establecida, y ello, hace necesaria la actualización de la información sobre domicilio y lugar de trabajo durante el tiempo en que esté vigente la prohibición de aproximación. ð· Para las personas menores de edad, el uso de los dispositivos solo está recomendado para aquellas que tengan suficiente madurez para asumir las responsabilidades inherentes al Sistema.",
+  "exp": "Solo se recomienda a quienes tengan madurez suficiente para asumir las responsabilidades del Sistema.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "218-0",
+  "pz": "f62",
+  "head": "",
+  "id": "15-516"
+ },
+ {
+  "i": "r154:18",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 222
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Comunicación de la Resolución judicial que acuerde la imposición del dispositivo a Cometa. ¿En qué plazo comunicará la Oficina Judicial la Resolución que hubiere acordado a Cometa?:",
+  "opciones": [
+   "De forma inmediata.",
+   "Con carácter inmediato y dentro del plazo máximo de 24 horas.",
+   "Inmediatamente, y siempre dentro del plazo máximo de 48 horas.",
+   "A la mayor brevedad posible, y siempre en el plazo máximo de 24 horas."
+  ],
+  "correcta": 0,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "La Oficina Judicial comunicará de forma inmediata a Cometa la resolución que hubiere acordado la implantación del Sistema de Seguimiento, por medios electrónicos, debiendo acusar recibo de la resolución y de su contenido. En la comunicación de la resolución judicial que se remita a Cometa, será necesario hacer constar, para proceder a la instalación, la siguiente información, referida a todas las personas investigadas/encausadas/condenadas y a las víctimas, en el caso de que fueran varias: DNI/NIE o pasaporte, nombre y apellidos completos, dirección postal de residencia actualizada, lugar de trabajo, direcciones incluidas en la prohibición de aproximación a las víctimas incluidas las menores de edad, teléfonos de contacto, así como la distancia y otros lugares determinados como zonas de prohibición de aproximación. Igualmente, se solicita que, en la medida de lo posible, se indique en la comunicación de la resolución judicial si los investigados/encausados/condenados o las víctimas no hablan o no entienden el castellano o la lengua oficial que se utilice en la actuación, así como el idioma en el que pueden ser informados. Cometa deberá dar de alta en el Sistema los datos de las personas investigadas/encausadas/condenadas y de las víctimas, así como de las FFCS responsables de la protección de la víctima y del período estipulado de vigencia de la medida o pena de prohibición de aproximación y, en su caso, del seguimiento por medios telemáticos, de acuerdo con la información proporcionada por el órgano judicial. Recibido el aviso anterior, Cometa procederá inmediatamente a la preparación de los correspondientes equipos a instalar. A continuación, Cometa establecerá contacto personal con la víctima, acordará el momento y el lugar de la instalación del dispositivo para la víctima (DLV), y le aclarará cualquier duda sobre el funcionamiento del sistema. En caso de ser necesario para el seguimiento de la medida o pena de prohibición de aproximación, Cometa recabará otros datos complementarios de las FFCCS responsables de la protección de la víctima.",
+  "exp": "La comunicación a Cometa es inmediata.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "222-0",
+  "pz": "f62",
+  "head": "",
+  "id": "15-517"
+ },
+ {
+  "i": "r154:20",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 225
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Instalación de los equipos de detección de proximidad. Señale la opción INCORRECTA:",
+  "opciones": [
+   "El DLV se entregará preferentemente en el domicilio de la víctima. Si esto no fuese posible, se hará en sede judicial o en la dependencia policial más próxima a su domicilio.",
+   "En el plazo máximo de 24 horas desde que Cometa reciba la comunicación de la resolución que acuerde la utilización del sistema, el personal de la empresa instaladora procederá a la instalación y entrega del correspondiente equipo a la víctima.",
+   "Siempre se facilitará el DLV a la víctima con carácter previo a la instalación del dispositivo para el investigado/ encausado/ condenado (DLI).",
+   "La colocación del DLI al condenado se realizará en sede judicial, comisarías de Policía Nacional y/o Autonómicas, o puestos de la Guardia Civil una vez que le haya sido notificada y en el plazo máximo de 24 horas desde que Cometa reciba la comunicación de la resolución que acuerde la utilización del sistema."
+  ],
+  "correcta": 3,
+  "lila": "Apartado 1.2.2 · Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "1.2.2. La colocación del DLI al investigado/encausado/condenado se realizará en sede judicial, comisarías de Policía Nacional y/o Autonómicas, o puestos de la Guardia Civil una vez que le haya sido notificada y en el plazo acordado por la autoridad judicial. En el mismo lugar comparecerá el personal de la empresa instaladora para proceder a su colocación; a tal efecto, el órgano judicial comunicará a Cometa la fecha y hora previstas para la instalación del DLI. Así mismo, se le proporcionará un documento sobre qué datos de carácter personal serán recogidos y custodiados, para su firma, documento cuyo contenido será idéntico al de la víctima. El investigado/ encausado/ condenado dejará constancia por escrito de que le han facilitado el DLI, la guía de uso y que le ha sido explicado su funcionamiento y normas básicas de mantenimiento y que las ha comprendido, así como los apercibimientos de responsabilidad que resulten procedentes en caso de incumplimiento.",
+  "exp": "La colocación se hace en el plazo acordado por la autoridad judicial, no en 24 horas desde que Cometa reciba la comunicación.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "225-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-518"
+ },
+ {
+  "i": "r154:21",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 243
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Señale cuál de los siguientes corresponde con una alarma:",
+  "opciones": [
+   "La aproximación del investigado, encausado o condenado a la zona de exclusión.",
+   "Todas las opciones son incorrectas.",
+   "Una incidencia técnica leve.",
+   "La presión del botón de pánico por parte de la víctima."
+  ],
+  "correcta": 1,
+  "lila": "Apartado 2.2.3 · Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "2.2.3. Presión del botón de pánico por parte de la víctima.",
+  "exp": "La aproximación a la zona, la incidencia leve y el botón de pánico son alertas.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "243-0",
+  "pz": "f65",
+  "head": "",
+  "id": "15-519"
+ },
+ {
+  "i": "r154:23",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 265
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. En el caso de reingreso del investigado/ encausado/ condenado en el establecimiento penitenciario como consecuencia de la conclusión de un permiso penitenciario previamente comunicado a la autoridad judicial que hubiera acordado la instalación del Sistema, ¿será necesario el dictado de una nueva resolución judicial para la desinstalación del DLI?:",
+  "opciones": [
+   "Será necesario en todo caso.",
+   "No, salvo que el reingreso ocurriera transcurridos al menos cinco días tras la desinstalación del dispositivo.",
+   "No será necesario.",
+   "Sí, salvo que el reingreso ocurriera transcurridos al menos cinco días tras la desinstalación del dispositivo."
+  ],
+  "correcta": 2,
+  "lila": "Apartado 5.2 · Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "5.2. En el caso de reingreso del investigado/ encausado/ condenado en el establecimiento penitenciario como consecuencia de la conclusión de un permiso penitenciario previamente comunicado a la autoridad judicial que hubiera acordado la instalación del Sistema, no será necesario el dictado de una nueva resolución judicial para la desinstalación del DLI.",
+  "exp": "No es necesario dictar nueva resolución.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "265-0",
+  "pz": "f66",
+  "head": "",
+  "id": "15-520"
+ },
+ {
+  "i": "r154:24",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 267
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Dispositivos para el investigado/ encausado/ condenado (DLI). Respecto al transmisor de Radiofrecuencia de corto alcance (BLE) VF-OT01, ¿cuándo se establece y transmite el estado de \"batería baja\"?:",
+  "opciones": [
+   "Aproximadamente de 5 a 7 días antes del completo desgaste de la misma.",
+   "Aproximadamente de 20 a 30 días antes del completo desgaste de la misma.",
+   "Aproximadamente de 10 a 20 días antes del completo desgaste de la misma.",
+   "Aproximadamente de 7 a 10 días antes del completo desgaste de la misma."
+  ],
+  "correcta": 1,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "1. DISPOSITIVOS PARA EL INVESTIGADO/ENCAUSADO/CONDENADO (DLI) El investigado/encausado/ condenado está equipado con un transmisor de radiofrecuencia de corto alcance (BLE) fijado a su cuerpo denominado brazalete de monitorización (VF-OT01) y un teléfono móvil inteligente (RSPT_01 - DLI) de Control, Rastreo y Comunicación. 1.1. Transmisor de Radiofrecuencia de corto alcance (BLE) VF-OT01 ajustado al cuerpo El transmisor se encuentra ajustado de forma segura a la muñeca o al tobillo del investigado/encausado/condenado por medio de una correa que detecta rotura y manipulaciones. El transmisor VF-OT01 se empareja con el dispositivo de Control (RSPT_01) a través de tecnología Bluetooth Low Energy (BLE), utilizada para verificar que el dispositivo de control está efectivamente siendo portado por el investigado/encausado/condenado en todo momento. El transmisor VF-OT01 está dotado de un módulo de comunicación celular y de localización satelital por GNSS (Global Navigation Satellite System) GPS/GLONASS/BDS/Galileo/QZSS que actúan como recursos de comunicación y geolocalización de contingencia. Ante el evento de pérdida del emparejamiento del transmisor VF-OT01 con el dispositivo de Control RSPT_01, el primero activará el mecanismo de contingencia de forma automática y establecerá comunicación directa con Cometa para proporcionar las posiciones GPS obtenidas hasta que se restablezca el emparejamiento con el dispositivo de control RSPT_01 o se agote su batería. El transmisor VF-OT01 se alimenta de baterías de Litio recargables a través de un accesorio móvil de recarga tipo “Power Bank” acoplable al mismo. Su vida útil estimada es de 12 meses en pleno funcionamiento y sin recarga. El estado de “batería baja” se establece y transmite aproximadamente de 20 a 30 días antes del completo desgaste de la misma. Una vez que el transmisor alcanza este estado, la unidad de rastreo lo detecta y registra un mensaje de “Batería baja del VF-OT01”, que es enviado a Cometa y al propio usuario a través de su dispositivo RSPT_01. El transmisor está hecho de un material hipoalergénico y es resistente al agua. Correa de fibra óptica reforzada sin ningún elemento de sujeción adicional.",
+  "exp": "Entre 20 y 30 días antes del desgaste completo.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "267-0",
+  "pz": "f67",
+  "head": "",
+  "pzFija": true,
+  "id": "15-521"
+ },
+ {
+  "i": "r154:25",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 269
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. De forma independiente a la distancia mínima impuesta en la orden de prohibición de aproximación, cuando la señal BLE del transmisor VF-OT01 y/o equipo RSPT_01 del investigado/encausado/condenado es detectada en el dispositivo RSPT_01 de la víctima, éste último envía una alerta a Cometa y, opcionalmente, también a la víctima de forma autónoma, aunque la comunicación con Cometa no esté circunstancialmente disponible. En condiciones óptimas, ¿qué alcance máximo tiene la detección de la señal BLE anteriormente citada?:",
+  "opciones": [
+   "100 metros.",
+   "200 metros.",
+   "500 metros.",
+   "300 metros."
+  ],
+  "correcta": 1,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "2. DISPOSITIVO PARA LA VÍCTIMA (DLV) Teléfono Móvil Inteligente RSPT_01 (DLV) para el Control, Rastreo y Comunicación La víctima se encuentra equipada de un Teléfono Móvil Inteligente de tipo rugerizado para el control, rastreo y comunicación de voz, datos y SMS a través de las redes celulares 2G, 3G y 4G de los tres principales operadores de telefonía móvil en España (Vodafone, Orange y Telefónica). Dispone de radiofrecuencia de corto alcance BLE (Bluetooth Low Energy), GNSS (Global Navigation Satellite System) A-GPS, BeiDou, Galileo, GLONASS, GPS, escaneado de redes WiFi, acelerómetro, giroscopio y proximidad que permiten monitorizar de forma permanente, en tiempo real, su propio estado de funcionamiento, los movimientos de su usuaria y la ubicación de esta. El dispositivo además dispone de una aplicación móvil de control no manipulable por parte de la usuaria que permite la generación de distintas alertas de forma autónoma, aunque no se disponga circunstancialmente de comunicaciones con Cometa. Una de las funciones fundamentales del equipo RSPT_01 es proporcionar una alerta sonora, visual y/o de vibración cuando el equipo RSPT_01 y/o el transmisor VF-OT01 del investigado/encausado/condenado se encuentra dentro del rango de alcance establecido por la orden de prohibición de aproximación (Zonas de Exclusión Fijas o Móvil). Adicionalmente, y de forma independiente a la distancia mínima impuesta en dicha orden de prohibición de aproximación, cuando la señal BLE del transmisor VF-OT01 y/o equipo RSPT_01 del investigado/encausado/ condenado es detectada en el dispositivo RSPT_01 de la víctima, éste último envía una alerta a Cometa y, opcionalmente, también a la víctima de forma autónoma, aunque la comunicación con Cometa no esté circunstancialmente disponible. La detección de la señal BLE aquí descrita tiene un alcance máximo de 200m en situaciones óptimas. En una situación de pánico la víctima puede utilizar al botón de emergencia para generar una llamada saliente a un número de emergencia predefinido, a Cometa por ejemplo.",
+  "exp": "El alcance máximo en condiciones óptimas es de 200 metros.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "269-0",
+  "pz": "f68",
+  "head": "",
+  "id": "15-522"
+ },
+ {
+  "i": "r154:27",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 218
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Características del Sistema. Señale la opción INCORRECTA:",
+  "opciones": [
+   "El sistema en su conjunto es accesible por razones de discapacidad: los eventos y alertas se podrán configurar para que sean mostrados no sólo en la pantalla, sino que puedan emitirse por audio y vibración, así como poder enviar libremente respuestas a través de los botones digitales.",
+   "Cada set de dispositivos electrónicos permite que un dispositivo de una víctima pueda sincronizarse con dispositivos de varias personas investigadas, encausadas o condenadas.",
+   "Cada set de dispositivos electrónicos permite que un dispositivo de una persona investigada, encausado o condenada, pueda sincronizarse con dispositivos de varias víctimas.",
+   "La distancia de alejamiento aconsejable para que el sistema sea eficaz desde el punto de vista de la protección de la víctima debe ser de al menos 500 metros."
+  ],
+  "correcta": 0,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "La tecnología en la que se basa el sistema en la actualidad aconseja tener en cuenta las siguientes cuestiones: ð· Cada set de dispositivos electrónicos permite que un dispositivo de una víctima pueda sincronizarse con dispositivos de varias personas investigadas, encausadas o condenadas; y viceversa, permite que un dispositivo de una persona investigada, encausada o condenada, pueda sincronizarse con dispositivos de varias víctimas. ð· El sistema en su conjunto es accesible por razones de discapacidad: los eventos y alertas se podrán configurar para que sean mostrados no sólo en la pantalla, sino que puedan emitirse por audio y vibración (para personas con discapacidad visual y/o auditiva), así como poder enviar respuestas preprogramadas a través de los botones digitales (en caso de discapacidad del habla). ð· La distancia de alejamiento aconsejable para que el sistema sea eficaz desde el punto de vista de la protección de la víctima debe ser de al menos 500 metros. ð· Las zonas de exclusión fijas ofrecen mayor protección y causan menor victimización secundaria derivada del sistema de alertas y alarmas que las zonas de exclusión móviles.",
+  "exp": "Las respuestas son preprogramadas, no libres.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "218-0",
+  "pz": "f62",
+  "head": "",
+  "id": "15-523"
+ },
+ {
+  "i": "r154:30",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 232
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Señale cuál de los siguientes NO corresponde con una incidencia técnica grave del sistema:",
+  "opciones": [
+   "La extracción del brazalete sin rotura.",
+   "La situación de llamada perdida del dispositivo del investigado/ encausado/ condenado.",
+   "La descarga de la batería del DLI.",
+   "La descarga de la batería del DLV."
+  ],
+  "correcta": 3,
+  "lila": "Apartado 2.1.1 · Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "2.1.1 Incidencia técnica grave: toda incidencia que afecte a cualquiera de los componentes del Sistema y suponga el cese de su funcionamiento. Este evento incluye la rotura o manipulación del brazalete o alguno de sus componentes – brazalete, correa o broche-, la extracción del mismo sin rotura, la situación de llamada perdida del dispositivo del investigado/ encausado/ condenado (señal de batería agotada, dispositivo sin cobertura y dispositivo roto); y la descarga de la batería del DLI.",
+  "exp": "La descarga de la batería del dispositivo de la víctima no es incidencia grave.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "232-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-524"
+ },
+ {
+  "i": "r154:31",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 236
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Incidencia técnica grave. En caso de rotura del brazalete, ¿con quién se intentará establecer comunicación en primer lugar?:",
+  "opciones": [
+   "Con el investigado/ encausado/ condenado.",
+   "Con la víctima.",
+   "Con el punto centralizado de recepción de las Fuerzas y Cuerpos de Seguridad.",
+   "Con las Fuerzas y Cuerpos de Seguridad territorialmente competentes."
+  ],
+  "correcta": 0,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "Comunicación a las Fuerzas y Cuerpos de Seguridad Cometa comunicará la incidencia y el resultado de la llamada al investigado/ encausado/ condenado a las FFCCS territorialmente competentes a través de los teléfonos facilitados al efecto (091, 062 y los que correspondan a las policías autonómicas). En caso de rotura de brazalete, se intentará establecer comunicación, en primer lugar, con el investigado/ encausado/ condenado para incluir esta información en la comunicación posterior con las FFCCS. El operativo policial de protección se activará siempre que sea necesario, cuando se produzca la rotura del brazalete, la extracción del mismo sin ruptura o la descarga de la batería del DLI. Cuando la resolución de la incidencia requiera un encuentro con el investigado/ encausado/ condenado, Cometa se pondrá en contacto con las FFCCS competentes para determinar si es necesario que aquél se desplace a una dependencia policial para la solución de la incidencia. En tal caso, Cometa comunicará al investigado/ encausado/ condenado a qué dependencia deberá dirigirse. Si el investigado/ encausado/ condenado se negara a colaborar en la resolución de la incidencia, las FFCCS lo comunicarán de inmediato al órgano judicial que acordó el seguimiento por medios telemáticos o, en su defecto, al juzgado de guardia activando en todo caso las medidas policiales de protección que correspondan. Comunicación a la víctima Cometa informará a la víctima sobre la incidencia técnica grave que se haya producido, así como de que se ha puesto en conocimiento de las FFCS, salvo en aquellos supuestos en que la incidencia se restaure en el transcurso de la comunicación a las FFCS. Una vez resuelta la incidencia, Cometa lo pondrá en conocimiento de la víctima y, en el caso de que la incidencia se hubiera comunicado a otras instancias, también pondrá en conocimiento de éstas su resolución.",
+  "exp": "Primero con el investigado, encausado o condenado.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "236-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-525"
+ },
+ {
+  "i": "r154:32",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 233
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. A los efectos de la entrada del investigado, encausado o condenado en zona de exclusión, se distinguen:",
+  "opciones": [
+   "Entrada en la zona de exclusión o aproximación a la zona de exclusión.",
+   "Alarma o alerta.",
+   "Entrada en zona de exclusión fija o entrada en zona de exclusión móvil.",
+   "Entrada en zona de exclusión grave o entrada en zona de exclusión menos grave. (9)"
+  ],
+  "correcta": 2,
+  "lila": "Apartado 2.1.2 · Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "2.1.2 Entrada del investigado/ encausado/ condenado en zona de exclusión. A estos efectos, se distinguen: ð· Entrada en zona de exclusión fija: Esta alarma se activará cuando el investigado, encausado o condenado ha entrado en una de las zonas de exclusión que la Autoridad Judicial ha establecido y, por tanto, se ha configurado en el Sistema. Es decir, la distancia entre la posición del investigado, encausado o condenado y los lugares concretos a los que se le prohíbe aproximarse (domicilio, lugar de trabajo, centro escolar, término municipal, etc.), fijados en la resolución judicial, es inferior a la distancia mínima establecida en dicha resolución judicial. ð· Entrada en zona de exclusión móvil: La alarma se activará cuando la distancia entre la posición del investigado/ encausado/condenado y la de la víctima es menor que la establecida en la resolución judicial, como distancia a la que se le prohíbe aproximarse.",
+  "exp": "Se distingue entre zona de exclusión fija y móvil.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "233-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-526"
+ },
+ {
+  "i": "r154:33",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 245
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Incidencia técnica leve. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Con carácter general, la existencia de una incidencia técnica leve dará lugar por parte de Cometa a la comunicación al as Fuerzas y Cuerpos de Seguridad, para conocimiento de la misma.",
+   "Se incluyen en las incidencias técnicas leves la separación del brazalete-Dli y la llamada perdida de la víctima.",
+   "Se incluyen en las incidencias técnicas leves la batería baja del brazalete, la batería baja del DLI y la batería baja de DLV de la víctima.",
+   "Cometa comunicará con la víctima, en función de la incidencia, para que restaure la misma. En el caso de que no responda a la comunicación, se procederá de conformidad con lo previsto para las incidencias técnicas graves."
+  ],
+  "correcta": 0,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "Estas incidencias incluyen: separación del brazalete-DLI, batería baja del brazalete, batería baja del DLI, llamada perdida de la víctima, batería baja DLV de la víctima. Con carácter general, la existencia de una incidencia técnica leve no dará lugar a ninguna comunicación inmediata por parte de Cometa. Cometa comunicará, en función de la incidencia, con el inculpado/investigado/condenado o con la víctima para que restauren la incidencia. En el caso de que no respondan a la comunicación, o de que no restauren la incidencia tras haber establecido comunicación, se procederá de conformidad con lo previsto para las incidencias técnicas graves en el apartado 2.1.1.",
+  "exp": "Una incidencia leve no da lugar con carácter general a comunicación inmediata.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "245-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-527"
+ },
+ {
+  "i": "r154:34",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 255
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Cese de la medida de seguimiento y retirada del dispositivo de control tecnológico. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Una vez retirado el dispositivo, Cometa lo comunicará inmediatamente a la autoridad judicial y a las FFCCS.",
+   "Una vez recibida la resolución que hubiere acordado el cese del seguimiento, el personal de la empresa instaladora, procederá a la retirada del dispositivo implantado en el plazo máximo de 24 horas desde la recepción de la misma.",
+   "La Resolución judicial que acuerde la desinstalación de los dispositivos se comunicará por la Oficina Judicial, con carácter inmediato y dentro del plazo máximo de 24 horas, a las FFCCS territorialmente competentes y a los puntos de recepción centralizada designados en cada territorio.",
+   "La Oficina Judicial comunicará de forma inmediata a Cometa la resolución que hubiere acordado el cese del seguimiento, debiendo acusar recibo de la resolución y de su contenido."
+  ],
+  "correcta": 1,
+  "lila": "Apartado 3.3 · Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "3.3 Una vez recibida dicha comunicación, el personal de la empresa instaladora, procederá a la retirada del dispositivo implantado en el plazo máximo de 24 horas desde la fecha señalada por el órgano judicial.",
+  "exp": "El plazo de 24 horas cuenta desde la fecha señalada por el órgano judicial.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "255-0",
+  "pz": "f66",
+  "head": "",
+  "id": "15-528"
+ },
+ {
+  "i": "r154:35",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 271
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Componentes del Sistema. Entre las funcionalidades aplicación móvil víctima, señale la opción INCORRECTA:",
+  "opciones": [
+   "Alerta de no movimiento.",
+   "Alerta de caída.",
+   "Alerta de inactividad.",
+   "Alerta de señal."
+  ],
+  "correcta": 3,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "4. FUNCIONALIDADES APLICACIÓN MÓVIL VÍCTIMA La aplicación móvil para smartphones está diseñada para personas usuarias del sistema y que se instala de forma no gestionable por parte de la usuaria en el Teléfono Móvil Inteligente RSPT_01 de la víctima. Sus funciones básicas están relacionadas con los eventos derivados de la monitorización de las órdenes de prohibición de aproximación, gestión del propio dispositivo RSPT_01 y notificaciones a la usuaria. Entre ellas se destacan: ð· Tener la localización de la usuaria en todo momento ð· Enviar un aviso SOS en caso de sentirse amenazada o en peligro ð· Recibir notificaciones técnicas del teléfono: baja batería ð· Proximidad del investigado/encausado/condenado ð· Entrada en zonas de exclusión ð· Idioma personalizado (castellano, árabe, ruso, inglés…) ð· Accesibilidad por razones de discapacidad: los eventos y alertas se podrán configurar para que sean mostrados no sólo en la pantalla, sino que puedan emitirse por audio y vibración (discapacidad visual y/o auditiva), así como poder enviar respuestas preprogramadas a través de los botones digitales (discapacidad del habla) ð· Alerta de Caída ð· Alerta de no Movimiento ð· Alerta de Inactividad",
+  "exp": "Las alertas de la aplicación son caída, no movimiento e inactividad.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "271-0",
+  "pz": "f68",
+  "head": "",
+  "id": "15-529"
+ },
+ {
+  "i": "r154:39",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 214
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Señale cuál de los siguientes corresponde con un efecto básico que se busca por medio de este Sistema:",
+  "opciones": [
+   "Sancionar al investigado/encausado/condenado por el incumplimiento de las prohibiciones impuestas judicialmente.",
+   "Hacer efectivo el derecho de la víctima a los derechos y libertades consagrados en la Constitución.",
+   "Todas las opciones son correctas.",
+   "Documentar el posible quebrantamiento de la medida o pena de prohibición de aproximación, así como en el contexto de la libertad vigilada, o como norma de conducta o condición de la suspensión de la ejecución de las penas privativas de libertad."
+  ],
+  "correcta": 3,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "La mejora de la seguridad por medio de este Sistema busca tres efectos básicos: • Hacer efectivo el derecho de la víctima a su seguridad. • Documentar el posible quebrantamiento de la medida o pena de prohibición de aproximación, así como en el contexto de la libertad vigilada, o como norma de conducta o condición de la suspensión de la ejecución de las penas privativas de libertad. • Disuadir al investigado/encausado/condenado del incumplimiento de las prohibiciones impuestas judicialmente. El presente Protocolo tiene por finalidad garantizar y homogeneizar la plena operatividad del Sistema, estableciendo pautas generales de actuación y comunicación de quienes intervienen en estas situaciones, así como el conocimiento de su funcionamiento y virtualidad, que facilite la adecuada intervención y protección en cada supuesto concreto.",
+  "exp": "Documentar el posible quebrantamiento es uno de los tres efectos básicos.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "214-0",
+  "pz": "f61",
+  "head": "",
+  "id": "15-530"
+ },
+ {
+  "i": "r154:40",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 220
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. ¿Dentro de qué plazo máximo la Oficina Judicial comunicará a las FFCCS territorialmente competentes la Resolución judicial que acuerde la imposición del dispositivo?:",
+  "opciones": [
+   "24 horas.",
+   "No existe plazo máximo, la comunicación debe de ser inmediata.",
+   "48 horas.",
+   "72 horas."
+  ],
+  "correcta": 0,
+  "lila": "Apartado 1.1.3 · Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "1.1.3. Comunicación de la Resolución judicial que acuerde la imposición del dispositivo a las Fuerzas y Cuerpos de Seguridad: La Oficina Judicial comunicará la Resolución, con carácter inmediato y dentro del plazo máximo de 24 horas, a las FFCCS territorialmente competentes y a los puntos de recepción centralizada designados en cada territorio, por medios electrónicos, debiendo quedar constancia de su recepción.",
+  "exp": "El plazo máximo es de 24 horas.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "220-0",
+  "pz": "f62",
+  "head": "",
+  "id": "15-531"
+ },
+ {
+  "i": "r154:41",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 225
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Instalación de los equipos de detección de proximidad. Respecto a la colocación del DLI al investigado/encausado/condenado, señale la opción INCORRECTA:",
+  "opciones": [
+   "Se realizará en sede judicial, comisarías de Policía Nacional y/o Autonómicas, o puestos de la Guardia Civil.",
+   "Se le proporcionará un documento sobre qué datos de carácter personal serán recogidos y custodiados, para su firma, documento cuyo contenido será idéntico al de la víctima.",
+   "Dejará constancia por escrito de que le han facilitado el DLI, la guía de uso y que le ha sido explicado su funcionamiento y normas básicas de mantenimiento y que las ha comprendido, así como los apercibimientos de responsabilidad que resulten procedentes en caso de incumplimiento.",
+   "Se realizará una vez que le haya sido notificada la resolución, con carácter inmediato y dentro del plazo máximo de 24 horas."
+  ],
+  "correcta": 3,
+  "lila": "Apartado 1.2.2 · Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "1.2.2. La colocación del DLI al investigado/encausado/condenado se realizará en sede judicial, comisarías de Policía Nacional y/o Autonómicas, o puestos de la Guardia Civil una vez que le haya sido notificada y en el plazo acordado por la autoridad judicial. En el mismo lugar comparecerá el personal de la empresa instaladora para proceder a su colocación; a tal efecto, el órgano judicial comunicará a Cometa la fecha y hora previstas para la instalación del DLI. Así mismo, se le proporcionará un documento sobre qué datos de carácter personal serán recogidos y custodiados, para su firma, documento cuyo contenido será idéntico al de la víctima. El investigado/ encausado/ condenado dejará constancia por escrito de que le han facilitado el DLI, la guía de uso y que le ha sido explicado su funcionamiento y normas básicas de mantenimiento y que las ha comprendido, así como los apercibimientos de responsabilidad que resulten procedentes en caso de incumplimiento.",
+  "exp": "El plazo lo fija la autoridad judicial.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "225-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-532"
+ },
+ {
+  "i": "r154:42",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 230
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Gestión de avisos. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Los avisos que genera el sistema son de dos tipos: alarma y alerta, graduados de mayor a menor riesgo.",
+   "Es un tipo de alarma la entrada del investigado/ encausado/ condenado en zona de exclusión.",
+   "Es un tipo de alerta la presión del botón de pánico por parte de la víctima.",
+   "Es un tipo de alerta la incidencia técnica grave."
+  ],
+  "correcta": 3,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "Los avisos que genera el sistema son de dos tipos: alarma y alerta, graduados de mayor a menor riesgo.",
+  "exp": "La incidencia técnica grave es una alarma.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "230-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-533"
+ },
+ {
+  "i": "r154:43",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 236
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Incidencia técnica grave. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Cometa comunicará la incidencia y el resultado de la llamada al investigado/ encausado/ condenado a las FFCCS territorialmente competentes a través de los teléfonos facilitados al efecto (091, 062 y los que correspondan a las policías autonómicas).",
+   "Cometa informará a la víctima sobre la incidencia técnica grave que se haya producido, así como de que se ha puesto en conocimiento de las FFCS, salvo en aquellos supuestos en que la incidencia se restaure en el transcurso de la comunicación a las FFCS.",
+   "El operativo policial de protección se activará siempre que sea necesario, salvo cuando se produzca la rotura del brazalete, la extracción del mismo sin ruptura o la descarga de la batería del DLI.",
+   "En caso de rotura de brazalete, se intentará establecer comunicación, en primer lugar, con el investigado/ encausado/ condenado para incluir esta información en la comunicación posterior con las FFCCS."
+  ],
+  "correcta": 2,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "Comunicación a las Fuerzas y Cuerpos de Seguridad Cometa comunicará la incidencia y el resultado de la llamada al investigado/ encausado/ condenado a las FFCCS territorialmente competentes a través de los teléfonos facilitados al efecto (091, 062 y los que correspondan a las policías autonómicas). En caso de rotura de brazalete, se intentará establecer comunicación, en primer lugar, con el investigado/ encausado/ condenado para incluir esta información en la comunicación posterior con las FFCCS. El operativo policial de protección se activará siempre que sea necesario, cuando se produzca la rotura del brazalete, la extracción del mismo sin ruptura o la descarga de la batería del DLI. Cuando la resolución de la incidencia requiera un encuentro con el investigado/ encausado/ condenado, Cometa se pondrá en contacto con las FFCCS competentes para determinar si es necesario que aquél se desplace a una dependencia policial para la solución de la incidencia. En tal caso, Cometa comunicará al investigado/ encausado/ condenado a qué dependencia deberá dirigirse. Si el investigado/ encausado/ condenado se negara a colaborar en la resolución de la incidencia, las FFCCS lo comunicarán de inmediato al órgano judicial que acordó el seguimiento por medios telemáticos o, en su defecto, al juzgado de guardia activando en todo caso las medidas policiales de protección que correspondan. Comunicación a la víctima Cometa informará a la víctima sobre la incidencia técnica grave que se haya producido, así como de que se ha puesto en conocimiento de las FFCS, salvo en aquellos supuestos en que la incidencia se restaure en el transcurso de la comunicación a las FFCS. Una vez resuelta la incidencia, Cometa lo pondrá en conocimiento de la víctima y, en el caso de que la incidencia se hubiera comunicado a otras instancias, también pondrá en conocimiento de éstas su resolución.",
+  "exp": "El operativo se activa precisamente en esos casos.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "236-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-534"
+ },
+ {
+  "i": "r154:44",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 238
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Respecto a la entrada del investigado, encausado o condenado en zona de exclusión, señale la opción INCORRECTA:",
+  "opciones": [
+   "El operativo policial de protección se activará cuando se produzca la rotura del brazalete, la extracción del mismo sin ruptura o la descarga de la batería del DLI.",
+   "Cometa mantendrá comunicación permanente con las FFCCS con la finalidad de facilitarles la localización del investigado/ encausado/ condenado y de la víctima.",
+   "Cometa comunicará la incidencia a las FFCCS territorialmente competentes a través de los teléfonos facilitados al efecto (091, 062 y los que correspondan a las policías autonómicas).",
+   "Con vistas a poder facilitar a la víctima las orientaciones adecuadas, las FFCCS informarán a Cometa sobre la situación del investigado, encausado o condenado."
+  ],
+  "correcta": 0,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "Comunicación a las Fuerzas y Cuerpos de Seguridad Cometa comunicará la incidencia a las FFCCS territorialmente competentes a través de los teléfonos facilitados al efecto (091, 062 y los que correspondan a las policías autonómicas). Cometa mantendrá comunicación permanente con las FFCCS con la finalidad de facilitarles la localización del investigado/ encausado/ condenado y de la víctima. Se activará inmediatamente el operativo policial de protección. Comunicación a la víctima Cometa contactará con la víctima para conocer su estado y localización y facilitarle las orientaciones adecuadas a su situación. Con vistas a poder facilitar a la víctima las orientaciones adecuadas, las FFCCS informarán a Cometa sobre la situación del investigado/encausado/condenado.",
+  "exp": "En la entrada en zona de exclusión el operativo se activa inmediatamente; los supuestos citados son de incidencia técnica grave.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "238-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-535"
+ },
+ {
+  "i": "r154:45",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 241
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. ¿Cuál de los siguientes corresponde con la definición de una incidencia técnica leve del Sistema?:",
+  "opciones": [
+   "Toda incidencia que afecte al sistema y suponga un funcionamiento anormal e interrumpido del mismo.",
+   "Toda incidencia que interrumpa el sistema.",
+   "Toda incidencia que afecte a cualquiera de los componentes del sistema que suponga un funcionamiento anormal del sistema, pero no su interrupción.",
+   "Toda incidencia que afecte a cualquiera de los componentes del sistema que suponga una interrupción del sistema."
+  ],
+  "correcta": 2,
+  "lila": "Apartado 2.2.1 · Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "2.2.1. Incidencia técnica leve: toda incidencia que afecte a cualquiera de los componentes del sistema que suponga un funcionamiento anormal del sistema, pero no su interrupción.",
+  "exp": "Afecta a un componente y produce funcionamiento anormal sin interrupción.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "241-0",
+  "pz": "f65",
+  "head": "",
+  "id": "15-536"
+ },
+ {
+  "i": "r154:46",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 247
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Respecto a la aproximación del condenado a la zona de exclusión, ¿En cuál de los siguientes casos Cometa comunicará con él?:",
+  "opciones": [
+   "Cuando la aproximación de éste a la zona de exclusión sea acompañada de falta de cobertura en el sistema.",
+   "En todo caso.",
+   "Cuando la aproximación de éste a la zona de exclusión sea tal, que se presuma una inminente entrada en la misma.",
+   "En ningún caso, la comunicación se efectuará con las Fuerzas y Cuerpos de Seguridad competentes territorialmente."
+  ],
+  "correcta": 2,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "Cometa comunicará con el investigado, encausado o condenado cuando la aproximación de éste a la zona de exclusión sea tal, que se presuma una inminente entrada en la misma, con la finalidad de evitarla. Si llega a producirse la entrada, la situación pasará a calificarse de alarma y se procederá de conformidad con lo previsto en el apartado 2.1.2.",
+  "exp": "Cuando se presuma una inminente entrada en la zona.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "247-0",
+  "pz": "f66",
+  "head": "",
+  "id": "15-537"
+ },
+ {
+  "i": "r154:47",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 267
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Dispositivos para el investigado, encausado o condenado (DLI). El transmisor VF-OT01 se alimenta de baterías de Litio recargables a través de un accesorio móvil de recarga tipo \"Power Bank\" acoplable al mismo. En pleno funcionamiento y sin recarga, ¿cuál es su vida útil estimada?:",
+  "opciones": [
+   "12 meses.",
+   "18 meses.",
+   "3 meses.",
+   "6 meses."
+  ],
+  "correcta": 0,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "1. DISPOSITIVOS PARA EL INVESTIGADO/ENCAUSADO/CONDENADO (DLI) El investigado/encausado/ condenado está equipado con un transmisor de radiofrecuencia de corto alcance (BLE) fijado a su cuerpo denominado brazalete de monitorización (VF-OT01) y un teléfono móvil inteligente (RSPT_01 - DLI) de Control, Rastreo y Comunicación. 1.1. Transmisor de Radiofrecuencia de corto alcance (BLE) VF-OT01 ajustado al cuerpo El transmisor se encuentra ajustado de forma segura a la muñeca o al tobillo del investigado/encausado/condenado por medio de una correa que detecta rotura y manipulaciones. El transmisor VF-OT01 se empareja con el dispositivo de Control (RSPT_01) a través de tecnología Bluetooth Low Energy (BLE), utilizada para verificar que el dispositivo de control está efectivamente siendo portado por el investigado/encausado/condenado en todo momento. El transmisor VF-OT01 está dotado de un módulo de comunicación celular y de localización satelital por GNSS (Global Navigation Satellite System) GPS/GLONASS/BDS/Galileo/QZSS que actúan como recursos de comunicación y geolocalización de contingencia. Ante el evento de pérdida del emparejamiento del transmisor VF-OT01 con el dispositivo de Control RSPT_01, el primero activará el mecanismo de contingencia de forma automática y establecerá comunicación directa con Cometa para proporcionar las posiciones GPS obtenidas hasta que se restablezca el emparejamiento con el dispositivo de control RSPT_01 o se agote su batería. El transmisor VF-OT01 se alimenta de baterías de Litio recargables a través de un accesorio móvil de recarga tipo “Power Bank” acoplable al mismo. Su vida útil estimada es de 12 meses en pleno funcionamiento y sin recarga. El estado de “batería baja” se establece y transmite aproximadamente de 20 a 30 días antes del completo desgaste de la misma. Una vez que el transmisor alcanza este estado, la unidad de rastreo lo detecta y registra un mensaje de “Batería baja del VF-OT01”, que es enviado a Cometa y al propio usuario a través de su dispositivo RSPT_01. El transmisor está hecho de un material hipoalergénico y es resistente al agua. Correa de fibra óptica reforzada sin ningún elemento de sujeción adicional.",
+  "exp": "La vida útil estimada es de 12 meses.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "267-0",
+  "pz": "f67",
+  "head": "",
+  "pzFija": true,
+  "id": "15-538"
+ },
+ {
+  "i": "r154:s122",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 218
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Actuaciones previas a la instalación. Respecto a las características del Sistema, señale la opción INCORRECTA:",
+  "opciones": [
+   "La distancia de alejamiento aconsejable para que el sistema sea eficaz desde el punto de vista de la protección de la víctima debe ser de al menos 500 metros.",
+   "Las zonas de exclusión móviles ofrecen mayor protección y causan menor victimización secundaria derivada del sistema de alertas y alarmas que las zonas de exclusión fijas.",
+   "Para la adecuada protección a las víctimas, es requisito imprescindible que el domicilio y el centro de trabajo del investigado/ encausado/ condenado se encuentren fuera de las zonas de exclusión fijas impuestas en virtud de la prohibición de aproximación establecida, y ello, hace necesaria la actualización de la información sobre domicilio y lugar de trabajo durante el tiempo en que esté vigente la prohibición de aproximación.",
+   "Para las personas menores de edad, el uso de los dispositivos solo está recomendado para aquellas que tengan suficiente madurez para asumir las responsabilidades inherentes al Sistema."
+  ],
+  "correcta": 1,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "La tecnología en la que se basa el sistema en la actualidad aconseja tener en cuenta las siguientes cuestiones: ð· Cada set de dispositivos electrónicos permite que un dispositivo de una víctima pueda sincronizarse con dispositivos de varias personas investigadas, encausadas o condenadas; y viceversa, permite que un dispositivo de una persona investigada, encausada o condenada, pueda sincronizarse con dispositivos de varias víctimas. ð· El sistema en su conjunto es accesible por razones de discapacidad: los eventos y alertas se podrán configurar para que sean mostrados no sólo en la pantalla, sino que puedan emitirse por audio y vibración (para personas con discapacidad visual y/o auditiva), así como poder enviar respuestas preprogramadas a través de los botones digitales (en caso de discapacidad del habla). ð· La distancia de alejamiento aconsejable para que el sistema sea eficaz desde el punto de vista de la protección de la víctima debe ser de al menos 500 metros. ð· Las zonas de exclusión fijas ofrecen mayor protección y causan menor victimización secundaria derivada del sistema de alertas y alarmas que las zonas de exclusión móviles.",
+  "exp": "Son las zonas fijas las que ofrecen mayor protección.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "218-0",
+  "pz": "f62",
+  "head": "",
+  "id": "15-539"
+ },
+ {
+  "i": "r154:s134",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 224
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Instalación de los equipos de detección de proximidad. Señale la opción CORRECTA:",
+  "opciones": [
+   "Siempre se facilitará el DLI al investigado/ encausado/ condenado con carácter previo a la instalación del dispositivo para la víctima (DLV).",
+   "Será obligatoria la anotación en el Sistema de Registros Administrativos de Apoyo a la Administración de Justicia (SIRAJ) y en el Sistema de seguimiento integral en los casos de Violencia de Género (Sistema VioGén) de la instalación del dispositivo.",
+   "El DLV se entregará preferentemente en sede judicial. Si esto no fuese posible, se hará en la dependencia policial más próxima al domicilio de la víctima.",
+   "En el plazo máximo de 24 horas desde que Cometa reciba la comunicación de la resolución que acuerde la utilización del sistema, el personal de la empresa instaladora procederá a la instalación y entrega del correspondiente equipo a la víctima."
+  ],
+  "correcta": 3,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "En el plazo máximo de 24 horas desde que Cometa reciba la comunicación de la resolución que acuerde la utilización del sistema, el personal de la empresa instaladora procederá a la instalación y entrega del correspondiente equipo a la víctima, le explicará su funcionamiento y normas básicas para su mantenimiento, y le entregará la guía de uso y mantenimiento de los equipos. Siempre se facilitará el DLV a la víctima con carácter previo a la instalación del dispositivo para el investigado/ encausado/ condenado (DLI). El DLV se entregará preferentemente en el domicilio de la víctima. Si esto no fuese posible, se hará en sede judicial o en la dependencia policial más próxima a su domicilio, atendiendo en la medida de lo posible a las sugerencias de la víctima y, en todo caso, evitando que la citación coincida con la del investigado/encausado/condenado.",
+  "exp": "Es literal el apartado 1.2.1.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "224-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-540"
+ },
+ {
+  "i": "r154:s231",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 236
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Incidencia técnica grave del Sistema. Señale la opción INCORRECTA:",
+  "opciones": [
+   "El operativo policial de protección se activará siempre que sea necesario, cuando se produzca la rotura del brazalete, la extracción del mismo sin ruptura o la descarga de la batería del DLI.",
+   "Cuando la resolución de la incidencia requiera un encuentro con el investigado/ encausado/ condenado, Cometa se pondrá en contacto con las FFCCS competentes para determinar si es necesario que aquél se desplace a una dependencia policial para la solución de la incidencia.",
+   "En caso de rotura de brazalete, se intentará establecer comunicación, en primer lugar, con las FFCCS para incluir esta información en la comunicación posterior con el investigado/ encausado/ condenado.",
+   "Cometa comunicará la incidencia y el resultado de la llamada al investigado/ encausado/ condenado a las FFCCS territorialmente competentes a través de los teléfonos facilitados al efecto (091, 062 y los que correspondan a las policías autonómicas)."
+  ],
+  "correcta": 2,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "Comunicación a las Fuerzas y Cuerpos de Seguridad Cometa comunicará la incidencia y el resultado de la llamada al investigado/ encausado/ condenado a las FFCCS territorialmente competentes a través de los teléfonos facilitados al efecto (091, 062 y los que correspondan a las policías autonómicas). En caso de rotura de brazalete, se intentará establecer comunicación, en primer lugar, con el investigado/ encausado/ condenado para incluir esta información en la comunicación posterior con las FFCCS. El operativo policial de protección se activará siempre que sea necesario, cuando se produzca la rotura del brazalete, la extracción del mismo sin ruptura o la descarga de la batería del DLI. Cuando la resolución de la incidencia requiera un encuentro con el investigado/ encausado/ condenado, Cometa se pondrá en contacto con las FFCCS competentes para determinar si es necesario que aquél se desplace a una dependencia policial para la solución de la incidencia. En tal caso, Cometa comunicará al investigado/ encausado/ condenado a qué dependencia deberá dirigirse. Si el investigado/ encausado/ condenado se negara a colaborar en la resolución de la incidencia, las FFCCS lo comunicarán de inmediato al órgano judicial que acordó el seguimiento por medios telemáticos o, en su defecto, al juzgado de guardia activando en todo caso las medidas policiales de protección que correspondan. Comunicación a la víctima Cometa informará a la víctima sobre la incidencia técnica grave que se haya producido, así como de que se ha puesto en conocimiento de las FFCS, salvo en aquellos supuestos en que la incidencia se restaure en el transcurso de la comunicación a las FFCS. Una vez resuelta la incidencia, Cometa lo pondrá en conocimiento de la víctima y, en el caso de que la incidencia se hubiera comunicado a otras instancias, también pondrá en conocimiento de éstas su resolución.",
+  "exp": "La primera comunicación es con el investigado, para informar después a las Fuerzas y Cuerpos de Seguridad.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "236-0",
+  "pz": "f63",
+  "head": "",
+  "id": "15-541"
+ },
+ {
+  "i": "r154:s497",
+  "v": "v13",
+  "t": 15,
+  "refs": [
+   {
+    "n": "TEL",
+    "art": "",
+    "card": 218
+   }
+  ],
+  "pregunta": "Protocolo de actuación del sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación impuestas en materia de Violencia de Género y Violencia Sexual. Características del Sistema. Señale la opción INCORRECTA:",
+  "opciones": [
+   "La mayor y mejor determinación de las zonas de exclusión fijas resulta determinante para la protección y bienestar de las víctimas. Por ello resulta aconsejable que los requerimientos que se efectúen a los investigados/encausados/condenados incluyan la especificación de los lugares a los que no pueda aproximarse con la mayor concreción posible.",
+   "El set de dispositivos electrónicos de una persona investigada, encausada o condenada, solo pueda sincronizarse con el dispositivo de una víctima.",
+   "En todo caso, Cometa comunicará al órgano judicial cualquier factor que incida en la eficacia del sistema del que tenga conocimiento tanto con carácter previo a la instalación de los dispositivos como durante el período en que se encuentren activos.",
+   "Para las personas menores de edad, el uso de los dispositivos solo está recomendado para aquellas que tengan suficiente madurez para asumir las responsabilidades inherentes al Sistema."
+  ],
+  "correcta": 1,
+  "lila": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "rojo": "La tecnología en la que se basa el sistema en la actualidad aconseja tener en cuenta las siguientes cuestiones: ð· Cada set de dispositivos electrónicos permite que un dispositivo de una víctima pueda sincronizarse con dispositivos de varias personas investigadas, encausadas o condenadas; y viceversa, permite que un dispositivo de una persona investigada, encausada o condenada, pueda sincronizarse con dispositivos de varias víctimas. ð· El sistema en su conjunto es accesible por razones de discapacidad: los eventos y alertas se podrán configurar para que sean mostrados no sólo en la pantalla, sino que puedan emitirse por audio y vibración (para personas con discapacidad visual y/o auditiva), así como poder enviar respuestas preprogramadas a través de los botones digitales (en caso de discapacidad del habla). ð· La distancia de alejamiento aconsejable para que el sistema sea eficaz desde el punto de vista de la protección de la víctima debe ser de al menos 500 metros. ð· Las zonas de exclusión fijas ofrecen mayor protección y causan menor victimización secundaria derivada del sistema de alertas y alarmas que las zonas de exclusión móviles.",
+  "exp": "Los dispositivos pueden sincronizarse con varias víctimas.",
+  "apartado": "Protocolo de actuación del Sistema de seguimiento por medios telemáticos del cumplimiento de las prohibiciones de aproximación",
+  "par": "218-0",
+  "pz": "f62",
+  "head": "",
+  "id": "15-542"
+ }
+]
