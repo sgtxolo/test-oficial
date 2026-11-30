@@ -102,5 +102,57 @@
    745
   ],
   "tras": "i1-extremo"
+ },
+ {
+  "id": "ntf-4",
+  "nombre": "NTF-2/2025 · 4. Actuaciones en los casos con orden de protección",
+  "ini": [
+   141,
+   86
+  ],
+  "fin": [
+   142,
+   712
+  ],
+  "tras": "f73"
+ },
+ {
+  "id": "ntf-57",
+  "nombre": "NTF-2/2025 · 5 a 7. Dispositivo telemático, guardias civiles y formación",
+  "ini": [
+   143,
+   86
+  ],
+  "fin": [
+   144,
+   265
+  ],
+  "tras": "ntf-4"
+ },
+ {
+  "id": "ntf-an3",
+  "nombre": "NTF-2/2025 · Anexo III, guía de intervención inmediata",
+  "ini": [
+   157,
+   84
+  ],
+  "fin": [
+   157,
+   722
+  ],
+  "tras": "ntf-57"
+ },
+ {
+  "id": "ntf-an4",
+  "nombre": "NTF-2/2025 · Anexo IV, guía para el instructor",
+  "ini": [
+   158,
+   112
+  ],
+  "fin": [
+   158,
+   800
+  ],
+  "tras": "ntf-an3"
  }
 ]
