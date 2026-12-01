@@ -9,7 +9,9 @@ const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 't24-')), th = path.join(tmp, 
 fs.mkdirSync(th, { recursive: true }); fs.mkdirSync(path.join(tmp, 'expres'));
 for (const f of ['esq-virtual.js', 'lila-no-se-verbo.js', 'unir-subrayados.js']) fs.copyFileSync(path.join(H, f), path.join(th, f));
 let s = fs.readFileSync(F, 'utf8'); let [a, b] = bloque(s);
-const limpio = s.slice(a, b).replace(/(class=\\"(?:articulo-head|bloque-titulo)\\">)(.*?)(?=<\/div>)/g, (m, ab, t) => ab + t.replace(/<\/?(?:mark|u)[^>]*>/g, ''));
+// las fichas tomadas del Extracto oficial no son su temario: van sin subrayado
+const sinExt = t => t.split('<div class=\\"articulo\\">').map(f => f.includes('(del Extracto oficial)') ? f.replace(/<\/?(?:mark|u)(?: [^>]*)?>/g, '') : f).join('<div class=\\"articulo\\">');
+const limpio = sinExt(s.slice(a, b)).replace(/(class=\\"(?:articulo-head|bloque-titulo)\\">)(.*?)(?=<\/div>)/g, (m, ab, t) => ab + t.replace(/<\/?(?:mark|u)[^>]*>/g, ''));
 fs.writeFileSync(path.join(tmp, 'esquemas.html'), '<script>\n' + limpio + '\n</script>\n');
 for (const f of ['lila-no-se-verbo.js', 'unir-subrayados.js']) console.log(cp.execFileSync('node', [path.join(th, f)], { cwd: tmp }).toString().trim().split('\n').slice(-1)[0]);
 // leer el resultado expandido (puede haber quedado separado en esquemas-datos de la copia)

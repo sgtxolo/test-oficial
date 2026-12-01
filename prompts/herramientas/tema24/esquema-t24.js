@@ -37,6 +37,16 @@ for (const f of ['fuente-a.txt', 'fuente-b.txt', 'fuente-c.txt', 'fuente-d.txt']
   }
 }
 for (const k in secciones) for (const f of secciones[k]) if (f.ps) f.ps = f.ps.reduce((o, p) => { if (o.length && /^[a-záéíóú]/.test(p.t) && !/^[a-zñ]\)/.test(p.t)) o[o.length - 1].t += ' ' + p.t; else o.push(p); return o; }, []);
+// huecos del PDF escaneado rellenados con el Extracto oficial (fuente-e.txt, ver extracto-t24.py)
+{ let sec = null, f = null; const porId = {};
+  for (const l of fs.readFileSync(path.join(__dirname, 'fuente-e.txt'), 'utf8').replace(/\r/g, '').split('\n')) {
+    if (!l.trim()) continue;
+    if (l.startsWith('## ')) { sec = secciones[l.slice(3).trim()]; continue; }
+    if (l.startsWith('F ')) { const [titulo, tras, pid] = l.slice(2).split(' ||| ');
+      const ref = porId[tras] || sec.find(x => x.ficha && x.ficha.startsWith(tras)); if (!ref) throw new Error('sin ancla ' + tras);
+      f = porId[pid] = { ficha: titulo, ps: [] }; sec.splice(sec.indexOf(ref) + 1, 0, f); continue; }
+    f.ps.push({ t: l, marca: null });
+  } }
 const ORDEN = ['rd367', 'og23', 'og19', 'og25', 'rd207', 'cuadros', 'rd1009p', 'rd1009'];
 let kF = 0;
 const construye = k => secciones[k].map(x => {
@@ -57,7 +67,7 @@ ${ORDEN.map(k => `/* T24_${k.toUpperCase()} */ T24.${k} = ${JSON.stringify(H[k])
   t.titulo = "24 — Estructuras orgánicas básicas";
   t.html = leyenda()
     + trampa("Cómo está hecho este esquema", "Texto LITERAL de tu temario escaneado: RD 367/1997 (organización periférica), Órdenes Generales 23/1998, 19/2000 y 25/2023, RD 207/2024 (Ministerio del Interior) y RD 1009/2023 (departamentos ministeriales), con tu subrayado y tus marcas.")
-    + trampa("Páginas que faltan en tu PDF", "OG 25/2023: hoja 4/8 (final del art. 7, art. 8 y comienzo del art. 9). RD 207/2024: páginas impresas 33-42, 45-52 y 61-66. Ese texto NO está en este esquema.")
+    + trampa("Partes tomadas del Extracto oficial", "A tu temario escaneado le faltan la hoja 4/8 de la OG 25/2023, las páginas impresas 33-42, 45-52 y 61-66 del RD 207/2024 y el final del RD 1009/2023. Ese texto está en las fichas «(del Extracto oficial)», sin subrayado. Los cuadros del material complementario son de una versión anterior: en las fichas nuevas aparecen las Jefaturas de Cooperación Internacional y de Transformación Digital y Ciberseguridad.")
     + ${ORDEN.map(k => 'T24.' + k).join(' + ')};
 })();
 /* T24_END */`;
