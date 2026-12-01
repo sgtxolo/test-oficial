@@ -143,7 +143,7 @@
   "exp": "Entre los datos registrados no figura el número de referencia atribuido por el Estado miembro solicitante; los demás sí se recogen.",
   "apartado": "Reglamento (UE) 2024/1358 (Sistema EURODAC)",
   "par": "211-4",
-  "pz": "v-23",
+  "pz": "e-116",
   "id": "5-582"
  },
  {
@@ -185,7 +185,7 @@
   "exp": "Cada Estado miembro nombra un punto de contacto nacional para comunicarse con la Agencia. Como funcionarios de enlace caben dos como máximo.",
   "apartado": "Guardia Europea de Fronteras y Costas",
   "par": "43-1",
-  "pz": "b-14",
+  "pz": "b-13",
   "id": "4-1087"
  },
  {
@@ -227,7 +227,7 @@
   "exp": "Los actos de las Corporaciones de Derecho público en funciones públicas corresponden a este orden; los demás supuestos quedan fuera.",
   "apartado": "Del Orden Jurisdiccional Contencioso-Administrativo: Órganos y Competencia",
   "par": "1-3",
-  "pz": "a-1",
+  "pz": "a-2",
   "id": "13-409"
  },
  {
@@ -395,7 +395,7 @@
   "exp": "El soporte y el formato de la comunicación sistemática los determina el Servicio Ejecutivo de la Comisión.",
   "apartado": "Ley 10/2010, de prevención del blanqueo de capitales y de la financiación del terrorismo",
   "par": "43-0",
-  "pz": "c-18",
+  "pz": "c-20",
   "id": "2-730"
  },
  {
@@ -479,29 +479,8 @@
   "exp": "Cuando se precisen datos que no se refieran al cargo o función del Juez, se piden por escrito o se reciben en su despacho, previo aviso.",
   "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
   "par": "140-0",
-  "pz": "a-398",
+  "pz": "a-399",
   "id": "8-383"
- },
- {
-  "lote": "s32",
-  "i": 27,
-  "v": "simulacro-32",
-  "t": 9,
-  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿Cuál de las siguientes autoridades forma parte del Pleno del Consejo de Defensa Nacional y de su Consejo Ejecutivo?:",
-  "opciones": [
-   "Los Jefes de Estado Mayor del Ejército de Tierra, de la Armada y del Ejército del Aire.",
-   "El Jefe de Estado Mayor de la Defensa.",
-   "Los Vicepresidentes del Gobierno.",
-   "El Ministerio del Interior."
-  ],
-  "correcta": 1,
-  "lila": "Art. 8 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
-  "rojo": "5. El Consejo de Defensa Nacional en pleno tendrá la siguiente composición:<br>a) El Presidente del Gobierno, que lo presidirá.<br>b) Los Vicepresidentes del Gobierno.<br>c) Los Ministros de Defensa, del Interior, de Asuntos Exteriores y de Cooperación y de Economía y Hacienda.<br>d) El Jefe de Estado Mayor de la Defensa.<br>e) Los Jefes de Estado Mayor del Ejército de Tierra, de la Armada y del Ejército del Aire.<br>f) El Secretario de Estado Director del Centro Nacional de Inteligencia.<br>g) El Director del Gabinete de la Presidencia del Gobierno.<br>6. El Consejo Ejecutivo tendrá la siguiente composición:<br>b) Los Ministros de Defensa, del Interior y de Asuntos Exteriores y de Cooperación.<br>c) El Jefe de Estado Mayor de la Defensa.<br>d) El Secretario de Estado Director del Centro Nacional de Inteligencia.<br>e) El Director del Gabinete de la Presidencia del Gobierno.<br>7. Podrán ser convocados, en función de la naturaleza de los asuntos que se traten, tanto al Pleno como al Consejo Ejecutivo, el resto de los miembros del Gobierno. Asimismo podrán ser convocados al Consejo Ejecutivo otros miembros del Pleno del Consejo.<br>8. También podrán ser convocadas al Consejo de Defensa Nacional otras autoridades o cargos de la Administración General del Estado. Las autoridades o cargos de las Comunidades Autónomas y de las Ciudades con Estatuto de Autonomía deberán ser convocados cuando se estime oportuno. Igualmente podrán ser convocadas autoridades de los gobiernos locales o aquellas personas cuya contribución se considere relevante.<br>9. Para el ejercicio de sus funciones, el Consejo contará con la Comisión Interministerial de Defensa, adscrita al Ministerio de Defensa, como órgano de trabajo permanente.",
-  "exp": "El Jefe de Estado Mayor de la Defensa forma parte tanto del Pleno como del Consejo Ejecutivo.",
-  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
-  "par": "8-8",
-  "pz": "a-8",
-  "id": "9-400"
  },
  {
   "lote": "s32",
@@ -946,27 +925,6 @@
  },
  {
   "lote": "s32",
-  "i": 52,
-  "v": "simulacro-32",
-  "t": 17,
-  "pregunta": "Reglamento de la Ley Orgánica reguladora de la responsabilidad penal de los menores. Respecto de la actuación de la policía judicial, señale la opción CORRECTA:",
-  "opciones": [
-   "Toda diligencia policial restrictiva de derechos fundamentales será interesada al Ministerio Fiscal para que, por su conducto, se realice la oportuna solicitud al juez de menores competente.",
-   "Los registros policiales donde consten la identidad y otros datos que afecten a la intimidad de los menores serán de carácter estrictamente confidencial y solo podrán ser consultados por terceros con la autorización expresa del órgano poseedor de los datos.",
-   "Cuando se proceda a la detención de un menor, se podrá proceder a tomar reseña de sus impresiones dactilares, así como fotograİas de su persona, que se remitirán, como parte del atestado policial, al Ministerio Fiscal para la instrucción del expediente.",
-   "Toda declaración del detenido se llevará a cabo en presencia de su letrado y de aquellos que ejerzan la patria potestad, tutela o guarda del menor, de hecho o de derecho, salvo que, en este último caso, las circunstancias aconsejen lo contrario. En defecto de estos últimos, se llevará a cabo en presencia del Ministerio Fiscal."
-  ],
-  "correcta": 3,
-  "lila": "Art. 3.2 · Real Decreto 1774/2004",
-  "rojo": "2. Toda declaración del detenido se llevará a cabo en presencia de su letrado y de aquellos que ejerzan la patria potestad, tutela o guarda del menor, de hecho o de derecho, salvo que, en este último caso, las circunstancias aconsejen lo contrario. En defecto de estos últimos, la declaración se llevará a cabo en presencia del Ministerio Fiscal, representado por un fiscal distinto del instructor del expediente.",
-  "exp": "Toda declaración del detenido se presta con su letrado y quienes ejerzan la patria potestad, tutela o guarda; en su defecto, ante el Ministerio Fiscal.",
-  "apartado": "Real Decreto 1774/2004",
-  "par": "36-1",
-  "pz": "b-3",
-  "id": "17-376"
- },
- {
-  "lote": "s32",
   "i": 54,
   "v": "simulacro-32",
   "t": 18,
@@ -1067,7 +1025,7 @@
   "exp": "La provocación, conspiración y proposición para los delitos de homicidio y sus formas se castigan con la pena inferior en uno o dos grados.",
   "apartado": "Delitos contra las Personas",
   "par": "4-0",
-  "pz": "a-140",
+  "pz": "a-141",
   "id": "19-578"
  },
  {
@@ -1867,27 +1825,6 @@
   "par": "274-1",
   "pz": "t-24",
   "id": "11-579"
- },
- {
-  "lote": "s32",
-  "i": 101,
-  "v": "simulacro-32",
-  "t": 20,
-  "pregunta": "Ley de Enjuiciamiento Criminal. Señale la opción que se corresponde con una de las circunstancias por las que la Policía judicial, cuando no exista autor conocido, puede conservar el atestado a disposición del Ministerio Fiscal y de la autoridad judicial sin enviárselo:",
-  "opciones": [
-   "Que se trate de un delito relacionado con la corrupción.",
-   "Que se trate de un delito contra la libertad e indemnidad sexuales.",
-   "Que se trate de un delito contra la flora y la fauna.",
-   "Que se trate de un delito contra la integridad İsica."
-  ],
-  "correcta": 2,
-  "lila": "Art. 284.2 · Real Decreto de 14 de septiembre de 1882, por el que se aprueba la Ley de Enjuiciamiento Criminal",
-  "rojo": "2. No obstante, cuando no exista autor conocido del delito la Policía Judicial conservará el atestado a disposición del Ministerio Fiscal y de la autoridad judicial, sin enviárselo, salvo que concurra alguna de las siguientes circunstancias:<br>a) Que se trate de delitos contra la vida, contra la integridad física, contra la libertad e indemnidad sexuales o de delitos relacionados con la corrupción;<br>b) Que se practique cualquier diligencia después de transcurridas setenta y dos horas desde la apertura del atestado y éstas hayan tenido algún resultado; o<br>c) Que el Ministerio Fiscal o la autoridad judicial soliciten la remisión.",
-  "exp": "Delitos contra la flora y la fauna no figuran entre las excepciones que obligan a enviar el atestado: la opción es la que permite conservarlo.",
-  "apartado": "De la Policía Judicial, la Detención y el Atestado",
-  "par": "101-1",
-  "pz": "a-284",
-  "id": "20-500"
  },
  {
   "lote": "s32",
