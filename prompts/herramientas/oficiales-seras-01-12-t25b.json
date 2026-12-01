@@ -1,0 +1,24 @@
+[
+ {
+  "lote": "d12",
+  "i": "d12-m0",
+  "v": "v10",
+  "t": 25,
+  "pregunta": "Reglamento relativo a la Agencia de la Unión Europea para la Cooperación Policial (EUROPOL). Respecto de las formas de delincuencia que afecten a un interés común protegido por una política de la Unión, el Reglamento objeto de la pregunta enumera en su Anexo I una lista con las formas de delincuencia a las que hace referencia. Señale qué opción NO está incluida en el citado Anexo:",
+  "opciones": [
+   "Operaciones con información privilegiada y manipulación del mercado.",
+   "Obtención indebida de fondos públicos.",
+   "Delitos contra los intereses financieros de la Unión.",
+   "Actividades de blanqueo de capitales."
+  ],
+  "correcta": 1,
+  "lila": "Anexo I · Reglamento (UE) 2016/794 de Europol",
+  "rojo": "LISTA DE FORMAS DE DELINCUENCIA A LAS QUE HACE REFERENCIA EL ARTÍCULO 3, APARTADO 1 — Terrorismo, — delincuencia organizada, — tráfico de estupefacientes, — actividades de blanqueo de capitales, — delitos relacionados con materiales nucleares o sustancias radiactivas, — tráfico de inmigrantes, — trata de seres humanos, — delincuencia relacionada con el tráfico de vehículos robados, — homicidio voluntario y agresión con lesiones graves, — tráfico ilícito de órganos y tejidos humanos, — secuestro, retención ilegal y toma de rehenes, — racismo y xenofobia, — robo y hurto con agravantes, — tráfico ilícito de bienes culturales, incluidas las antigüedades y obras de arte, — fraude y estafa, — delitos contra los intereses financieros de la Unión, — operaciones con información privilegiada y manipulación del mercado, — chantaje y extorsión, — violación de derechos de propiedad industrial y falsificación de mercancías, — falsificación de documentos administrativos y tráfico de documentos administrativos falsos, — falsificación de moneda, falsificación de medios de pago, — delito informático, — corrupción, — tráfico ilícito de armas, municiones y explosivos, — tráfico ilícito de especies animales protegidas, — tráfico ilícito de especies y variedades vegetales protegidas, — delitos contra el medio ambiente, incluida la contaminación procedente de buques, — tráfico ilícito de sustancias hormonales y otros factores de crecimiento, — abusos sexuales y explotación sexual, incluido el material sobre abuso de menores y la captación de menores con fines sexuales, — genocidio, crímenes de lesa humanidad y crímenes de guerra.",
+  "exp": "La obtención indebida de fondos públicos no figura en la lista; las otras tres sí.",
+  "apartado": "Reglamento (UE) 2016/794, relativo a la Agencia de la Unión Europea para la Cooperación Policial (EUROPOL)",
+  "par": "217-0",
+  "pz": "d-77",
+  "sec": 68,
+  "id": "25-434"
+ }
+]
