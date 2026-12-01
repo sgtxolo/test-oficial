@@ -1,3 +1,4 @@
+require("./clave-protege.js");
 /* Conecta un esquema clave nuevo ya generado: clave-fijos.js, service-worker.js (APP_SHELL + CACHE+1), lista del botón ⭐ del test y PARTES de clave-mejoras.js.
    Uso: node prompts/herramientas/clave-conectar.js N P     (P = partes del narrado) */
 const fs = require("fs"), path = require("path");

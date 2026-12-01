@@ -1,3 +1,4 @@
+require("./clave-protege.js");
 /* Genera el narrado del Esquema clave: clave-audio/tN.js (+ tN-2.js…) SOLO con lo que dice el esquema, las trampas y las preguntas oficiales (nada de memoria).
    Uso: node prompts/herramientas/clave-narrar.js N     → escribe los ficheros y dice cuántas partes (P) y palabras salen; actualiza PARTES a mano en clave-mejoras.js. */
 const fs = require("fs"), path = require("path");

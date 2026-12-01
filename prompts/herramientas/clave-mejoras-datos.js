@@ -1,3 +1,4 @@
+require("./clave-protege.js");
 /* Datos para las mejoras del Esquema clave NUEVO (repaso-tN-esquema-clave-nuevo.html + clave-mejoras.js). Uso: node prompts/herramientas/clave-mejoras-datos.js 4   (varios: ... 1 2 3 4)
    Genera, para cada tema N:
    1) clave-arts/tN.js   -> CLAVE_ART[N]: los artículos del Exprés (con el subrayado del usuario) que cita el esquema ("art. 13", "arts. 5-9"), agrupados por norma,

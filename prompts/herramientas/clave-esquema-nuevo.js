@@ -1,3 +1,4 @@
+require("./clave-protege.js");
 /* Esquema clave NUEVO (repaso-tN-esquema-clave-nuevo.html) → qué preguntas del test de la app de conocimientos están en ese esquema.
    Para cada pregunta de clave-tests/tN-todo.js mira si lo que dice la RESPUESTA CORRECTA y su ENUNCIADO aparece en el texto del esquema
    (palabras significativas, sin acentos): respuesta >= 70 % y enunciado >= 40 %. Es una aproximación por palabras, no un enlace artículo a artículo.

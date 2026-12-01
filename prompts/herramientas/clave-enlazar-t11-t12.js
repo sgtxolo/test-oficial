@@ -1,3 +1,4 @@
+require("./clave-protege.js");
 /* Enlaza TODAS las preguntas del T11 o T12 con su apartado del esquema clave (misma técnica que clave-enlazar-t11-t12.js).
    El apartado sale de la norma y el artículo que cita la explicación (si no, de la ficha del esquema). Se puede repetir.
    Uso: node prompts/herramientas/clave-enlazar-t11-t12.js 11 */

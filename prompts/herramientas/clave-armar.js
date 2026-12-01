@@ -1,3 +1,4 @@
+require("./clave-protege.js");
 /* Arma repaso-tN-esquema-clave-nuevo.html a partir de la plantilla del T8 (CSS, audio, colores, scripts)
    + prompts/herramientas/clave-contenido/tN-cuerpo.html (h2/h3/listas/tablas, lo que va antes de #btnQ)
    + prompts/herramientas/clave-contenido/tN-trampas.html (interior del <div id="trampas">, sin la primera línea)

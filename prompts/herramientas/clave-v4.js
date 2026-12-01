@@ -214,7 +214,7 @@ ${COLOR}
 <script src="${VOZ}"></script>
 </body></html>
 `;
-  fs.writeFileSync(actual, pagina);
+  fs.writeFileSync(actual, [...pagina].filter(c => c.charCodeAt(0) >= 32 || c === "\n" || c === "\r" || c === "\t").join(""));   // sin caracteres de control
   fs.writeFileSync("clave-tests/t" + N + "-esq.js", "/* generado por prompts/herramientas/clave-v4.js; no editar a mano */\n(window.CLAVE_ESQ=window.CLAVE_ESQ||{})[" + N + "]=" + JSON.stringify(todos) + ";\n");
   const marcadas = [...unidades.values()].filter(u => u.marcas.length || u.r.length);
   console.log("T" + N + " | oficiales " + banco.length + " enlazadas " + enlazadas.size + " | recolocadas " + recolocadas + " | a revisar " + dudosas.length + " | marcas " + marcadas.length + " dentro " + marcadas.filter(u => incl.has(u)).length + " | artículos " + nArts + "/" + arts.length + " párrafos " + nUnid + "/" + unidades.size + " | cuadros " + nCuadros + "+" + puestos);

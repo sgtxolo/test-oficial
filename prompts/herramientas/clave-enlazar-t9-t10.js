@@ -1,3 +1,4 @@
+require("./clave-protege.js");
 /* Enlaza TODAS las preguntas del T9 o T10 con su apartado del esquema clave (misma técnica que clave-enlazar-t3-t5-t7-t8.js).
    El apartado sale de la ficha del esquema (mapa-preguntas.js): norma y artículo. Se puede repetir.
    Uso: node prompts/herramientas/clave-enlazar-t9-t10.js 9   (o 10) */

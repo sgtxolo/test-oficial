@@ -1,3 +1,4 @@
+require("./clave-protege.js");
 /* Letra AZUL = respuesta de pregunta OFICIAL. Genera clave-tests/tN-of.js (CLAVE_OF[N]) con los tríos de palabras (sin acentos, >=2 significativas)
    del esquema que salen en la respuesta correcta de alguna pregunta OFICIAL (id sin «-ia-») de clave-tests/tN-todo.js.
    Los pinta clave-mejoras.js (función azul). Uso: node prompts/herramientas/clave-of-datos.js 1 2 3 ...   (sin argumentos: todos los repaso-tN-esquema-clave-nuevo.html) */

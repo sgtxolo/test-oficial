@@ -1,3 +1,4 @@
+require("./clave-protege.js");
 // Pone al día las copias de las preguntas corregidas o retiradas (29/11/2026) en los datos del Esquema clave de T9 y T10:
 // clave-tests/tN*.js. Idempotente. Uso: node prompts/herramientas/corregir-antiguas-t9-t10-clave.js
 const fs = require('fs');

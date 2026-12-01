@@ -1,3 +1,4 @@
+require("./clave-protege.js");
 /* Pasa a la parte IMPRESA del esquema clave del T11 el dato literal de las oficiales de academia (Serás, 29/11) que no estaba.
    Bloque <!--OFN-->…<!--/OFN--> al final de cada apartado (repetible). Quita esas preguntas del desplegable y las marca como «en el esquema».
    Amarillo = dato de refuerzo (academia); rojo <mark> solo si se repite en varias preguntas. Después: node prompts/herramientas/clave-enlazar-t11-t12.js 11

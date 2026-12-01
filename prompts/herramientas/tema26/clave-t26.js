@@ -1,3 +1,4 @@
+require("../clave-protege.js");
 /* Esquema clave del T26 con TODAS las preguntas enlazadas a su artículo (mismo estilo que clave-auto.js).
    Cada ficha del esquema (esquemas-datos/t26.js; la de cada pregunta está en mapa-preguntas.js) tiene su <h3>:
    - se imprime: el texto del Exprés con subrayado + las preguntas oficiales que ese texto no recoge;

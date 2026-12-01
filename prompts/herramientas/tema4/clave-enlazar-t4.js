@@ -1,3 +1,4 @@
+require("../clave-protege.js");
 /* Enlaza TODAS las preguntas del T4 con su apartado del esquema clave (repaso-t4-esquema-clave-nuevo.html, escrito a mano: no se regenera).
    Mismo método que tema27/clave-enlazar-t27.js; se puede volver a pasar. Uso: node prompts/herramientas/tema4/clave-enlazar-t4.js */
 const fs = require("fs"), path = require("path");

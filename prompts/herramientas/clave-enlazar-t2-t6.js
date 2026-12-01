@@ -1,3 +1,4 @@
+require("./clave-protege.js");
 /* Enlaza TODAS las preguntas del T2 o del T6 con su apartado del esquema clave (misma técnica que tema27/clave-enlazar-t27.js).
    Las que no estaban en la parte impresa van en un desplegable solo de pantalla (<!--ENL-->…<!--/ENL-->) al final de su apartado,
    con su dato: enunciado → respuesta. El apartado sale de la ficha del esquema (mapa-preguntas.js): norma y primer artículo.

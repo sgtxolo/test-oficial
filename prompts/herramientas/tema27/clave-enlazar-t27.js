@@ -1,3 +1,4 @@
+require("../clave-protege.js");
 /* Enlaza TODAS las preguntas del T27 con su apartado del esquema clave (repaso-t27-esquema-clave-nuevo.html, escrito a mano: no se regenera).
    - Las preguntas que ya tenían sitio (clave-tests/t27-esq.js) se quedan igual.
    - A las que faltan se les asigna el <h3> de su artículo (ficha del esquema según mapa-preguntas.js) y se añade debajo un desplegable
