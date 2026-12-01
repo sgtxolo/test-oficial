@@ -1,5 +1,10 @@
 # Vídeos con preguntas tipo test → aplicaciones de estudio
 
+> **VIGENTE desde el 01/12/2026 (temas 1-10 y 12):** el Esquema clave sale solo de las marcas del temario + el banco oficial (sin IA).
+> Tras añadir o quitar preguntas: `node prompts/herramientas/mapa-preguntas.js` y `node prompts/herramientas/clave-v4.js N` (T12: `clave-v3-t12.js`).
+> Narrador: `clave-voz.js` (si se cambia, subir su `?v=` en clave-v3-t12.js y regenerar). Las herramientas antiguas (clave-enlazar-*, clave-esquema-nuevo) ya no tocan estos temas.
+
+
 **Este es el único prompt para vídeos.** El usuario solo adjunta el vídeo (uno o varios) y pega esto, sin indicar tipo ni tema:
 
 ```

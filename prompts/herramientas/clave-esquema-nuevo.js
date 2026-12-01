@@ -14,6 +14,7 @@ for (const N of process.argv.slice(2).map(Number).filter(Boolean)) {
   const f = R + 'repaso-t' + N + '-esquema-clave-nuevo.html';
   if (!fs.existsSync(f)) { console.log('T' + N + ': no existe ' + f); continue; }
   const h = fs.readFileSync(f, 'utf8');
+  /* PAGINA-NUEVA */ if (h.includes('clave-voz.js')) { console.log('T' + N + ': esquema clave nuevo; no se recalcula aquí (usar clave-v4.js o clave-v3-t12.js)'); continue; }
   const a = h.indexOf('<h2>'), b = h.indexOf('<button id="btnQ"');
   const set = new Set(words(h.slice(a, b > a ? b : undefined)));
   global.window = {}; eval(fs.readFileSync(R + 'clave-tests/t' + N + '-todo.js', 'utf8'));

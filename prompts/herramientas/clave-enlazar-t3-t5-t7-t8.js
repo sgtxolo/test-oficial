@@ -4,6 +4,7 @@
 const fs = require("fs"), path = require("path");
 process.chdir(path.resolve(__dirname, "..", ".."));
 const T = +process.argv[2];
+/* PAGINA-NUEVA */ if (require("fs").readFileSync(require("path").resolve(__dirname, "..", "..", "repaso-t" + T + "-esquema-clave-nuevo.html"), "utf8").includes("clave-voz.js")) { console.log("T" + T + ": esquema clave nuevo; rehacer con node prompts/herramientas/clave-v4.js " + T); process.exit(0); }
 if (![3, 5, 7, 8].includes(T)) throw new Error("uso: node clave-enlazar-t3-t5-t7-t8.js 3|5|7|8");
 const auto = fs.readFileSync("prompts/herramientas/clave-auto.js", "utf8");
 const corta = (x, y) => { const i = auto.indexOf(x), j = auto.indexOf(y, i); if (i < 0 || j < 0) throw new Error("clave-auto.js: " + x); return auto.slice(i, j); };

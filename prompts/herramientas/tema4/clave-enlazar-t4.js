@@ -1,6 +1,7 @@
 /* Enlaza TODAS las preguntas del T4 con su apartado del esquema clave (repaso-t4-esquema-clave-nuevo.html, escrito a mano: no se regenera).
    Mismo método que tema27/clave-enlazar-t27.js; se puede volver a pasar. Uso: node prompts/herramientas/tema4/clave-enlazar-t4.js */
 const fs = require("fs"), path = require("path");
+/* PAGINA-NUEVA */ if (require("fs").readFileSync(require("path").resolve(__dirname, "..", "..", "..", "repaso-t4-esquema-clave-nuevo.html"), "utf8").includes("clave-voz.js")) { console.log("T4: esquema clave nuevo; rehacer con node prompts/herramientas/clave-v4.js 4"); process.exit(0); }
 const RAIZ = path.resolve(__dirname, "..", "..", "..") + path.sep;
 process.chdir(RAIZ);
 const auto = fs.readFileSync("prompts/herramientas/clave-auto.js", "utf8");

@@ -1,5 +1,10 @@
 # PROMPT — ESQUEMA CLAVE de un tema (método del Tema 20) — para pegar en otra conversación
 
+> **VIGENTE desde el 01/12/2026 (temas 1-10 y 12):** el Esquema clave sale solo de las marcas del temario + el banco oficial (sin IA).
+> Tras añadir o quitar preguntas: `node prompts/herramientas/mapa-preguntas.js` y `node prompts/herramientas/clave-v4.js N` (T12: `clave-v3-t12.js`).
+> Narrador: `clave-voz.js` (si se cambia, subir su `?v=` en clave-v3-t12.js y regenerar). Las herramientas antiguas (clave-enlazar-*, clave-esquema-nuevo) ya no tocan estos temas.
+
+
 Eres Claude Code trabajando para mí. Responde SIEMPRE en español. Carpeta de trabajo REAL: `C:\Users\ruben\Desktop\HTML OFICIAL` (NO la copia de OneDrive). Lee antes `CLAUDE.md` y las memorias `esquema-clave-criterio-10-11`, `esquema-clave-t20-metodo`, `expres-subrayado-reglas-fijas` y `preferencia-subrayado-sobre-oficial`. Tras cada cambio: `node --check`, subir `CACHE_NAME` en `service-worker.js`, commit y push a `origin/main` (añade los archivos UNO A UNO: hay un archivo basura `nul` en la raíz que rompe `git add -A`). **Antes de editar, comprueba con `list_sessions` que no haya otra conversación tocando los mismos archivos** (ya hubo choques).
 
 ## ⭐ MÉTODO NUEVO (vigente desde el 21-22/11/2026; hecho en T4, T1, T2 y T3) — usa ESTE
