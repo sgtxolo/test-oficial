@@ -144,14 +144,14 @@
   }
   function guion(t, p, entero) {
     var mano = ((window.VOZ_G || {})[t] || {})[p.id];
-    if (mano) return mano.map(function (s) { return { t: s, lit: true }; });
+    if (mano) return mano.map(function (s) { return { t: s.replace(/^Situaci[oó]n:s*([a-záéíóúñ])/, function (m, c) { return c.toUpperCase(); }), lit: true }; });
     var o = [], m = p.m || {}, partes = String(p.nombre || '').split(' · '), norma = limpia(partes.length > 1 ? partes[0] : ''), art = limpia(partes[partes.length - 1] || '');
     function di(s, lit) { s = limpia(s); if (s) o.push({ t: s, lit: !!lit }); }
     var donde = { nums: [], fx: [] }; try { donde = localiza(t, p); } catch (e) {}
     var fichas = donde.fx.map(function (i) { var d = document.createElement('div'); d.innerHTML = fichaExpres(t, { fx: i }) || ''; return d.firstChild; }).filter(Boolean);
     var cab = fichas.length === 1 && fichas[0].querySelector('.ex-fh'), tit = '';
     if (cab) { var c = cab.cloneNode(true); [].forEach.call(c.querySelectorAll('span'), function (x) { if (/sello|ex-p|head/.test(x.className)) x.remove(); }); var mm = c.textContent.split('—'); if (mm.length > 1) tit = limpia(mm.slice(1).join(', ').replace(/·\s*R\d+/g, '')); }
-    di('Situación: ' + (norma ? norma + ', ' : '') + conPunto(art) + (tit ? ' Trata sobre: ' + conPunto(tit) : ''));
+    di((norma ? norma + ', ' : '') + conPunto(art) + (tit ? ' Trata sobre: ' + conPunto(tit) : ''));
     if (m.exof) di('Atención: esto ha caído en examen oficial. Presta máxima atención.');
     else if (m.ex) di('Esto ha caído en preguntas de examen. Presta atención.');
     else if (m.ast) di('Este artículo está marcado como importante.');
@@ -251,13 +251,18 @@
   function crea() {
     panel = document.createElement('div'); panel.id = 'vz';
     panel.innerHTML = '<div class="vz-b"><button class="vz-play" data-voz="play">▶ Escuchar</button><button data-voz="ant" title="Frase anterior">⏪</button><button data-voz="sig" title="Frase siguiente">⏩</button>'
-      + '<button data-voz="ini" title="Empezar este artículo de nuevo">⟲</button><select title="Velocidad">' + [0.85, 1, 1.1, 1.25, 1.4].map(function (v) { return '<option value="' + v + '"' + (v === rate ? ' selected' : '') + '>' + String(v).replace('.', ',') + '×</option>'; }).join('') + '</select>'
+      + '<button data-voz="top" title="Ir al principio del tema">⏮ Inicio</button><button data-voz="ini" title="Empezar este artículo de nuevo">⟲</button><button data-voz="art" title="Pasar al artículo siguiente">Artículo ⏭</button><select title="Velocidad">' + [0.85, 1, 1.1, 1.25, 1.4].map(function (v) { return '<option value="' + v + '"' + (v === rate ? ' selected' : '') + '>' + String(v).replace('.', ',') + '×</option>'; }).join('') + '</select>'
       + '<button data-voz="seg" title="Al terminar, pasa al artículo siguiente y sigue narrando">Seguido</button><span class="vz-n"></span><button class="vz-ver" data-voz="ver" title="Versión de la app">v</button></div>';
     panel.addEventListener('click', function (e) {
       e.stopPropagation(); var b = e.target.closest('[data-voz]'); if (!b) return; var x = b.getAttribute('data-voz');
       if (!('speechSynthesis' in window)) { alert('Este navegador no tiene voz.'); return; }
       if (x === 'ver') { if (nueva) location.reload(); return; }
       if (x === 'seg') { seguir = !seguir; try { localStorage.setItem('exsub-voz-seg', seguir ? '1' : '0'); } catch (er) {} return pinta(); }
+      if (x === 'top' || x === 'art') {
+        var ya = jugando; parar();
+        if (x === 'top') { vi = 0; } else if (vi < vlista.length - 1) { vi++; } else { aviso('Es el último artículo'); return pinta(); }
+        zoom = 1; clave = ''; pos = 0; jugando = ya; pintaVisor(); return;
+      }
       var s_ = vis.querySelector('.ptabs [data-v="ms"]'); if (x === 'play' && !jugando && s_ && !s_.classList.contains('on')) s_.click();
       prepara();
       if (x === 'play') { jugando = !jugando; if (jugando) { pideWake(); return hablar(); } parar(); sueltaWake(); return pinta(); }
@@ -273,7 +278,7 @@
   var abierto = 0, estaba = false;
   ['click', 'dblclick'].forEach(function (ev) { window.addEventListener(ev, function (e) { if (estaba && Date.now() - abierto < 500 && vis.contains(e.target)) { e.stopPropagation(); e.preventDefault(); } }, true); });
   /* versión a la vista: si en internet hay una más nueva, se ofrece actualizar */
-  var VERSION = 882, nueva = 0;
+  var VERSION = 960, nueva = 0;
   function compruebaVersion() {
     if (location.protocol === 'file:' || !window.fetch) return;
     fetch('service-worker.js?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.text(); }).then(function (s) { var m = s.match(/oposicion-cache-v(\d+)/); if (m && +m[1] > VERSION) { nueva = +m[1]; pinta(); } }).catch(function () {});
