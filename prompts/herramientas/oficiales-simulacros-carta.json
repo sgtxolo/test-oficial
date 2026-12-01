@@ -1,0 +1,65 @@
+[
+ {
+  "lote": "carta",
+  "i": 7,
+  "v": "test-carta",
+  "t": 1,
+  "pregunta": "Carta de los Derechos Fundamentales de la Unión Europea. Todo ciudadano de la Unión Europea tiene derecho de sufragio activo y pasivo en el Estado miembro en que resida, en las mismas condiciones que los nacionales de dicho Estado. ¿En qué tipo de elecciones podrá ejercerlo?:",
+  "opciones": [
+   "Solo a las elecciones al Parlamento Europeo.",
+   "En todo tipo de elecciones.",
+   "En las elecciones al Parlamento Europeo y a las municipales.",
+   "En las elecciones al Parlamento Europeo, a las autonómicas y a las municipales."
+  ],
+  "correcta": 2,
+  "lila": "Art. 39 y Art. 40 · Carta de los Derechos Fundamentales de la Unión Europea",
+  "rojo": "Art. 39. 1. Todo ciudadano de la Unión tiene derecho de sufragio activo y pasivo en las elecciones al Parlamento Europeo en el Estado miembro en que resida, en las mismas condiciones que los nacionales de dicho Estado. 2. Los diputados al Parlamento Europeo serán elegidos por sufragio universal libre, directo y secreto.<br>Art. 40. Todo ciudadano de la Unión tiene derecho de sufragio activo y pasivo en las elecciones municipales del Estado miembro en que resida, en las mismas condiciones que los nacionales de dicho Estado.",
+  "exp": "La Carta reconoce el sufragio activo y pasivo del ciudadano de la Unión en las elecciones al Parlamento Europeo (art. 39) y en las municipales (art. 40) del Estado de residencia; no menciona las autonómicas.",
+  "apartado": "Carta de los Derechos Fundamentales de la Unión Europea",
+  "par": "87-0",
+  "pz": "k-41",
+  "id": "1-826"
+ },
+ {
+  "lote": "carta",
+  "i": 8,
+  "v": "test-carta",
+  "t": 1,
+  "pregunta": "Carta de los Derechos Fundamentales de la Unión Europea. Según establece la Carta objeto de la pregunta, ¿qué expulsiones se prohíben?:",
+  "opciones": [
+   "Las coactivas.",
+   "Todas.",
+   "Las colectivas.",
+   "Ninguna."
+  ],
+  "correcta": 2,
+  "lila": "Art. 19.1 · Carta de los Derechos Fundamentales de la Unión Europea",
+  "rojo": "Art. 19. 1. Se prohíben las expulsiones colectivas. 2. Nadie podrá ser devuelto, expulsado o extraditado a un Estado en el que corra un grave riesgo de ser sometido a la pena de muerte, a tortura o a otras penas o tratos inhumanos o degradantes.",
+  "exp": "La Carta prohíbe las expulsiones colectivas.",
+  "apartado": "Carta de los Derechos Fundamentales de la Unión Europea",
+  "par": "72-2",
+  "pz": "k-19",
+  "id": "1-827"
+ },
+ {
+  "lote": "carta",
+  "i": 16,
+  "v": "test-carta",
+  "t": 1,
+  "pregunta": "Carta de los Derechos Fundamentales de la Unión Europea. ¿Ante quién tienen derecho de petición los ciudadanos de la Unión que residan o tengan su domicilio social en un Estado miembro?:",
+  "opciones": [
+   "Ante el Gobierno respectivo del Estado miembro correspondiente.",
+   "Ninguna de las opciones es correcta.",
+   "Ante el Ministerio de Asuntos Exteriores.",
+   "Ante el Parlamento Europeo."
+  ],
+  "correcta": 3,
+  "lila": "Art. 44 · Carta de los Derechos Fundamentales de la Unión Europea",
+  "rojo": "Art. 44. Todo ciudadano de la Unión y toda persona física o jurídica que resida o tenga su domicilio social en un Estado miembro tiene el derecho de petición ante el Parlamento Europeo.",
+  "exp": "El derecho de petición se ejerce ante el Parlamento Europeo.",
+  "apartado": "Carta de los Derechos Fundamentales de la Unión Europea",
+  "par": "88-1",
+  "pz": "k-44",
+  "id": "1-828"
+ }
+]
