@@ -42,6 +42,7 @@ const hechas = L.filter(q => q.id);
 const temas = [...new Set(hechas.map(q => q.t))];
 const lee = f => { const w = {}; new Function('window', fs.readFileSync(f, 'utf8'))(w); return w; };
 for (const t of temas) {
+  if (!fs.existsSync(`expres-subrayado/datos-t${t}.js`)) continue; // sin materiales (T24): solo banco
   const Q = hechas.filter(q => q.t === t);
   // Esquemas: mapa fijo y mapa generado
   const MF = `prompts/herramientas/tema${t}/mapa-fijo-t${t}.json`;
