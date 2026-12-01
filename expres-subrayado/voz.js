@@ -251,16 +251,16 @@
   function crea() {
     panel = document.createElement('div'); panel.id = 'vz';
     panel.innerHTML = '<div class="vz-b"><button class="vz-play" data-voz="play">▶ Escuchar</button><button data-voz="ant" title="Frase anterior">⏪</button><button data-voz="sig" title="Frase siguiente">⏩</button>'
-      + '<button data-voz="top" title="Ir al principio del tema">⏮ Inicio</button><button data-voz="ini" title="Empezar este artículo de nuevo">⟲</button><button data-voz="art" title="Pasar al artículo siguiente">Artículo ⏭</button><select title="Velocidad">' + [0.85, 1, 1.1, 1.25, 1.4].map(function (v) { return '<option value="' + v + '"' + (v === rate ? ' selected' : '') + '>' + String(v).replace('.', ',') + '×</option>'; }).join('') + '</select>'
+      + '<button data-voz="top" title="Ir al principio del tema">⏮⏮ Inicio</button><button data-voz="prev" title="Volver al artículo anterior">⏮ Artículo</button><button data-voz="ini" title="Empezar este artículo de nuevo">⟲</button><button data-voz="art" title="Pasar al artículo siguiente">Artículo ⏭</button><select title="Velocidad">' + [0.85, 1, 1.1, 1.25, 1.4].map(function (v) { return '<option value="' + v + '"' + (v === rate ? ' selected' : '') + '>' + String(v).replace('.', ',') + '×</option>'; }).join('') + '</select>'
       + '<button data-voz="seg" title="Al terminar, pasa al artículo siguiente y sigue narrando">Seguido</button><span class="vz-n"></span><button class="vz-ver" data-voz="ver" title="Versión de la app">v</button></div>';
     panel.addEventListener('click', function (e) {
       e.stopPropagation(); var b = e.target.closest('[data-voz]'); if (!b) return; var x = b.getAttribute('data-voz');
       if (!('speechSynthesis' in window)) { alert('Este navegador no tiene voz.'); return; }
       if (x === 'ver') { if (nueva) location.reload(); return; }
       if (x === 'seg') { seguir = !seguir; try { localStorage.setItem('exsub-voz-seg', seguir ? '1' : '0'); } catch (er) {} return pinta(); }
-      if (x === 'top' || x === 'art') {
+      if (x === 'top' || x === 'art' || x === 'prev') {
         var ya = jugando; parar();
-        if (x === 'top') { vi = 0; } else if (vi < vlista.length - 1) { vi++; } else { aviso('Es el último artículo'); return pinta(); }
+        if (x === 'top') { vi = 0; } else if (x === 'prev') { if (vi > 0) vi--; else { aviso('Es el primer artículo'); return pinta(); } } else if (vi < vlista.length - 1) { vi++; } else { aviso('Es el último artículo'); return pinta(); }
         zoom = 1; clave = ''; pos = 0; jugando = ya; pintaVisor(); return;
       }
       var s_ = vis.querySelector('.ptabs [data-v="ms"]'); if (x === 'play' && !jugando && s_ && !s_.classList.contains('on')) s_.click();
@@ -278,7 +278,7 @@
   var abierto = 0, estaba = false;
   ['click', 'dblclick'].forEach(function (ev) { window.addEventListener(ev, function (e) { if (estaba && Date.now() - abierto < 500 && vis.contains(e.target)) { e.stopPropagation(); e.preventDefault(); } }, true); });
   /* versión a la vista: si en internet hay una más nueva, se ofrece actualizar */
-  var VERSION = 960, nueva = 0;
+  var VERSION = 961, nueva = 0;
   function compruebaVersion() {
     if (location.protocol === 'file:' || !window.fetch) return;
     fetch('service-worker.js?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.text(); }).then(function (s) { var m = s.match(/oposicion-cache-v(\d+)/); if (m && +m[1] > VERSION) { nueva = +m[1]; pinta(); } }).catch(function () {});
