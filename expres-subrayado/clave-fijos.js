@@ -12,6 +12,7 @@ window.EXSUBCLAVE_REPASO = {
   7: "repaso-t7-esquema-clave-nuevo.html",   // 22/11/2026: Esquema clave T7 nuevo (listas y cuadros, audio, trampas, rápidas y mejoras comunes)
   // 8: "repaso-t8-borrador.html",   // (antigua, 12/11/2026) la de abajo pisa a esta
   8: "repaso-t8-esquema-clave-nuevo.html",   // 22/11/2026: Esquema clave T8 nuevo (listas y cuadros, audio, trampas, rápidas y mejoras comunes)
+  24: "repaso-t24-esquema-clave-nuevo.html",   // 01/12/2026: Esquema clave T24 (marcas + banco oficial, clave-v4.js)
   25: "repaso-t25-esquema-clave-nuevo.html",   // 28/11/2026: Esquema clave T25 nuevo (listas y cuadros, audio, trampas, rápidas y mejoras comunes)
   23: "repaso-t23-esquema-clave-nuevo.html",   // 28/11/2026: Esquema clave T23 nuevo (listas y cuadros, audio, trampas, rápidas y mejoras comunes)
   20: "repaso-t20-esquema-clave-nuevo.html",   // 28/11/2026: Esquema clave T20 nuevo (listas y cuadros, audio, trampas, rápidas y mejoras comunes)
