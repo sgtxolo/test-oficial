@@ -141,5 +141,70 @@
   "correcta": 0,
   "explicacion": "<span class=\"ex-resp\">Respuesta correcta: <b>A</b> · <mark class=\"ex-key\">Dependencia directa de la Compañía.</mark></span>Un Puesto Territorial tiene dependencia directa de la Compañía.",
   "apartado": "General / Estructuras Orgánicas Básicas"
+ },
+ {
+  "id": "24-32",
+  "pregunta": "Estructura orgánica básica del Ministerio del Interior. Organización general del departamento. Como órgano de asistencia inmediata a la persona titular del Ministerio existe un Gabinete, con nivel orgánico de:",
+  "opciones": [
+   "Subdirección General.",
+   "Subsecretaría.",
+   "Dirección General.",
+   "No lo indica la ley."
+  ],
+  "correcta": 0,
+  "explicacion": "<span class=\"ex-resp\">Respuesta correcta: <b>A</b> · <mark class=\"ex-key\">Subdirección General.</mark></span>Subdirección General. *Explicación: El Gabinete del Ministerio del Interior tiene nivel orgánico de Subdirección General.*",
+  "apartado": "General / Estructuras Orgánicas Básicas"
+ },
+ {
+  "id": "24-35",
+  "pregunta": "Orden General número 19 de 22 de diciembre de 2000. Organización estructura y funcionamiento de las Comandancias. Definición. La Comandancia es la Unidad Territorial fundamental, entre otros, de: a) Mando. b) Planificación. c) Dirección. d) Todas son correctas",
+  "opciones": [
+   "Orden dictada a propuesta del Ministro de Defensa.",
+   "Orden dictada a propuesta conjunta de los Ministros de Defensa y del Interior.",
+   "Decreto dictado a propuesta conjunta de los Ministros de Defensa y del Interior.",
+   "Decreto dictado a propuesta del Ministro de Interior."
+  ],
+  "correcta": 1,
+  "explicacion": "<span class=\"ex-resp\">Respuesta correcta: <b>B</b> · <mark class=\"ex-key\">Orden dictada a propuesta conjunta de los Ministros de Defensa y del Interior.</mark></span> El mando y demarcación se determinan mediante Orden dictada a propuesta conjunta de los Ministros de Defensa y del Interior",
+  "apartado": "General / Estructuras Orgánicas Básicas"
+ },
+ {
+  "id": "24-65",
+  "pregunta": "Estructura orgánica básica del Ministerio del Interior. Organización general del departamento. Depende directamente de la persona titular del Ministerio la Oficina de Comunicación, con nivel orgánico de:",
+  "opciones": [
+   "Subdirección general.",
+   "Dirección general.",
+   "Subsecretaría.",
+   "Con el nivel orgánico que determine los puestos de trabajo."
+  ],
+  "correcta": 1,
+  "explicacion": "<span class=\"ex-resp\">Respuesta correcta: <b>B</b> · <mark class=\"ex-key\">Dirección general.</mark></span>La Oficina de Comunicación depende directamente del Ministro y tiene nivel de Dirección General, según la estructura orgánica básica.",
+  "apartado": "General / Estructuras Orgánicas Básicas"
+ },
+ {
+  "id": "24-106",
+  "pregunta": "Real Decreto 1009/2023, de 5 de diciembre, por el que se establece la estructura orgánica básica de los departamentos ministeriales. ¿Cuál de los siguientes órganos queda suprimido por este Real Decreto?:",
+  "opciones": [
+   "La Dirección General de Carreteras.",
+   "La Dirección General del Instituto Geográfico Nacional.",
+   "La Dirección General de la Marina Mercante.",
+   "La Secretaría General de Transportes y Movilidad."
+  ],
+  "correcta": 2,
+  "explicacion": "<span class=\"ex-resp\">Respuesta correcta: <b>C</b> · <mark class=\"ex-key\">La Dirección General de la Marina Mercante.</mark></span>La Dirección General de la Marina Mercante. *Explicación: El RD 1009/2023 suprime la Dirección General de la Marina Mercante.*",
+  "apartado": "Real Decreto 1009/2023, de 5 de diciembre, por el que se establece la estructura orgánica básica de los"
+ },
+ {
+  "id": "24-182",
+  "pregunta": "Real Decreto 1009/2023, de 5 de diciembre, por el que se establece la estructura orgánica básica de los departamentos ministeriales. ¿Qué Dirección General tiene rango de Subsecretaría en el Ministerio del Interior?",
+  "opciones": [
+   "La Dirección General de Protección Civil y Emergencias.",
+   "La Dirección General de la Policía.",
+   "La Dirección General de Tráfico.",
+   "La Dirección General de Protección Internacional."
+  ],
+  "correcta": 2,
+  "explicacion": "<span class=\"ex-resp\">Respuesta correcta: <b>C</b> · <mark class=\"ex-key\">La Dirección General de Tráfico.</mark></span>La Dirección General de Tráfico tiene rango de Subsecretaría.",
+  "apartado": "Real Decreto 1009/2023, de 5 de diciembre, por el que se establece la estructura orgánica básica de los"
  }
 ]
