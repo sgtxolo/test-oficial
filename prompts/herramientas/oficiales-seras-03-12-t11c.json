@@ -1,0 +1,210 @@
+[
+ {
+  "lote": "s11c.js",
+  "i": 961,
+  "v": "v57",
+  "t": 11,
+  "pregunta": "Ley de Régimen Jurídico del Sector Público. Órganos colegiados de las distintas Administraciones Públicas. ¿Podrá ser objeto de deliberación o acuerdo algún asunto que no figure incluido en el orden del día?:",
+  "opciones": [
+   "No, en ningún caso.",
+   "No, salvo que asistan todos los miembros del órgano colegiado y sea declarada la urgencia del asunto por el voto favorable de la unanimidad.",
+   "No, salvo que asistan todos los miembros del órgano colegiado y sea declarada la urgencia del asunto por el voto favorable de la mayoría.",
+   "No, salvo que asistan la mayoría de los miembros del órgano colegiado y sea declarada la urgencia del asunto por el voto favorable de la unanimidad."
+  ],
+  "correcta": 2,
+  "lila": "Art. 17 · Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "rojo": "4. No podrá ser objeto de deliberación o acuerdo ningún asunto que no figure incluido en el orden del día, salvo que asistan todos los miembros del órgano colegiado y sea declarada la urgencia del asunto por el voto favorable de la mayoría.",
+  "exp": "Solo puede tratarse un asunto fuera del orden del día si asisten todos los miembros y se declara la urgencia por mayoría.",
+  "apartado": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "refs": [
+   {
+    "t": 11,
+    "art": "17",
+    "f": "3-l40.txt"
+   }
+  ],
+  "id": "11-624"
+ },
+ {
+  "lote": "s11c.js",
+  "i": 962,
+  "v": "v57",
+  "t": 11,
+  "pregunta": "Ley de transparencia, acceso a la información pública y buen gobierno. Señale cuál de las siguientes NO corresponde con una finalidad del Consejo de Transparencia y Buen Gobiemo:",
+  "opciones": [
+   "Velar por el cumplimiento de las obligaciones de publicidad.",
+   "Promover la transparencia de la actividad pública.",
+   "Garantizar la observancia de las disposiciones de buen gobierno.",
+   "Sancionar los incumplimientos a lo dispuesto en la presente ley."
+  ],
+  "correcta": 3,
+  "lila": "Art. 34 · Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "rojo": "Fines. El Consejo de Transparencia y Buen Gobierno tiene por finalidad promover la transparencia de la actividad pública, velar por el cumplimiento de las obligaciones de publicidad, salvaguardar el ejercicio de derecho de acceso a la información pública y garantizar la observancia de las disposiciones de buen gobierno.",
+  "exp": "El Consejo promueve la transparencia, vela por la publicidad, salvaguarda el acceso y garantiza el buen gobierno; sancionar no es su finalidad.",
+  "apartado": "Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "refs": [
+   {
+    "t": 11,
+    "art": "34",
+    "f": "4-l19.txt"
+   }
+  ],
+  "id": "11-625"
+ },
+ {
+  "lote": "s11c.js",
+  "i": 1058,
+  "v": "v57",
+  "t": 11,
+  "pregunta": "Ley de Régimen Jurídico del Sector Público. Delegación de competencias. En ningún caso podrán ser objeto de delegación las competencias relativas a, señale la opción INCORRECTA:",
+  "opciones": [
+   "Los asuntos que se refieran o relaciones con las Corporaciones locales.",
+   "La adopción de disposiciones de carácter general.",
+   "La resolución de recursos en los órganos administrativos que hayan dictado los actos Objeto de recurso.",
+   "Las materias en que así se determine por norma con rango de Ley."
+  ],
+  "correcta": 0,
+  "lila": "Art. 9 · Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "rojo": "2. En ningún caso podrán ser objeto de delegación las competencias relativas a: a) Los asuntos que se refieran a relaciones con la Jefatura del Estado, la Presidencia del Gobierno de la Nación, las Cortes Generales, las Presidencias de los Consejos de Gobierno de las Comunidades Autónomas y las Asambleas Legislativas de las Comunidades Autónomas. b) La adopción de disposiciones de carácter general. c) La resolución de recursos en los órganos administrativos que hayan dictado los actos objeto de recurso. d) Las materias en que así se determine por norma con rango de Ley.",
+  "exp": "No pueden delegarse los asuntos de relaciones con la Jefatura del Estado, Cortes y Gobiernos autonómicos, ni las disposiciones generales, recursos o materias reservadas a ley; «Corporaciones locales» no figura.",
+  "apartado": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "refs": [
+   {
+    "t": 11,
+    "art": "9",
+    "f": "3-l40.txt"
+   }
+  ],
+  "id": "11-626"
+ },
+ {
+  "lote": "s11c.js",
+  "i": 1124,
+  "v": "v58",
+  "t": 11,
+  "pregunta": "Ley del Procedimiento Administrativo Común de las Administraciones Públicas. Con respecto al cómputo de plazos, señale la opción INCORRECTA:",
+  "opciones": [
+   "Los plazos expresados por horas se contarán de hora en hora y de minuto en minuto desde la hora y minuto en que tenga lugar la notificación o publicación del acto de que se trate y no podrán tener una duración superior a veinticuatro horas, er cuyo caso se expresarán en días.",
+   "Los plazos expresados en días se contarán a partir del mismo día a aquel en que tenga lugar la notificación o publicación del acto de que se trate, o desde el mismo día a aquel en que se produzca la estimación o la desestimación por silencio administrativo.",
+   "Si el plazo se fijo en meses o años, éstos se computarán a partir del día siguiente a aquel en que tenga lugar la notificación o publicación del acto de que se trate, o desde el siguiente a aquel en que se produzca la estimación o desestimación por silencio administrativo.",
+   "Cuando el último día del plazo sea inhdbil, se entenderá prorrogado al primer día hábil siguiente."
+  ],
+  "correcta": 1,
+  "lila": "Art. 30 · Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "rojo": "1. Salvo que por Ley o en el Derecho de la Unión Europea se disponga otro cómputo, cuando los plazos se señalen por horas, se entiende que éstas son hábiles. Son hábiles todas las horas del día que formen parte de un día hábil. Los plazos expresados por horas se contarán de hora en hora y de minuto en minuto desde la hora y minuto en que tenga lugar la notificación o publicación del acto de que se trate y no podrán tener una duración superior a veinticuatro horas, en cuyo caso se expresarán en días.",
+  "exp": "Los plazos en días se cuentan desde el día siguiente a la notificación, no desde «el mismo día».",
+  "apartado": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "refs": [
+   {
+    "t": 11,
+    "art": "30",
+    "f": "2-l39.txt"
+   }
+  ],
+  "id": "11-627"
+ },
+ {
+  "lote": "s11c.js",
+  "i": 1126,
+  "v": "v58",
+  "t": 11,
+  "pregunta": "Ley de transparencia, acceso a la información pública y buen gobiemo. La resolución en la que se conceda o deniegue el acceso deberá notificarse al solicitante y a los terceros afectados que así lo hayan solicitado:",
+  "opciones": [
+   "En el plazo máximo de diez días desde la recepción de la solicitud por el órgano competente para resolver.",
+   "En el plazo máximo de lo días desde el día siguiente a la recepción de la solicitud por el órgano competente para resolver.",
+   "En el plazo máximo de un mes desde lo recepción de la solicitud por el órgano competente para resolver.",
+   "En el plazo máximo de un mes desde el día siguiente o la recepción de la solicitud por el órgano competente para resolver."
+  ],
+  "correcta": 2,
+  "lila": "Art. 20 · Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "rojo": "1. La resolución en la que se conceda o deniegue el acceso deberá notificarse al solicitante y a los terceros afectados que así lo hayan solicitado en el plazo máximo de un mes desde la recepción de la solicitud por el órgano competente para resolver. Este plazo podrá ampliarse por otro mes en el caso de que el volumen o la complejidad de la información que se solicita así lo hagan necesario y previa notificación al solicitante.",
+  "exp": "La resolución sobre el acceso se notifica en el plazo máximo de un mes desde la recepción de la solicitud por el órgano competente.",
+  "apartado": "Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "refs": [
+   {
+    "t": 11,
+    "art": "20",
+    "f": "4-l19.txt"
+   }
+  ],
+  "id": "11-628"
+ },
+ {
+  "lote": "s11c.js",
+  "i": 1226,
+  "v": "v58",
+  "t": 11,
+  "pregunta": "Ley del Procedimiento Administrativo común de las Administraciones Públicas. Respecto al recurso de alzada, señale la opción CORRECTA:",
+  "opciones": [
+   "El recurso podrá interponerse ante el órgano que dictó el acto que se impugna o ante su superior jerárquico.",
+   "El plazo para la interposición del recurso de alzada seré de un mes, si el acto fuera expreso. Transcurrido dicho plazo sin haberse interpuesto el recurso, la resolución será desestimada.",
+   "El plazo máximo para dictar y notificar la resolución será de tres meses.",
+   "Contra la resolución de un recurso de alzada no cabrá ningún otro recurso administrativo, quedando expedita la vía contencioso-administrativa."
+  ],
+  "correcta": 2,
+  "lila": "Art. 122 · Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "rojo": "2. El plazo máximo para dictar y notificar la resolución será de tres meses. Transcurrido este plazo sin que recaiga resolución, se podrá entender desestimado el recurso, salvo en el supuesto previsto en el artículo 24.1, tercer párrafo.",
+  "exp": "La resolución del recurso de alzada se dicta y notifica en tres meses.",
+  "apartado": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "refs": [
+   {
+    "t": 11,
+    "art": "122",
+    "f": "2-l39.txt"
+   }
+  ],
+  "id": "11-629"
+ },
+ {
+  "lote": "s11c.js",
+  "i": 1311,
+  "v": "v59",
+  "t": 11,
+  "pregunta": "Ley de Régimen Jurídico del Sector Público. Principios de las relaciones interadministrativas. ¿Cómo se denomina el principio entendido como el deber de actuar con el resto de Administraciones Públicas para el logro de fines comunes?:",
+  "opciones": [
+   "Cooperación.",
+   "Coordinación.",
+   "Contribución.",
+   "Colaboración."
+  ],
+  "correcta": 3,
+  "lila": "Art. 140 · Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "rojo": "1. Las diferentes Administraciones Públicas actúan y se relacionan con otras Administraciones y entidades u organismos vinculados o dependientes de éstas de acuerdo con los siguientes principios: a) Lealtad institucional. b) Adecuación al orden de distribución de competencias establecido en la Constitución y en los Estatutos de Autonomía y en la normativa del régimen local. c) Colaboración, entendido como el deber de actuar con el resto de Administraciones Públicas para el logro de fines comunes. d) Cooperación, cuando dos o más Administraciones Públicas, de manera voluntaria y en ejercicio de sus competencias, asumen compromisos específicos en aras de una acción común. e) Coordinación, en virtud del cual una Administración Pública y, singularmente, la Administración General del Estado, tiene la obligación de garantizar la coherencia de las actuaciones de las diferentes Administraciones Públicas afectadas por una misma materia para la consecución de un resultado común, cuando así lo prevé la Constitución y el resto del ordenamiento jurídico. f) Eficiencia en la gestión de los recursos públicos, compartiendo el uso de recursos comunes, salvo que no resulte posible o se justifique en términos de su mejor aprovechamiento. g) Responsabilidad de cada Administración Pública en el cumplimiento de sus obligaciones y compromisos. h) Garantía e igualdad en el ejercicio de los derechos de todos los ciudadanos en sus relaciones con las diferentes Administraciones.",
+  "exp": "El deber de actuar con las demás Administraciones para el logro de fines comunes es el principio de colaboración.",
+  "apartado": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "refs": [
+   {
+    "t": 11,
+    "art": "140",
+    "f": "3-l40.txt"
+   }
+  ],
+  "id": "11-630"
+ },
+ {
+  "lote": "s11c.js",
+  "i": 1313,
+  "v": "v59",
+  "t": 11,
+  "pregunta": "Ley del Procedimiento Administrativo común de las Administraciones Públicas. Respecto al recurso de alzada, señale la opción CORRECTA:",
+  "opciones": [
+   "Si el recurso se hubiera interpuesto ante el órgano que dictó el acto impugnado, éste deberá remitirlo al competente en el plazo de quince días, con su informe y con una copia completa y ordenada del expediente.",
+   "El plazo para la interposición del recurso de alzada seré de un mes, si el acto fuera expreso. Transcurrido dicho plazo sin haberse interpuesto el recurso, la resolución será firme a todos los efectos.",
+   "El plazo máximo para dictar y notificar la resolución será de tres meses. Transcurrido este plazo sin que recaiga resolución, se deberá entender desestimado el recurso.",
+   "Contra la resolución de un recurso de alzada no cabrá ningún otro recurso administrativo."
+  ],
+  "correcta": 1,
+  "lila": "Art. 122 · Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "rojo": "1. El plazo para la interposición del recurso de alzada será de un mes, si el acto fuera expreso. Transcurrido dicho plazo sin haberse interpuesto el recurso, la resolución será firme a todos los efectos. Si el acto no fuera expreso el solicitante y otros posibles interesados podrán interponer recurso de alzada en cualquier momento a partir del día siguiente a aquel en que, de acuerdo con su normativa específica, se produzcan los efectos del silencio administrativo.",
+  "exp": "Pasado el mes sin recurrir, el acto expreso será firme a todos los efectos; las otras opciones cambian plazos, silencio o recursos posibles.",
+  "apartado": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "refs": [
+   {
+    "t": 11,
+    "art": "122",
+    "f": "2-l39.txt"
+   }
+  ],
+  "id": "11-631"
+ }
+]

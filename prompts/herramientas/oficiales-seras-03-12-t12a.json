@@ -1,0 +1,548 @@
+[
+ {
+  "lote": "s12a.js",
+  "i": 40,
+  "v": "v50",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. En todo caso corresponde al Presidente del Gobierno:",
+  "opciones": [
+   "Proponer a las Cortes Generales, previa deliberación del Consejo de Ministros, la disolución del Congreso o del Senado.",
+   "Plantear ante el Congreso de los Diputados, previa deliberación del Consejo de Ministros, la cuestión de confianza.",
+   "Proponer al Rey la convocatoria de un referéndum consultivo, previa autorización de las Cortes Generales.",
+   "Plantear al Senado la cuestión de confianza, previa deliberación en Consejo de Ministros."
+  ],
+  "correcta": 1,
+  "lila": "Art. 2 · General / Gobierno y Administración",
+  "rojo": "2. En todo caso, corresponde al Presidente del Gobierno: a) Representar al Gobierno. b) Establecer el programa político del Gobierno y determinar las directrices de la política interior y exterior y velar por su cumplimiento. c) Proponer al Rey, previa deliberación del Consejo de Ministros, la disolución del Congreso, del Senado o de las Cortes Generales. d) Plantear ante el Congreso de los Diputados, previa deliberación del Consejo de Ministros, la cuestión de confianza. e) Proponer al Rey la convocatoria de un referéndum consultivo, previa autorización del Congreso de los Diputados. f) Dirigir la política de defensa y ejercer respecto de las Fuerzas Armadas las funciones previstas en la legislación reguladora de la defensa nacional y de la organización militar. g) Convocar, presidir y fijar el orden del día de las reuniones del Consejo de Ministros, sin perjuicio de lo previsto en el artículo 62.g) de la Constitución. h) Refrendar, en su caso, los actos del Rey y someterle, para su sanción, las leyes y demás normas con rango de ley, de acuerdo con lo establecido en los artículos 64 y 91 de la Constitución.",
+  "exp": "Corresponde al Presidente plantear ante el Congreso, previa deliberación del Consejo de Ministros, la cuestión de confianza; no ante el Senado.",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "2",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-232"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 129,
+  "v": "v52",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. Del control de los actos del Gobierno. Señale la opción CORRECTA:",
+  "opciones": [
+   "El Gobierno está sujeto a la Constitución y al resto del ordenamiento jurídico en toda Su actuación.",
+   "Todos los actos y omisiones del Gobierno están sometidos al control del Congreso.",
+   "Todas las actuaciones del Gobierno son impugnables ante la jurisdicción contencioso-administrativa, de conformidad con lo dispuesto en su Ley reguladora.",
+   "La actuación del Gobierno es impugnable ante el Tribunal Supremo en los términos de la Ley Orgánica reguladora del mismo."
+  ],
+  "correcta": 0,
+  "lila": "Art. 29 · General / Gobierno y Administración",
+  "rojo": "1. El Gobierno está sujeto a la Constitución y al resto del ordenamiento jurídico en toda su actuación.",
+  "exp": "El Gobierno está sujeto a la Constitución y al resto del ordenamiento jurídico en toda su actuación.",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "29",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-233"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 1639,
+  "v": "v60",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. Del control de los actos del Gobierno. Señale la opción CORRECTA:",
+  "opciones": [
+   "El Gobierno está sujeto a la Constitución y al resto del ordenamiento jurídico en toda su actuación.",
+   "Todos los actos y omisiones del Gobierno están sometidos al control político del Congreso de los Diputados.",
+   "Los actos, la inactividad y las actuaciones materiales que constituyan una vía de hecho del Gobierno y de los órganos y autoridades regulados en la presente Ley son impugnables ante la jurisdicción contencioso-administrativa, de conformidad a lo dispuesto en la presente norma.",
+   "La actuación del Gobierno es impugnable ante el Tribunal Supremo en los términos de la Ley Orgánica reguladora del mismo."
+  ],
+  "correcta": 0,
+  "lila": "Art. 29 · General / Gobierno y Administración",
+  "rojo": "1. El Gobierno está sujeto a la Constitución y al resto del ordenamiento jurídico en toda su actuación.",
+  "exp": "El Gobierno está sujeto a la Constitución y al resto del ordenamiento jurídico en toda su actuación.",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "29",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-234"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 213,
+  "v": "v53",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. Corresponde a las Comisiones Delegadas, como órganos colegiados del Gobierno, señale la opción INCORRECTA:",
+  "opciones": [
+   "Examinar las cuestiones de carácter general que tengan relación con varios de los Departamentos Ministeriales que integren la Comisión.",
+   "Estudiar aquellos asuntos que, afectando a varios Ministerios, requieran la elaboración de uno propuesto conjunta previa a su resolución por el Consejo de Ministros.",
+   "Resolver los asuntos que, afectando a más de un Ministerio, requieran ser elevados al Consejo de Ministros.",
+   "Ejercer cualquier atribución que les confiera el ordenamiento jurídico o que les delegue el Consejo de Ministros."
+  ],
+  "correcta": 2,
+  "lila": "Art. 6 · General / Gobierno y Administración",
+  "rojo": "4. Corresponde a las Comisiones Delegadas, como órganos colegiados del Gobierno: a) Examinar las cuestiones de carácter general que tengan relación con varios de los Departamentos Ministeriales que integren la Comisión. b) Estudiar aquellos asuntos que, afectando a varios Ministerios, requieran la elaboración de una propuesta conjunta previa a su resolución por el Consejo de Ministros. c) Resolver los asuntos que, afectando a más de un Ministerio, no requieran ser elevados al Consejo de Ministros. d) Ejercer cualquier otra atribución que les confiera el ordenamiento jurídico o que les delegue el Consejo de Ministros.",
+  "exp": "Las Comisiones Delegadas resuelven los asuntos que, afectando a más de un Ministerio, no requieran ser elevados al Consejo de Ministros; la opción dice «requieran».",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "6",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-235"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 1127,
+  "v": "v58",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. Corresponde a las Comisiones Delegadas, Como órganos colegiados del Gobierno:",
+  "opciones": [
+   "Examinar las cuestiones de carácter particular que tengan relación con varios de los Departamentos Ministeriales que integren la Comisión.",
+   "Estudiar aquellos asuntos que, afectando a varios Ministerios, requieran la elaboración de una propuesta conjunta previa a su resolución por el Consejo de Ministros.",
+   "Resolver los asuntos que, afectando a mas de un Ministerio, requieran ser elevados al Consejo de Ministros.",
+   "Ejercer cualquier otra atribución que les confiera el ordenamiento jurídico o que les delegue el Presidente del Gobierno."
+  ],
+  "correcta": 1,
+  "lila": "Art. 6 · General / Gobierno y Administración",
+  "rojo": "4. Corresponde a las Comisiones Delegadas, como órganos colegiados del Gobierno: a) Examinar las cuestiones de carácter general que tengan relación con varios de los Departamentos Ministeriales que integren la Comisión. b) Estudiar aquellos asuntos que, afectando a varios Ministerios, requieran la elaboración de una propuesta conjunta previa a su resolución por el Consejo de Ministros. c) Resolver los asuntos que, afectando a más de un Ministerio, no requieran ser elevados al Consejo de Ministros. d) Ejercer cualquier otra atribución que les confiera el ordenamiento jurídico o que les delegue el Consejo de Ministros.",
+  "exp": "Estudian los asuntos que afectan a varios Ministerios y requieren una propuesta conjunta previa a su resolución por el Consejo de Ministros.",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "6",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-236"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 1220,
+  "v": "v58",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. Señale cuál de las siguientes funciones corresponde a las Comisiones Delegadas, como órganos colegiados del Gobierno:",
+  "opciones": [
+   "Resolver las cuestiones de carácter específico que tengan relación con varios de los Departamentos Ministeriales que integren la Comisión.",
+   "Estudiar aquellos asuntos que, afectando a varios Ministerios, requieran la elaboración de uno propuesta conjunta previa a su resolución por el Consejo de Ministros.",
+   "Resolver los asuntos que, afectando a más de un Ministerio, requieran ser elevados al Consejo de Ministros.",
+   "Ejercer cualquier atribución que les confiera el ordenamiento jurídico o que les delegue cualquier miembro del Gobierno."
+  ],
+  "correcta": 1,
+  "lila": "Art. 6 · General / Gobierno y Administración",
+  "rojo": "4. Corresponde a las Comisiones Delegadas, como órganos colegiados del Gobierno: a) Examinar las cuestiones de carácter general que tengan relación con varios de los Departamentos Ministeriales que integren la Comisión. b) Estudiar aquellos asuntos que, afectando a varios Ministerios, requieran la elaboración de una propuesta conjunta previa a su resolución por el Consejo de Ministros. c) Resolver los asuntos que, afectando a más de un Ministerio, no requieran ser elevados al Consejo de Ministros. d) Ejercer cualquier otra atribución que les confiera el ordenamiento jurídico o que les delegue el Consejo de Ministros.",
+  "exp": "Estudian los asuntos que afectan a varios Ministerios y requieren una propuesta conjunta previa a su resolución por el Consejo de Ministros.",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "6",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-237"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 214,
+  "v": "v53",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. ¿A quién le corresponde el acuerdo de creación, modificación y supresión de las Comisiones Delegadas del Gobierno?:",
+  "opciones": [
+   "Al Presidente del Gobierno 0. en su caso, a su Vicepresidente.",
+   "Al Gobierno.",
+   "Al Consejo de Ministros.",
+   "A los Ministros competentes."
+  ],
+  "correcta": 2,
+  "lila": "Art. 6 · General / Gobierno y Administración",
+  "rojo": "1. La creación, modificación y supresión de las Comisiones Delegadas del Gobierno será acordada por el Consejo de Ministros mediante Real Decreto, a propuesta del Presidente del Gobierno.",
+  "exp": "La creación, modificación y supresión de las Comisiones Delegadas la acuerda el Consejo de Ministros mediante Real Decreto, a propuesta del Presidente.",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "6",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-238"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 1054,
+  "v": "v57",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. El Real Decreto de creación de una Comisión Delegada deberá especificar, en todo caso, señale la opción INCORRECTA:",
+  "opciones": [
+   "Los miembros del Gobierno y, en su caso. Secretarios de Estado que la integran.",
+   "Las funciones que se atribuyen a la Comisión.",
+   "El régimen interno de funcionamiento y en particular el de convocatorias y suplencias.",
+   "El miembro de la Administración General del Estado al que corresponde la Secretaría de la Comisión."
+  ],
+  "correcta": 3,
+  "lila": "Art. 6 · General / Gobierno y Administración",
+  "rojo": "2. El Real Decreto de creación de una Comisión Delegada deberá especificar, en todo caso: a) El miembro del Gobierno que asume la presidencia de la Comisión. b) Los miembros del Gobierno y, en su caso, Secretarios de Estado que la integran. c) Las funciones que se atribuyen a la Comisión. d) El miembro de la Comisión al que corresponde la Secretaría de la misma. e) El régimen interno de funcionamiento y en particular el de convocatorias y suplencias.",
+  "exp": "El Real Decreto especifica el miembro de la Comisión al que corresponde la Secretaría, no un miembro de la Administración General del Estado.",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "6",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-239"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 963,
+  "v": "v57",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. Respecto de las Comisiones Delegadas del Gobierno, señale la opción CORRECTA:",
+  "opciones": [
+   "Las deliberaciones de las Comisiones Delegadas del Gobierno serán públicas.",
+   "Corresponde a los Comisiones Delegados, como órganos colegiados del Gobierno, resolver los asuntos que, afectando a más de un Ministerio, requieran ser elevados al Consejo de Ministros.",
+   "La creación, modificación y supresión de los Comisiones Delegadas del Gobierno será acordada por ley.",
+   "El Real Decreto de creación de una Comisión Delegada deberá especificar, en todo caso, los miembros del Gobierno y, en su caso, Secretarios de Estado que la integran."
+  ],
+  "correcta": 3,
+  "lila": "Art. 6 · General / Gobierno y Administración",
+  "rojo": "2. El Real Decreto de creación de una Comisión Delegada deberá especificar, en todo caso: a) El miembro del Gobierno que asume la presidencia de la Comisión. b) Los miembros del Gobierno y, en su caso, Secretarios de Estado que la integran. c) Las funciones que se atribuyen a la Comisión. d) El miembro de la Comisión al que corresponde la Secretaría de la misma. e) El régimen interno de funcionamiento y en particular el de convocatorias y suplencias.",
+  "exp": "El Real Decreto de creación especifica, entre otras cosas, los miembros del Gobierno y, en su caso, Secretarios de Estado que integran la Comisión.",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "6",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-240"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 282,
+  "v": "v54",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. ¿A quién le corresponde declarar los estados de alarma y de excepción?:",
+  "opciones": [
+   "Al Congreso.",
+   "Al Presidente del Gobierno.",
+   "Al Gobierno.",
+   "Al Consejo de Ministros."
+  ],
+  "correcta": 3,
+  "lila": "Art. 5 · General / Gobierno y Administración",
+  "rojo": "1. Al Consejo de Ministros, como órgano colegiado del Gobierno, le corresponde el ejercicio de las siguientes funciones: a) Aprobar los proyectos de ley y su remisión al Congreso de los Diputados o, en su caso, al Senado. b) Aprobar el Proyecto de Ley de Presupuestos Generales del Estado. c) Aprobar los Reales Decretos-leyes y los Reales Decretos Legislativos. d) Acordar la negociación y firma de Tratados internacionales, así como su aplicación provisional. e) Remitir los Tratados internacionales a las Cortes Generales en los términos previstos en los artículos 94 y 96.2 de la Constitución. f) Declarar los estados de alarma y de excepción y proponer al Congreso de los Diputados la declaración del estado de sitio. g) Disponer la emisión de Deuda Pública o contraer crédito, cuando haya sido autorizado por una Ley. h) Aprobar los reglamentos para el desarrollo y la ejecución de las leyes, previo dictamen del Consejo de Estado, así como las demás disposiciones reglamentarias que procedan.",
+  "exp": "Declarar los estados de alarma y de excepción corresponde al Consejo de Ministros.",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "5",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-241"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 796,
+  "v": "v56",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. De las siguientes, señale cuál es una función del Consejo de Ministros:",
+  "opciones": [
+   "Ratificar los Tratados internacionales.",
+   "Declarar los estados de alarma y de excepción y proponer al Congreso de los Diputados la declaración del estado de sitio.",
+   "Crear, modificar y suprimir los Departamentos Ministeriales.",
+   "Disponer la emisión de Deuda Pública o contraer crédito, cuando haya sido autorizado por el Gobiemo."
+  ],
+  "correcta": 1,
+  "lila": "Art. 5 · General / Gobierno y Administración",
+  "rojo": "1. Al Consejo de Ministros, como órgano colegiado del Gobierno, le corresponde el ejercicio de las siguientes funciones: a) Aprobar los proyectos de ley y su remisión al Congreso de los Diputados o, en su caso, al Senado. b) Aprobar el Proyecto de Ley de Presupuestos Generales del Estado. c) Aprobar los Reales Decretos-leyes y los Reales Decretos Legislativos. d) Acordar la negociación y firma de Tratados internacionales, así como su aplicación provisional. e) Remitir los Tratados internacionales a las Cortes Generales en los términos previstos en los artículos 94 y 96.2 de la Constitución. f) Declarar los estados de alarma y de excepción y proponer al Congreso de los Diputados la declaración del estado de sitio. g) Disponer la emisión de Deuda Pública o contraer crédito, cuando haya sido autorizado por una Ley. h) Aprobar los reglamentos para el desarrollo y la ejecución de las leyes, previo dictamen del Consejo de Estado, así como las demás disposiciones reglamentarias que procedan.",
+  "exp": "Declarar los estados de alarma y de excepción y proponer al Congreso el de sitio es función del Consejo de Ministros.",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "5",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-242"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 384,
+  "v": "v54",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. ¿A quién le corresponde velar por la correcta y fiel publicación de las disposiciones y normas emanadas del Gobierno que deban insertarse en el \"Boletín Oficial del Estado\"?:",
+  "opciones": [
+   "A la Comisión General de Secretarios de Estado y Subsecretarios.",
+   "Al Secretariado del Gobierno.",
+   "A los Gabinetes.",
+   "Al Consejo de Ministros."
+  ],
+  "correcta": 1,
+  "lila": "Art. 9 · General / Gobierno y Administración",
+  "rojo": "1. El Secretariado del Gobierno, como órgano de apoyo del Consejo de Ministros, de las Comisiones Delegadas del Gobierno y de la Comisión General de Secretarios de Estado y Subsecretarios, ejercerá las siguientes funciones: a) La asistencia al Ministro-Secretario del Consejo de Ministros. b) La remisión de las convocatorias a los diferentes miembros de los órganos colegiados anteriormente enumerados. c) La colaboración con las Secretarías Técnicas de las Comisiones Delegadas del Gobierno. d) El archivo y custodia de las convocatorias, órdenes del día y actas de las reuniones. e) Velar por el cumplimiento de los principios de buena regulación aplicables a las iniciativas normativas y contribuir a la mejora de la calidad técnica de las disposiciones aprobadas por el Gobierno. f) Velar por la correcta y fiel publicación de las disposiciones y normas emanadas del Gobierno que deban insertarse en el \"Boletín Oficial del Estado\".",
+  "exp": "Velar por la correcta y fiel publicación en el BOE es función del Secretariado del Gobierno.",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "9",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-243"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 385,
+  "v": "v54",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. Señale la opción INCORRECTA:",
+  "opciones": [
+   "El Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado.",
+   "El Gobierno ejerce la función ejecutiva y la potestad reglamentaria de acuerdo con la Constitución y las leyes.",
+   "El Gobierno se compone del Presidente, del Vicepresidente o Vicepresidentes, en su caso, y de los Ministros.",
+   "Los miembros del Gobierno se reúnen en Consejo de Ministros y en Pleno."
+  ],
+  "correcta": 3,
+  "lila": "Art. 1 · General / Gobierno y Administración",
+  "rojo": "3. Los miembros del Gobierno se reúnen en Consejo de Ministros y en Comisiones Delegadas del Gobierno.",
+  "exp": "Los miembros del Gobierno se reúnen en Consejo de Ministros y en Comisiones Delegadas; no «en Pleno».",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "1",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-244"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 454,
+  "v": "v54",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. Señale qué forma NO podrán revestir las decisiones del Gobierno de la Nación y de sus miembros:",
+  "opciones": [
+   "Reales Decretos del Presidente del Gobierno.",
+   "Acuerdos adoptados por el Presidente del Gobierno.",
+   "Acuerdos del Consejo de Ministros.",
+   "Acuerdos adoptados en Comisiones Delegadas del Gobierno."
+  ],
+  "correcta": 1,
+  "lila": "Art. 24 · General / Gobierno y Administración",
+  "rojo": "1. Las decisiones del Gobierno de la Nación y de sus miembros revisten las formas siguientes: a) Reales Decretos Legislativos y Reales Decretos-leyes, las decisiones que aprueban, respectivamente, las normas previstas en los artículos 82 y 86 de la Constitución. b) Reales Decretos del Presidente del Gobierno, las disposiciones y actos cuya adopción venga atribuida al Presidente. c) Reales Decretos acordados en Consejo de Ministros, las decisiones que aprueben normas reglamentarias de la competencia de éste y las resoluciones que deban adoptar dicha forma jurídica. d) Acuerdos del Consejo de Ministros, las decisiones de dicho órgano colegiado que no deban adoptar la forma de Real Decreto. e) Acuerdos adoptados en Comisiones Delegadas del Gobierno, las disposiciones y resoluciones de tales órganos colegiados. Tales acuerdos revestirán la forma de Orden del Ministro competente o del Ministro de la Presidencia, cuando la competencia corresponda a distintos Ministros. f) Órdenes Ministeriales, las disposiciones y resoluciones de los Ministros. Cuando la disposición o resolución afecte a varios Departamentos revestirá la forma de Orden del Ministro de la Presidencia, dictada a propuesta de los Ministros interesados.",
+  "exp": "Las decisiones pueden ser Reales Decretos, acuerdos del Consejo de Ministros, de Comisiones Delegadas, órdenes ministeriales, etc.; los «acuerdos adoptados por el Presidente del Gobierno» no figuran.",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "24",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-245"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 550,
+  "v": "v55",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. ¿Cómo serán las deliberaciones de la Comisión General de Secretarios de Estado y Subsecretarios?:",
+  "opciones": [
+   "Reservadas.",
+   "Secretas.",
+   "Restringidas.",
+   "Clasificados."
+  ],
+  "correcta": 0,
+  "lila": "Art. 8 · General / Gobierno y Administración",
+  "rojo": "4. Las deliberaciones de la Comisión General de Secretarios de Estado y Subsecretarios serán reservadas. En ningún caso la Comisión podrá adoptar decisiones o acuerdos por delegación del Gobierno.",
+  "exp": "Las deliberaciones de la Comisión General son reservadas.",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "8",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-246"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 1053,
+  "v": "v57",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. ¿Al control político de quién estarán sometidos todos los actos y omisiones del Gobierno?:",
+  "opciones": [
+   "Del Poder Judicial.",
+   "De las Cortes Generales.",
+   "Del Tribunal Supremo.",
+   "De los ciudadanos."
+  ],
+  "correcta": 1,
+  "lila": "Art. 29 · General / Gobierno y Administración",
+  "rojo": "2. Todos los actos y omisiones del Gobierno están sometidos al control político de las Cortes Generales.",
+  "exp": "Todos los actos y omisiones del Gobierno están sometidos al control político de las Cortes Generales.",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "29",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-247"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 1221,
+  "v": "v58",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. Las decisiones del Gobierno de la Nación y de sus miembros pueden revestir la forma de Órdenes Ministeriales, cuando sean disposiciones y resoluciones de los Ministros. Cuando la disposición o resolución afecte a varios Departamentos, ¿qué forma revestirá?:",
+  "opciones": [
+   "La forma de Real Decreto.",
+   "La forma de Orden del Ministro de la Presidencia.",
+   "La forma de Real Decreto Legislativo.",
+   "La forma de Orden Ministerial Conjunto."
+  ],
+  "correcta": 1,
+  "lila": "Art. 24 · General / Gobierno y Administración",
+  "rojo": "1. Las decisiones del Gobierno de la Nación y de sus miembros revisten las formas siguientes: a) Reales Decretos Legislativos y Reales Decretos-leyes, las decisiones que aprueban, respectivamente, las normas previstas en los artículos 82 y 86 de la Constitución. b) Reales Decretos del Presidente del Gobierno, las disposiciones y actos cuya adopción venga atribuida al Presidente. c) Reales Decretos acordados en Consejo de Ministros, las decisiones que aprueben normas reglamentarias de la competencia de éste y las resoluciones que deban adoptar dicha forma jurídica. d) Acuerdos del Consejo de Ministros, las decisiones de dicho órgano colegiado que no deban adoptar la forma de Real Decreto. e) Acuerdos adoptados en Comisiones Delegadas del Gobierno, las disposiciones y resoluciones de tales órganos colegiados. Tales acuerdos revestirán la forma de Orden del Ministro competente o del Ministro de la Presidencia, cuando la competencia corresponda a distintos Ministros. f) Órdenes Ministeriales, las disposiciones y resoluciones de los Ministros. Cuando la disposición o resolución afecte a varios Departamentos revestirá la forma de Orden del Ministro de la Presidencia, dictada a propuesta de los Ministros interesados.",
+  "exp": "Cuando la disposición afecte a varios Departamentos adopta la forma de Orden del Ministro de la Presidencia, a propuesta de los Ministros interesados.",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "24",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-248"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 1823,
+  "v": "v61",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. ¿Qué forma revestirán las disposiciones y resoluciones de los Ministros cuando afecten a varios Departamentos?:",
+  "opciones": [
+   "Orden del Ministro de la Presidencia.",
+   "Acuerdos adoptados en Comisiones Delegadas del Gobierno.",
+   "Acuerdos del Consejo de Ministros.",
+   "Real Decreto Legislativo."
+  ],
+  "correcta": 0,
+  "lila": "Art. 24 · General / Gobierno y Administración",
+  "rojo": "1. Las decisiones del Gobierno de la Nación y de sus miembros revisten las formas siguientes: a) Reales Decretos Legislativos y Reales Decretos-leyes, las decisiones que aprueban, respectivamente, las normas previstas en los artículos 82 y 86 de la Constitución. b) Reales Decretos del Presidente del Gobierno, las disposiciones y actos cuya adopción venga atribuida al Presidente. c) Reales Decretos acordados en Consejo de Ministros, las decisiones que aprueben normas reglamentarias de la competencia de éste y las resoluciones que deban adoptar dicha forma jurídica. d) Acuerdos del Consejo de Ministros, las decisiones de dicho órgano colegiado que no deban adoptar la forma de Real Decreto. e) Acuerdos adoptados en Comisiones Delegadas del Gobierno, las disposiciones y resoluciones de tales órganos colegiados. Tales acuerdos revestirán la forma de Orden del Ministro competente o del Ministro de la Presidencia, cuando la competencia corresponda a distintos Ministros. f) Órdenes Ministeriales, las disposiciones y resoluciones de los Ministros. Cuando la disposición o resolución afecte a varios Departamentos revestirá la forma de Orden del Ministro de la Presidencia, dictada a propuesta de los Ministros interesados.",
+  "exp": "Cuando afectan a varios Departamentos, las disposiciones y resoluciones revisten la forma de Orden del Ministro de la Presidencia.",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "24",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-249"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 1383,
+  "v": "v59",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. ¿Cuál de las siguientes facultades NO podrá ejercer el Presidente del Gobierno en funciones?:",
+  "opciones": [
+   "Proponer al Rey la disolución de alguna de las Cámaras, o de las Cortes Generales.",
+   "Plantear la cuestión de confianza.",
+   "Proponer al Rey la convocatoria de un referéndum consultivo.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 21 · General / Gobierno y Administración",
+  "rojo": "4. El Presidente del Gobierno en funciones no podrá ejercer las siguientes facultades: a) Proponer al Rey la disolución de alguna de las Cámaras, o de las Cortes Generales. b) Plantear la cuestión de confianza. c) Proponer al Rey la convocatoria de un referéndum consultivo.",
+  "exp": "El Presidente en funciones no puede proponer la disolución, plantear la cuestión de confianza ni proponer un referéndum; las tres están vedadas.",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "21",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-250"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 1479,
+  "v": "v60",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. El Secretariado del Gobierno, como órgano de asistencia al Ministro de la Presidencia, ¿cuál de las siguientes funciones ejercerá?:",
+  "opciones": [
+   "Los trámites relativos a la sanción y promulgación real de las leyes aprobadas por las Cortes Generales y la expedición de los Reales Decretos.",
+   "La tramitación de los actos y disposiciones que el ordenamiento jurídico atribuye a la competencia del Presidente del Gobierno.",
+   "La tramitación de los actos y disposiciones del Rey cuyo refrendo corresponde al Presidente del Gobierno.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 9 · General / Gobierno y Administración",
+  "rojo": "2. Asimismo, el Secretariado del Gobierno, como órgano de asistencia al Ministro de la Presidencia, ejercerá las siguientes funciones: a) Los trámites relativos a la sanción y promulgación real de las leyes aprobadas por las Cortes Generales y la expedición de los Reales Decretos. b) La tramitación de los actos y disposiciones del Rey cuyo refrendo corresponde al Presidente del Gobierno. c) La tramitación de los actos y disposiciones que el ordenamiento jurídico atribuye a la competencia del Presidente del Gobierno.",
+  "exp": "El Secretariado del Gobierno ejerce todas esas funciones: sanción y promulgación, actos del Rey refrendados y actos del Presidente; son correctas todas.",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "9",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-251"
+ },
+ {
+  "lote": "s12a.js",
+  "i": 1561,
+  "v": "v60",
+  "t": 12,
+  "pregunta": "Ley del Gobierno. Respecto a la convocatoria de un referéndum consultivo, señale la opción CORRECTA:",
+  "opciones": [
+   "Le corresponde al Presidente del Gobierno proponer al Rey su convocatoria, previa autorización del Congreso de los Diputados.",
+   "Le corresponde al Consejo de Ministros proponer al Rey su convocatoria, previo declaración del Presidente del Gobierno.",
+   "Le corresponde al Presidente del Gobierno proponer al Rey su convocatoria, previa autorización del Consejo de Ministros.",
+   "Le corresponde al Congreso proponer al Rey su convocatoria, previa declaración del Presidente del Gobierno."
+  ],
+  "correcta": 0,
+  "lila": "Art. 2 · General / Gobierno y Administración",
+  "rojo": "2. En todo caso, corresponde al Presidente del Gobierno: a) Representar al Gobierno. b) Establecer el programa político del Gobierno y determinar las directrices de la política interior y exterior y velar por su cumplimiento. c) Proponer al Rey, previa deliberación del Consejo de Ministros, la disolución del Congreso, del Senado o de las Cortes Generales. d) Plantear ante el Congreso de los Diputados, previa deliberación del Consejo de Ministros, la cuestión de confianza. e) Proponer al Rey la convocatoria de un referéndum consultivo, previa autorización del Congreso de los Diputados. f) Dirigir la política de defensa y ejercer respecto de las Fuerzas Armadas las funciones previstas en la legislación reguladora de la defensa nacional y de la organización militar. g) Convocar, presidir y fijar el orden del día de las reuniones del Consejo de Ministros, sin perjuicio de lo previsto en el artículo 62.g) de la Constitución. h) Refrendar, en su caso, los actos del Rey y someterle, para su sanción, las leyes y demás normas con rango de ley, de acuerdo con lo establecido en los artículos 64 y 91 de la Constitución.",
+  "exp": "El Presidente propone al Rey la convocatoria de un referéndum consultivo, previa autorización del Congreso de los Diputados.",
+  "apartado": "General / Gobierno y Administración",
+  "refs": [
+   {
+    "t": 12,
+    "art": "2",
+    "f": "ley50.txt"
+   }
+  ],
+  "id": "12-252"
+ }
+]

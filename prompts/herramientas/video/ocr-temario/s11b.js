@@ -1,0 +1,26 @@
+const SAN = '11~Los responsables de los tratamientos. b) Los encargados de los tratamientos';
+const SUB = '11~Las entidades privadas que perciban durante el período de un año ayudas o subvenciones públicas';
+module.exports = { d: [
+[552, 'B', '11~La resolución en la que se conceda o deniegue el acceso deberá notificarse', 'La resolución sobre el acceso se notifica en el plazo máximo de un mes desde la recepción de la solicitud por el órgano competente.'],
+[553, 'A', '11~Las decisiones adoptadas por las Comisiones Bilaterales de Cooperación revest', 'Las decisiones de las Comisiones Bilaterales revisten la forma de Acuerdos y son de obligado cumplimiento cuando así se prevea expresamente.'],
+[556, 'C', '11~La falta o insuficiente acreditación de la representación no impedirá', 'Se concede un plazo de diez días, o superior cuando las circunstancias lo requieran, para subsanar la representación.'],
+[557, 'B', '11~la cuantía del principal sea inferior a cincuenta euros', 'No se incorporan a los sistemas de información crediticia deudas de principal inferior a cincuenta euros.'],
+[611, 'C', SAN, 'El régimen sancionador alcanza a responsables, encargados, representantes de no establecidos en la UE, entidades de certificación y de supervisión de códigos; no al delegado de protección de datos.'],
+[958, 'B', SAN, 'El régimen sancionador alcanza a responsables, encargados, representantes de no establecidos en la UE, entidades de certificación y de supervisión de códigos; no al delegado de protección de datos.'],
+[612, 'D', '11~En el caso de que los interesados optaran por relacionarse con las Administraciones Públicas a través de medios electrónicos', 'Son admitidos la firma electrónica, el sello electrónico y cualquier otro sistema que las Administraciones consideren válido.'],
+[613, 'C', '11~Las cuestiones incidentales que se susciten en el procedimiento, incluso las que se refieran a la nulidad de actuaciones', 'Las cuestiones incidentales no suspenden la tramitación, salvo la recusación.'],
+[615, 'C', '11~Las unidades administrativas son los elementos organizativos básicos de las estructuras orgánicas', 'Las unidades administrativas son los elementos organizativos básicos de las estructuras orgánicas.'],
+[616, 'D', '11~Esta Ley tiene por objeto ampliar y reforzar la transparencia de la actividad pública', 'La ley tiene por objeto ampliar y reforzar la transparencia, regular y garantizar el derecho de acceso y establecer las obligaciones de buen gobierno; son correctas todas.'],
+[719, 'B', SUB, 'La publicidad activa alcanza a quien reciba ayudas superiores a 100.000 euros o cuando sean al menos el 40 % de sus ingresos, siempre que lleguen a 5.000 euros.'],
+[879, 'C', SUB, 'La publicidad activa alcanza a quien reciba ayudas superiores a 100.000 euros o cuando sean al menos el 40 % de sus ingresos, siempre que lleguen a 5.000 euros.'],
+[721, 'A', '11~Los órganos administrativos podrán dirigir las actividades de sus órganos jerárquicamente dependientes mediante instrucciones y órdenes de servicio', 'Las instrucciones se publican cuando una disposición lo establezca, por razón de los destinatarios o de sus efectos; «lo establezca la autoridad que las emite» no figura.'],
+[722, 'A', '11~Cuando la notificación se practique en el domicilio del interesado, de no hallarse presente éste', 'Puede hacerse cargo de la notificación cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad.'],
+[793, 'C', '11~La realización de actividades de carácter material o técnico de la competencia de los órganos administrativos', 'Encargar actividades de carácter material o técnico a otro órgano por razones de eficacia es una encomienda de gestión.'],
+[794, 'A', '11~Los Delegados del Gobierno representan al Gobierno de la Nación en el territorio', 'Los Delegados dependen orgánicamente del Ministerio competente en Administraciones territoriales y funcionalmente del Ministerio por razón de la materia; la opción altera esa dependencia.'],
+[795, 'B', '11~El incumplimiento reiterado de las obligaciones de publicidad activa', 'El incumplimiento reiterado de la publicidad activa es infracción grave a efectos disciplinarios.'],
+[874, 'B', '11~El responsable del tratamiento estará obligado a bloquear los datos cuando proceda', 'Al rectificar o suprimir datos, el responsable está obligado a bloquearlos.'],
+[875, 'A', '11~En los casos en que proceda la comparecencia, la correspondiente citación hará constar', 'La citación debe indicar lugar, fecha, hora, medios disponibles, objeto de la comparecencia y efectos de no atenderla.'],
+[876, 'A', '11~La Administración podrá convalidar los actos anulables', 'La Administración puede convalidar los actos anulables, no los nulos.'],
+[877, 'A', '11~Son motivos de abstención los siguientes', 'Es motivo de abstención tener vínculo matrimonial o situación asimilable o parentesco hasta el cuarto grado de consanguinidad o segundo de afinidad con un interesado; las otras opciones alteran la amistad, el testigo o los años de servicios.'],
+[878, 'B', '11~Los convenios se perfeccionan por la prestación del consentimiento de las partes', 'Los convenios se perfeccionan por la prestación del consentimiento de las partes.'],
+] };

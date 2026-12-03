@@ -1,0 +1,548 @@
+[
+ {
+  "lote": "s11b.js",
+  "i": 552,
+  "v": "v55",
+  "t": 11,
+  "pregunta": "Ley de transparencia, acceso a la información pública y buen gobierno. Régimen de impugnaciones. Ejercicio del derecho de acceso a la información pública. ¿En qué plazo máximo deberá notificarse al solicitante y a los terceros afectados que a lo hayan solicitado la resolución en la que se conceda o se deniegue el acceso?:",
+  "opciones": [
+   "En el plazo máximo de quince días desde la recepción de la solicitud por el órgano competente para resolver.",
+   "En el plazo máximo de un mes desde la recepción de la solicitud por el órgano competente para resolver.",
+   "En el plazo máximo de tres meses desde la recepción de la solicitud por el órgano competente para resolver.",
+   "En el plazo máximo de seis meses desde la recepción de lo solicitud por el órgano competente para resolver."
+  ],
+  "correcta": 1,
+  "lila": "Art. 20 · Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "rojo": "1. La resolución en la que se conceda o deniegue el acceso deberá notificarse al solicitante y a los terceros afectados que así lo hayan solicitado en el plazo máximo de un mes desde la recepción de la solicitud por el órgano competente para resolver. Este plazo podrá ampliarse por otro mes en el caso de que el volumen o la complejidad de la información que se solicita así lo hagan necesario y previa notificación al solicitante.",
+  "exp": "La resolución sobre el acceso se notifica en el plazo máximo de un mes desde la recepción de la solicitud por el órgano competente.",
+  "apartado": "Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "refs": [
+   {
+    "t": 11,
+    "art": "20",
+    "f": "4-l19.txt"
+   }
+  ],
+  "id": "11-603"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 553,
+  "v": "v55",
+  "t": 11,
+  "pregunta": "Ley de Régimen Jurídico del Sector Público. ¿Qué forma revestirán las decisiones adoptadas por las Comisiones Bilaterales de Cooperación?:",
+  "opciones": [
+   "De Acuerdos y serán de obligado cumplimiento, cuando así se prevea expresamente, para las dos Administraciones que lo suscriban.",
+   "De Recomendaciones y no serán de obligado cumplimiento, salvo cuando se prevea expresamente, para las dos Administraciones que lo suscriban.",
+   "De Recomendaciones y serán de obligado cumplimiento, cuando así se prevea expresamente, para las dos Administraciones que lo suscriban.",
+   "De Acuerdos y serán de Obligado cumplimiento, salvo cuando se prevea expresamente lo contrario, para las dos Administraciones que lo suscriban."
+  ],
+  "correcta": 0,
+  "lila": "Art. 153 · Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "rojo": "4. Las decisiones adoptadas por las Comisiones Bilaterales de Cooperación revestirán la forma de Acuerdos y serán de obligado cumplimiento, cuando así se prevea expresamente, para las dos Administraciones que lo suscriban y en ese caso serán exigibles conforme a lo establecido en la Ley 29/1998, de 13 de julio. El acuerdo será certificado en acta.",
+  "exp": "Las decisiones de las Comisiones Bilaterales revisten la forma de Acuerdos y son de obligado cumplimiento cuando así se prevea expresamente.",
+  "apartado": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "refs": [
+   {
+    "t": 11,
+    "art": "153",
+    "f": "3-l40.txt"
+   }
+  ],
+  "id": "11-604"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 556,
+  "v": "v55",
+  "t": 11,
+  "pregunta": "Ley del Procedimiento Administrativo común de las Administraciones Públicas. La falta o insuficiente acreditación de la representación no impedirá que Se tenga por realizado el acto de que Se trate, Siempre que Se aporte aquélla 0 Se Subsane i defecto. ¿dentro de qué plazo?:",
+  "opciones": [
+   "Del plazo de quince días, o de un plazo superior cuando las circunstancias del caso así lo requieran.",
+   "Del plazo de diez días, o de un plazo superior o inferior cuando las circunstancias del caso así lo requieran.",
+   "Del plazo de diez días, o de un plazo superior cuando las circunstancias del caso así lo requieran.",
+   "Del plazo de quince días, o de un plazo superior o inferior cuando las circunstancias del caso así lo requieran."
+  ],
+  "correcta": 2,
+  "lila": "Art. 5 · Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "rojo": "6. La falta o insuficiente acreditación de la representación no impedirá que se tenga por realizado el acto de que se trate, siempre que se aporte aquélla o se subsane el defecto dentro del plazo de diez días que deberá conceder al efecto el órgano administrativo, o de un plazo superior cuando las circunstancias del caso así lo requieran.",
+  "exp": "Se concede un plazo de diez días, o superior cuando las circunstancias lo requieran, para subsanar la representación.",
+  "apartado": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "refs": [
+   {
+    "t": 11,
+    "art": "5",
+    "f": "2-l39.txt"
+   }
+  ],
+  "id": "11-605"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 611,
+  "v": "v55",
+  "t": 11,
+  "pregunta": "Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales. ¿A quién NO será de aplicación el régimen sancionador establecido en la presente Ley?:",
+  "opciones": [
+   "A los representantes de los responsables o encargados de los tratamientos no establecidos en el territorio de la Unión Europea.",
+   "A las entidades de certificación.",
+   "Al delegado de protección de datos.",
+   "A las entidades acreditadas de supervisión de los códigos de conducta."
+  ],
+  "correcta": 2,
+  "lila": "Art. 70 · Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+  "rojo": "1. Están sujetos al régimen sancionador establecido en el Reglamento (UE) 2016/679 y en la presente ley orgánica: a) Los responsables de los tratamientos. b) Los encargados de los tratamientos. c) Los representantes de los responsables o encargados de los tratamientos no establecidos en el territorio de la Unión Europea. d) Las entidades de certificación. e) Las entidades acreditadas de supervisión de los códigos de conducta.",
+  "exp": "El régimen sancionador alcanza a responsables, encargados, representantes de no establecidos en la UE, entidades de certificación y de supervisión de códigos; no al delegado de protección de datos.",
+  "apartado": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+  "refs": [
+   {
+    "t": 11,
+    "art": "70",
+    "f": "1-lo3.txt"
+   }
+  ],
+  "id": "11-606"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 958,
+  "v": "v57",
+  "t": 11,
+  "pregunta": "Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales. ¿A quién NO será de aplicación el régimen sancionador establecido en cl Título IX de la presente ley?:",
+  "opciones": [
+   "A las entidades de certificación.",
+   "Al delegado de protección de datos.",
+   "A los representantes de los responsables o encargados de los tratamientos no establecidos en el territorio de la Unión Europea.",
+   "A los entidades acreditadas de supervisión de los códigos de conducta."
+  ],
+  "correcta": 1,
+  "lila": "Art. 70 · Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+  "rojo": "1. Están sujetos al régimen sancionador establecido en el Reglamento (UE) 2016/679 y en la presente ley orgánica: a) Los responsables de los tratamientos. b) Los encargados de los tratamientos. c) Los representantes de los responsables o encargados de los tratamientos no establecidos en el territorio de la Unión Europea. d) Las entidades de certificación. e) Las entidades acreditadas de supervisión de los códigos de conducta.",
+  "exp": "El régimen sancionador alcanza a responsables, encargados, representantes de no establecidos en la UE, entidades de certificación y de supervisión de códigos; no al delegado de protección de datos.",
+  "apartado": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+  "refs": [
+   {
+    "t": 11,
+    "art": "70",
+    "f": "1-lo3.txt"
+   }
+  ],
+  "id": "11-607"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 612,
+  "v": "v55",
+  "t": 11,
+  "pregunta": "Ley del Procedimiento Administrativo común de las Administraciones Públicas. En el caso de que los interesados optaran por relacionarse con las Administraciones Públicas a través de medios electrónicos, ¿Cuál de los Siguientes instrumentos N podrá ser considerado válido a efectos de firma?:",
+  "opciones": [
+   "Sistemas de firma electrónica cualificada y avanzada.",
+   "Sistemas de sello electrónico cualificada y de sello electrónico avanzado.",
+   "Sistemas de clave concertada.",
+   "Cualquier sistema que las Administraciones públicas consideren válido."
+  ],
+  "correcta": 3,
+  "lila": "Art. 10 · Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "rojo": "2. En el caso de que los interesados optaran por relacionarse con las Administraciones Públicas a través de medios electrónicos, se considerarán válidos a efectos de firma: a) Sistemas de firma electrónica cualificada y avanzada basados en certificados electrónicos cualificados de firma electrónica expedidos por prestadores incluidos en la ‘‘Lista de confianza de prestadores de servicios de certificación’’. b) Sistemas de sello electrónico cualificado y de sello electrónico avanzado basados en certificados electrónicos cualificados de sello electrónico expedidos por prestador incluido en la ‘‘Lista de confianza de prestadores de servicios de certificación’’. c) Cualquier otro sistema que las Administraciones públicas consideren válido en los términos y condiciones que se establezca, siempre que cuenten con un registro previo como usuario que permita garantizar su identidad y previa comunicación a la Secretaría General de Administración Digital del Ministerio de Asuntos Económicos y Transformación Digital. Esta comunicación vendrá acompañada de una declaración responsable de que se cumple con todos los requisitos establecidos en la normativa vigente. De forma previa a la eficacia jurídica del sistema, habrán de transcurrir dos meses desde dicha comunicación, durante los cuales el órgano estatal competente por motivos de seguridad pública podrá acudir a la vía jurisdiccional, previo informe vinculante de la Secretaría de Estado de Seguridad, que deberá emitir en el plazo de diez días desde su solicitud. Las Administraciones Públicas deberán garantizar que la utilización de uno de los sistemas previstos en las letras a) y b) sea posible para todos los procedimientos en todos sus trámites, aun cuando adicionalmente se permita alguno de los previstos al amparo de lo dispuesto en la letra c).",
+  "exp": "Son admitidos la firma electrónica, el sello electrónico y cualquier otro sistema que las Administraciones consideren válido.",
+  "apartado": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "refs": [
+   {
+    "t": 11,
+    "art": "10",
+    "f": "2-l39.txt"
+   }
+  ],
+  "id": "11-608"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 613,
+  "v": "v55",
+  "t": 11,
+  "pregunta": "Ley del Procedimiento Administrativo común de las Administraciones Públicas. Las cuestiones incidentales que se susciten en el procedimiento, incluso las que se refieran a la nulidad de actuaciones:",
+  "opciones": [
+   "Suspenderán la tramitación del mismo, salvo la recusación.",
+   "Suspenderán la tramitación del mismo, incluida la recusación.",
+   "No suspenderán la tramitación del mismo, salvo la recusación.",
+   "No suspenderán la tramitación del mismo, incluida la recusación."
+  ],
+  "correcta": 2,
+  "lila": "Art. 74 · Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "rojo": "Cuestiones incidentales. Las cuestiones incidentales que se susciten en el procedimiento, incluso las que se refieran a la nulidad de actuaciones, no suspenderán la tramitación del mismo, salvo la recusación.",
+  "exp": "Las cuestiones incidentales no suspenden la tramitación, salvo la recusación.",
+  "apartado": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "refs": [
+   {
+    "t": 11,
+    "art": "74",
+    "f": "2-l39.txt"
+   }
+  ],
+  "id": "11-609"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 615,
+  "v": "v55",
+  "t": 11,
+  "pregunta": "Ley de Régimen Jurídico del Sector Público. Organización administrativa. ¿Cuáles son los elementos organizativos básicos de las estructuras orgánicas?:",
+  "opciones": [
+   "Los puestos de trabajo.",
+   "Las dotaciones de plantilla.",
+   "Las unidades administrativas.",
+   "Los catálogos de puestos de trabajo."
+  ],
+  "correcta": 2,
+  "lila": "Art. 56 · Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "rojo": "1. Las unidades administrativas son los elementos organizativos básicos de las estructuras orgánicas. Las unidades comprenden puestos de trabajo o dotaciones de plantilla vinculados funcionalmente por razón de sus cometidos y orgánicamente por una jefatura común. Pueden existir unidades administrativas complejas, que agrupen dos o más unidades menores.",
+  "exp": "Las unidades administrativas son los elementos organizativos básicos de las estructuras orgánicas.",
+  "apartado": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "refs": [
+   {
+    "t": 11,
+    "art": "56",
+    "f": "3-l40.txt"
+   }
+  ],
+  "id": "11-610"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 616,
+  "v": "v55",
+  "t": 11,
+  "pregunta": "Ley de transparencia, acceso a la información pública y buen gobierno. Régimen de impugnaciones. ¿Qué objeto tiene la presente ley?:",
+  "opciones": [
+   "Ampliar y reforzar la transparencia de la actividad pública.",
+   "Regular y garantizar el derecho de acceso a la información relativa a la actividad pública.",
+   "Establecer las obligaciones de buen gobierno que deben cumplir los responsables públicos así como las consecuencias derivadas de su incumplimiento.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 1 · Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "rojo": "Objeto. Esta Ley tiene por objeto ampliar y reforzar la transparencia de la actividad pública, regular y garantizar el derecho de acceso a la información relativa a aquella actividad y establecer las obligaciones de buen gobierno que deben cumplir los responsables públicos así como las consecuencias derivadas de su incumplimiento.",
+  "exp": "La ley tiene por objeto ampliar y reforzar la transparencia, regular y garantizar el derecho de acceso y establecer las obligaciones de buen gobierno; son correctas todas.",
+  "apartado": "Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "refs": [
+   {
+    "t": 11,
+    "art": "1",
+    "f": "4-l19.txt"
+   }
+  ],
+  "id": "11-611"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 719,
+  "v": "v56",
+  "t": 11,
+  "pregunta": "Ley de transparencia, acceso a la información pública y buen gobierno. Las disposiciones del Capítulo II (Publicidad activa) de la presente ley serán aplicables a unas entidades privadas determinadas. Señale la entidad privada a la cual le es aplicable:",
+  "opciones": [
+   "Las que perciban durante el período de un año ayudas o subvenciones públicas por cuantía de 100.000 euros.",
+   "Las que perciban 5.000 euros anuales de ayuda o subvención pública, cuando ésta sea un 40% de sus ingresos.",
+   "Las que perciban 10.000 euros anuales de ayuda o subvención pública, cuando ésta sea un 35% de sus ingresos.",
+   "Las que perciban durante el período de un año ayudas o subvenciones públicas por cuantía de 50.000 euros."
+  ],
+  "correcta": 1,
+  "lila": "Art. 3 · Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "rojo": "Otros sujetos obligados. Las disposiciones del capítulo II de este título serán también aplicables a: a) Los partidos políticos, organizaciones sindicales y organizaciones empresariales. b) Las entidades privadas que perciban durante el período de un año ayudas o subvenciones públicas en una cuantía superior a 100.000 euros o cuando al menos el 40 % del total de sus ingresos anuales tengan carácter de ayuda o subvención pública, siempre que alcancen como mínimo la cantidad de 5.000 euros.",
+  "exp": "La publicidad activa alcanza a quien reciba ayudas superiores a 100.000 euros o cuando sean al menos el 40 % de sus ingresos, siempre que lleguen a 5.000 euros.",
+  "apartado": "Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "refs": [
+   {
+    "t": 11,
+    "art": "3",
+    "f": "4-l19.txt"
+   }
+  ],
+  "id": "11-612"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 879,
+  "v": "v57",
+  "t": 11,
+  "pregunta": "Ley de transparencia, acceso a la información pública y buen gobierno. ¿A cuál de las siguientes entidades privadas le es de aplicación las disposiciones del Capítulo II (Publicidad activa)?:",
+  "opciones": [
+   "A la que perciba durante el período de un año ayudas o subvenciones públicas en una cuantía de 90.000C.",
+   "A la que perciba durante el período de un año ayudas o subvenciones públicas en una cuantía de 10.000C. cuando esa ayuda o subvención corresponda con el 35% del total de sus ingresos anuales.",
+   "A la que perciba durante el período de un año ayudas o subvenciones públicas en una cuantía de 5.000C. cuando esa ayuda o subvención corresponda con el 40% del total de sus ingresos anuales.",
+   "A la que perciba durante el período de un año ayudas o subvenciones públicas en una cuantía de 65.000C, cuando esa ayuda o subvención corresponda con el 25% del total de sus ingresos anuales."
+  ],
+  "correcta": 2,
+  "lila": "Art. 3 · Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "rojo": "Otros sujetos obligados. Las disposiciones del capítulo II de este título serán también aplicables a: a) Los partidos políticos, organizaciones sindicales y organizaciones empresariales. b) Las entidades privadas que perciban durante el período de un año ayudas o subvenciones públicas en una cuantía superior a 100.000 euros o cuando al menos el 40 % del total de sus ingresos anuales tengan carácter de ayuda o subvención pública, siempre que alcancen como mínimo la cantidad de 5.000 euros.",
+  "exp": "La publicidad activa alcanza a quien reciba ayudas superiores a 100.000 euros o cuando sean al menos el 40 % de sus ingresos, siempre que lleguen a 5.000 euros.",
+  "apartado": "Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "refs": [
+   {
+    "t": 11,
+    "art": "3",
+    "f": "4-l19.txt"
+   }
+  ],
+  "id": "11-613"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 721,
+  "v": "v56",
+  "t": 11,
+  "pregunta": "Ley de Régimen Jurídico del Sector Público. Los órganos administrativos podrán dirigir las actividades de SuS órganos jerárquicamente dependientes mediante instrucciones y órdenes de servicio. Las instrucciones y órdenes de servicio Se publicarán en el boletín oficial que corresponda en una serie de casos. En referencia a lo anteriormente citado, señale el caso INCORRECTO:",
+  "opciones": [
+   "Cuando así lo establezca la autoridad que las emite, valorando el interés a la causa pública.",
+   "Cuando se estime conveniente por razón de los destinatarios.",
+   "Cuando una disposición específica así lo establezca.",
+   "Cuando se estime conveniente por razón de los efectos que puedan producirse."
+  ],
+  "correcta": 0,
+  "lila": "Art. 6 · Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "rojo": "1. Los órganos administrativos podrán dirigir las actividades de sus órganos jerárquicamente dependientes mediante instrucciones y órdenes de servicio. Cuando una disposición específica así lo establezca, o se estime conveniente por razón de los destinatarios o de los efectos que puedan producirse, las instrucciones y órdenes de servicio se publicarán en el boletín oficial que corresponda, sin perjuicio de su difusión de acuerdo con lo previsto en la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno.",
+  "exp": "Las instrucciones se publican cuando una disposición lo establezca, por razón de los destinatarios o de sus efectos; «lo establezca la autoridad que las emite» no figura.",
+  "apartado": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "refs": [
+   {
+    "t": 11,
+    "art": "6",
+    "f": "3-l40.txt"
+   }
+  ],
+  "id": "11-614"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 722,
+  "v": "v56",
+  "t": 11,
+  "pregunta": "Ley del Procedimiento Administrativo común de las Administraciones Públicas. Práctica de las notificaciones en papel. Cuando la notificación se practique en el domicilio del interesado, de no hallarse presente éste en el momento de entregarse notificación, ¿quién podrá hacerse cargo de la misma?:",
+  "opciones": [
+   "Cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad.",
+   "Cualquier persona familiar del interesado mayor de catorce años que haga mostrar su identidad.",
+   "Cualquier persona familiar del interesado mayor de dieciséis años que haga mostrar su identidad.",
+   "Cualquier persona mayor de dieciséis años que haga constar su identidad."
+  ],
+  "correcta": 0,
+  "lila": "Art. 42 · Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "rojo": "2. Cuando la notificación se practique en el domicilio del interesado, de no hallarse presente éste en el momento de entregarse la notificación, podrá hacerse cargo de la misma cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad. Si nadie se hiciera cargo de la notificación, se hará constar esta circunstancia en el expediente, junto con el día y la hora en que se intentó la notificación, intento que se repetirá por una sola vez y en una hora distinta dentro de los tres días siguientes. En caso de que el primer intento de notificación se haya realizado antes de las quince horas, el segundo intento deberá realizarse después de las quince horas y viceversa, dejando en todo caso al menos un margen de diferencia de tres horas entre ambos intentos de notificación. Si el segundo intento también resultara infructuoso, se procederá en la forma prevista en el artículo 44.",
+  "exp": "Puede hacerse cargo de la notificación cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad.",
+  "apartado": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "refs": [
+   {
+    "t": 11,
+    "art": "42",
+    "f": "2-l39.txt"
+   }
+  ],
+  "id": "11-615"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 793,
+  "v": "v56",
+  "t": 11,
+  "pregunta": "Ley de Régimen Jurídico del Sector Público. ¿Qué técnica de derecho administrativo es aplicada cuando un órgano administrativo encarga a Otro órgano la realización de actividades de carácter material, por razones de eficacia?:",
+  "opciones": [
+   "Avocación.",
+   "Delegación de competencias.",
+   "Encomienda de gestión.",
+   "Suplencia."
+  ],
+  "correcta": 2,
+  "lila": "Art. 11 · Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "rojo": "1. La realización de actividades de carácter material o técnico de la competencia de los órganos administrativos o de las Entidades de Derecho Público podrá ser encomendada a otros órganos o Entidades de Derecho Público de la misma o de distinta Administración, siempre que entre sus competencias estén esas actividades, por razones de eficacia o cuando no se posean los medios técnicos idóneos para su desempeño. Las encomiendas de gestión no podrán tener por objeto prestaciones propias de los contratos regulados en la legislación de contratos del sector público. En tal caso, su naturaleza y régimen jurídico se ajustará a lo previsto en ésta.",
+  "exp": "Encargar actividades de carácter material o técnico a otro órgano por razones de eficacia es una encomienda de gestión.",
+  "apartado": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "refs": [
+   {
+    "t": 11,
+    "art": "11",
+    "f": "3-l40.txt"
+   }
+  ],
+  "id": "11-616"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 794,
+  "v": "v56",
+  "t": 11,
+  "pregunta": "Ley de Régimen Jurídico del Sector Público. Relaciones electrónicas entre las Administraciones. Los Delegados del Gobierno en las Comunidades Autónomas. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Dependerá funcionalmente del Presidente del Gobierno y orgánicamente del Ministerio competente por razón de la materia.",
+   "Los Delegados del Gobierno representan al Gobierno de la Nación en el territorio de la respectiva Comunidad Autónoma, sin perjuicio de la representación ordinaria del Estado en las mismas a través de sus respectivos Presidentes.",
+   "En las Comunidades Autónomas uniprovinciales en las que no exista Subdelegado, en caso de ausencia del titular de la Delegación del Gobierno, la suplencia corresponderá al Secretario General.",
+   "LOS Delegados del Gobierno serán nombrados y separados por Real Decreto del Consejo de Ministros, a propuesta del Presidente del Gobierno."
+  ],
+  "correcta": 0,
+  "lila": "Art. 72 · Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "rojo": "1. Los Delegados del Gobierno representan al Gobierno de la Nación en el territorio de la respectiva Comunidad Autónoma, sin perjuicio de la representación ordinaria del Estado en las mismas a través de sus respectivos Presidentes.",
+  "exp": "Los Delegados dependen orgánicamente del Ministerio competente en Administraciones territoriales y funcionalmente del Ministerio por razón de la materia; la opción altera esa dependencia.",
+  "apartado": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "refs": [
+   {
+    "t": 11,
+    "art": "72",
+    "f": "3-l40.txt"
+   }
+  ],
+  "id": "11-617"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 795,
+  "v": "v56",
+  "t": 11,
+  "pregunta": "Ley de transparencia, acceso a la información pública y buen gobiemo. Transparencia de la actividad pública. Publicidad activa. ¿Qué consideración tendrá el incumplimiento reiterado de las obligaciones de publicidad activa?:",
+  "opciones": [
+   "De infracción muy grave a los efectos de aplicación a sus responsables del régimen disciplinario previsto en la correspondiente normativa reguladora.",
+   "De infracción grave a los efectos de aplicación a sus responsables del régimen disciplinario previsto en la correspondiente normativa reguladora.",
+   "De infracción menos grave a los efectos de aplicación a sus responsables del régimen disciplinario previsto en lo correspondiente normativa reguladora.",
+   "La conducta descrita en el enunciado no constituye infracción administrativa."
+  ],
+  "correcta": 1,
+  "lila": "Art. 9 · Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "rojo": "3. El incumplimiento reiterado de las obligaciones de publicidad activa reguladas en este capítulo tendrá la consideración de infracción grave a los efectos de aplicación a sus responsables del régimen disciplinario previsto en la correspondiente normativa reguladora.",
+  "exp": "El incumplimiento reiterado de la publicidad activa es infracción grave a efectos disciplinarios.",
+  "apartado": "Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "refs": [
+   {
+    "t": 11,
+    "art": "9",
+    "f": "4-l19.txt"
+   }
+  ],
+  "id": "11-618"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 874,
+  "v": "v57",
+  "t": 11,
+  "pregunta": "Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales. Cuando proceda a la rectificación o supresión de los datos, ¿a qué estará obligado el responsable del tratamiento?:",
+  "opciones": [
+   "A informar de ello.",
+   "Al bloqueo de los datos.",
+   "A la conservación de los datos.",
+   "Al registro de los datos."
+  ],
+  "correcta": 1,
+  "lila": "Art. 32 · Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+  "rojo": "1. El responsable del tratamiento estará obligado a bloquear los datos cuando proceda a su rectificación o supresión.",
+  "exp": "Al rectificar o suprimir datos, el responsable está obligado a bloquearlos.",
+  "apartado": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+  "refs": [
+   {
+    "t": 11,
+    "art": "32",
+    "f": "1-lo3.txt"
+   }
+  ],
+  "id": "11-619"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 875,
+  "v": "v57",
+  "t": 11,
+  "pregunta": "Ley del Procedimiento Administrativo común de las Administraciones Públicas. Respecto a la comparecencia de las personas, señale la opción CORRECTA:",
+  "opciones": [
+   "En los casos en que proceda la comparecencia, la correspondiente citación hará constar expresamente el lugar, fecha, hora, los medios disponibles y Objeto de la comparecencia, así como los efectos de no atenderla.",
+   "La comparecencia de las personas será obligatoria, salvo que así se determine por Ley.",
+   "Las Administraciones Públicas deben entregar al interesado certificación acreditativa de la comparecencia.",
+   "La comparecencia de las personas ante las oficinas públicas, ya sea presencialmente o por medios electrónicos, sólo será obligatoria cuando así esté previsto por la respectiva Administración."
+  ],
+  "correcta": 0,
+  "lila": "Art. 19 · Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "rojo": "2. En los casos en que proceda la comparecencia, la correspondiente citación hará constar expresamente el lugar, fecha, hora, los medios disponibles y objeto de la comparecencia, así como los efectos de no atenderla.",
+  "exp": "La citación debe indicar lugar, fecha, hora, medios disponibles, objeto de la comparecencia y efectos de no atenderla.",
+  "apartado": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "refs": [
+   {
+    "t": 11,
+    "art": "19",
+    "f": "2-l39.txt"
+   }
+  ],
+  "id": "11-620"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 876,
+  "v": "v57",
+  "t": 11,
+  "pregunta": "Ley del Procedimiento Administrativo común de las Administraciones Públicas. Respecto a la nulidad y anulabilidad, señale la opción INCORRECTA:",
+  "opciones": [
+   "La Administración podrá convalidar los actos nulos o anulables, subsanando los vicios de que adolezcan.",
+   "Los actos nulos o anulables que, sin embargo, contengan los elementos constitutivos de otro distinto producirán los efectos de éste.",
+   "Son anulables los actos de la Administración que incurran en cualquier infracción del ordenamiento jurídico, incluso la desviación de poder.",
+   "La nulidad o anulabilidad de un acto no implicará la de los sucesivos en el procedimiento que sean independientes del primero."
+  ],
+  "correcta": 0,
+  "lila": "Art. 52 · Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "rojo": "1. La Administración podrá convalidar los actos anulables, subsanando los vicios de que adolezcan.",
+  "exp": "La Administración puede convalidar los actos anulables, no los nulos.",
+  "apartado": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "refs": [
+   {
+    "t": 11,
+    "art": "52",
+    "f": "2-l39.txt"
+   }
+  ],
+  "id": "11-621"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 877,
+  "v": "v57",
+  "t": 11,
+  "pregunta": "Ley de Régimen Jurídico del Sector Público. ¿Cuál de los siguientes es un motivo de abstención?:",
+  "opciones": [
+   "Tener un vínculo matrimonial o situación de hecho asimilable y el parentesco de consanguinidad dentro del cuarto grado o de afinidad dentro del segundo, con cualquiera de los interesados.",
+   "Tener amistad o enemistad con alguno de los interesados.",
+   "Haber intervenido como perito o asesor en el procedimiento de que se trate.",
+   "Haberle prestado en los tres últimos años servicios profesionales de cualquier tipo y en cualquier circunstancia o lugar con cualquier persona natural o jurídica interesada directamente en el asunto."
+  ],
+  "correcta": 0,
+  "lila": "Art. 23 · Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "rojo": "2. Son motivos de abstención los siguientes: a) Tener interés personal en el asunto de que se trate o en otro en cuya resolución pudiera influir la de aquél; ser administrador de sociedad o entidad interesada, o tener cuestión litigiosa pendiente con algún interesado. b) Tener un vínculo matrimonial o situación de hecho asimilable y el parentesco de consanguinidad dentro del cuarto grado o de afinidad dentro del segundo, con cualquiera de los interesados, con los administradores de entidades o sociedades interesadas y también con los asesores, representantes legales o mandatarios que intervengan en el procedimiento, así como compartir despacho profesional o estar asociado con éstos para el asesoramiento, la representación o el mandato. c) Tener amistad íntima o enemistad manifiesta con alguna de las personas mencionadas en el apartado anterior. d) Haber intervenido como perito o como testigo en el procedimiento de que se trate. e) Tener relación de servicio con persona natural o jurídica interesada directamente en el asunto, o haberle prestado en los dos últimos años servicios profesionales de cualquier tipo y en cualquier circunstancia o lugar.",
+  "exp": "Es motivo de abstención tener vínculo matrimonial o situación asimilable o parentesco hasta el cuarto grado de consanguinidad o segundo de afinidad con un interesado; las otras opciones alteran la amistad, el testigo o los años de servicios.",
+  "apartado": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "refs": [
+   {
+    "t": 11,
+    "art": "23",
+    "f": "3-l40.txt"
+   }
+  ],
+  "id": "11-622"
+ },
+ {
+  "lote": "s11b.js",
+  "i": 878,
+  "v": "v57",
+  "t": 11,
+  "pregunta": "Ley de Régimen Jurídico del Sector Público. Respecto de los convenios, señale la opción CORRECTA:",
+  "opciones": [
+   "Las Administraciones Públicas podrán suscribir convenios con sujetos de derecho público y privado, cediéndose la titularidad de la competencia.",
+   "Los convenios se perfeccionan por la prestación del consentimiento de las partes.",
+   "Son causas de resolución de los convenios el acuerdo mayoritario de todos los firmantes.",
+   "Son causas de resolución de los convenios la decisión administrativa declaratoria de la nulidad del convenio."
+  ],
+  "correcta": 1,
+  "lila": "Art. 48 · Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "rojo": "8. Los convenios se perfeccionan por la prestación del consentimiento de las partes. Los convenios suscritos por la Administración General del Estado o alguno de sus organismos públicos o entidades de derecho público vinculados o dependientes resultarán eficaces una vez inscritos, en el plazo de 5 días hábiles desde su formalización, en el Registro Electrónico estatal de Órganos e Instrumentos de Cooperación del sector público estatal, al que se refiere la disposición adicional séptima. Asimismo, serán publicados en el plazo de 10 días hábiles desde su formalización en el «Boletín Oficial del Estado», sin perjuicio de su publicación facultativa en el boletín oficial de la comunidad autónoma o de la provincia que corresponda a la otra administración firmante. 9. Las normas del presente Capítulo no serán de aplicación a las encomiendas de gestión y los acuerdos de terminación convencional de los procedimientos administrativos.",
+  "exp": "Los convenios se perfeccionan por la prestación del consentimiento de las partes.",
+  "apartado": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "refs": [
+   {
+    "t": 11,
+    "art": "48",
+    "f": "3-l40.txt"
+   }
+  ],
+  "id": "11-623"
+ }
+]

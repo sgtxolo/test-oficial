@@ -1,0 +1,28 @@
+[
+ {
+  "lote": "s14a.js",
+  "i": 43,
+  "v": "v50",
+  "t": 14,
+  "pregunta": "Ley Orgánica del Defensor del Pueblo. Toda queja se presentará firmada por el interesado, con indicación de su nombre, apellidos y domicilio, en escrito razonado en papel común y en el plazo máximo de contado a partir del momento en que tuviera conocimiento de los hechos Objeto de la misma:",
+  "opciones": [
+   "Un mes.",
+   "Tres meses.",
+   "Seis meses.",
+   "Un año."
+  ],
+  "correcta": 3,
+  "lila": "Art. 15 · Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "rojo": "Uno. Toda queja se presentará firmada por el interesado, con indicación de su nombre, apellidos y domicilio, en escrito razonado en papel común y en el plazo máximo de un año, contado a partir del momento en que tuviera conocimiento de los hechos objeto de la misma.",
+  "exp": "La queja se presenta en el plazo máximo de un año, contado desde que se tuvo conocimiento de los hechos.",
+  "apartado": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+  "refs": [
+   {
+    "t": 14,
+    "art": "15",
+    "f": "temario.txt"
+   }
+  ],
+  "id": "14-364"
+ }
+]
