@@ -8964,5 +8964,4373 @@
   "a": 2,
   "fb": "Respuesta correcta: <b>C</b>. Carné de conducir = <b>driving licence</b>.",
   "fuente": "SERAS2611_100"
+ },
+ {
+  "qid": "FM610",
+  "t": 37,
+  "stem": "British people love visiting the Balearic Islands, ... the weather is warm and sunny.",
+  "opts": [
+   "that",
+   "when",
+   "whose",
+   "where"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Los británicos aman visitar las Baleares, donde el tiempo es cálido y soleado. Lugar (Islands) + sujeto nuevo → <b>where</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM611",
+  "t": 37,
+  "stem": "We live in a world ... is changing all the time.",
+  "opts": [
+   "what",
+   "who",
+   "that",
+   "when"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Vivimos en un mundo que cambia todo el tiempo. Antecedente cosa y sujeto de la subordinada → <b>that</b> (what no lleva antecedente).",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM612",
+  "t": 37,
+  "stem": "The sales manager, ________ we have called several times, is a kind and helpful person.",
+  "opts": [
+   "that",
+   "whom",
+   "to whom",
+   "which"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. El director de ventas, a quien hemos llamado varias veces… Oración explicativa (con comas) de persona y objeto → <b>whom</b>; <i>that</i> no se usa tras coma.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM613",
+  "t": 37,
+  "stem": "The book ________ the film is based became a best-seller right after it was published.",
+  "opts": [
+   "in which",
+   "whose",
+   "when",
+   "on which"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. El libro en el que se basa la película… «be based on» → preposición + which: <b>on which</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM614",
+  "t": 37,
+  "stem": "She practises taekwondo, ________ is a demanding sport both physically and mentally.",
+  "opts": [
+   "who",
+   "that",
+   "what",
+   "which"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Practica taekwondo, que es un deporte exigente. Tras coma, referido a toda una cosa → <b>which</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM615",
+  "t": 37,
+  "stem": "We really liked the house ________ you showed us in the first place. That's a possible option.",
+  "opts": [
+   "who",
+   "where",
+   "when",
+   "which"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Nos gustó la casa que nos enseñaste primero. Cosa y complemento directo → <b>which</b> (where exigiría «en la que»).",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM616",
+  "t": 37,
+  "stem": "The flowers ________ my sister took to her wedding were arranged by my mother.",
+  "opts": [
+   "whom",
+   "that",
+   "who",
+   "to which"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Las flores que mi hermana llevó a su boda… Cosa en defining clause → <b>that</b> (whom/who son para personas).",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM617",
+  "t": 37,
+  "stem": "They say London is a city ________ everyone comes back once they know it. I think it's true.",
+  "opts": [
+   "when",
+   "which",
+   "where",
+   "to where"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Dicen que Londres es una ciudad a la que todo el mundo vuelve… Lugar + sujeto nuevo → <b>where</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM618",
+  "t": 37,
+  "stem": "The book is about a girl ________ runs away from home.",
+  "opts": [
+   "who",
+   "-",
+   "which",
+   "what"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. El libro trata de una chica que se escapa de casa. Persona y sujeto de la subordinada → <b>who</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM619",
+  "t": 37,
+  "stem": "I've seen the building ________ will soon be demolished. They will make a hotel instead.",
+  "opts": [
+   "whose",
+   "whom",
+   "that",
+   "who"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. He visto el edificio que pronto será demolido. Cosa y sujeto → <b>that</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM620",
+  "t": 37,
+  "stem": "The other day I met someone ________ mother writes detective stories.",
+  "opts": [
+   "whose",
+   "which",
+   "that",
+   "who"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. El otro día conocí a alguien cuya madre escribe novelas policíacas. Posesión → <b>whose</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM621",
+  "t": 7,
+  "stem": "Yesterday at around 8 p.m., she ________ online video games with her brother.",
+  "opts": [
+   "was playing",
+   "plays",
+   "played",
+   "is playing"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Ayer sobre las 8 p. m. estaba jugando… Acción en curso en un momento concreto del pasado → past continuous <b>was playing</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM622",
+  "t": 2,
+  "stem": "I ________ basketball every day when I was 8.",
+  "opts": [
+   "used to play",
+   "was playing",
+   "usually play",
+   "usually plays"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Yo jugaba al baloncesto todos los días cuando tenía 8 años. Hábito pasado → <b>used to play</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM623",
+  "t": 37,
+  "stem": "The businessman, ________ I had lunch yesterday, wants to buy our company.",
+  "opts": [
+   "with whom",
+   "with who",
+   "whom with",
+   "who with"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. El empresario con quien comí ayer… Preposición delante del pronombre → <b>with whom</b> (con «who» no se antepone la preposición).",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM624",
+  "t": 37,
+  "stem": "Did you hear ________ they said?",
+  "opts": [
+   "who",
+   "what",
+   "which",
+   "-"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. ¿Oíste lo que dijeron? Sin antecedente → <b>what</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM625",
+  "t": 1,
+  "stem": "Peter ________ to visit me whenever he has the chance.",
+  "opts": [
+   "is coming",
+   "comes",
+   "was coming",
+   "came"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Peter viene a visitarme siempre que puede. Hábito (whenever) → present simple <b>comes</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM626",
+  "t": 2,
+  "stem": "When I was seven years old, I ________ four hours a day, until I ________ my ankle.",
+  "opts": [
+   "was training / was spraining",
+   "used to train / sprained",
+   "got used to train / sprained",
+   "was used to train / sprain"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Hábito pasado interrumpido por un hecho puntual: <b>used to train</b> / <b>sprained</b> (past simple).",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM627",
+  "t": 2,
+  "stem": "I was so scared after the horror film that I ________ at all!",
+  "opts": [
+   "sleep",
+   "slept",
+   "didn't slept",
+   "didn't sleep"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Estaba tan asustado que no dormí nada. Negativa en pasado: did not + infinitivo → <b>didn't sleep</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM628",
+  "t": 37,
+  "stem": "I have a feeling that the woman ________ is standing beside the fountain is staring at me.",
+  "opts": [
+   "whose",
+   "which",
+   "who",
+   "where"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. La mujer que está junto a la fuente… Persona y sujeto → <b>who</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM629",
+  "t": 37,
+  "stem": "This is the platform ________ you catch the bus to Oviedo.",
+  "opts": [
+   "where",
+   "when",
+   "who",
+   "whose"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Esta es la plataforma donde coges el autobús. Lugar → <b>where</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM630",
+  "t": 37,
+  "stem": "A recent study has shown that people ________ play videogames have superior visual skills.",
+  "opts": [
+   "that",
+   "when",
+   "what",
+   "which"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Un estudio muestra que la gente que juega a videojuegos… Antecedente persona y sujeto → <b>that</b> (which no se usa para personas).",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM631",
+  "t": 37,
+  "stem": "A cemetery is a place ________ people are buried.",
+  "opts": [
+   "who",
+   "where",
+   "which",
+   "what"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Un cementerio es un lugar donde se entierra a la gente. Lugar → <b>where</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM632",
+  "t": 37,
+  "stem": "I just can't wait till Christmas, ________ I will get plenty of presents.",
+  "opts": [
+   "that",
+   "when",
+   "which",
+   "where"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. No puedo esperar a Navidad, cuando recibiré muchos regalos. Tiempo → <b>when</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM633",
+  "t": 37,
+  "stem": "He saw the faces of those ________ he loved at his birthday celebration.",
+  "opts": [
+   "with",
+   "which",
+   "who",
+   "whom"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Vio las caras de aquellos a quienes quería. Complemento directo de persona tras «those of» → <b>whom</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM634",
+  "t": 37,
+  "stem": "This is the high school ________ I studied as a teenager.",
+  "opts": [
+   "who",
+   "in that",
+   "in which",
+   "which"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Este es el instituto en el que estudié. «Study in» → <b>in which</b> (no se antepone preposición a that).",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM635",
+  "t": 37,
+  "stem": "Tenzing Norgay was the Sherpa ________ reached the Everest summit for the first time, next to Edmund Hillary.",
+  "opts": [
+   "who",
+   "whom",
+   "which",
+   "with whom"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Fue el sherpa que alcanzó la cima. Persona y sujeto → <b>who</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM636",
+  "t": 37,
+  "stem": "You have to be careful about the places ________ you eat: some don't have a very strict hygiene protocol.",
+  "opts": [
+   "when",
+   "that",
+   "where",
+   "which"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Ten cuidado con los sitios donde comes. Lugar → <b>where</b> (con that/which faltaría la preposición «in»).",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM637",
+  "t": 37,
+  "stem": "Volver, ________ was directed by Pedro Almodóvar, was released in 2006.",
+  "opts": [
+   "that",
+   "who",
+   "which",
+   "-"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Volver, que dirigió Almodóvar… Explicativa (comas) de cosa → <b>which</b>; that no se usa tras coma.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM638",
+  "t": 37,
+  "stem": "David Bowie, ________ was an international singer and songwriter, died in 2016.",
+  "opts": [
+   "who",
+   "that",
+   "which",
+   "what"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. David Bowie, que fue cantante y compositor… Persona y sujeto, con comas → <b>who</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM639",
+  "t": 37,
+  "stem": "The crowd, ________ was standing in the middle of the square, was from Afghanistan.",
+  "opts": [
+   "which",
+   "that",
+   "-",
+   "who"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. La multitud, que estaba en medio de la plaza… Explicativa (comas) → <b>which</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM640",
+  "t": 37,
+  "stem": "Have you ever tried the Mexican restaurant ________ opened last month in the city centre?",
+  "opts": [
+   "that",
+   "who",
+   "where",
+   "when"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. ¿Has probado el restaurante mexicano que abrió el mes pasado? Cosa y sujeto → <b>that</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM641",
+  "t": 37,
+  "stem": "Peter, ________ brother studied with me at the university, runs a gardening company.",
+  "opts": [
+   "whose",
+   "who",
+   "whom",
+   "which"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Peter, cuyo hermano estudió conmigo… Posesión → <b>whose</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM642",
+  "t": 37,
+  "stem": "Choose the correct sentence:",
+  "opts": [
+   "The room which he works in is very small",
+   "The room in where he works is very small",
+   "The room where he works in is very small",
+   "The room in who he works is very small"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. La habitación en la que trabaja… Correcta: <b>which he works in</b> (preposición al final). «in where», «where… in» e «in who» son incorrectas.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM643",
+  "t": 37,
+  "stem": "I'm still not very convinced about the dress ________ I'm going to wear for the ceremony.",
+  "opts": [
+   "who",
+   "whom",
+   "what",
+   "which"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. El vestido que me voy a poner. Cosa → <b>which</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM644",
+  "t": 37,
+  "stem": "Yesterday I found the article ________ wasn't printed by the newspaper.",
+  "opts": [
+   "which",
+   "who",
+   "whom",
+   "whose"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Ayer encontré el artículo que no imprimió el periódico. Cosa y sujeto → <b>which</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM645",
+  "t": 37,
+  "stem": "Last week I met a tourist ________ lives north of Cairo.",
+  "opts": [
+   "what",
+   "which",
+   "who",
+   "-"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. La semana pasada conocí a un turista que vive al norte de El Cairo. Persona → <b>who</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM646",
+  "t": 37,
+  "stem": "London, ________ is the capital of England, is a very exciting city.",
+  "opts": [
+   "which",
+   "where",
+   "-",
+   "what"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Londres, que es la capital de Inglaterra… Explicativa de cosa → <b>which</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM647",
+  "t": 37,
+  "stem": "A clock ________ you can tie to your wrist is called a watch.",
+  "opts": [
+   "where",
+   "in which",
+   "-",
+   "than"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Un reloj que puedes atar a tu muñeca se llama reloj de pulsera. El pronombre objeto puede omitirse en una defining clause → sin pronombre (<b>-</b>).",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM648",
+  "t": 37,
+  "stem": "Chess, ________ is a game based on strategy, is becoming more and more popular.",
+  "opts": [
+   "who",
+   "that",
+   "which",
+   "whom"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. El ajedrez, que es un juego de estrategia… Explicativa de cosa → <b>which</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM649",
+  "t": 37,
+  "stem": "The person ________ you should talk works in the financial department on the 10th floor.",
+  "opts": [
+   "who",
+   "which",
+   "that",
+   "to whom"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. La persona con la que deberías hablar… «Talk to» + persona → <b>to whom</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM650",
+  "t": 37,
+  "stem": "This morning I met Chris, ________ I hadn't seen for ages.",
+  "opts": [
+   "that",
+   "what",
+   "which",
+   "whom"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Esta mañana vi a Chris, a quien no veía desde hacía siglos. Explicativa, persona, objeto → <b>whom</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM651",
+  "t": 37,
+  "stem": "Oh, I am so happy right now! This is the book ________ I've been looking for!",
+  "opts": [
+   "whose",
+   "who",
+   "that",
+   "where"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. ¡Este es el libro que estaba buscando! Cosa y objeto → <b>that</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM652",
+  "t": 37,
+  "stem": "The recipe ________ he won the cooking competition had a delicious raspberry sauce in it.",
+  "opts": [
+   "which",
+   "with which",
+   "with whom",
+   "that"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. La receta con la que ganó el concurso… «Win with» + cosa → <b>with which</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM653",
+  "t": 37,
+  "stem": "Catherine, ________ lives next door, is very friendly.",
+  "opts": [
+   "that",
+   "who",
+   "which",
+   "-"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Catherine, que vive al lado… Explicativa de persona → <b>who</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM654",
+  "t": 37,
+  "stem": "________ coat is this? I found it lying on the living room floor.",
+  "opts": [
+   "Who",
+   "What",
+   "That",
+   "Whose"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. ¿De quién es este abrigo? Posesión → <b>Whose</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM655",
+  "t": 37,
+  "stem": "Most of the people ________ she met at the jungle were from an indigenous tribe.",
+  "opts": [
+   "why",
+   "which",
+   "to whom",
+   "who"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. La mayoría de la gente que conoció… Persona → <b>who</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM656",
+  "t": 37,
+  "stem": "I recently went back to the small town ________ I grew up.",
+  "opts": [
+   "where",
+   "when",
+   "what",
+   "which"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Volví a la pequeña ciudad donde crecí. Lugar → <b>where</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM657",
+  "t": 37,
+  "stem": "Señala la oración correcta.",
+  "opts": [
+   "The man with whom I work with is very chatty",
+   "The man whom with I work is very chatty",
+   "The man who I work with is very chatty",
+   "A y C son correctas"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. El hombre con el que trabajo es muy hablador. Correcta la C (preposición al final con who). La A repite «with» y la B coloca mal la preposición.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM658",
+  "t": 37,
+  "stem": "A pacifist is a person ________ believes that all wars are wrong.",
+  "opts": [
+   "which",
+   "where",
+   "who",
+   "-"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Un pacifista es una persona que cree… Persona y sujeto → <b>who</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM659",
+  "t": 37,
+  "stem": "The place ________ we spent our holidays was really beautiful.",
+  "opts": [
+   "where",
+   "when",
+   "which",
+   "who"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. El lugar donde pasamos las vacaciones… Lugar → <b>where</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM660",
+  "t": 37,
+  "stem": "We will go skiing in January, ________ there is lots of snow on the mountains.",
+  "opts": [
+   "where",
+   "when",
+   "-",
+   "which"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Iremos a esquiar en enero, cuando hay mucha nieve. Tiempo → <b>when</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM661",
+  "t": 37,
+  "stem": "________ has finished all the Cheerios? I would've liked some for breakfast!",
+  "opts": [
+   "Who",
+   "What",
+   "Where",
+   "Why"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. ¿Quién se ha terminado los Cheerios? Pregunta por la persona sujeto → <b>Who</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM662",
+  "t": 37,
+  "stem": "Bill Gates, ________ grew up in an ordinary home, is now the world's richest man.",
+  "opts": [
+   "that",
+   "who",
+   "which",
+   "-"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Bill Gates, que creció en un hogar normal… Explicativa de persona → <b>who</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM663",
+  "t": 37,
+  "stem": "Jenny is the girl ________ I met on that dating app I told you about.",
+  "opts": [
+   "which",
+   "where",
+   "what",
+   "/"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Jenny es la chica que conocí en esa app. Objeto de la subordinada: se puede omitir el pronombre. which/where/what no valen para personas.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM664",
+  "t": 37,
+  "stem": "I couldn't stop laughing. The chair on ________ she was sitting collapsed all of a sudden.",
+  "opts": [
+   "that",
+   "which",
+   "who",
+   "what"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. La silla en la que estaba sentada se rompió. Preposición + pronombre → <b>on which</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM665",
+  "t": 37,
+  "stem": "The neighbours ________ are going on holiday have asked me to feed their cat.",
+  "opts": [
+   "which",
+   "who",
+   "--",
+   "whose"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Los vecinos que se van de vacaciones… Persona y sujeto → <b>who</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM666",
+  "t": 37,
+  "stem": "I don't like stories ________ have unhappy endings.",
+  "opts": [
+   "that",
+   "who",
+   "-",
+   "what"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. No me gustan las historias que tienen finales tristes. Cosa y sujeto → <b>that</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM667",
+  "t": 37,
+  "stem": "The clerk ________ gave you that information is no longer working here, I'm sorry.",
+  "opts": [
+   "whose",
+   "which",
+   "where",
+   "who"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. El empleado que le dio esa información… Persona y sujeto → <b>who</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM668",
+  "t": 37,
+  "stem": "The Mayas, about ________ much has been written, created a very advanced civilisation.",
+  "opts": [
+   "who",
+   "whom",
+   "that",
+   "whose"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Los mayas, sobre quienes se ha escrito mucho… Preposición + persona → <b>about whom</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM669",
+  "t": 37,
+  "stem": "English level C1, ________ is the level I'm studying now, is quite advanced.",
+  "opts": [
+   "that",
+   "-",
+   "where",
+   "which"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. El nivel C1, que es el que estudio ahora… Explicativa de cosa → <b>which</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM670",
+  "t": 37,
+  "stem": "The strike at the car factory, ________ began ten days ago, is now over.",
+  "opts": [
+   "that",
+   "which",
+   "-",
+   "who"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. La huelga, que empezó hace diez días… Explicativa de cosa → <b>which</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM671",
+  "t": 37,
+  "stem": "Sonia bought a camera ________ was made in Japan.",
+  "opts": [
+   "which",
+   "who",
+   "where",
+   "whose"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Sonia compró una cámara que se fabricó en Japón. Cosa y sujeto → <b>which</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM672",
+  "t": 37,
+  "stem": "Let's go to a place ________ we can talk quietly.",
+  "opts": [
+   "whose",
+   "when",
+   "that",
+   "where"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Vamos a un sitio donde podamos hablar tranquilos. Lugar → <b>where</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM673",
+  "t": 37,
+  "stem": "Stacey, ________ I love very much, is one of the most peaceful people I've ever met.",
+  "opts": [
+   "that",
+   "whom",
+   "to who",
+   "which"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Stacey, a quien quiero mucho… Explicativa, persona, objeto → <b>whom</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM674",
+  "t": 37,
+  "stem": "Marilyn Monroe, ________ was one of the world's most famous film stars, was born in 1926.",
+  "opts": [
+   "that",
+   "who",
+   "which",
+   "-"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Marilyn Monroe, que fue una de las estrellas más famosas… Explicativa de persona → <b>who</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM675",
+  "t": 37,
+  "stem": "Virginia Woolf, ________ is a writer I really admire, is publishing a new book next month.",
+  "opts": [
+   "that",
+   "who",
+   "whom",
+   "A y B son correctas"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Virginia Woolf, que es una escritora a la que admiro… Explicativa de persona sujeto → <b>who</b> (that no tras coma).",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM676",
+  "t": 37,
+  "stem": "Last summer I met Aunt Sophie, ________ invited us to visit her in Hong Kong.",
+  "opts": [
+   "whose",
+   "which",
+   "that",
+   "who"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. El verano pasado conocí a la tía Sophie, que nos invitó… Persona → <b>who</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM677",
+  "t": 37,
+  "stem": "In 2004 I met Michael, ________ is my husband now.",
+  "opts": [
+   "who",
+   "whom",
+   "which",
+   "that"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. En 2004 conocí a Michael, que ahora es mi marido. Persona y sujeto, con coma → <b>who</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM678",
+  "t": 37,
+  "stem": "Ringtones, ________ are used mainly by young people, can be heard everywhere.",
+  "opts": [
+   "that",
+   "which",
+   "-",
+   "what"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Los tonos de llamada, que usan sobre todo los jóvenes… Explicativa de cosa → <b>which</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM679",
+  "t": 37,
+  "stem": "I am sorry to tell you that the exam for ________ you are revising looks quite difficult.",
+  "opts": [
+   "which",
+   "that",
+   "who",
+   "when"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. El examen para el que estás repasando… Preposición + cosa → <b>for which</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM680",
+  "t": 37,
+  "stem": "Tea, ________ originates from China, is a largely consumed beverage in England.",
+  "opts": [
+   "who",
+   "that",
+   "which",
+   "whom"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. El té, que procede de China… Explicativa de cosa → <b>which</b>.",
+  "fuente": "SERAS-B2-U01"
+ },
+ {
+  "qid": "FM681",
+  "t": 34,
+  "stem": "Women ________ to live longer than men.",
+  "opts": [
+   "says",
+   "is said",
+   "are said",
+   "are saying"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Se dice que las mujeres viven más que los hombres. Passive con sujeto plural: are said to + infinitivo.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM682",
+  "t": 34,
+  "stem": "I can see this report ________ by next Sunday.",
+  "opts": [
+   "will be completing",
+   "will have completed",
+   "will have being completed",
+   "will have been completed"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Veo que el informe estará terminado para el domingo. Futuro perfecto pasivo: will have been + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM683",
+  "t": 34,
+  "stem": "A: Can I help you with dinner? B: Don't worry, I'll have the food ________ by a catering company.",
+  "opts": [
+   "serving",
+   "serve",
+   "served",
+   "serves"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Haré que una empresa sirva la comida. have + objeto + participio (causativa): <b>served</b>.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM684",
+  "t": 34,
+  "stem": "Eating in class ________ here, I am sorry.",
+  "opts": [
+   "is not permitted",
+   "is not permitting",
+   "does not permit",
+   "is not permit"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Aquí no se permite comer en clase. Passive presente: is not + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM685",
+  "t": 34,
+  "stem": "The programme ________ recorded at the moment, so we need everybody to be silent.",
+  "opts": [
+   "is",
+   "was",
+   "will be",
+   "is being"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Se está grabando el programa ahora mismo. Passive continuo: is being + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM686",
+  "t": 34,
+  "stem": "My car needs ________ as soon as possible. Commuting for two hours every day is awful.",
+  "opts": [
+   "to have been fixed",
+   "being fixed",
+   "to be fixed",
+   "having been fixed"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Mi coche necesita que lo arreglen cuanto antes. need + to be + participio (sentido pasivo).",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM687",
+  "t": 34,
+  "stem": "She ________ a good job in London, so she accepted it and she moved a month ago.",
+  "opts": [
+   "is offered",
+   "will be offered",
+   "was offered",
+   "is being offered"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Le ofrecieron un buen trabajo… Hecho pasado puntual → past simple pasivo: was offered.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM688",
+  "t": 34,
+  "stem": "Iberian lynxes ________ by local authorities.",
+  "opts": [
+   "must be protected",
+   "must protect",
+   "must have protected",
+   "must been protected"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Los linces ibéricos deben ser protegidos. Modal pasivo: must be + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM689",
+  "t": 34,
+  "stem": "No one ________ about the change of plans so people were a bit confused.",
+  "opts": [
+   "was told",
+   "were told",
+   "is told",
+   "are told"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Nadie fue informado… No one lleva verbo singular y el hecho es pasado: was told.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM690",
+  "t": 34,
+  "stem": "The championship winner ________ on the radio at 5 pm today.",
+  "opts": [
+   "had been announced",
+   "will be announce",
+   "will been announced",
+   "will be announced"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Se anunciará al ganador a las 5 p. m. Futuro pasivo: will be + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM691",
+  "t": 34,
+  "stem": "They are known ________ connections with powerful people in Canada.",
+  "opts": [
+   "to having",
+   "to have",
+   "having",
+   "have"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Se sabe que tienen contactos… Passive de «know»: are known to + infinitivo.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM692",
+  "t": 34,
+  "stem": "The decision to change the legal structure of the business ________.",
+  "opts": [
+   "has taken",
+   "has been taken",
+   "we have taken",
+   "has been taken by we"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. La decisión ha sido tomada. Present perfect pasivo: has been + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM693",
+  "t": 34,
+  "stem": "That watercolour ________ by my father when he was young. It still keeps his essence.",
+  "opts": [
+   "was painted",
+   "will be painted",
+   "has been painted",
+   "is painted"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Fue pintada por mi padre cuando era joven. Pasado puntual pasivo: was painted.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM694",
+  "t": 7,
+  "stem": "He ________ a documentary on TV when I arrived home.",
+  "opts": [
+   "was watched",
+   "didn't watched",
+   "wasn't watched",
+   "was watching"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Estaba viendo un documental cuando llegué. Acción en curso en el pasado → past continuous activo.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM695",
+  "t": 34,
+  "stem": "The tourists ________ an audio guide for the London Tower tour.",
+  "opts": [
+   "was gave",
+   "gave",
+   "were given",
+   "were giving"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. A los turistas se les dio una audioguía. Passive pasado plural: were given.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM696",
+  "t": 34,
+  "stem": "The gate for flight H42 ________ just ________ announced. We need to hurry up!",
+  "opts": [
+   "was ... being",
+   "is ... be",
+   "will ... be",
+   "has ... been"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Acaban de anunciar la puerta. Present perfect pasivo con just: has just been announced.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM697",
+  "t": 34,
+  "stem": "Sandwiches ________ for tomorrow.",
+  "opts": [
+   "have been prepared",
+   "have being prepared",
+   "have been prepare",
+   "has been prepared"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Los sándwiches ya están preparados. Sujeto plural: have been + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM698",
+  "t": 34,
+  "stem": "The promised salary hasn't been paid ________ for his work.",
+  "opts": [
+   "at him",
+   "to he",
+   "to him",
+   "for he"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Pagar a alguien → to him (pronombre objeto).",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM699",
+  "t": 34,
+  "stem": "If she had closed the zip on her bag properly, her phone ________.",
+  "opts": [
+   "wouldn't have been stolen",
+   "would been stolen",
+   "wouldn't been stolen",
+   "wouldn't have stolen"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Tercer condicional pasivo: would(n't) have been + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM700",
+  "t": 34,
+  "stem": "The computer ________ at the moment.",
+  "opts": [
+   "is using",
+   "is being used",
+   "is use",
+   "uses"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Se está usando el ordenador ahora. Passive continuo: is being used.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM701",
+  "t": 34,
+  "stem": "Our van should ________ before we start our tour around the coast of Wales next week.",
+  "opts": [
+   "to have been washed",
+   "being washed",
+   "be washed",
+   "having been washed"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Modal pasivo: should be + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM702",
+  "t": 34,
+  "stem": "We are going to ________ (passive voice) in our house, just in case.",
+  "opts": [
+   "install a security system",
+   "get a security system installed",
+   "gotten a security system installed",
+   "get a security system install"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Haremos instalar un sistema de seguridad. Causativa: get + objeto + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM703",
+  "t": 34,
+  "stem": "We ________ plenty of time, but I am afraid we can't.",
+  "opts": [
+   "would be giving you",
+   "would be given you",
+   "would give you",
+   "would giving you"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Te daríamos mucho tiempo… Activa con «would + infinitivo».",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM704",
+  "t": 34,
+  "stem": "The flight to London ________ earlier today.",
+  "opts": [
+   "must have cancelled",
+   "must have been cancelled",
+   "must be cancelling",
+   "must cancel"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. El vuelo debió de ser cancelado. Deducción pasada pasiva: must have been + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM705",
+  "t": 34,
+  "stem": "Cambia esta frase activa a pasiva: \"I lent my sharpener to my best friend Sam.\"",
+  "opts": [
+   "My best friend Sam lent my sharpener.",
+   "A sharpener was lent by my best friend.",
+   "I was lent by my best friend a sharpener.",
+   "My best friend Sam was lent my sharpener."
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Con verbos de dos objetos el objeto indirecto puede ser sujeto: Sam was lent my sharpener.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM706",
+  "t": 34,
+  "stem": "Security ________ the plane.",
+  "opts": [
+   "taked the suitcase off",
+   "was toke the suitcase off",
+   "was taken the suitcase off",
+   "took the suitcase off"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. La frase es activa: Security (sujeto) + took (pasado irregular de take).",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM707",
+  "t": 34,
+  "stem": "Those doctors ________ of malpractice and they lost their license for almost a year.",
+  "opts": [
+   "are accused",
+   "were accused",
+   "will be accused",
+   "are being accused"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Fueron acusados… hecho pasado → were accused.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM708",
+  "t": 34,
+  "stem": "They ________ some books on the Second World War.",
+  "opts": [
+   "has borrow",
+   "have borrowed",
+   "have borrow",
+   "have borrowing"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Han tomado prestados libros. Present perfect activo: have + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM709",
+  "t": 34,
+  "stem": "The new apartment on Abbey Road ________ by our next-door neighbours.",
+  "opts": [
+   "has been bought",
+   "has bought",
+   "was been bought",
+   "is been bought"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Ha sido comprado por los vecinos. Present perfect pasivo: has been + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM710",
+  "t": 34,
+  "stem": "Cambia esta frase activa a pasiva: \"The army are protecting all the citizens\".",
+  "opts": [
+   "The army are being protected by the citizens.",
+   "All the citizens is being protected by the army.",
+   "All the citizens are protected by the army.",
+   "All the citizens are being protected by the army."
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Se mantiene el tiempo continuo: are protecting → are being protected.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM711",
+  "t": 34,
+  "stem": "I ________ an e-mail to my sister at the moment.",
+  "opts": [
+   "am being send",
+   "am sending",
+   "am send",
+   "am sended"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Ahora mismo estoy enviando un correo. Frase activa: present continuous.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM712",
+  "t": 34,
+  "stem": "Once we take him to the hospital, he ________.",
+  "opts": [
+   "was having his hip x-rayed.",
+   "have his hip x-rayed",
+   "would have his hip x-ray.",
+   "will have his hip x-rayed."
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Once + presente, futuro con will: will have his hip x-rayed (causativa).",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM713",
+  "t": 34,
+  "stem": "Experts ________ that the theft of art treasures stands at seven million pounds a year.",
+  "opts": [
+   "are estimate",
+   "are estimated",
+   "have been estimated",
+   "have estimated"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Los expertos han estimado… Experts es sujeto agente: verbo activo have estimated.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM714",
+  "t": 34,
+  "stem": "The forests of Belgium ________ by acid rain.",
+  "opts": [
+   "are being destroyed",
+   "are destroying",
+   "are been destroying",
+   "is destroyed"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Los bosques están siendo destruidos. Passive continuo plural: are being destroyed.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM715",
+  "t": 34,
+  "stem": "Mary ________ anywhere at the station.",
+  "opts": [
+   "wasn't see",
+   "didn't see",
+   "wasn't seen",
+   "didn't saw"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. A Mary no la vieron en la estación. Passive pasado negativo: wasn't seen.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM716",
+  "t": 34,
+  "stem": "Are the dorm rooms ________ every day?",
+  "opts": [
+   "cleans",
+   "cleaning",
+   "clean",
+   "cleaned"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. ¿Se limpian las habitaciones a diario? Passive presente: are + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM717",
+  "t": 34,
+  "stem": "They thought that the dogs were in the doghouse. The dogs ________",
+  "opts": [
+   "were thought to be in the doghouse.",
+   "thought to be in the doghouse.",
+   "are thought to be in the doghouse.",
+   "think that they are in the doghouse."
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Pensaban que estaban… → The dogs were thought to be…",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM718",
+  "t": 34,
+  "stem": "Transforma esta oración en pasiva: \"Grace used a whisk to mix the eggs in with the flour.\"",
+  "opts": [
+   "Grace was using a whisk to mix the eggs in with the flour",
+   "An egg was used to whisk the mix with the flour.",
+   "A whisk was used to mix the eggs in with the flour.",
+   "A whisk was usen to mix the eggs in with the flour."
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. El objeto (a whisk) pasa a sujeto: was used. Las otras cambian el sentido o tienen errata.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM719",
+  "t": 34,
+  "stem": "Last week my husband ________.",
+  "opts": [
+   "had my car repaired",
+   "has my car repaired",
+   "has been my car repaired",
+   "has repaired my car"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Mi marido hizo reparar mi coche. Causativa en pasado: had + objeto + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM720",
+  "t": 34,
+  "stem": "We ________ our house painted right now, so we cannot celebrate Tim's birthday there.",
+  "opts": [
+   "are having",
+   "will have",
+   "were having",
+   "had"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Right now → presente continuo causativo: are having.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM721",
+  "t": 34,
+  "stem": "The letter ________ by the Dean of the faculty last week to welcome new students.",
+  "opts": [
+   "is sent",
+   "was sent",
+   "will be sent",
+   "has been sent"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Last week → pasado: was sent.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM722",
+  "t": 34,
+  "stem": "My friend Isabel ________ a ride the other night, but she didn't accept.",
+  "opts": [
+   "was offered",
+   "has been offered",
+   "was being offered",
+   "was offer"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Pasado puntual pasivo: was offered.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM723",
+  "t": 34,
+  "stem": "I had an interview last week. I ________ quick promotion if I prove myself suitable.",
+  "opts": [
+   "promised",
+   "was promised",
+   "am promised",
+   "was promise"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Me prometieron un ascenso rápido… Passive pasado: was promised.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM724",
+  "t": 34,
+  "stem": "They know she is a great runner. She ________",
+  "opts": [
+   "is knew to be a great runner.",
+   "is known to be a great runner.",
+   "is knewn to be a great runner",
+   "was known to be a great runner."
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Se sabe que es una gran corredora: is known to be.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM725",
+  "t": 34,
+  "stem": "Transform the following to the passive: Do I have to pay this bill immediately?",
+  "opts": [
+   "Does this bill have to pay immediately?",
+   "Has this bill have to be paid immediately?",
+   "Does this bill have to be paid immediately?",
+   "Has this bill do to be paid immediately?"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Modal «have to» pasivo en pregunta: Does + sujeto + have to be + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM726",
+  "t": 34,
+  "stem": "\"The Merry Wives of Windsor\" ________ by William Shakespeare in the 17th century.",
+  "opts": [
+   "was written",
+   "will be written",
+   "is written",
+   "is being written"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Hecho pasado: was written.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM727",
+  "t": 34,
+  "stem": "Before getting her certification, she ________. It's part of the protocol of flying companies.",
+  "opts": [
+   "did her blood",
+   "will do her blood",
+   "had her blood tested",
+   "gets the blood tested"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Se hizo analizar la sangre: had + objeto + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM728",
+  "t": 34,
+  "stem": "Our favourite table ________ if we don't book it soon enough.",
+  "opts": [
+   "will been taken",
+   "is going to be taken",
+   "has been taken",
+   "is being taken"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Predicción futura pasiva: is going to be taken.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM729",
+  "t": 34,
+  "stem": "Did you have your camera ________ eventually?",
+  "opts": [
+   "fixes",
+   "fix",
+   "fixed",
+   "fixing"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. have + objeto + participio: ¿Te arreglaron la cámara?",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM730",
+  "t": 34,
+  "stem": "Fifteen buildings in China ________ at this time next Thursday.",
+  "opts": [
+   "have been demolished",
+   "were being demolished",
+   "are being demolished",
+   "will be being demolished"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. At this time next Thursday → futuro continuo pasivo: will be being demolished.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM731",
+  "t": 34,
+  "stem": "The light bulb ________ by Thomas Edison in the 19th century. It was a real landmark.",
+  "opts": [
+   "was invented",
+   "will be invented",
+   "is invented",
+   "is being invented"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Hecho pasado: was invented.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM732",
+  "t": 34,
+  "stem": "After the accident, he ________ by an important plastic surgeon specialised in injuries.",
+  "opts": [
+   "did his nose",
+   "will do his nose",
+   "had his nose done",
+   "gets his nose done"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Causativa en pasado: had his nose done.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM733",
+  "t": 34,
+  "stem": "In some countries, ________ black cats can bring bad luck.",
+  "opts": [
+   "he is believed that",
+   "is believed to",
+   "people is believed that",
+   "it is believed that"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. En algunos países se cree que… Estructura impersonal: it is believed that.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM734",
+  "t": 34,
+  "stem": "The money ________ by a private foundation.",
+  "opts": [
+   "was thought to be provided",
+   "was thought to provide",
+   "was thinked to be provide",
+   "was think to be provided"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Se pensaba que el dinero lo aportaba…: was thought to be provided.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM735",
+  "t": 14,
+  "stem": "I sometimes wonder how come the Egyptian pyramids ________ for centuries.",
+  "opts": [
+   "have been",
+   "stood",
+   "have stood",
+   "has stood"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Llevan siglos en pie. Present perfect con for + sujeto plural: have stood.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM736",
+  "t": 2,
+  "stem": "When I ________ the smile on his face, I was so pleased to see him again.",
+  "opts": [
+   "was seen",
+   "saw",
+   "was seeing",
+   "have seen"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Cuando vi su sonrisa… Past simple activo: saw.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM737",
+  "t": 2,
+  "stem": "She ________ four years in Cambridge, but she has recently moved to Bilbao.",
+  "opts": [
+   "spent",
+   "was spent",
+   "spended",
+   "has been spending"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Pasó cuatro años (periodo terminado): past simple activo, spent.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM738",
+  "t": 34,
+  "stem": "Our literary exhibition ________ since it ________.",
+  "opts": [
+   "were visiting / have opened",
+   "visited / opens",
+   "have been visiting / was opening",
+   "has been visited / opened"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Nuestra exposición ha sido visitada desde que abrió. has been visited + since + past simple.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM739",
+  "t": 14,
+  "stem": "How many times ________ you ________ a shooting star?",
+  "opts": [
+   "did / see",
+   "have / seen",
+   "have / been seeing",
+   "has / seen"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Experiencia hasta ahora: have you seen.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM740",
+  "t": 14,
+  "stem": "Hannah ________ her degree in History yet.",
+  "opts": [
+   "hasn't finished",
+   "hasn't been finished",
+   "has finished",
+   "has been finished"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Aún no ha terminado la carrera. Activo, present perfect con yet.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM741",
+  "t": 34,
+  "stem": "________ by William Shakespeare a couple of centuries ago.",
+  "opts": [
+   "39 superb plays was wrote",
+   "39 superb plays were wrote",
+   "39 superb plays was written",
+   "39 superb plays were written"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. 39 obras fueron escritas… sujeto plural + participio de write: were written.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM742",
+  "t": 34,
+  "stem": "My friend ________ (passive voice) playing football.",
+  "opts": [
+   "had his cruciate ligament injury",
+   "cruciate ligament was injured",
+   "had his cruciate ligament injured",
+   "was injured his cruciate ligament"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Causativa: had + objeto + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM743",
+  "t": 34,
+  "stem": "Before you go on holidays, you ________.",
+  "opts": [
+   "should had your tyres checked.",
+   "must have your tyres checked.",
+   "must have your tyres checkt.",
+   "should has your tyres checked."
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Debes hacer revisar los neumáticos: must + have + objeto + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM744",
+  "t": 34,
+  "stem": "It ________ that the sculpture was stolen by a professional thief.",
+  "opts": [
+   "is reporting",
+   "is reported",
+   "is report",
+   "is reports"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Se informa de que… it is reported that.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM745",
+  "t": 34,
+  "stem": "This portrait ________ to have been painted by Vermeer.",
+  "opts": [
+   "is believed",
+   "is believe",
+   "is believing",
+   "was believe"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Se cree que fue pintado por Vermeer: is believed to have been.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM746",
+  "t": 34,
+  "stem": "The guests ________ with towels and bed clothing by the hotel.",
+  "opts": [
+   "will be provided",
+   "will provide",
+   "will be providing",
+   "will provided"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Futuro pasivo: will be provided.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM747",
+  "t": 34,
+  "stem": "I have such a bad memory that, if you tell me a secret, the next day ________.",
+  "opts": [
+   "it would forget by me",
+   "I would be forgotten",
+   "I'd be forgotten",
+   "it will be forgotten"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. El secreto será olvidado: sujeto it + will be forgotten.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM748",
+  "t": 34,
+  "stem": "She spent seven years working for the same company. She is highly ________.",
+  "opts": [
+   "thinked of",
+   "thinking of",
+   "think of",
+   "thought of"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Está muy bien considerada: highly thought of (participio irregular).",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM749",
+  "t": 14,
+  "stem": "Many new buildings ________ in Seville since 1980.",
+  "opts": [
+   "have been builded",
+   "have been build",
+   "have been built",
+   "have being build"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Present perfect pasivo con since: have been built.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM750",
+  "t": 34,
+  "stem": "Jenny ________ a scholarship to study in Oxford for the last semester of her degree.",
+  "opts": [
+   "is granted",
+   "to be granted",
+   "was being granted",
+   "has been granted"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Le han concedido una beca. Present perfect pasivo: has been granted.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM751",
+  "t": 34,
+  "stem": "Our teacher's mother ________ to be very rich.",
+  "opts": [
+   "is been believed",
+   "is believing",
+   "is believe",
+   "is believed"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Se cree que es muy rica: is believed to be.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM752",
+  "t": 34,
+  "stem": "Wow! What type of colour is this? You ________.",
+  "opts": [
+   "should was your bed painted",
+   "should be your bedroom painted",
+   "should had your bedroom painted.",
+   "should have your bedroom painted."
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Deberías hacer pintar tu cuarto: should + have + objeto + participio.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM753",
+  "t": 34,
+  "stem": "She ________ a grant by Cambridge University.",
+  "opts": [
+   "will offer",
+   "will be offered",
+   "will offered",
+   "will be offering"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Futuro pasivo: will be offered.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM754",
+  "t": 34,
+  "stem": "Many cruelties ________ in the name of justice.",
+  "opts": [
+   "are being committed",
+   "are being committing",
+   "are committing",
+   "are been committed"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Passive continuo: are being committed.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM755",
+  "t": 34,
+  "stem": "She ________ a new car by her parents if she passes all her exams.",
+  "opts": [
+   "has been promised",
+   "have been promised",
+   "has being promised",
+   "has promising"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Passive present perfect, sujeto singular: has been promised.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM756",
+  "t": 34,
+  "stem": "They expected that the new product would sell out. It ________",
+  "opts": [
+   "is expected that the new product will sell out.",
+   "was expect that the new product will sell out.",
+   "was expected that the new product would sell out.",
+   "is expecting that the new product will sell out."
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Pasado impersonal: It was expected that…",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM757",
+  "t": 34,
+  "stem": "I believe the students ________ from the school yet.",
+  "opts": [
+   "haven't been picked up",
+   "haven't picked up",
+   "haven't been picking up",
+   "haven't be picked up"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Present perfect pasivo negativo: haven't been picked up.",
+  "fuente": "SERAS-B2-U02"
+ },
+ {
+  "qid": "FM758",
+  "t": 40,
+  "stem": "He promised ________ us every day during his business trip so that we felt less lonely.",
+  "opts": [
+   "calling",
+   "call",
+   "to call",
+   "that he calls"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. promise + to + infinitivo: prometió llamarnos.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM759",
+  "t": 40,
+  "stem": "I was so tired that I stopped ________ a nap.",
+  "opts": [
+   "have",
+   "having",
+   "to having",
+   "to have"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. stop + to + infinitivo = parar para hacer algo: paré para echarme la siesta.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM760",
+  "t": 40,
+  "stem": "Forgive me for ________ the end of the movie, I really thought you had already watched it.",
+  "opts": [
+   "to spoil",
+   "spoiling",
+   "spoilings",
+   "to spoiling"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Tras preposición (for) va gerundio: spoiling.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM761",
+  "t": 40,
+  "stem": "Stop ________ that noise, will you?",
+  "opts": [
+   "makes",
+   "to make",
+   "make",
+   "making"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. stop + gerundio = dejar de hacer algo: deja de hacer ese ruido.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM762",
+  "t": 40,
+  "stem": "Daniel is not used ________ alcohol, which explains why he was so tipsy with two beers.",
+  "opts": [
+   "drinking",
+   "drink",
+   "to drink",
+   "to drinking"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. be used to + gerundio (estar acostumbrado a): to drinking.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM763",
+  "t": 40,
+  "stem": "These stains are very difficult ________ from clothes, at least with our washing powder.",
+  "opts": [
+   "removing",
+   "remove",
+   "to remove",
+   "that I remove"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. adjetivo + to + infinitivo: difficult to remove.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM764",
+  "t": 40,
+  "stem": "Some of my friends in England never make an effort ________.",
+  "opts": [
+   "keep in touch",
+   "keeping in touch",
+   "to keeping in touch",
+   "to keep in touch"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. make an effort + to + infinitivo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM765",
+  "t": 40,
+  "stem": "We haven't seen our mom since 2019, she is looking forward ________ us next month.",
+  "opts": [
+   "to seeing",
+   "to see",
+   "seeing",
+   "see"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. look forward to + gerundio.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM766",
+  "t": 40,
+  "stem": "That's why I wanted to avoid ________ there. My English is rather poor.",
+  "opts": [
+   "go",
+   "to go",
+   "going",
+   "to going"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. avoid + gerundio.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM767",
+  "t": 40,
+  "stem": "The children said they were interested in ________ in the meeting with the school.",
+  "opts": [
+   "to participate",
+   "participating",
+   "participate",
+   "to participating"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Tras preposición (in) va gerundio.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM768",
+  "t": 40,
+  "stem": "Louis is always the last one to be chosen when we play dodgeball. He is really bad at ________ and ________ the ball.",
+  "opts": [
+   "running / to dodge",
+   "running / dodging",
+   "to run / to dodge",
+   "to run / dodging"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. be bad at + gerundio (ambos verbos).",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM769",
+  "t": 40,
+  "stem": "He began ________ the cello when he was 8, and now he is a member of the philharmonic.",
+  "opts": [
+   "play",
+   "to play",
+   "him to play",
+   "that he plays"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. begin + to infinitivo (o gerundio); play sin to no es válido.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM770",
+  "t": 40,
+  "stem": "We are flying to Japan in August. We hope ________ good weather and very few rainy days.",
+  "opts": [
+   "to have",
+   "having",
+   "to having",
+   "have"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. hope + to + infinitivo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM771",
+  "t": 40,
+  "stem": "Can't you manage ________ them and get on with your work?",
+  "opts": [
+   "ignore",
+   "to ignore",
+   "ignores",
+   "ignoring"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. manage + to + infinitivo (conseguir hacer algo).",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM772",
+  "t": 40,
+  "stem": "Daniel learnt ________ at the age of 1, whereas his brother did it a year later.",
+  "opts": [
+   "walk",
+   "to walk",
+   "walking",
+   "that he walks"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. learn + to + infinitivo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM773",
+  "t": 40,
+  "stem": "We regret ________ you that your scholarship has been denied. We are very sorry.",
+  "opts": [
+   "to inform",
+   "informing",
+   "that we inform",
+   "inform"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. regret + to + infinitivo = lamentar tener que dar una noticia.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM774",
+  "t": 40,
+  "stem": "I would like ________ this topic further on in our next sessions.",
+  "opts": [
+   "to discussing",
+   "discussing",
+   "to discuss",
+   "discuss"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. would like + to + infinitivo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM775",
+  "t": 40,
+  "stem": "He admitted ________ once he left the courtroom with his lawyer. I don't understand why.",
+  "opts": [
+   "to lie",
+   "lie",
+   "him to lie",
+   "that he had lied"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. admit + that + oración (o gerundio); las otras formas son incorrectas.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM776",
+  "t": 40,
+  "stem": "It is remarkable ________ the differences between both approaches to language study.",
+  "opts": [
+   "outlining",
+   "outline",
+   "to outlining",
+   "to outline"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. adjetivo + to + infinitivo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM777",
+  "t": 40,
+  "stem": "My English teacher encouraged me ________ English at university.",
+  "opts": [
+   "do",
+   "to do",
+   "doing",
+   "to doing"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. encourage + objeto + to + infinitivo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM778",
+  "t": 40,
+  "stem": "Sally can't stand ________ in queues. She finds it really annoying.",
+  "opts": [
+   "to waiting",
+   "to wait",
+   "wait",
+   "waiting"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. can't stand + gerundio.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM779",
+  "t": 40,
+  "stem": "It's important ________ if everything is correct before you hand in the project.",
+  "opts": [
+   "checking",
+   "check",
+   "to check",
+   "you to check"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. It's important + to + infinitivo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM780",
+  "t": 40,
+  "stem": "I recommend ________ the 10.30 bus instead of the train. You will arrive there sooner.",
+  "opts": [
+   "to take",
+   "take",
+   "to you taking",
+   "that you take"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. recommend + that + sujeto + verbo base (o gerundio).",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM781",
+  "t": 40,
+  "stem": "He refused ________ that salary because he considered he deserved better.",
+  "opts": [
+   "accepting",
+   "accept",
+   "to accept",
+   "that he accepts"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. refuse + to + infinitivo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM782",
+  "t": 40,
+  "stem": "They remember ________ their first music show when they were just teenagers.",
+  "opts": [
+   "to attend",
+   "attending",
+   "attend",
+   "that they attend"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. remember + gerundio = recordar algo que se hizo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM783",
+  "t": 40,
+  "stem": "The teacher has reminded ________ unit 7 for our next week's exam on modal verbs.",
+  "opts": [
+   "us to study",
+   "to study",
+   "studying",
+   "that we study"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. remind + objeto + to + infinitivo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM784",
+  "t": 40,
+  "stem": "I promised my doctor ________ eating unhealthy food in order to lose some weight.",
+  "opts": [
+   "to quitting",
+   "quitting",
+   "quitted",
+   "to quit"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. promise + to + infinitivo (to quit).",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM785",
+  "t": 40,
+  "stem": "We are all looking forward ________ your new girlfriend.",
+  "opts": [
+   "meet",
+   "meeting",
+   "to meet",
+   "to meeting"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. look forward to + gerundio.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM786",
+  "t": 40,
+  "stem": "My father insisted on ________ with the laundry.",
+  "opts": [
+   "helping",
+   "help",
+   "to helping",
+   "to help"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. insist on + gerundio.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM787",
+  "t": 40,
+  "stem": "Alan promised ________ the book he borrowed by the end of the month.",
+  "opts": [
+   "to returning",
+   "returning",
+   "return",
+   "to return"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. promise + to + infinitivo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM788",
+  "t": 40,
+  "stem": "It's no use ________ about that now, there's nothing you can do.",
+  "opts": [
+   "complain",
+   "to complaining",
+   "complaining",
+   "to complain"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. It's no use + gerundio.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM789",
+  "t": 40,
+  "stem": "She suggested ________ our 10th anniversary at a rural house next to the coast.",
+  "opts": [
+   "to celebrate",
+   "celebrate",
+   "us to celebrate",
+   "that we celebrate"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. suggest + that + sujeto + verbo (o gerundio); no admite to + infinitivo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM790",
+  "t": 40,
+  "stem": "All his friends enjoyed ________ his promotion. It took him three years but he finally made it.",
+  "opts": [
+   "celebrate",
+   "to celebrate",
+   "celebrating",
+   "celebration"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. enjoy + gerundio.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM791",
+  "t": 40,
+  "stem": "They invited ________ a coffee to thank her for helping them prepare their chemistry exam.",
+  "opts": [
+   "to have",
+   "having",
+   "her to have",
+   "that she has"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. invite + objeto + to + infinitivo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM792",
+  "t": 40,
+  "stem": "The car was too far away for us ________ the plate number.",
+  "opts": [
+   "to identify",
+   "for identifying",
+   "identifying",
+   "that identifying"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. too + adjetivo + for + objeto + to + infinitivo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM793",
+  "t": 40,
+  "stem": "We regret ________ you that the course you applied for is full at the moment.",
+  "opts": [
+   "to informing",
+   "inform",
+   "informing",
+   "to inform"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. regret + to + infinitivo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM794",
+  "t": 40,
+  "stem": "You should ________ me you were bringing wine.",
+  "opts": [
+   "have told",
+   "to have told",
+   "to have tell",
+   "to have telling"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. should have + participio (reproche); tras modal sin to.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM795",
+  "t": 40,
+  "stem": "It's so ________ that there are good people in the world that do good things.",
+  "opts": [
+   "inspire",
+   "inspiring know to",
+   "inspiring to know",
+   "inspiring to"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. adjetivo + to + infinitivo: inspiring to know.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM796",
+  "t": 40,
+  "stem": "Please try ________ to the airport in good time. I will be very nervous if you don't.",
+  "opts": [
+   "to getting",
+   "getting",
+   "to get",
+   "get"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. try + to + infinitivo = esforzarse por.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM797",
+  "t": 40,
+  "stem": "After ________ in Paris, they went straight to the Eiffel Tower. They couldn't believe it!",
+  "opts": [
+   "to land",
+   "landing",
+   "that they land",
+   "land"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Tras preposición (after) va gerundio.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM798",
+  "t": 40,
+  "stem": "Don't forget ________ the keys before leaving the house.",
+  "opts": [
+   "to take",
+   "taking",
+   "take",
+   "to taking"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. forget + to + infinitivo = olvidarse de hacer algo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM799",
+  "t": 40,
+  "stem": "I must ________ this manuscript before the end of the year.",
+  "opts": [
+   "submitting",
+   "to submit",
+   "submit",
+   "to submitting"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Tras modal (must) va infinitivo sin to.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM800",
+  "t": 40,
+  "stem": "Do you mind ________ him to lend you a pencil, please?",
+  "opts": [
+   "not to ask",
+   "to ask",
+   "to asking",
+   "asking"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. mind + gerundio.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM801",
+  "t": 40,
+  "stem": "I swapped cards with Joe after ________ the first round.",
+  "opts": [
+   "to lose",
+   "losing",
+   "I lose",
+   "for losing"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Tras preposición (after) va gerundio.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM802",
+  "t": 40,
+  "stem": "We enjoy ________ TV series together every Friday night after a long week at work.",
+  "opts": [
+   "watching",
+   "to watch",
+   "watch",
+   "that we watch"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. enjoy + gerundio.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM803",
+  "t": 40,
+  "stem": "Dad wants ________ the shopping before the supermarket closes.",
+  "opts": [
+   "us to do",
+   "that we do",
+   "that we doing",
+   "us to doing"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. want + objeto + to + infinitivo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM804",
+  "t": 40,
+  "stem": "________ is such a relaxing activity that I do it every other day to calm myself down.",
+  "opts": [
+   "Draw",
+   "To draw",
+   "Drawing",
+   "To drawing"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Como sujeto de la frase se usa el gerundio.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM805",
+  "t": 40,
+  "stem": "Perhaps I should ________ to get used to that.",
+  "opts": [
+   "to try",
+   "trying",
+   "try",
+   "will try"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Tras modal (should) infinitivo sin to.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM806",
+  "t": 40,
+  "stem": "My doctor suggested ________ physical activity in the three hours before going to bed.",
+  "opts": [
+   "not to do",
+   "to take",
+   "not to doing",
+   "not doing"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. suggest + gerundio (negativo: not doing).",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM807",
+  "t": 40,
+  "stem": "She forgot ________ off the oven, so when she got home there was a burning smell.",
+  "opts": [
+   "to switch",
+   "switching",
+   "switch",
+   "that she switches"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. forget + to + infinitivo = olvidarse de hacerlo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM808",
+  "t": 40,
+  "stem": "Before ________ the news, make sure everybody is listening. How exciting!",
+  "opts": [
+   "to tell",
+   "telling",
+   "that you tell",
+   "tell"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Tras preposición (before) va gerundio.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM809",
+  "t": 40,
+  "stem": "I regret not ________ to Greece with my friends because they say it was an amazing trip.",
+  "opts": [
+   "travelling",
+   "to travel",
+   "to travelling",
+   "travel"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. regret + gerundio = lamentar algo pasado.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM810",
+  "t": 40,
+  "stem": "Once the performance had finished, the actress asked the audience ________.",
+  "opts": [
+   "to stand up",
+   "stand up",
+   "standing up",
+   "to standing up"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. ask + objeto + to + infinitivo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM811",
+  "t": 40,
+  "stem": "Cathy permitted her daughter ________ her car.",
+  "opts": [
+   "to taking",
+   "taking",
+   "take",
+   "to take"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. permit + objeto + to + infinitivo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM812",
+  "t": 40,
+  "stem": "You should be proud of ________ that gold medal in the Olympics.",
+  "opts": [
+   "achieving",
+   "achieve",
+   "to achieve",
+   "to achieving"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Tras preposición (of) va gerundio.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM813",
+  "t": 40,
+  "stem": "It's no use ________ with them about your stolen article. Let's go to the police!",
+  "opts": [
+   "arguing",
+   "to argue",
+   "argueing",
+   "argue"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. It's no use + gerundio.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM814",
+  "t": 40,
+  "stem": "________ is really bad for your health, you should stop smoking before it is too late.",
+  "opts": [
+   "Not smoking",
+   "To smoke",
+   "Smoking",
+   "To not smoke"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. El gerundio funciona como sujeto: Smoking.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM815",
+  "t": 40,
+  "stem": "Shall we ________ the presents now?",
+  "opts": [
+   "open",
+   "opening",
+   "to open",
+   "to opening"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Tras shall + sujeto va infinitivo sin to.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM816",
+  "t": 40,
+  "stem": "Did you forget ________ me the money last night? You definitely have to work on your memory.",
+  "opts": [
+   "to give",
+   "to giving",
+   "giving",
+   "give"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. forget + to + infinitivo = olvidarse de hacerlo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM817",
+  "t": 40,
+  "stem": "I applied for that post and I soon received a reply saying the following: \"We regret ________ you that you are not suitable for this job, sorry.\"",
+  "opts": [
+   "telling",
+   "to tell",
+   "tell",
+   "to tells"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. regret + to + infinitivo (comunicar malas noticias).",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM818",
+  "t": 40,
+  "stem": "________ is one of the most beneficial sports for both back and breathing problems.",
+  "opts": [
+   "Swimming",
+   "To swim",
+   "That I swim",
+   "Swim"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. El gerundio como sujeto: Swimming.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM819",
+  "t": 40,
+  "stem": "I thought you enjoyed ________ in an architect's office.",
+  "opts": [
+   "to work",
+   "are working",
+   "working",
+   "work"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. enjoy + gerundio.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM820",
+  "t": 40,
+  "stem": "Please could you help us ________ our way to the Louvre Museum?",
+  "opts": [
+   "find",
+   "finding",
+   "to find",
+   "A y C son correctas"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. help puede llevar infinitivo con o sin to: find / to find.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM821",
+  "t": 40,
+  "stem": "He disapproves of ________ bad things about people he barely knows.",
+  "opts": [
+   "saying",
+   "say",
+   "to saying",
+   "says"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Tras preposición (of) va gerundio.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM822",
+  "t": 40,
+  "stem": "The phone bill came and my parents were really upset. I'll do my best ________ so much next time.",
+  "opts": [
+   "not to waste",
+   "not to wasting",
+   "not waste",
+   "not wasting"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. do my best + to + infinitivo (negativo: not to waste).",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM823",
+  "t": 40,
+  "stem": "I would love ________ you to the opening of the event.",
+  "opts": [
+   "accompanying",
+   "to accompany",
+   "accompany",
+   "to company"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. would love + to + infinitivo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM824",
+  "t": 40,
+  "stem": "Angela ________ at the office on time, but again she is not there.",
+  "opts": [
+   "promised to arrive",
+   "promised to arrived",
+   "promised arriving",
+   "promised to arriving"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. promise + to + infinitivo.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM825",
+  "t": 40,
+  "stem": "¿Cuál es la diferencia entre estas dos expresiones? a) I like listening to hip hop music. b) I like to listen to the radio in the mornings during breakfast.",
+  "opts": [
+   "La opción \"a\" (-ing) se refiere a un hábito, mientras que la \"b\" (to + infinitivo) se refiere más bien a un gusto o preferencia",
+   "La opción \"a\" (-ing) se refiere a un gusto y la \"b\" (to + infinitivo) se refiere más bien a un hábito",
+   "Ambas formas del verbo (-ing / to + infinitivo) se pueden utilizar para expresar gustos o hábitos",
+   "Se trata del verbo \"like\", por lo que siempre puede ir seguido de -ing o de to + infinitivo de manera indistinta."
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. like + -ing expresa gusto/disfrute; like + to + infinitivo, hábito o preferencia.",
+  "fuente": "SERAS-B2-U03"
+ },
+ {
+  "qid": "FM826",
+  "t": 36,
+  "stem": "Sophie wanted to know ________ Alan had passed his driving test.",
+  "opts": [
+   "whether",
+   "weather",
+   "wether",
+   "wealth"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Pregunta indirecta sí/no: whether (o if). Las demás son otras palabras o errores de escritura.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM827",
+  "t": 36,
+  "stem": "\"Have we been to Paris before?\", he asked ________",
+  "opts": [
+   "whether we had been to Paris before.",
+   "whether we had had been to Paris before.",
+   "whether we has been to Paris before.",
+   "if we have been to Paris before."
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Present perfect → past perfect (retroceso de tiempo) con whether/if.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM828",
+  "t": 36,
+  "stem": "\"I can't go on holidays, I have to study\", the pupil said ...",
+  "opts": [
+   "that he couldn't go on holidays, he had to study.",
+   "that he can't go on holidays, he had to study.",
+   "that he couldn't go on holidays, he haved to study.",
+   "that he couldn't went on holidays, he had to study."
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. can't → couldn't; have to → had to; I → he.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM829",
+  "t": 36,
+  "stem": "\"They caught the thieves stealing these gems\", the officer announced ...",
+  "opts": [
+   "that they had caught the thieves stealing those gems.",
+   "that they caught the thieves stealing those gems.",
+   "that they had caught the thieves stealing this gems.",
+   "that they have caught the thieves stealing these gems."
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Past simple → past perfect; these → those.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM830",
+  "t": 36,
+  "stem": "\"I can't believe that I was in London a year ago\", he said ...",
+  "opts": [
+   "that he couldn't believe that he have been in London a year ago.",
+   "that he couldn't believed that he had been in London a year before.",
+   "that he couldn't believe that he had been in London a year before.",
+   "that he can't believe that he had been in London a year before."
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. can't → couldn't; was → had been; ago → before.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM831",
+  "t": 36,
+  "stem": "\"Stop shouting\", the security guard ordered ...",
+  "opts": [
+   "to stop shouting.",
+   "stopping shouting.",
+   "stop shouting",
+   "to stopped shouting."
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Órdenes en estilo indirecto: ordered + to + infinitivo.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM832",
+  "t": 36,
+  "stem": "\"She is dancing in her room at this moment\", the babysitter said ...",
+  "opts": [
+   "that she was dancing in his room at that moment.",
+   "that she was dancing in her room at that moment.",
+   "that she is dancing in her room at that moment.",
+   "that she was dancing in her room at this moment."
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. is dancing → was dancing; this moment → that moment; her se mantiene.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM833",
+  "t": 36,
+  "stem": "\"What are we having for lunch, Tom?\", Alice asked ...",
+  "opts": [
+   "Tom what they are having for lunch.",
+   "Tom what they were have for lunch.",
+   "to Tom what he was having for lunch.",
+   "Tom what they were having for lunch."
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Pregunta indirecta con retroceso: are having → were having; we → they. ask + persona sin «to».",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM834",
+  "t": 36,
+  "stem": "Turn this sentence into reported speech: \"Let's set up our own business\", she suggested",
+  "opts": [
+   "She suggested setting up our own business",
+   "She suggested to set up our own business",
+   "She suggested that we setted up our own business",
+   "She suggested whether we set up our business"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. «Let's» → suggest + gerundio.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM835",
+  "t": 36,
+  "stem": "Turn this sentence into reported speech: \"What time can you come today?\", her teacher asked her",
+  "opts": [
+   "Her teacher asked her whether she could come that day",
+   "Her teacher asked her what time she can come today",
+   "Her teacher asked her whether time she could come that day",
+   "Her teacher asked her what time she could come that day"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. can → could; today → that day; orden de oración afirmativa.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM836",
+  "t": 36,
+  "stem": "Turn this sentence into reported speech: \"Are you married?\", the man asked me",
+  "opts": [
+   "The man asked me whether was I married",
+   "The man asked me whether are you married",
+   "The man asked me if are you married",
+   "The man asked me whether I was married"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Pregunta sí/no: whether/if + sujeto + verbo (sin inversión) y retroceso de tiempo.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM837",
+  "t": 36,
+  "stem": "Turn this sentence into reported speech: \"Please, call me when you get home\", her boyfriend begged her ...",
+  "opts": [
+   "that called him when she got home.",
+   "to call him when she gets home.",
+   "to call him when she got home.",
+   "to call him when she gotten home."
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Petición: begged + to + infinitivo; get → got.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM838",
+  "t": 36,
+  "stem": "Turn this sentence into reported speech: \"When did you go to the groceries?\". My husband asked me ...",
+  "opts": [
+   "when I went to the groceries.",
+   "when I had gone to the groceries.",
+   "when you had gone to the groceries.",
+   "then when I had gone to the groceries."
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Pregunta con wh-: past simple → past perfect; you → I.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM839",
+  "t": 36,
+  "stem": "Claire ________ to open the parcel for her to see what was inside.",
+  "opts": [
+   "asked to me",
+   "asked me",
+   "said me",
+   "told to me"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. ask + objeto directo (sin to) + to infinitivo.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM840",
+  "t": 36,
+  "stem": "\"We may see each other tonight\", some friends said ...",
+  "opts": [
+   "that they may see each other those night.",
+   "that they will see each other that night.",
+   "that they may see each other this night.",
+   "that they might see each other that night."
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. may → might; tonight → that night.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM841",
+  "t": 36,
+  "stem": "\"Please, carry these bags for me\", the woman begged ...",
+  "opts": [
+   "the man to carry those bags for her.",
+   "the man is to carry those bags for her.",
+   "the man carried those bags for her.",
+   "the man carries these bags for her."
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. beg + objeto + to + infinitivo; these → those; me → her.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM842",
+  "t": 36,
+  "stem": "\"Let's have a barbecue tomorrow\", my chef suggested ...",
+  "opts": [
+   "having a barbecue the next day.",
+   "to have a barbecue the next day.",
+   "to having a barbecue the next day.",
+   "having a barbecue tomorrow."
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. suggest + gerundio; tomorrow → the next day.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM843",
+  "t": 36,
+  "stem": "\"I won't tell you another lie, Dad\", said Ben. In reported speech would be:",
+  "opts": [
+   "Ben promised his father he wouldn't tell you another lie",
+   "Ben promised his father he won't tell him another lie",
+   "Ben promised his father he wouldn't tell him another lie",
+   "Ben promised his father he won't tell you another lie"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. won't → wouldn't; you → him.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM844",
+  "t": 36,
+  "stem": "\"Has the waiter applied for the job?\" his friend asked ...",
+  "opts": [
+   "whether the waiter had apply for the job.",
+   "if the waiter applied for the job.",
+   "if the waiter had applied for the job.",
+   "if the waiter have applied for the job."
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Present perfect → past perfect con if/whether.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM845",
+  "t": 36,
+  "stem": "\"Where do you think you are going, Mark?\" His mom asked ...",
+  "opts": [
+   "Mark where does he thought he was going.",
+   "Mark where did he think he was going.",
+   "Mark where he thought he was going.",
+   "Mark where did he thought he was going."
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. En indirecta no hay inversión y se retrocede el tiempo: he thought he was going.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM846",
+  "t": 36,
+  "stem": "Put into reported or indirect speech: \"If you like the house, why don't you buy it?\", she said.",
+  "opts": [
+   "She asked him why he didn't buy the house if he liked it.",
+   "She asked him why didn't he buy the house if he liked it.",
+   "She asked him to buy the house if he liked it.",
+   "She said to him to buy the house if he liked it."
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Why don't you → asked why he didn't; sin inversión.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM847",
+  "t": 36,
+  "stem": "Put into reported or indirect speech: \"Can I borrow your bike this afternoon?\" she asked Tom.",
+  "opts": [
+   "She asked Tom whether she could borrow your bike this afternoon.",
+   "She asked Tom whether she can borrow his bike that afternoon.",
+   "She asked Tom whether she could to borrow his bike that afternoon.",
+   "She asked Tom whether she could borrow his bike that afternoon."
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. can → could; your → his; this afternoon → that afternoon.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM848",
+  "t": 36,
+  "stem": "Rewrite the following in reported speech. They suggested: \"How about cooking some pasta?\"",
+  "opts": [
+   "They suggested that we cooking some pasta",
+   "They suggested that we cook some pasta",
+   "They suggested how about cooking some pasta",
+   "They suggested how about that we cooking some pasta"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. suggest + that + sujeto + verbo base.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM849",
+  "t": 36,
+  "stem": "Rewrite the following in reported speech. Mike said: \"I lost my glasses yesterday\"",
+  "opts": [
+   "Mike said that I had lost my glasses yesterday",
+   "Mike said that he had lost his glasses yesterday",
+   "Mike said that he has lost his glasses the day before",
+   "Mike said that he had lost his glasses the day before"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Past simple → past perfect; yesterday → the day before.",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM850",
+  "t": 36,
+  "stem": "Put into reported or indirect speech: \"I'll be ready in five minutes\", she said from her room.",
+  "opts": [
+   "She asked him whether he will come tomorrow.",
+   "The teacher said us to be quiet.",
+   "She said from her room that she'd be ready in five minutes.",
+   "He looked at the child and demanded he'll buy the tickets."
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. will → would (she'd).",
+  "fuente": "SERAS-B2-U04"
+ },
+ {
+  "qid": "FM851",
+  "t": 22,
+  "stem": "The receptionist believes that this bag belongs ________ the guests in room 202.",
+  "opts": [
+   "for",
+   "in",
+   "to",
+   "of"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. belong to: pertenecer a.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM852",
+  "t": 22,
+  "stem": "My mother received an award from the company to thank her ________ twenty years of service.",
+  "opts": [
+   "on",
+   "for",
+   "about",
+   "of"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. thank someone for something: agradecer algo.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM853",
+  "t": 22,
+  "stem": "OK, I will explain my reasons ________ you ________ Sunday afternoon.",
+  "opts": [
+   "to / on",
+   "at / on",
+   "to / in",
+   "at / in"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. explain something to someone; on + día (Sunday afternoon).",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM854",
+  "t": 22,
+  "stem": "Everyone in school knew that he could achieve anything he wanted to, he was pretty ________ everything.",
+  "opts": [
+   "happy at",
+   "good at",
+   "scored of",
+   "capable in"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. be good at: ser bueno en.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM855",
+  "t": 22,
+  "stem": "Could you please explain that theory ________ me?",
+  "opts": [
+   "to",
+   "in",
+   "on",
+   "at"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. explain something to someone.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM856",
+  "t": 22,
+  "stem": "Around this neighbourhood there is always a sign outside the houses that says: be ________ the dog! So you'd better not enter the property.",
+  "opts": [
+   "appreciated for",
+   "aware of",
+   "based on",
+   "certain about"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. beware of / be aware of: cuidado con.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM857",
+  "t": 22,
+  "stem": "My partner is a nurse and she works ________ night.",
+  "opts": [
+   "by",
+   "on",
+   "in",
+   "at"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. at night: por la noche.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM858",
+  "t": 22,
+  "stem": "It was very impolite ________ arrive late and come in without asking for permission.",
+  "opts": [
+   "to",
+   "at",
+   "for",
+   "of"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. It is + adjetivo + to + infinitivo.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM859",
+  "t": 22,
+  "stem": "________ you're here! I've been waiting for more than two hours!",
+  "opts": [
+   "At the least",
+   "At least",
+   "At last",
+   "At the last"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. At last = por fin.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM860",
+  "t": 22,
+  "stem": "I am going ________ holiday in three weeks. I can't wait!",
+  "opts": [
+   "in",
+   "on",
+   "for",
+   "at"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. on holiday: de vacaciones.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM861",
+  "t": 22,
+  "stem": "She is really hard-working and qualified ________ the job. You won't regret hiring her.",
+  "opts": [
+   "for",
+   "with",
+   "at",
+   "on"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. qualified for: cualificado para.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM862",
+  "t": 22,
+  "stem": "Your niece Julia reminds me ________ your grandmother.",
+  "opts": [
+   "for",
+   "on",
+   "in",
+   "of"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. remind someone of: recordar a alguien a.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM863",
+  "t": 22,
+  "stem": "Your examination results depend ________ how much you prepare for the test.",
+  "opts": [
+   "of",
+   "with",
+   "on",
+   "at"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. depend on: depender de.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM864",
+  "t": 22,
+  "stem": "________ the end, what really matters in friendship is trust.",
+  "opts": [
+   "In",
+   "At",
+   "Of",
+   "On"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. In the end: al final.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM865",
+  "t": 22,
+  "stem": "This umbrella belongs ________ Margaret. I would recognise that pattern anywhere.",
+  "opts": [
+   "with",
+   "of",
+   "at",
+   "to"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. belong to: pertenecer a.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM866",
+  "t": 22,
+  "stem": "Do you agree ________ this statement?",
+  "opts": [
+   "in",
+   "with",
+   "on",
+   "of"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. agree with: estar de acuerdo con.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM867",
+  "t": 22,
+  "stem": "Were you looking for me ________ any chance?",
+  "opts": [
+   "at",
+   "for",
+   "on",
+   "by"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. by any chance: por casualidad.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM868",
+  "t": 22,
+  "stem": "Liz shouted ________ the little boy so loudly that he broke down in tears.",
+  "opts": [
+   "of",
+   "with",
+   "on",
+   "at"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. shout at someone: gritar a alguien (con enfado).",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM869",
+  "t": 22,
+  "stem": "Alexander has grown fond ________ gardening. He's always tending his plants.",
+  "opts": [
+   "of",
+   "with",
+   "on",
+   "at"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. be fond of: ser aficionado a.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM870",
+  "t": 22,
+  "stem": "Can you remind me ________ my boss this afternoon?",
+  "opts": [
+   "of calling",
+   "to call",
+   "on calling",
+   "with call"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. remind someone to + infinitivo: recordar que haga algo.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM871",
+  "t": 22,
+  "stem": "She seems to be very angry ________ us because we didn't buy a postcard to her.",
+  "opts": [
+   "to",
+   "of",
+   "with",
+   "by"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. be angry with someone: estar enfadado con alguien.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM872",
+  "t": 22,
+  "stem": "Who is responsible ________ this art exhibit? I would like to meet him or her in person.",
+  "opts": [
+   "for",
+   "at",
+   "in",
+   "about"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. be responsible for: ser responsable de.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM873",
+  "t": 22,
+  "stem": "Have you ever dreamt ________ winning the EuroMillions?",
+  "opts": [
+   "for",
+   "with",
+   "of",
+   "at"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. dream of + gerundio: soñar con.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM874",
+  "t": 22,
+  "stem": "Yesterday I dreamt ________ myself falling from a skyscraper.",
+  "opts": [
+   "for",
+   "with",
+   "about",
+   "at"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. dream about: soñar con (algo vivido en sueños).",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM875",
+  "t": 22,
+  "stem": "Look ________ what you've done! You burnt the cake!",
+  "opts": [
+   "for",
+   "with",
+   "about",
+   "at"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. look at: mirar.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM876",
+  "t": 22,
+  "stem": "I dream ________ singing for a crowded stadium someday while touring around the world.",
+  "opts": [
+   "of",
+   "at",
+   "on",
+   "with"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. dream of + gerundio.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM877",
+  "t": 22,
+  "stem": "He is talking ________ the phone at the moment, but I'll tell him to contact you later.",
+  "opts": [
+   "on",
+   "by",
+   "in",
+   "at"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. talk on the phone: hablar por teléfono.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM878",
+  "t": 22,
+  "stem": "I am ________ my way to the library. I will be there in a minute.",
+  "opts": [
+   "on",
+   "in",
+   "at",
+   "by"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. on my way: de camino.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM879",
+  "t": 22,
+  "stem": "Who am I to disagree ________ her?",
+  "opts": [
+   "with",
+   "about",
+   "for",
+   "at"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. disagree with: no estar de acuerdo con.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM880",
+  "t": 22,
+  "stem": "Molly is anxious ________ travelling to Egypt.",
+  "opts": [
+   "to",
+   "about",
+   "of",
+   "with"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. be anxious about: estar preocupado por.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM881",
+  "t": 22,
+  "stem": "It took him some time until he gave up smoking after 25 years. He was really ________ it.",
+  "opts": [
+   "engaged to",
+   "addicted to",
+   "attached in",
+   "excited in"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. be addicted to: ser adicto a.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM882",
+  "t": 22,
+  "stem": "What's the matter ________ you? I am quite tired ________ your attitude.",
+  "opts": [
+   "with / at",
+   "at / of",
+   "with / of",
+   "of / of"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. What's the matter with you; be tired of: estar harto de.",
+  "fuente": "SERAS-B2-U05"
+ },
+ {
+  "qid": "FM883",
+  "t": 38,
+  "stem": "Stop ________ ridiculous excuses. Just let me know if you want to meet or not.",
+  "opts": [
+   "making on",
+   "making out",
+   "making up",
+   "making off"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. make up an excuse: inventarse una excusa.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM884",
+  "t": 38,
+  "stem": "It's the second time I run ________ your brother in the street. He always says hello.",
+  "opts": [
+   "up",
+   "out",
+   "into",
+   "with"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. run into: encontrarse con alguien por casualidad.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM885",
+  "t": 38,
+  "stem": "You know what? I can't ________ your rudeness anymore. We are done.",
+  "opts": [
+   "put off with",
+   "put with up",
+   "put up with",
+   "put with off"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. put up with: aguantar, soportar.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM886",
+  "t": 38,
+  "stem": "Yesterday, I took a dictionary from the library. I have to give ________ in a couple of weeks.",
+  "opts": [
+   "back",
+   "it back",
+   "back it",
+   "back book"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Con pronombre objeto (it) el pronombre va entre el verbo y la partícula: give it back.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM887",
+  "t": 38,
+  "stem": "When the officer stopped him, he denied ________ the crime.",
+  "opts": [
+   "to commit",
+   "committing",
+   "to commiting",
+   "comits"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. deny + gerundio.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM888",
+  "t": 38,
+  "stem": "Having a family is becoming harder and harder these days, at least that's what my sister says everyday, that it's very hard to ________ children.",
+  "opts": [
+   "come up with",
+   "look up",
+   "take care",
+   "bring up"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. bring up: criar, educar.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM889",
+  "t": 38,
+  "stem": "The doctors said I will ________ this flu once I can rest at home for a couple of weeks.",
+  "opts": [
+   "get up",
+   "get on",
+   "get over",
+   "get down"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. get over: recuperarse de.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM890",
+  "t": 38,
+  "stem": "I was having such a great time in Seville that I decided to ________ my trip to Cordoba.",
+  "opts": [
+   "put from",
+   "put off",
+   "put out",
+   "put in"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. put off: aplazar.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM891",
+  "t": 38,
+  "stem": "Maria can't put up ________ racist and xenophobic comments.",
+  "opts": [
+   "on",
+   "with",
+   "in",
+   "forward"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. put up with: soportar.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM892",
+  "t": 38,
+  "stem": "Mum told me to ________ this rubbish before going to bed.",
+  "opts": [
+   "throw off",
+   "threw off",
+   "threw away",
+   "throw away"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. throw away: tirar a la basura (tras «to» va infinitivo).",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM893",
+  "t": 38,
+  "stem": "My brother-in-law wants to be promoted, that's the reason why he is learning ________ that difficult dish.",
+  "opts": [
+   "to cook",
+   "cooking",
+   "cooks",
+   "to cooked"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. learn + to + infinitivo.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM894",
+  "t": 38,
+  "stem": "She dropped ________ school at a young age, so she needed her parents' consent.",
+  "opts": [
+   "down on",
+   "away with",
+   "out of",
+   "forward to"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. drop out of school: abandonar los estudios.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM895",
+  "t": 38,
+  "stem": "I was ________ by a lorry when I was about five years old.",
+  "opts": [
+   "ran off",
+   "ran over",
+   "run off",
+   "run over"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. be run over: ser atropellado (pasiva con participio run).",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM896",
+  "t": 38,
+  "stem": "She felt homesick and she missed ________ with her friends.",
+  "opts": [
+   "hangings out",
+   "hanged out",
+   "hanging out",
+   "hunging out"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. miss + gerundio; hang out: salir con amigos.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM897",
+  "t": 38,
+  "stem": "The police surrounded the shop, making it difficult for the terrorists to ________.",
+  "opts": [
+   "get off",
+   "get away",
+   "get over",
+   "get along"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. get away: escapar.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM898",
+  "t": 38,
+  "stem": "Paddy is ________ to visiting his friend in Canada.",
+  "opts": [
+   "looking forward",
+   "looking for",
+   "looking at",
+   "looking out"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. look forward to + gerundio: tener ganas de.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM899",
+  "t": 38,
+  "stem": "I stopped ________ because the teacher told me so.",
+  "opts": [
+   "to write",
+   "writing",
+   "wrote",
+   "to wrote"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. stop + gerundio = dejar de hacer algo.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM900",
+  "t": 38,
+  "stem": "When she entered the room, she ________ her hat and scarf. It was really cold outside.",
+  "opts": [
+   "took off",
+   "took on",
+   "took of",
+   "took over"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. take off: quitarse (la ropa).",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM901",
+  "t": 38,
+  "stem": "It was difficult to ________ the illustration in the dim light.",
+  "opts": [
+   "make out",
+   "make up",
+   "make off",
+   "make over"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. make out: distinguir.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM902",
+  "t": 38,
+  "stem": "All the teachers agreed ________ all the books to the students at the beginning of the year.",
+  "opts": [
+   "to give",
+   "giving",
+   "to giving",
+   "gives"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. agree + to + infinitivo.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM903",
+  "t": 38,
+  "stem": "Deforestation is one of the threats of the planet. We must ________ the use of paper.",
+  "opts": [
+   "cut up with",
+   "cut down on",
+   "cut on off",
+   "cut off with"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. cut down on: reducir.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM904",
+  "t": 38,
+  "stem": "Caroline's application to university was eventually ________. She was really upset.",
+  "opts": [
+   "turned on",
+   "turned up",
+   "turned off",
+   "turned down"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. turn down: rechazar.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM905",
+  "t": 38,
+  "stem": "The police are ________ this new case of arson and they look quite puzzled.",
+  "opts": [
+   "look into",
+   "looking off",
+   "looking into",
+   "look off"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. look into: investigar (are + gerundio).",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM906",
+  "t": 38,
+  "stem": "I'd say wine stains are the worst to ________.",
+  "opts": [
+   "put up of",
+   "carry away with",
+   "run out of",
+   "get rid of"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. get rid of: deshacerse de.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM907",
+  "t": 38,
+  "stem": "The vice-president can't afford ________ a new gadget for the business.",
+  "opts": [
+   "to buy",
+   "buying",
+   "buys",
+   "to buying"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. afford + to + infinitivo.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM908",
+  "t": 38,
+  "stem": "Sam is likely to be late because of a traffic jam. Should we put the meeting ________?",
+  "opts": [
+   "away",
+   "of",
+   "about",
+   "off"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. put off: aplazar.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM909",
+  "t": 38,
+  "stem": "Many couples suffer when trying to decide how to ________ their children.",
+  "opts": [
+   "bring out",
+   "bring up",
+   "bring in",
+   "bring off"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. bring up: educar, criar.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM910",
+  "t": 38,
+  "stem": "You should get ________ the stuff you don't use before you move to your new house.",
+  "opts": [
+   "along with",
+   "away with",
+   "out of",
+   "rid of"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. get rid of: deshacerse de.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM911",
+  "t": 38,
+  "stem": "She definitely takes ________ her father. Both of them are stubborn but noble at heart.",
+  "opts": [
+   "up",
+   "after",
+   "down",
+   "over"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. take after: parecerse a.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM912",
+  "t": 38,
+  "stem": "I don't quite ________ my new boss at the office. We disagree a lot.",
+  "opts": [
+   "get in with",
+   "get off with",
+   "get up with",
+   "get on with"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. get on with: llevarse bien con.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM913",
+  "t": 38,
+  "stem": "The couple enjoyed last year ________ around the world on a boat.",
+  "opts": [
+   "to travel",
+   "travelling",
+   "to travelling",
+   "travels"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. enjoy + gerundio.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM914",
+  "t": 38,
+  "stem": "I have heard that you have a terrible flu. I hope you get ________ it as soon as possible.",
+  "opts": [
+   "off",
+   "up",
+   "over",
+   "by"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. get over: recuperarse de.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM915",
+  "t": 38,
+  "stem": "I am so glad my father quit ________. He was going to become really ill.",
+  "opts": [
+   "smoking",
+   "smokes",
+   "to smoke",
+   "not smoking"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. quit + gerundio.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM916",
+  "t": 38,
+  "stem": "Jimmy has come ________ a very interesting alternative for this month's magazine cover.",
+  "opts": [
+   "down of",
+   "away with",
+   "up with",
+   "out of"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. come up with: idear.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM917",
+  "t": 38,
+  "stem": "I need to rest and the noise of the TV is bothering me, do you mind ________ please?",
+  "opts": [
+   "trying it on",
+   "calling it off",
+   "turning it on",
+   "switching it off"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. switch off: apagar.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM918",
+  "t": 38,
+  "stem": "Martin and Sonia promised they will ________ tomorrow evening.",
+  "opts": [
+   "pick us up",
+   "pick us off",
+   "pick us over",
+   "pick us for"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. pick someone up: recoger a alguien.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM919",
+  "t": 38,
+  "stem": "They were married for 20 years, so it was really hard for him to get ________ their divorce.",
+  "opts": [
+   "out",
+   "over",
+   "-",
+   "up"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. get over: superar.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM920",
+  "t": 38,
+  "stem": "He didn't have much money in her bank account so she can't afford ________ the flat.",
+  "opts": [
+   "to purchase",
+   "purchasing",
+   "purchasing to",
+   "to will purchase"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. afford + to + infinitivo.",
+  "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM921",
+  "t": 38,
+  "stem": "We have to go to the bus station to pick my father ________.",
+  "opts": [
+   "up",
+   "off",
+   "out",
+   "-"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. pick up: recoger.",
+  "fuente": "SERAS-B2-U06"
  }
 ]
