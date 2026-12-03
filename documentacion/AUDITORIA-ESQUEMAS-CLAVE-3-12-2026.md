@@ -1,6 +1,7 @@
 # Auditoría de los esquemas clave (T1–T27) — 3/12/2026
 
 Auditoría **de solo lectura** (no se ha tocado ningún esquema). Herramienta: `prompts/herramientas/auditoria-clave.js` (`node prompts/herramientas/auditoria-clave.js [N…]`), repetible tras cualquier arreglo.
+> **CORRECCIÓN (3/12/2026, tarde):** la primera medida miraba solo la línea enlazada y daba por ausentes respuestas repartidas en filas o letras del mismo artículo (p. ej. 1-148, art. 7 del Estatuto de Roma). Midiendo sobre **todo el artículo**: **14.850 de 15.859 (93,6 %) tienen la respuesta presente**; quedan **254 sin rastro**, **436 parciales**, 180 «incorrecta» y 139 «todas/A y B» dudosas. De las 254 sin rastro, **125 son preguntas «forma» (banco Forma GC) sobre normas o instituciones que no están en el temario** (Pacto DESC, Protocolo Facultativo contra la tortura, Carta Social Europea, FAO, OMS, FMI…); en T1 son 41 de 46. Las listas de ids de más abajo son de la primera medida: vuelve a generarlas con `node prompts/herramientas/auditoria-clave.js`.
 
 ## Qué se ha comprobado
 1. **Técnica**: scripts que compilan, caracteres de control, etiquetas `table/ul/li/tr/h2/h3` cerradas, título «Tema N», bloques de P&R y datos `tN-esq.js`.

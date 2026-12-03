@@ -85,8 +85,8 @@ function audita(N) {
     if (h3Actual) h3Actual.items++;
     items.push({ t: txt, tag: el.tag, crudo, h3, h2 });
     /* enlaces */
-    const comp = completo(el);
-    for (const q of todos(el, n => n.at && /data-q="/.test(n.at))) { const ids = (q.at.match(/data-q="([^"]*)"/) || [])[1].split(",").filter(Boolean); ids.forEach(id => { if (!idsEnlace.has(id)) idsEnlace.set(id, []); idsEnlace.get(id).push({ txt: comp, h3, h2 }); }); }
+    const comp = completo(el); const secKey = h3Actual || h2Actual; if (secKey) secKey.sec = (secKey.sec || "") + " " + comp;
+    for (const q of todos(el, n => n.at && /data-q="/.test(n.at))) { const ids = (q.at.match(/data-q="([^"]*)"/) || [])[1].split(",").filter(Boolean); ids.forEach(id => { if (!idsEnlace.has(id)) idsEnlace.set(id, []); idsEnlace.get(id).push({ txt: comp, h3, h2, sk: secKey }); }); }
   }
   R.lectura.items = items.length; R.lectura.h2 = secciones.length; R.lectura.h3 = items.filter(i => i.tag === "h3").length;
   R.lectura.palabras = items.reduce((s, i) => s + i.t.split(/\s+/).length, 0);
@@ -136,7 +136,7 @@ function audita(N) {
     let mejor = 0, quien = "", snip = "";
     for (const e of enl) {
       let c;
-      const ctx = e.txt + " " + e.h3;
+      const ctx = e.txt + " " + e.h3 + " " + ((e.sk && e.sk.sec) || "");
       if (!falsa && !gen) { const w = words(okTxt); c = w.length >= 2 ? cubre(okTxt, ctx) : 0.5 * (w.length ? cubre(okTxt, ctx) : 1) + 0.5 * cubre(q.pregunta.replace(/^.*?(. )/, ""), ctx); }
       else { const otras = q.opciones.filter(o => !generica(o)); c = otras.length ? otras.reduce((s, o) => s + cubre(o, ctx), 0) / otras.length : 1; }
       if (c > mejor) { mejor = c; quien = e.h3; snip = e.txt.slice(0, 220); }
