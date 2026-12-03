@@ -1,0 +1,22 @@
+// T1, simulacros Serás, lote A. [i, letra, refs, explicación, fixes]
+module.exports = { d: [
+[8, 'C', '1~Corresponde exclusivamente al Gobierno, mediante Acuerdo del Consejo de Ministros, a propuesta conjunta', 'La denuncia ante el Fiscal de la Corte la decide exclusivamente el Gobierno, mediante Acuerdo del Consejo de Ministros, a propuesta conjunta de los Ministros de Asuntos Exteriores y de Justicia.'],
+[10, 'D', '1~Los jueces serán elegidos por un periodo de nueve años', 'Los jueces del Tribunal son elegidos por nueve años y no son reelegibles; las otras tres opciones reproducen el Convenio.'],
+[164, 'C', '1~Podrán proponer enmiendas a los Elementos de los crímenes', 'Pueden proponer enmiendas a los Elementos de los crímenes los Estados Partes, los magistrados por mayoría absoluta y el Fiscal.'],
+[250, 'A', '1~Salvo acuerdo en contrario del Comité de Ministros, sus reuniones se celebrarán', 'Las reuniones del Comité de Ministros se celebran a puerta cerrada y en la sede del Consejo, no a puerta abierta.'],
+[251, 'C', '1~por medio de auto, en el plazo de tres días', 'Concluida la vista, el Juzgado Central de Instrucción resuelve mediante auto en el plazo de tres días.'],
+[252, 'B', '1~tiene derecho a acceder a los documentos de las instituciones', 'El ciudadano de la Unión puede acceder a los documentos de las instituciones, órganos y organismos, sea cual sea su soporte. Las otras opciones cambian el tipo de elecciones, el órgano ante el que se acude o el derecho.', [['derecho o acceder', 'derecho a acceder']]],
+[416, 'B', '1~la Unión está fundada sobre los valores indivisibles y universales', 'La Unión se funda en los valores indivisibles y universales de la dignidad humana, la libertad, la igualdad y la solidaridad.'],
+[417, 'C', '1~dentro del plazo de setenta y dos horas siguientes a la detención', 'La persona detenida debe ponerse a disposición del Juez Central de Instrucción sin demora y, en todo caso, en setenta y dos horas.'],
+[418, 'A', '1~el interés superior del niño constituirá una consideración primordial', 'El texto habla del interés superior del niño, no «del acto». Las demás opciones reproducen el artículo.'],
+[419, 'C', '1~Las deliberaciones de la Asamblea Consultiva serán públicas', 'Las deliberaciones de la Asamblea Consultiva son públicas, a menos que ella misma acuerde lo contrario; no «privadas».'],
+[420, 'C', '1~en Salas de siete jueces', 'El Tribunal actúa en juez único, Comités de tres jueces, Salas de siete jueces y Gran Sala de diecisiete.'],
+[585, 'B', '1~colegio de cinco jueces de la Gran Sala', 'Un colegio de cinco jueces de la Gran Sala acepta la demanda si plantea una cuestión grave de interpretación, aplicación o de carácter general.'],
+[582, 'C', '1~que velará por su ejecución', 'El Comité de Ministros vela por la ejecución de las sentencias definitivas del Tribunal.'],
+[584, 'C', '1~solicitará de la Corte su protección', 'Cuando agentes o funcionarios españoles comparecen como peritos o testigos, el Ministerio de Justicia solicita la protección de la Corte.'],
+[755, 'C', '1~requerimiento del Secretario general del Consejo de Europa, toda Alta Parte Contratante suministrará', 'Las explicaciones se dan a requerimiento del Secretario General del Consejo de Europa.'],
+[756, 'C', '1~Cualquier Miembro del Consejo de Europa podrá retirarse del mismo', 'Si la notificación se hace en los últimos tres meses del año, el retiro surte efecto al concluir el año financiero siguiente.'],
+[757, 'D', '1~derecho a circular y residir libremente en el territorio de los Estados miembros', 'La libertad de circulación y residencia es el artículo 45, dentro del Título V «Ciudadanía».'],
+[758, 'A', '1~fundándose en este último caso en el solo motivo de haberse producido ya cosa juzgada en España', 'Tras el inicio del juicio, la impugnación de la competencia solo puede fundarse en haberse producido ya cosa juzgada en España.'],
+[759, 'C', '1~se basa en los principios de la democracia y el Estado de Derecho', 'La Unión se basa en los principios de la democracia y del Estado de Derecho; dignidad, libertad, igualdad y solidaridad son sus valores.'],
+] };

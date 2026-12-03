@@ -1,0 +1,678 @@
+[
+ {
+  "lote": "d9.js",
+  "i": 29,
+  "v": "v50",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿Quién NO forma parte del Consejo Ejecutivo del Consejo de Defensa Nacional?:",
+  "opciones": [
+   "El Jefe de Estado Mayor de la Defensa.",
+   "El Secretario de Estado Director del Centro Nacional de Inteligencia.",
+   "Los Vicepresidentes del Gobierno.",
+   "El Director del Gabinete de la Presidencia del Gobierno."
+  ],
+  "correcta": 2,
+  "lila": "Art. 8 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "a) El Presidente del Gobierno, que lo presidirá. b) Los Ministros de Defensa, del Interior y de Asuntos Exteriores y de Cooperación. c) El Jefe de Estado Mayor de la Defensa. d) El Secretario de Estado Director del Centro Nacional de Inteligencia. e) El Director del Gabinete de la Presidencia del Gobierno.",
+  "exp": "Los Vicepresidentes del Gobierno forman parte del Consejo de Defensa Nacional en pleno, pero no de su Consejo Ejecutivo; las otras tres figuras sí lo integran.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "8",
+    "f": "temario.txt"
+   }
+  ],
+  "id": "9-402"
+ },
+ {
+  "lote": "d9.js",
+  "i": 30,
+  "v": "v50",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿A quién le corresponde definir y elaborar la estrategia militar?:",
+  "opciones": [
+   "Al Jefe de Estado Mayor del Ejército correspondiente.",
+   "Al Jefe de Estado Mayor de la Defensa.",
+   "Al Ministro de Defensa.",
+   "Al Consejo de Defensa Nacional."
+  ],
+  "correcta": 1,
+  "lila": "Art. 12 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "3. En particular, le corresponde al Jefe de Estado Mayor de la Defensa: a) La función de asesoramiento militar al Presidente del Gobierno y al Ministro de Defensa, a los que auxiliará en la dirección estratégica de las operaciones militares. b) Ejercer, bajo la dependencia del Ministro de Defensa, el mando de la estructura operativa de las Fuerzas Armadas y la conducción estratégica de las operaciones militares. c) Asegurar la eficacia operativa de las Fuerzas Armadas. A tal fin, podrá supervisar la preparación de las unidades de la fuerza y evaluar su disponibilidad operativa. d) Proponer al Ministro de Defensa las capacidades militares adecuadas para ejecutar la política militar. e) Elaborar y definir la estrategia militar. f) Establecer las normas de acción conjunta de las Fuerzas Armadas y contribuir a la definición de las normas de acción combinada de fuerzas multinacionales. g) Por delegación del Ministro de Defensa, podrá ejercer la representación militar nacional ante las organizaciones internacionales de Seguridad y Defensa.",
+  "exp": "Elaborar y definir la estrategia militar es una competencia del Jefe de Estado Mayor de la Defensa; no del Jefe de Estado Mayor del Ejército, ni del Ministro, ni del Consejo de Defensa Nacional.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "12",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-403"
+ },
+ {
+  "lote": "d9.js",
+  "i": 141,
+  "v": "v52",
+  "t": 9,
+  "pregunta": "Directiva Defensa Nacional 2020. La política de Defensa estará guiada por, señale la opción INCORRECTA:",
+  "opciones": [
+   "La estabilidad.",
+   "La búsqueda constante de la paz.",
+   "La disuasión.",
+   "El fomento de la Seguridad Humana."
+  ],
+  "correcta": 2,
+  "lila": "De la Política de Defensa",
+  "rojo": "2. La política de Defensa estará guiada por la búsqueda constante de la paz, la estabilidad y el fomento de la Seguridad Humana, adoptando como principios el respeto a la legalidad internacional y los Derechos Humanos conforme a la Carta y Resoluciones de Naciones Unidas. La práctica del multilateralismo y de la acción concertada con socios y aliados serán los principales métodos de gestión de nuestra defensa en el exterior.",
+  "exp": "La política de Defensa se guía por la búsqueda constante de la paz, la estabilidad y el fomento de la Seguridad Humana; la disuasión no figura entre ellas.",
+  "apartado": "De la Política de Defensa",
+  "refs": [
+   {
+    "t": 9,
+    "art": null,
+    "f": "ddn2020.txt"
+   }
+  ],
+  "id": "9-404"
+ },
+ {
+  "lote": "d9.js",
+  "i": 142,
+  "v": "v52",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿De acuerdo con qué artículo los españoles tienen el derecho y el deber de defender a España?:",
+  "opciones": [
+   "De acuerdo al artículo 28 de la Constitución española.",
+   "De acuerdo al artículo 30 de la Constitución española.",
+   "De acuerdo al articula 31 de la Constitución española.",
+   "De acuerdo al artículo 32 de la Constitución española."
+  ],
+  "correcta": 1,
+  "lila": "Art. 29 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "Artículo 29. Aportación de otros recursos. La aportación de otros recursos provenientes de la sociedad, se materializará de la siguiente forma: a) De acuerdo con el derecho y el deber que los españoles tienen de defender a España, según lo establecido en el artículo 30 de la Constitución, la incorporación adicional de ciudadanos a la Defensa se apoyará en el principio de contribución gradual y proporcionada a la situación de amenaza que sea necesario afrontar, en la forma que establezca la ley, mediante la incorporación a las Fuerzas Armadas de los reservistas que se consideren necesarios. b) La contribución de los recursos materiales a las diversas necesidades de la defensa se efectuará a través del órgano interministerial competente. Su composición y funciones se establecerán reglamentariamente.",
+  "exp": "El derecho y el deber de defender a España se recogen en el artículo 30 de la Constitución, no en el 28, 31 ni 32.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "29",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-405"
+ },
+ {
+  "lote": "d9.js",
+  "i": 226,
+  "v": "v53",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿Quién determina y ejecuta la política militar?:",
+  "opciones": [
+   "El Presidente del Gobierno.",
+   "El Ministro de Defensa.",
+   "El Jefe de Estado Mayor de la Defensa.",
+   "Los Jefes de Estado Mayor de los Ejércitos."
+  ],
+  "correcta": 1,
+  "lila": "Art. 7 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "2. Asimismo y de forma específica le corresponde: a) Asistir al Presidente del Gobierno en la dirección estratégica de las operaciones militares. b) Dirigir la actuación de las Fuerzas Armadas bajo la autoridad del Presidente del Gobierno. c) Determinar y ejecutar la política militar. d) Dirigir, como miembro del Gobierno, la Administración militar y desarrollar las directrices y disposiciones reglamentarias que adopte el Consejo de Ministros.",
+  "exp": "Determinar y ejecutar la política militar corresponde al Ministro de Defensa.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "7",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-406"
+ },
+ {
+  "lote": "d9.js",
+  "i": 227,
+  "v": "v53",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. En el marco de la política de defensa, ¿quién ordena las misiones de las Fuerzas Armadas?:",
+  "opciones": [
+   "El Presidente del Gobierno.",
+   "El Ministro del Interior.",
+   "El Congreso.",
+   "El Gobierno."
+  ],
+  "correcta": 0,
+  "lila": "Art. 6 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "3. Asimismo, en el marco de la política de defensa, le corresponde de forma específica: a) Formular la Directiva de Defensa Nacional, en la que se establecerán las líneas generales de la política de defensa y las directrices para su desarrollo. b) Definir y aprobar los grandes objetivos y planteamientos estratégicos, así como formular las directivas para las negociaciones exteriores que afecten a la política de defensa. c) Determinar la aplicación de los objetivos y las líneas básicas de actuación de las Fuerzas Armadas, tanto en el ámbito nacional como en el de la participación en las organizaciones internacionales de las que España forma parte. d) Ordenar las misiones de las Fuerzas Armadas. e) Ejercer las demás funciones que le atribuyen las disposiciones legales y reglamentarias.",
+  "exp": "En el marco de la política de defensa, ordenar las misiones de las Fuerzas Armadas es competencia específica del Presidente del Gobierno.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "6",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-407"
+ },
+ {
+  "lote": "d9.js",
+  "i": 271,
+  "v": "v54",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿Quién formula la Directiva de Defensa Nacional?:",
+  "opciones": [
+   "El Presidente del Gobierno.",
+   "El Gobierno.",
+   "El Consejo de Ministros.",
+   "El Ministro de Defensa."
+  ],
+  "correcta": 0,
+  "lila": "Art. 6 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "3. Asimismo, en el marco de la política de defensa, le corresponde de forma específica: a) Formular la Directiva de Defensa Nacional, en la que se establecerán las líneas generales de la política de defensa y las directrices para su desarrollo. b) Definir y aprobar los grandes objetivos y planteamientos estratégicos, así como formular las directivas para las negociaciones exteriores que afecten a la política de defensa. c) Determinar la aplicación de los objetivos y las líneas básicas de actuación de las Fuerzas Armadas, tanto en el ámbito nacional como en el de la participación en las organizaciones internacionales de las que España forma parte. d) Ordenar las misiones de las Fuerzas Armadas. e) Ejercer las demás funciones que le atribuyen las disposiciones legales y reglamentarias.",
+  "exp": "Formular la Directiva de Defensa Nacional es competencia específica del Presidente del Gobierno.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "6",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-408"
+ },
+ {
+  "lote": "d9.js",
+  "i": 272,
+  "v": "v54",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. En referencia al Consejo de Defensa Nacional, señale la opción INCORRECTA:",
+  "opciones": [
+   "El Consejo de Defensa Nacional es el órgano colegiado, coordinador. asesor y consultivo del Presidente del Gobierno en materia de defensa. A iniciativa del Presidente del Gobierno, podrá funcionar en pleno y en secciones.",
+   "El Consejo de Defensa Nacional en pleno informará al Rey, o propuesta del Presidente del Gobierno. Cuando el Rey asista a las reuniones del Consejo, lo presidirá.",
+   "El Consejo de Defensa Nacional asistirá al Presidente del Gobierno en la dirección de conflictos armados y en la gestión de las situaciones de crisis que afecten a la defensa.",
+   "Le corresponde al Consejo de Defensa Nacional emitir informe sobre las grandes directrices de la política de defensa y ofrecer al Gobierno propuestas sobre asuntos relacionados con la defensa que, afectando a varios Ministerios, exijan una propuesta conjunta."
+  ],
+  "correcta": 0,
+  "lila": "Art. 8 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "1. El Consejo de Defensa Nacional es el órgano colegiado, coordinador, asesor y consultivo del Presidente del Gobierno en materia de defensa. A iniciativa del Presidente del Gobierno, podrá funcionar en pleno y como consejo ejecutivo.",
+  "exp": "El Consejo de Defensa Nacional puede funcionar en pleno y como consejo ejecutivo, no «en secciones». Las otras tres opciones reproducen el artículo.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "8",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-409"
+ },
+ {
+  "lote": "d9.js",
+  "i": 273,
+  "v": "v54",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. Disposición final segunda. ¿Qué Título de la Ley objeto de la pregunta tiene carácter de Ley ordinaria?:",
+  "opciones": [
+   "El Título l. De las atribuciones de los poderes del Estado.",
+   "El Título II. Organización.",
+   "El Título III. Misiones de las Fuerzas Armadas y su control parlamentario.",
+   "El Título IV. De las reglas esenciales del comportamiento de los militares."
+  ],
+  "correcta": 2,
+  "lila": "Art. 31 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "2. Tienen carácter de Ley ordinaria el Título III y los artículos 20.2, 22 y 24 a 31. Disposición final tercera. Mandato legislativo. El Gobierno, en el plazo de tres meses, deberá remitir al Congreso de los Diputados un proyecto de ley reguladora de los derechos fundamentales de los militares profesionales, que incluirá la creación del Observatorio de la vida militar.",
+  "exp": "La disposición final segunda atribuye carácter de ley ordinaria al Título III y a los artículos 20.2, 22 y 24 a 31.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "31",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-410"
+ },
+ {
+  "lote": "d9.js",
+  "i": 396,
+  "v": "v54",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. Las Fuerzas Armadas se organizan en dos estructuras: una orgánica. para la preparación de la fuerza, y otra operativa, para su empleo en las misiones que se le asignen. ¿Con arreglo a qué principio se organizará la estructura operativa?:",
+  "opciones": [
+   "Al de unidad de jurisdicción.",
+   "Al de unidad militar.",
+   "Al de unidad de material.",
+   "Al de unidad de mando."
+  ],
+  "correcta": 3,
+  "lila": "Art. 11 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "3. La estructura operativa, establecida para el desarrollo de la acción conjunta y combinada, se organizará con arreglo al principio de unidad de mando y a los criterios necesarios para la consecución de la máxima capacidad operativa.",
+  "exp": "La estructura operativa se organiza con arreglo al principio de unidad de mando.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "11",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-411"
+ },
+ {
+  "lote": "d9.js",
+  "i": 397,
+  "v": "v54",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿Quién acuerda la participación de las Fuerzas Armadas en misiones fuera del territorio nacional?:",
+  "opciones": [
+   "El Presidente del Gobierno.",
+   "El Gobierno.",
+   "El Consejo de Ministros.",
+   "El Ministro de Defensa."
+  ],
+  "correcta": 1,
+  "lila": "Art. 5 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "Artículo 5. El Gobierno. Corresponde al Gobierno determinar la política de defensa y asegurar su ejecución, así como dirigir la Administración militar y acordar la participación de las Fuerzas Armadas en misiones fuera del territorio nacional.",
+  "exp": "Corresponde al Gobierno acordar la participación de las Fuerzas Armadas en misiones fuera del territorio nacional.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "5",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-412"
+ },
+ {
+  "lote": "d9.js",
+  "i": 443,
+  "v": "v54",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿Qué objetivo tiene la política de defensa?:",
+  "opciones": [
+   "Contribuir a lo preservación de la paz y seguridad internacionales.",
+   "La protección del conjunto de la sociedad española.",
+   "Contribuir a la preservación de la integridad territorial de España.",
+   "La protección del Estado social y democrático de derecho."
+  ],
+  "correcta": 0,
+  "lila": "Art. 2 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "Artículo 2. Finalidad de la política de defensa. La política de defensa tiene por finalidad la protección del conjunto de la sociedad española, de su Constitución, de los valores superiores, principios e instituciones que en ésta se consagran, del Estado social y democrático de derecho, del pleno ejercicio de los derechos y libertades, y de la garantía, independencia e integridad territorial de España. Asimismo, tiene por objetivo contribuir a la preservación de la paz y seguridad internacionales, en el marco de los compromisos contraídos por el Reino de España.",
+  "exp": "La política de defensa tiene por objetivo contribuir a la preservación de la paz y seguridad internacionales; las demás opciones son parte de su finalidad.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "2",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-413"
+ },
+ {
+  "lote": "d9.js",
+  "i": 444,
+  "v": "v54",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿A quién le corresponde controlar la acción del Gobierno en materia de defensa?:",
+  "opciones": [
+   "Al Presidente del Gobierno.",
+   "A las Cortes Generales.",
+   "Al Ministro de Defensa.",
+   "Al Congreso de los Diputados."
+  ],
+  "correcta": 1,
+  "lila": "Art. 4 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "1. A las Cortes Generales les corresponde: a) Otorgar las autorizaciones previas para prestar el consentimiento del Estado a obligarse por medio de los tratados y convenios internacionales, así como las restantes autorizaciones previstas en el artículo 94.1.b) de la Constitución. b) Aprobar las leyes relativas a la defensa y los créditos presupuestarios correspondientes. c) Debatir las líneas generales de la política de defensa. A estos efectos, el Gobierno presentará las iniciativas correspondientes, singularmente los planes de reclutamiento y modernización. d) Controlar la acción del Gobierno en materia de defensa. e) Acordar la autorización a que se refiere el artículo 63.3 de la Constitución.",
+  "exp": "Controlar la acción del Gobierno en materia de defensa corresponde a las Cortes Generales.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "4",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-414"
+ },
+ {
+  "lote": "d9.js",
+  "i": 560,
+  "v": "v55",
+  "t": 9,
+  "pregunta": "Directiva Defensa Nacional 2020. Directrices de actuación. El progreso de la Política Común de Seguridad y Defensa de la Unión Europea constituye el eje principal para, señale la opción INCORRECTA:",
+  "opciones": [
+   "La promoción de nuestros principios y valores.",
+   "La garantía de la cohesión social y económica.",
+   "La expansión de la estabilidad en nuestro entorno.",
+   "La gestión de los principales retos de seguridad."
+  ],
+  "correcta": 1,
+  "lila": "De la Política de Defensa",
+  "rojo": "7. El progreso de la Política Común de Seguridad y Defensa de la Unión Europea constituye el eje principal para la promoción de nuestros principios y valores, para la expansión de la estabilidad en nuestro entorno y para la gestión de los principales retos de seguridad. Mantendremos un alto nivel de iniciativa y compromiso con los principales instrumentos de la Política Común, como son las Misiones y Operaciones, la Cooperación Estructurada Permanente, la cooperación industrial y tecnológica, y la participación en los instrumentos financieros en el ámbito de la defensa, tejiendo con nuestros principales socios europeos las alianzas necesarias para lograrlo.",
+  "exp": "El eje principal sirve para promover principios y valores, expandir la estabilidad en el entorno y gestionar los principales retos de seguridad; la cohesión social y económica no figura.",
+  "apartado": "De la Política de Defensa",
+  "refs": [
+   {
+    "t": 9,
+    "art": null,
+    "f": "ddn2020.txt"
+   }
+  ],
+  "id": "9-415"
+ },
+ {
+  "lote": "d9.js",
+  "i": 561,
+  "v": "v55",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿Cuál de los siguientes forma parte del Consejo Ejecutivo del Consejo de Defensa Nacional?:",
+  "opciones": [
+   "El Vicepresidente del Gobierno.",
+   "El Ministro de Economía y Hacienda.",
+   "El Director del Gabinete de la Presidencia del Gobierno.",
+   "El Jefe de Estado Mayor del Ejército de Tierra."
+  ],
+  "correcta": 2,
+  "lila": "Art. 8 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "a) El Presidente del Gobierno, que lo presidirá. b) Los Ministros de Defensa, del Interior y de Asuntos Exteriores y de Cooperación. c) El Jefe de Estado Mayor de la Defensa. d) El Secretario de Estado Director del Centro Nacional de Inteligencia. e) El Director del Gabinete de la Presidencia del Gobierno.",
+  "exp": "El Director del Gabinete de la Presidencia del Gobierno integra el Consejo Ejecutivo; Vicepresidentes, Ministro de Economía y Hacienda y Jefe del Estado Mayor del Ejército de Tierra solo están en el pleno.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "8",
+    "f": "temario.txt"
+   }
+  ],
+  "id": "9-416"
+ },
+ {
+  "lote": "d9.js",
+  "i": 562,
+  "v": "v55",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿Quién determina la política de defensa y asegura su ejecución?:",
+  "opciones": [
+   "El Gobierno.",
+   "El Presidente del Gobierno.",
+   "El Ministro de Defensa.",
+   "Las Cortes Generales."
+  ],
+  "correcta": 0,
+  "lila": "Art. 5 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "Artículo 5. El Gobierno. Corresponde al Gobierno determinar la política de defensa y asegurar su ejecución, así como dirigir la Administración militar y acordar la participación de las Fuerzas Armadas en misiones fuera del territorio nacional.",
+  "exp": "Determinar la política de defensa y asegurar su ejecución corresponde al Gobierno.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "5",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-417"
+ },
+ {
+  "lote": "d9.js",
+  "i": 605,
+  "v": "v55",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿Cómo se denominará la estructura establecida para el desarrollo de la acción conjunta y combinada?:",
+  "opciones": [
+   "Estructura específica.",
+   "Estructura orgánica.",
+   "Estructura operativa.",
+   "Estructura de apoyo."
+  ],
+  "correcta": 2,
+  "lila": "Art. 11 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "3. La estructura operativa, establecida para el desarrollo de la acción conjunta y combinada, se organizará con arreglo al principio de unidad de mando y a los criterios necesarios para la consecución de la máxima capacidad operativa.",
+  "exp": "La estructura establecida para el desarrollo de la acción conjunta y combinada es la operativa.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "11",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-418"
+ },
+ {
+  "lote": "d9.js",
+  "i": 606,
+  "v": "v55",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿Quién establecerá los criterios relativos a la preparación y disponibilidad de los recursos humanos y materiales no propiamente militares para satisfacer las necesidades de la Defensa Nacional en situación de grave amenaza o crisis?:",
+  "opciones": [
+   "El Gobierno.",
+   "El Ministerio del Interior.",
+   "El Ministerio de Defensa.",
+   "El Consejo de Defensa Nacional."
+  ],
+  "correcta": 0,
+  "lila": "Art. 22 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "1. El Gobierno establecerá los criterios relativos a la preparación y disponibilidad de los recursos humanos y materiales no propiamente militares para satisfacer las necesidades de la Defensa Nacional en situaciones de grave amenaza o crisis, teniendo en cuenta para su aplicación los mecanismos de cooperación y coordinación existentes entre los diferentes poderes públicos.",
+  "exp": "Esos criterios los establece el Gobierno.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "22",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-419"
+ },
+ {
+  "lote": "d9.js",
+  "i": 729,
+  "v": "v56",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿A quién le corresponde establecer las normas de acción conjunta de las Fuerzas Armadas y contribuir a la definición de las normas de acción combinada de fuerzas multinacionales?:",
+  "opciones": [
+   "Al Ministro de Defensa.",
+   "Al Subsecretario de Defensa.",
+   "Al Jefe de Estado Mayor de la Defensa.",
+   "Al Jefe de Estado Mayor del Ejército respectivo."
+  ],
+  "correcta": 2,
+  "lila": "Art. 12 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "3. En particular, le corresponde al Jefe de Estado Mayor de la Defensa: a) La función de asesoramiento militar al Presidente del Gobierno y al Ministro de Defensa, a los que auxiliará en la dirección estratégica de las operaciones militares. b) Ejercer, bajo la dependencia del Ministro de Defensa, el mando de la estructura operativa de las Fuerzas Armadas y la conducción estratégica de las operaciones militares. c) Asegurar la eficacia operativa de las Fuerzas Armadas. A tal fin, podrá supervisar la preparación de las unidades de la fuerza y evaluar su disponibilidad operativa. d) Proponer al Ministro de Defensa las capacidades militares adecuadas para ejecutar la política militar. e) Elaborar y definir la estrategia militar. f) Establecer las normas de acción conjunta de las Fuerzas Armadas y contribuir a la definición de las normas de acción combinada de fuerzas multinacionales. g) Por delegación del Ministro de Defensa, podrá ejercer la representación militar nacional ante las organizaciones internacionales de Seguridad y Defensa.",
+  "exp": "Establecer las normas de acción conjunta es competencia del Jefe de Estado Mayor de la Defensa.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "12",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-420"
+ },
+ {
+  "lote": "d9.js",
+  "i": 730,
+  "v": "v56",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿Mediante qué criterios se establecerá la estructura orgánica de las Fuerzas Armadas?:",
+  "opciones": [
+   "De proporcionalidad.",
+   "De funcionalidad.",
+   "De eficiencia.",
+   "De operatividad."
+  ],
+  "correcta": 1,
+  "lila": "Art. 11 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "2. La estructura orgánica posibilitará la generación de la estructura operativa. Se establecerá mediante criterios de funcionalidad basados en los medios y formas propias de acción del Ejército de Tierra, de la Armada y del Ejército del Aire, y en una organización homogénea de éstos.",
+  "exp": "La estructura orgánica se establece mediante criterios de funcionalidad.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "11",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-421"
+ },
+ {
+  "lote": "d9.js",
+  "i": 731,
+  "v": "v56",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿A quién le corresponde la gestión de las situaciones de crisis que afecten a la defensa?:",
+  "opciones": [
+   "A las Cortes Generales.",
+   "Al Gobierno.",
+   "Al Presidente del Gobierno.",
+   "Al Ministro de Defensa."
+  ],
+  "correcta": 2,
+  "lila": "Art. 6 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "1. Corresponde al Presidente del Gobierno la dirección de la política de defensa y la determinación de sus objetivos, la gestión de las situaciones de crisis que afecten a la defensa y la dirección estratégica de las operaciones militares en caso de uso de la fuerza.",
+  "exp": "La gestión de las situaciones de crisis que afecten a la defensa corresponde al Presidente del Gobierno.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "6",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-422"
+ },
+ {
+  "lote": "d9.js",
+  "i": 784,
+  "v": "v56",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿Qué establece la presente Ley?:",
+  "opciones": [
+   "La defensa nacional.",
+   "La política de defensa.",
+   "Las bases de la organización militar.",
+   "La organización del Ministerio de Defensa."
+  ],
+  "correcta": 2,
+  "lila": "Art. 1 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "Artículo 1. Objeto de la Ley. Esta Ley Orgánica regula la defensa nacional y establece las bases de la organización militar conforme a los principios establecidos en la Constitución.",
+  "exp": "La Ley regula la defensa nacional y establece las bases de la organización militar.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "1",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-423"
+ },
+ {
+  "lote": "d9.js",
+  "i": 867,
+  "v": "v57",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. De los siguientes, ¿cuál es el objetivo de la política de defensa?:",
+  "opciones": [
+   "Contribuir a la preservación de la paz y seguridad internacionales.",
+   "La protección del conjunto de la sociedad española, de su Constitución y de sus valores superiores.",
+   "Contribuir a garantizar la independencia y la integridad territorial de España.",
+   "La protección del ejercicio de los derechos y libertades de la sociedad española."
+  ],
+  "correcta": 0,
+  "lila": "Art. 2 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "Artículo 2. Finalidad de la política de defensa. La política de defensa tiene por finalidad la protección del conjunto de la sociedad española, de su Constitución, de los valores superiores, principios e instituciones que en ésta se consagran, del Estado social y democrático de derecho, del pleno ejercicio de los derechos y libertades, y de la garantía, independencia e integridad territorial de España. Asimismo, tiene por objetivo contribuir a la preservación de la paz y seguridad internacionales, en el marco de los compromisos contraídos por el Reino de España.",
+  "exp": "El objetivo de la política de defensa es contribuir a la preservación de la paz y seguridad internacionales; las demás opciones son parte de su finalidad.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "2",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-424"
+ },
+ {
+  "lote": "d9.js",
+  "i": 951,
+  "v": "v57",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿A quién corresponde la dirección estratégica de las operaciones militares en caso de uso de la fuerza?:",
+  "opciones": [
+   "Al Ministro de Defensa.",
+   "Al Jefe de Estado Mayor de la Defensa.",
+   "Al Presidente del Gobierno.",
+   "Al Consejo de Defensa Nacional."
+  ],
+  "correcta": 2,
+  "lila": "Art. 6 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "1. Corresponde al Presidente del Gobierno la dirección de la política de defensa y la determinación de sus objetivos, la gestión de las situaciones de crisis que afecten a la defensa y la dirección estratégica de las operaciones militares en caso de uso de la fuerza.",
+  "exp": "La dirección estratégica de las operaciones militares en caso de uso de la fuerza corresponde al Presidente del Gobierno.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "6",
+    "f": "lo5.txt"
+   }
+  ],
+  "id": "9-425"
+ },
+ {
+  "lote": "d9.js",
+  "i": 952,
+  "v": "v57",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. Señale Cuál de los Siguientes NO Compone ordinariamente el Consejo Ejecutivo del Consejo de Defensa Nacional:",
+  "opciones": [
+   "Los Vicepresidentes del Gobierno.",
+   "El Ministro de Asuntos Exteriores y de Cooperación.",
+   "El Secretario de Estado Director del Centro Nacional de Inteligencia.",
+   "El Jefe de Estado Mayor de la Defensa."
+  ],
+  "correcta": 0,
+  "lila": "Art. 8 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "a) El Presidente del Gobierno, que lo presidirá. b) Los Ministros de Defensa, del Interior y de Asuntos Exteriores y de Cooperación. c) El Jefe de Estado Mayor de la Defensa. d) El Secretario de Estado Director del Centro Nacional de Inteligencia. e) El Director del Gabinete de la Presidencia del Gobierno.",
+  "exp": "Los Vicepresidentes del Gobierno integran el Consejo de Defensa Nacional en pleno, no su Consejo Ejecutivo.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "8",
+    "f": "temario.txt"
+   }
+  ],
+  "id": "9-426"
+ },
+ {
+  "lote": "d9.js",
+  "i": 953,
+  "v": "v57",
+  "t": 9,
+  "pregunta": "Directiva Defensa Nacional 2020. La excelencia tecnológica requiere de una adecuada inversión económica, que permita potenciar tres actividades clave. Señale la actividad INCORRECTA:",
+  "opciones": [
+   "La capacidad de autoabastecimiento.",
+   "La investigación. desarrollo e innovación.",
+   "La captación de talento.",
+   "La formación."
+  ],
+  "correcta": 0,
+  "lila": "De la Política de Defensa",
+  "rojo": "i) Frente a la gestión de las consecuencias del cambio climático se perseguirá la integración de capacidades y esfuerzos, militares, como los de la Unidad Militar de Emergencias, y civiles, de forma creciente y en plena sintonía con los objetivos y principios de la Agenda 2030. j) Cuando esas actuaciones sean en el exterior, el respeto a las culturas locales, la empatía de nuestros soldados con la población civil, y una asistencia honesta que no pueda ser tachada de interesada, serán factores esenciales para el éxito en la lucha de España por la promoción e integración en los valores de paz, libertad, diversidad, equidad y justicia. k) En operaciones de paz se fomentarán nuevas fórmulas que traten de evitar el estancamiento del conflicto y potencien el concierto entre las partes. La aportación de las mujeres, tanto de la población local como de las que sirven en las Fuerzas Armadas, puede constituir un factor facilitador, disruptivo del conflicto, que dinamice su resolución aportando un punto de vista innovador. España seguirá aplicando un modelo de estabilización en el que, evitando la imposición, se promoverán soluciones consensuadas y respetuosas con la población local. l) Nuestras Fuerzas Armadas deben mantener un nivel tecnológico avanzado que permita una capacidad operativa acorde a la evolución de las nuevas tecnologías. Para ello se necesita fomentar y proteger una industria de Defensa innovadora, capaz de integrarse en proyectos y grupos empresariales multinacionales, especialmente en el ámbito europeo. La excelencia tecnológica requiere de una adecuada inversión económica, que permita potenciar tres actividades clave: la investigación, desarrollo e innovación; la captación de talento; y la formación. m) El fomento de la conciencia y cultura de Defensa constituye un objetivo prioritario pues no puede existir una Defensa eficaz sin el interés y la concurrencia de los ciudadanos. Acercar la Defensa al ciudadano es parte esencial de la cultura de Seguridad Nacional, como instrumento para lograr una sociedad comprometida y parte activa de su seguridad. n) Se impulsará una mejor calidad de vida y mejores oportunidades de formación para los hombres y mujeres de las Fuerzas Armadas, y se potenciará el apoyo a sus familias. La excelencia del elemento humano de nuestras Fuerzas Armadas debe afianzarse sobre unas condiciones de vida y trabajo dignas, unas perspectivas profesionales atractivas, un entorno de integración e igualdad de hombres y mujeres, y la certeza de que los ciudadanos valoran sus esfuerzos. Apartado 4. Directrices de actuación.",
+  "exp": "Las tres actividades clave son la investigación, desarrollo e innovación; la captación de talento; y la formación. La capacidad de autoabastecimiento no figura.",
+  "apartado": "De la Política de Defensa",
+  "refs": [
+   {
+    "t": 9,
+    "art": null,
+    "f": "ddn2020.txt"
+   }
+  ],
+  "id": "9-427"
+ }
+]

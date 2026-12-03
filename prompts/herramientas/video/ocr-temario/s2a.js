@@ -1,0 +1,15 @@
+module.exports = { d: [
+[11, 'D', '2~Los casinos de juego', 'Entre los sujetos obligados figuran los casinos de juego, no los «salones de juego»; las otras tres figuras sí están en el artículo 2.'],
+[12, 'A', '2~grupo delictivo organizado» se entenderá un grupo estructurado de tres o más personas', 'La definición de grupo delictivo organizado es literal; las otras alteran los años de pena del delito grave, el «no necesariamente» del grupo estructurado o el objeto de los precursores.'],
+[162, 'C', '2~Los diplomáticos extranjeros acreditados ante el Gobierno español y el personal extranjero', 'Los diplomáticos y el personal extranjero de embajadas, consulados u organizaciones internacionales en España no son residentes; los españoles en el extranjero y los establecimientos permanentes sí lo son.'],
+[246, 'A', '2~cumplirán sus obligaciones con arreglo a la presente Convención en consonancia', 'Los Estados cumplen sus obligaciones en consonancia con los principios de igualdad soberana e integridad territorial y de no intervención.'],
+[248, 'D', '2~cuando se haya cometido el delito a bordo de un buque con pabellón de esa Parte', 'Las tres situaciones —territorio, buque o aeronave de esa Parte y nacional— están en la lista de casos de competencia; por eso son correctas todas.'],
+[422, 'D', '2~El papel moneda y la moneda metálica, nacionales o extranjeros', 'Son medios de pago el papel moneda, los efectos negociables al portador y las tarjetas prepago; los «instrumentos de inversión individual» no figuran.'],
+[423, 'D', '2~grupo estructurado» se entenderá un grupo no formado fortuitamente', 'La Convención define el «grupo estructurado» como el no formado fortuitamente para la comisión inmediata de un delito.'],
+[580, 'C', '2~grupo delictivo organizado» se entenderá un grupo estructurado de tres o más personas', 'Esa definición corresponde al «grupo delictivo organizado».'],
+[586, 'B', '2~El objetivo del presente Convenio es mejorar los esfuerzos de las Partes', 'El Convenio busca mejorar la prevención del terrorismo y de sus efectos sobre los derechos humanos, en particular el derecho a la vida.'],
+[587, 'B', '2~competencia para la incoación e instrucción de los procedimientos sancionadores corresponderá a la Secretaría de la Comisión', 'La incoación e instrucción de los procedimientos sancionadores corresponde a la Secretaría de la Comisión de Prevención del Blanqueo de Capitales.'],
+[752, 'B', '2~decomiso» se entenderá la privación con carácter definitivo de bienes', 'El decomiso es la privación con carácter definitivo de bienes por decisión de un tribunal u otra autoridad competente.'],
+[754, 'C', '2~atentados terroristas cometidos con bombas', 'El anexo cita el Convenio contra los atentados terroristas cometidos con bombas; no «con bombas y armas de fuego».'],
+[849, 'C', '2~podrá prohibir o limitar la realización de determinados movimientos de capitales', 'El Gobierno, mediante acuerdo del Consejo de Ministros y a propuesta del Ministro de Economía, puede prohibir o limitar esos movimientos en aplicación de medidas de organismos internacionales.'],
+] };
