@@ -13332,5 +13332,3057 @@
   "a": 0,
   "fb": "Respuesta correcta: <b>A</b>. pick up: recoger.",
   "fuente": "SERAS-B2-U06"
+ },
+ {
+  "qid": "FM922",
+  "t": 11,
+  "stem": "I've got plenty of time, ________?",
+  "opts": [
+   "have I",
+   "have you",
+   "haven't I",
+   "haven't you"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Question tag: frase afirmativa → tag negativo con el mismo auxiliar, sujeto I → you (haven't you).",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM923",
+  "t": 11,
+  "stem": "She doesn't watch the news on a daily basis, ________?",
+  "opts": [
+   "doesn't she",
+   "did you",
+   "don't she",
+   "does she"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Frase negativa → tag afirmativo con el mismo auxiliar: does she.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM924",
+  "t": 11,
+  "stem": "They don't usually participate in class, ________? It's quite frustrating.",
+  "opts": [
+   "don't they",
+   "they do",
+   "do they",
+   "don't they go"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Frase negativa → tag afirmativo: do they.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM925",
+  "t": 40,
+  "stem": "a- We haven't noticed any changes in the original plot. // b- ________",
+  "opts": [
+   "So have we",
+   "So we have",
+   "Neither have we",
+   "Neither we have"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Acuerdo con frase negativa: Neither + auxiliar + sujeto (inversión).",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM926",
+  "t": 11,
+  "stem": "You promise you will never tell anyone, ________?",
+  "opts": [
+   "don't you",
+   "do you",
+   "will you",
+   "won't you"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. La frase lleva never (negativa) → el tag es afirmativo con el auxiliar will: will you.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM927",
+  "t": 11,
+  "stem": "Those men played very well, ________?",
+  "opts": [
+   "played they",
+   "did they",
+   "didn't they",
+   "don't they"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Past simple afirmativo → didn't they.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM928",
+  "t": 40,
+  "stem": "Under no circumstances ________ any medicine with an alcoholic drink.",
+  "opts": [
+   "you should mix",
+   "mustn't you mix",
+   "you must mix",
+   "should you mix"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Tras Under no circumstances (negativo) hay inversión: should you mix.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM929",
+  "t": 40,
+  "stem": "Under no circumstances ________ to enter the forbidden forest alone and unsupervised.",
+  "opts": [
+   "are you allow",
+   "is you allowed",
+   "you are allowed",
+   "are you allowed"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Inversión tras expresión negativa: are you allowed.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM930",
+  "t": 11,
+  "stem": "We didn't take the guitar, ________?",
+  "opts": [
+   "did it",
+   "didn't it",
+   "did we",
+   "didn't we"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Frase negativa → tag afirmativo: did we.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM931",
+  "t": 11,
+  "stem": "It was really unlucky, ________?",
+  "opts": [
+   "does it",
+   "doesn't it",
+   "was it",
+   "wasn't it"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Frase afirmativa con was → wasn't it.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM932",
+  "t": 40,
+  "stem": "No sooner ________ writing than his computer shut down. He was so angry.",
+  "opts": [
+   "he had finished",
+   "had he finished",
+   "does he finish",
+   "he finishes"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. No sooner + inversión (had he finished) + than.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM933",
+  "t": 11,
+  "stem": "Well, I barely know you, ________?",
+  "opts": [
+   "didn't I",
+   "did I",
+   "don't I",
+   "do I"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Barely tiene sentido negativo → tag afirmativo: do I.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM934",
+  "t": 11,
+  "stem": "He plays in Liverpool FC, ________?",
+  "opts": [
+   "is it",
+   "isn't it",
+   "does he",
+   "doesn't he"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Present simple afirmativo → doesn't he.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM935",
+  "t": 40,
+  "stem": "________ can Anne be found at the office in the afternoons.",
+  "opts": [
+   "At no account",
+   "Already",
+   "Hard ever",
+   "Hardly ever"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Hardly ever al inicio exige inversión (can Anne be found).",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM936",
+  "t": 11,
+  "stem": "A: I don't like negative people. B: ________",
+  "opts": [
+   "I don't either",
+   "I don't neither",
+   "Neither I do",
+   "Neither don't I"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Acuerdo con negativa: I don't either (o Neither do I).",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM937",
+  "t": 11,
+  "stem": "We don't need his help with this issue, ________?",
+  "opts": [
+   "aren't we",
+   "don't we",
+   "do we",
+   "are we"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Frase negativa → tag afirmativo: do we.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM938",
+  "t": 11,
+  "stem": "The teachers didn't see me, ________?",
+  "opts": [
+   "didn't they",
+   "are they",
+   "were they",
+   "did they"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Frase negativa en pasado → did they.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM939",
+  "t": 11,
+  "stem": "I am right, ________?",
+  "opts": [
+   "am I",
+   "aren't I",
+   "aren't you",
+   "am not I"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Con I am el tag es aren't I.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM940",
+  "t": 40,
+  "stem": "A: I stayed home on Christmas day. B: ________",
+  "opts": [
+   "so I did",
+   "so did I",
+   "Neither did I",
+   "Nor did I"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Acuerdo con afirmativa: So + auxiliar + sujeto.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM941",
+  "t": 40,
+  "stem": "A- We didn't go to the gym yesterday because we had to study. B- ________",
+  "opts": [
+   "Neither did we",
+   "Neither we did",
+   "So did we",
+   "So we did"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Acuerdo con negativa: Neither did we.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM942",
+  "t": 40,
+  "stem": "A: They are quite hungry now. B: Well, ________",
+  "opts": [
+   "nor we are",
+   "so we are",
+   "we are too",
+   "too we are"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Acuerdo con afirmativa: we are too.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM943",
+  "t": 40,
+  "stem": "a- They could finally buy the tickets for the show, thank God. // b- ________",
+  "opts": [
+   "So we could",
+   "So could we",
+   "So did we",
+   "So we did"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. So + modal + sujeto: So could we.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM944",
+  "t": 11,
+  "stem": "He hasn't been informed about the latest measures we have taken, ________?",
+  "opts": [
+   "hasn't he",
+   "was he",
+   "wasn't he",
+   "has he?"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Frase negativa con hasn't → tag afirmativo: has he.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM945",
+  "t": 11,
+  "stem": "You would like to come with us, ________?",
+  "opts": [
+   "won't you",
+   "would you",
+   "will you",
+   "wouldn't you"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Frase afirmativa con would → wouldn't you.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM946",
+  "t": 40,
+  "stem": "________ can you open this box, is it clear?",
+  "opts": [
+   "In no account",
+   "On no account",
+   "At no account",
+   "Under no account"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. On no account (de ninguna manera) + inversión.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM947",
+  "t": 11,
+  "stem": "Let's have another coffee, ________?",
+  "opts": [
+   "shall we",
+   "should we",
+   "let's us",
+   "let's us not"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Con Let's el tag es shall we.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM948",
+  "t": 40,
+  "stem": "Not only ________ the solution to that problem, but also an alternative answer.",
+  "opts": [
+   "did she find",
+   "she did find",
+   "she found",
+   "did she found"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Not only + inversión: did she find.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM949",
+  "t": 11,
+  "stem": "I can't be bothered to cook tonight. Let's eat out, ________?",
+  "opts": [
+   "will you",
+   "shall we not",
+   "shall we",
+   "won't you"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Con Let's el tag es shall we.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM950",
+  "t": 40,
+  "stem": "No sooner had he stopped smoking ________ it was legally forbidden to smoke indoors.",
+  "opts": [
+   "when",
+   "that",
+   "than",
+   "where"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. No sooner… than.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM951",
+  "t": 40,
+  "stem": "Seldom ________ to swear, only if he was really furious.",
+  "opts": [
+   "was heard Bill",
+   "Bill was heard",
+   "was Bill heard",
+   "was hearded Bill"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Seldom al inicio exige inversión: was Bill heard.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM952",
+  "t": 11,
+  "stem": "Take a seat, ________?",
+  "opts": [
+   "do you",
+   "don't you",
+   "take you",
+   "won't you"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Tras imperativo el tag habitual es won't you / will you.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM953",
+  "t": 40,
+  "stem": "a- I am taking a gap year after I finish school to travel a bit. // b- ________",
+  "opts": [
+   "So do I",
+   "So I am",
+   "Neither do I",
+   "So am I"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. So + be + sujeto (frase con am): So am I.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM954",
+  "t": 11,
+  "stem": "We can't stop here, ________?",
+  "opts": [
+   "do we",
+   "don't we",
+   "can't we",
+   "can we"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Frase negativa con can't → tag afirmativo: can we.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM955",
+  "t": 40,
+  "stem": "At no point ________ you weren't attending the conference.",
+  "opts": [
+   "did she mentioned",
+   "she did mention",
+   "she mentioned",
+   "did she mention"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. At no point + inversión con auxiliar: did she mention.",
+  "fuente": "SERAS-B2-U07"
+ },
+ {
+  "qid": "FM956",
+  "t": 24,
+  "stem": "It's a year since I ________ my move to Amsterdam.",
+  "opts": [
+   "starts",
+   "have start",
+   "start",
+   "started"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. It's + periodo + since + past simple: started.",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM957",
+  "t": 24,
+  "stem": "________ your brother does not like me at all, I decided to wait for you outside.",
+  "opts": [
+   "Such",
+   "Therefore",
+   "Since",
+   "When"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Since = puesto que (causa), seguido de oración.",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM958",
+  "t": 24,
+  "stem": "________ I don't like dresses, I'll have to wear one for my best friend's wedding.",
+  "opts": [
+   "Because",
+   "Therefore",
+   "By the time",
+   "Although"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Although = aunque (contraste).",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM959",
+  "t": 24,
+  "stem": "________ the expense, he decided to publish his first book of poems.",
+  "opts": [
+   "In spite",
+   "Despite",
+   "Although",
+   "Even though"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Despite + sustantivo (the expense). In spite necesita «of»; although/even though llevan oración.",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM960",
+  "t": 24,
+  "stem": "They had to cancel the celebration outdoors ________ bad weather. What a pity!",
+  "opts": [
+   "to",
+   "until",
+   "because",
+   "due to"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. due to + sustantivo (bad weather); because necesita oración.",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM961",
+  "t": 24,
+  "stem": "India is a great country to visit. ________, its overpopulation discourages tourism.",
+  "opts": [
+   "On the other hand",
+   "In the other hand",
+   "At the other hand",
+   "Of the other hand"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. On the other hand: por otro lado.",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM962",
+  "t": 24,
+  "stem": "I won't leave the car until the rain ________.",
+  "opts": [
+   "will stop",
+   "stopped",
+   "stop",
+   "stops"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Tras until (conjunción de tiempo) se usa presente simple, no futuro.",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM963",
+  "t": 24,
+  "stem": "I think it might be ________ he is lost.",
+  "opts": [
+   "so",
+   "because",
+   "as",
+   "since"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. because introduce la causa en esa estructura (it might be because…).",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM964",
+  "t": 24,
+  "stem": "You can install a programmable thermostat ________ reduce energy consumption.",
+  "opts": [
+   "so that",
+   "in order to",
+   "for",
+   "so can"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. in order to + infinitivo expresa finalidad.",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM965",
+  "t": 24,
+  "stem": "I won't trust you ________ you prove to me that you have changed. Then we'll talk.",
+  "opts": [
+   "in order",
+   "therefore",
+   "until",
+   "since"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. until = hasta que.",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM966",
+  "t": 24,
+  "stem": "Sally bought the car she loved, ________ its high price.",
+  "opts": [
+   "in spite",
+   "despite of",
+   "despite",
+   "although"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. despite + sustantivo (sin of).",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM967",
+  "t": 24,
+  "stem": "Pete is ________ honest boy that he never tells lies to anyone.",
+  "opts": [
+   "so",
+   "such an",
+   "such",
+   "so an"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. such + an + adjetivo + sustantivo singular (honest empieza por sonido vocálico).",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM968",
+  "t": 24,
+  "stem": "________ some turbulence, the flight in general was quite pleasant.",
+  "opts": [
+   "In spite to",
+   "Despite of",
+   "Despite",
+   "Although"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Despite + sustantivo; las otras formas son incorrectas.",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM969",
+  "t": 24,
+  "stem": "I have been living in this city ________ my friend Hugo moved to Bristol.",
+  "opts": [
+   "until",
+   "when",
+   "as",
+   "since"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. since + punto de partida en el pasado con present perfect continuous.",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM970",
+  "t": 24,
+  "stem": "Some diseases are carried by insects, ________ malaria and typhus.",
+  "opts": [
+   "such as",
+   "as example",
+   "to instance",
+   "because"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. such as = como (ejemplos).",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM971",
+  "t": 24,
+  "stem": "Sam really loves rice, ________ I hate it.",
+  "opts": [
+   "and",
+   "also",
+   "whereas",
+   "before"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. whereas = mientras que (contraste).",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM972",
+  "t": 24,
+  "stem": "We felt wonderful after spending Christmas in Malta. We had ________.",
+  "opts": [
+   "such amazing weather",
+   "such an amazing weather",
+   "such a amazing weather",
+   "so an amazing weather"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. weather es incontable: such + adjetivo + sustantivo, sin artículo.",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM973",
+  "t": 24,
+  "stem": "She kept her groundbreaking hairstyle ________ everybody's criticism.",
+  "opts": [
+   "in spite",
+   "despite",
+   "despite of",
+   "although"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. despite + sustantivo.",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM974",
+  "t": 24,
+  "stem": "British authorities are angry ________ they will have to pay a quite high Brexit bill.",
+  "opts": [
+   "so",
+   "because of",
+   "in order to",
+   "because"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. because + oración completa.",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM975",
+  "t": 24,
+  "stem": "They sold their car ________ the bank wouldn't repossess their house.",
+  "opts": [
+   "in order to",
+   "for",
+   "so as to",
+   "so that"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. so that + sujeto + verbo expresa finalidad con sujeto nuevo.",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM976",
+  "t": 24,
+  "stem": "You have to use these special glasses ________ go into that room.",
+  "opts": [
+   "until",
+   "therefore",
+   "so that",
+   "in order to"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. in order to + infinitivo: finalidad.",
+  "fuente": "SERAS-B2-U08"
+ },
+ {
+  "qid": "FM977",
+  "t": 2,
+  "stem": "I was in a hurry this morning and I ________ time to tidy everything up. I will do it this evening if I can.",
+  "opts": [
+   "didn't had",
+   "did have",
+   "doesn't had",
+   "didn't have"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Negativa en pasado: didn't + infinitivo (didn't have).",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM978",
+  "t": 6,
+  "stem": "By the look on your face, I have the feeling you ________ about Sue right now.",
+  "opts": [
+   "thought",
+   "think",
+   "were thinking",
+   "are thinking"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Right now → presente continuo: are thinking.",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM979",
+  "t": 1,
+  "stem": "I normally ________ late, but today I will arrive on time.",
+  "opts": [
+   "are",
+   "am being",
+   "used to be",
+   "am"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Con I el verbo be en presente simple es am.",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM980",
+  "t": 2,
+  "stem": "Vincent van Gogh ________ in a small village in the Netherlands in 1853.",
+  "opts": [
+   "was born",
+   "was borned",
+   "was borning",
+   "borned"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. to be born es pasivo: was born.",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM981",
+  "t": 2,
+  "stem": "A British company ________ this hotel long ago.",
+  "opts": [
+   "built",
+   "builded",
+   "builds",
+   "was building"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Hecho pasado terminado (long ago): past simple built.",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM982",
+  "t": 1,
+  "stem": "Light ________ at 300,000 km/sec.",
+  "opts": [
+   "travel",
+   "is travelling",
+   "travels",
+   "to travel"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Verdad general → presente simple con -s: travels.",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM983",
+  "t": 1,
+  "stem": "I played football at school, but now I ________ swimming or tennis.",
+  "opts": [
+   "am preferring",
+   "prefer",
+   "preferred",
+   "prefers"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. prefer es verbo de estado: no se usa en continuo; presente simple prefer.",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM984",
+  "t": 1,
+  "stem": "My siblings ________ from allergies when the season changes.",
+  "opts": [
+   "are suffering",
+   "suffers",
+   "suffer",
+   "were suffering"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Sujeto plural y hecho habitual: present simple suffer.",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM985",
+  "t": 6,
+  "stem": "Twitter ________ a more and more popular social network in nowadays society.",
+  "opts": [
+   "becomes",
+   "become",
+   "used to become",
+   "is becoming"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Cambio en progreso (more and more) → presente continuo: is becoming.",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM986",
+  "t": 1,
+  "stem": "What ________ about the new neighbours? They seem nice to me.",
+  "opts": [
+   "are you thinking",
+   "you think",
+   "do you think",
+   "were you thinking"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Pedir opinión: What do you think about…? (think como verbo de opinión no va en continuo).",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM987",
+  "t": 2,
+  "stem": "Yesterday, I ________ up early in the morning.",
+  "opts": [
+   "waked",
+   "wook",
+   "woke",
+   "woken"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Pasado irregular de wake: woke.",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM988",
+  "t": 1,
+  "stem": "That fortune ________ to one of the biggest wine producers in southern Europe.",
+  "opts": [
+   "belongs",
+   "belong",
+   "is belonging",
+   "was belonging"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. belong es verbo de estado: presente simple con -s (belongs).",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM989",
+  "t": 2,
+  "stem": "Last year, we ________ a tour around the Greek islands to spend our holidays.",
+  "opts": [
+   "make",
+   "are making",
+   "made",
+   "were making"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Last year → past simple: made.",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM990",
+  "t": 1,
+  "stem": "Sonia ________ 65 kilos.",
+  "opts": [
+   "weigh",
+   "is weighing",
+   "weighs",
+   "was weighing"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Verbo de estado en presente simple, 3.ª persona: weighs.",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM991",
+  "t": 1,
+  "stem": "We ________ staying at home today instead of going out. It's been a long week at work.",
+  "opts": [
+   "preferred",
+   "prefer",
+   "are preferring",
+   "use to prefer"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. prefer es verbo de estado: presente simple.",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM992",
+  "t": 2,
+  "stem": "The BBC ________ the London Olympic Games in 2012.",
+  "opts": [
+   "broadcast",
+   "broadcasts",
+   "was broadcast",
+   "broadcasting"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Pasado simple de broadcast (irregular): broadcast.",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM993",
+  "t": 1,
+  "stem": "She ________ her dog three times a day, no matter the weather nor how tired she may be.",
+  "opts": [
+   "walk",
+   "is walking",
+   "walked",
+   "walks"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Hábito (three times a day) → presente simple: walks.",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM994",
+  "t": 2,
+  "stem": "We ________ safe in those days.",
+  "opts": [
+   "used to feel",
+   "use to felt",
+   "use to felled",
+   "used to felt"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Hábito o estado pasado: used to + infinitivo (feel).",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM995",
+  "t": 1,
+  "stem": "I ________ enough money for a long holiday this year.",
+  "opts": [
+   "am not having",
+   "didn't have",
+   "has",
+   "don't have"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Estado actual en presente: don't have.",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM996",
+  "t": 1,
+  "stem": "This pie ________ a bit odd. What's in it?",
+  "opts": [
+   "is smelling",
+   "smells",
+   "smelled",
+   "smell"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. smell (percepción) no va en continuo; 3.ª persona: smells.",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM997",
+  "t": 1,
+  "stem": "You ________ really beautiful today, darling.",
+  "opts": [
+   "looks",
+   "looked",
+   "look",
+   "looking"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Sujeto you → look.",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM998",
+  "t": 1,
+  "stem": "Claire ________ her dog every day after work.",
+  "opts": [
+   "walks",
+   "walk",
+   "is walk",
+   "use to walk"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Hábito, 3.ª persona singular: walks.",
+  "fuente": "SERAS-B1-U01"
+ },
+ {
+  "qid": "FM999",
+  "t": 2,
+  "stem": "When we ________ London, we ________ a day at the National Gallery.",
+  "opts": [
+   "visited / spent",
+   "were visited / were spending",
+   "have visited / have spent",
+   "visited / have spent"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Hecho pasado terminado con When: past simple en ambos verbos.",
+  "fuente": "SERAS-B1-U02"
+ },
+ {
+  "qid": "FM1000",
+  "t": 14,
+  "stem": "We haven't seen Luke ________ we last met in Paris.",
+  "opts": [
+   "already",
+   "just",
+   "for",
+   "since"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. since + momento de inicio (we last met).",
+  "fuente": "SERAS-B1-U02"
+ },
+ {
+  "qid": "FM1001",
+  "t": 2,
+  "stem": "Paola ________ at 3 o'clock yesterday.",
+  "opts": [
+   "came",
+   "has come",
+   "has came",
+   "comes"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Yesterday exige past simple: came.",
+  "fuente": "SERAS-B1-U02"
+ },
+ {
+  "qid": "FM1002",
+  "t": 2,
+  "stem": "We ________ for almost 12 hours. We needed to rest after such an intense weekend.",
+  "opts": [
+   "have been sleeping",
+   "have slept",
+   "were sleeping",
+   "slept"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Periodo terminado en el pasado: past simple slept.",
+  "fuente": "SERAS-B1-U02"
+ },
+ {
+  "qid": "FM1003",
+  "t": 14,
+  "stem": "Monique and Sandra have worked together ________ they finished high school.",
+  "opts": [
+   "already",
+   "for",
+   "since",
+   "just"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. since + momento en que empezó (they finished high school).",
+  "fuente": "SERAS-B1-U02"
+ },
+ {
+  "qid": "FM1004",
+  "t": 14,
+  "stem": "Put your wallet away again, please. I have ________ paid the bill.",
+  "opts": [
+   "yet",
+   "already",
+   "since",
+   "still"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. already en afirmativa con present perfect: ya.",
+  "fuente": "SERAS-B1-U02"
+ },
+ {
+  "qid": "FM1005",
+  "t": 14,
+  "stem": "This is the second time I ________ in an airplane.",
+  "opts": [
+   "has ever flown",
+   "have ever flown",
+   "am flying",
+   "ever flew"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. This is the second time + present perfect: have ever flown.",
+  "fuente": "SERAS-B1-U02"
+ },
+ {
+  "qid": "FM1006",
+  "t": 2,
+  "stem": "She ________ her first marathon when she was 20. Every year, she goes to the one in NY.",
+  "opts": [
+   "was running",
+   "has been running",
+   "has run",
+   "ran"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Hecho pasado con when she was 20: past simple ran.",
+  "fuente": "SERAS-B1-U02"
+ },
+ {
+  "qid": "FM1007",
+  "t": 14,
+  "stem": "Throughout her career, she ________ a number of celebrities from the world of music.",
+  "opts": [
+   "met",
+   "was meeting",
+   "has met",
+   "has been meeting"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Periodo que llega hasta ahora (throughout her career): present perfect.",
+  "fuente": "SERAS-B1-U02"
+ },
+ {
+  "qid": "FM1008",
+  "t": 16,
+  "stem": "Santi and Nico ________ in Manchester for two years. They like it there.",
+  "opts": [
+   "were living",
+   "has been living",
+   "have been living",
+   "lived"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Situación que continúa con for: have been living (sujeto plural).",
+  "fuente": "SERAS-B1-U02"
+ },
+ {
+  "qid": "FM1009",
+  "t": 2,
+  "stem": "On Sunday, we ________ outside the cinema as usual.",
+  "opts": [
+   "have met",
+   "met",
+   "have been meeting",
+   "was meeting"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. On Sunday (pasado concreto): past simple.",
+  "fuente": "SERAS-B1-U02"
+ },
+ {
+  "qid": "FM1010",
+  "t": 16,
+  "stem": "My brother ________ to cook an omelette for four hours with no result! He is such a bad cook!",
+  "opts": [
+   "has been trying",
+   "has tried",
+   "tried",
+   "is trying"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Acción que dura hasta ahora: has been trying.",
+  "fuente": "SERAS-B1-U02"
+ },
+ {
+  "qid": "FM1011",
+  "t": 2,
+  "stem": "A: When ________? B: Five years ago, I think.",
+  "opts": [
+   "did she retire",
+   "has she retired",
+   "was she retiring",
+   "is she retiring"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. When + hecho pasado: past simple.",
+  "fuente": "SERAS-B1-U02"
+ },
+ {
+  "qid": "FM1012",
+  "t": 17,
+  "stem": "The weather was great! We ________ for four hours in the mountains.",
+  "opts": [
+   "had been skied",
+   "had been skiing",
+   "have been skiing",
+   "skiied"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Past perfect continuous: acción en curso antes de otro momento del pasado.",
+  "fuente": "SERAS-B1-U02"
+ },
+ {
+  "qid": "FM1013",
+  "t": 2,
+  "stem": "When they got married, they ________ in a beautiful cottage in the south of England.",
+  "opts": [
+   "have stayed",
+   "have been staying",
+   "were staying",
+   "stayed"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Hecho pasado terminado tras When: past simple.",
+  "fuente": "SERAS-B1-U02"
+ },
+ {
+  "qid": "FM1014",
+  "t": 16,
+  "stem": "Sophie ________ since she woke up. She stopped to have a rest.",
+  "opts": [
+   "hasn't been study",
+   "hasn't been studied",
+   "hasn't been studying",
+   "hasn't studied"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Acción prolongada desde since: present perfect continuous.",
+  "fuente": "SERAS-B1-U02"
+ },
+ {
+  "qid": "FM1015",
+  "t": 17,
+  "stem": "Before the lawyers went to court, they ________ for hours in their offices.",
+  "opts": [
+   "had been argueing",
+   "have been arguing",
+   "had been arguing",
+   "argued"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Acción prolongada anterior a otra pasada: past perfect continuous (had been arguing).",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1016",
+  "t": 17,
+  "stem": "As soon as I heard about the good news, I ________ into my car and drove over to congratulate them.",
+  "opts": [
+   "got",
+   "had got",
+   "had gotten",
+   "had get"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Acciones sucesivas en el pasado: past simple (got … drove).",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1017",
+  "t": 17,
+  "stem": "All those people ________ of the possible risks before you came and announced them.",
+  "opts": [
+   "had been warned",
+   "have been warned",
+   "had been being warn",
+   "has been warned"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Pasiva anterior a otro hecho pasado: past perfect pasivo (had been warned).",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1018",
+  "t": 17,
+  "stem": "They were shattered because they ________ since 6 am that morning.",
+  "opts": [
+   "had been working",
+   "had worked",
+   "have been working",
+   "have worked"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Acción prolongada hasta un momento pasado: had been working.",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1019",
+  "t": 17,
+  "stem": "________ you ever ________ a horse before? It seemed like you were scared.",
+  "opts": [
+   "Have / been riding",
+   "Had / rided",
+   "Had / ridden",
+   "Had / been riding"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Experiencia previa a un momento pasado: Had you ever ridden (participio irregular).",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1020",
+  "t": 17,
+  "stem": "As soon as I stopped blaming myself for what happened, I realised I ________ myself.",
+  "opts": [
+   "has free",
+   "had freed",
+   "was",
+   "has freed"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Hecho anterior a realised: past perfect (had freed).",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1021",
+  "t": 17,
+  "stem": "As soon as the teacher ________ the class, the students started shouting and laughing.",
+  "opts": [
+   "leaved",
+   "was living",
+   "has left",
+   "had left"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Acción anterior a otra pasada: past perfect (had left).",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1022",
+  "t": 17,
+  "stem": "I could tell from their faces that they ________ about something.",
+  "opts": [
+   "had been arguing",
+   "have argued",
+   "are arguing",
+   "argued"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Causa anterior de lo que vi: past perfect continuous.",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1023",
+  "t": 17,
+  "stem": "She ________ working long hours every day.",
+  "opts": [
+   "use to",
+   "is used to",
+   "is usually",
+   "used to"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. be used to + gerundio: estar acostumbrada a.",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1024",
+  "t": 14,
+  "stem": "Alan ________ for Alice's number for the last two days.",
+  "opts": [
+   "has looked",
+   "has been looking",
+   "was looking",
+   "looked"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. for the last two days (hasta ahora): present perfect continuous.",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1025",
+  "t": 2,
+  "stem": "She ________ a video after the children had gone to bed.",
+  "opts": [
+   "had been watching",
+   "had watched",
+   "watched",
+   "is watching"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. La acción principal va en past simple; had gone expresa lo anterior.",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1026",
+  "t": 2,
+  "stem": "She ________ her exam because she had been working hard before.",
+  "opts": [
+   "passed",
+   "had passed",
+   "has been passing",
+   "was passing"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Resultado en past simple; el esfuerzo previo en past perfect continuous.",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1027",
+  "t": 2,
+  "stem": "We ________ Westminster Abbey, but we didn't have time to enter. Maybe next time.",
+  "opts": [
+   "have seen",
+   "were seeing",
+   "have been seeing",
+   "saw"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Hecho pasado terminado: past simple saw.",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1028",
+  "t": 17,
+  "stem": "When my friend phoned me I ________ the washing up yet.",
+  "opts": [
+   "hasn't finished",
+   "hadn't finished",
+   "haven't finished",
+   "haven't finishing"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Acción aún no terminada antes de un momento pasado: hadn't finished.",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1029",
+  "t": 17,
+  "stem": "We ________ for six hours when my friend asked us to stop.",
+  "opts": [
+   "have been studying",
+   "had been studying",
+   "has been studying",
+   "had been studied"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Duración previa a otro hecho pasado: had been studying.",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1030",
+  "t": 17,
+  "stem": "________ he finished speaking when you butted in?",
+  "opts": [
+   "Have he finished",
+   "Has he finished",
+   "Had he finished",
+   "Has he been finishing"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Anterior a un momento pasado (when you butted in): Had he finished.",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1031",
+  "t": 17,
+  "stem": "Helen was coughing badly last night. She ________ non-stop all day.",
+  "opts": [
+   "had been smoking",
+   "had smoked",
+   "has smoked",
+   "has been smoking"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Causa prolongada anterior a un hecho pasado: had been smoking.",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1032",
+  "t": 17,
+  "stem": "My parents were delighted when I qualified because they ________ me to become a doctor.",
+  "opts": [
+   "had always wanted",
+   "had been always wanted",
+   "were wanting",
+   "have always wanted"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Deseo anterior a was delighted: past perfect (had always wanted).",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1033",
+  "t": 17,
+  "stem": "When she brought the toolbox, they ________ the toy using a couple of popsicle sticks.",
+  "opts": [
+   "have already fixed",
+   "already fixed",
+   "already were fixing",
+   "had already fixed"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Hecho anterior a otro pasado: had already fixed.",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1034",
+  "t": 17,
+  "stem": "Charles phoned me to say he ________ his keys.",
+  "opts": [
+   "had lost",
+   "has lost",
+   "lost",
+   "has been losing"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Estilo indirecto / anterioridad: had lost.",
+  "fuente": "SERAS-B1-U03"
+ },
+ {
+  "qid": "FM1035",
+  "t": 30,
+  "stem": "I won't help you with your homework if you ________ your bedroom.",
+  "opts": [
+   "didn't tidy up",
+   "hadn't tidied up",
+   "don't tidy up",
+   "aren't tidying up"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Primer condicional: if + presente simple, will + infinitivo.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1036",
+  "t": 31,
+  "stem": "If I ________ Prime Minister, I would transform the social security system.",
+  "opts": [
+   "doesn't become",
+   "becomes",
+   "become",
+   "became"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Segundo condicional: if + past simple, would + infinitivo.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1037",
+  "t": 24,
+  "stem": "You'd better take a map of the city. ________ you will easily get lost in this big metropolis.",
+  "opts": [
+   "Provided that",
+   "Otherwise",
+   "Unless",
+   "In case"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Otherwise = si no (consecuencia negativa).",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1038",
+  "t": 31,
+  "stem": "If I were you, I ________ her how you feel.",
+  "opts": [
+   "can't tell",
+   "will tell",
+   "would tell",
+   "won't tell"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Segundo condicional (If I were you): would + infinitivo.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1039",
+  "t": 31,
+  "stem": "If I were you, I ________ so recklessly. There is no hurry!",
+  "opts": [
+   "won't drive",
+   "wouldn't drive",
+   "wouldn't have driven",
+   "don't drive"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Segundo condicional: would(n't) + infinitivo.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1040",
+  "t": 30,
+  "stem": "She ________ successful if she doesn't learn to control her temper.",
+  "opts": [
+   "wouldn't be",
+   "won't be",
+   "hadn't been",
+   "wouldn't have been"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Primer condicional: if + presente, will + infinitivo.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1041",
+  "t": 32,
+  "stem": "If I'd known you were such a gossip, I ________ you my secret.",
+  "opts": [
+   "wouldn't have told",
+   "wouldn't have tell",
+   "won't have told",
+   "hadn't told"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Tercer condicional: if + past perfect, would have + participio.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1042",
+  "t": 31,
+  "stem": "If I ________ taller, I ________ those boxes on top of the cupboard myself.",
+  "opts": [
+   "was / would put",
+   "had been / would have put",
+   "were / would have put",
+   "am / put"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Segundo condicional (irreal presente): if + past, would + infinitivo.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1043",
+  "t": 30,
+  "stem": "If he ________ someone the way to get there he will be there in less than half an hour.",
+  "opts": [
+   "asked",
+   "ask",
+   "asks",
+   "had asked"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Primer condicional: if + presente simple (asks).",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1044",
+  "t": 31,
+  "stem": "If they ________ more time, they ________ a reading club, but now they're quite busy.",
+  "opts": [
+   "had / would join",
+   "have / will join",
+   "have / join",
+   "had had / would have joined"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Segundo condicional: situación irreal presente.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1045",
+  "t": 32,
+  "stem": "If I ________ English more seriously when I was young, I ________ a better job now.",
+  "opts": [
+   "took / will have",
+   "had taken / would have",
+   "had taken / would have had",
+   "took / would have"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Condicional mixto: if + past perfect, would + infinitivo (resultado presente).",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1046",
+  "t": 33,
+  "stem": "If it ________ hard in a tropical country, everybody stays indoors.",
+  "opts": [
+   "rains",
+   "rained",
+   "had rained",
+   "would rain"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Condicional cero (hechos habituales): presente + presente.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1047",
+  "t": 24,
+  "stem": "Julia must do her homework, ________ her parents won't let her go on the school trip.",
+  "opts": [
+   "as long as",
+   "unless",
+   "if",
+   "otherwise"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Otherwise = en caso contrario.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1048",
+  "t": 33,
+  "stem": "If it doesn't rain, the grass ________.",
+  "opts": [
+   "grew",
+   "didn't grow",
+   "doesn't grow",
+   "had grown"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Condicional cero: presente + presente.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1049",
+  "t": 30,
+  "stem": "If you ________ yourself with a sharp knife, you ________. So please, be careful.",
+  "opts": [
+   "cut / will bleed",
+   "cut / bleed",
+   "cut / would bleed",
+   "had cut / would have bled"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Primer condicional: if + presente, will + infinitivo.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1050",
+  "t": 32,
+  "stem": "If only I ________ to you when you gave me that piece of advice!",
+  "opts": [
+   "had listened",
+   "had listening",
+   "listened",
+   "listen"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. If only + past perfect: lamentar algo pasado.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1051",
+  "t": 32,
+  "stem": "If Robbie ________ at Tina's party he would have enjoyed himself.",
+  "opts": [
+   "was",
+   "were",
+   "had been",
+   "would be"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Tercer condicional: if + past perfect.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1052",
+  "t": 24,
+  "stem": "The TV won't work ________ I send it for repair.",
+  "opts": [
+   "otherwise",
+   "unless",
+   "unlikely",
+   "always"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Unless = a menos que.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1053",
+  "t": 24,
+  "stem": "I will get the promotion ________ I make a huge mistake.",
+  "opts": [
+   "in case",
+   "unless",
+   "otherwise",
+   "likely"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Unless = a menos que.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1054",
+  "t": 32,
+  "stem": "________ he needed your help, he would have told you.",
+  "opts": [
+   "Had he needed",
+   "Had he need",
+   "He had needed",
+   "He had need"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Tercer condicional invertido: Had + sujeto + participio.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1055",
+  "t": 31,
+  "stem": "If I saw someone faint in the street, I ________ the police.",
+  "opts": [
+   "would have called",
+   "call",
+   "will call",
+   "would call"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Segundo condicional: would + infinitivo.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1056",
+  "t": 24,
+  "stem": "We had better clean the house ________ mum and dad come back earlier from their trip.",
+  "opts": [
+   "in case",
+   "provided that",
+   "unless",
+   "if only"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. In case = por si acaso.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1057",
+  "t": 31,
+  "stem": "If I were Sophie, I ________ to that concert without having bought a ticket.",
+  "opts": [
+   "wouldn't have gone",
+   "hadn't gone",
+   "won't go",
+   "wouldn't go"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Segundo condicional: would(n't) + infinitivo.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1058",
+  "t": 31,
+  "stem": "If it ________ raining, we could go for a picnic outdoors.",
+  "opts": [
+   "hadn't been",
+   "wouldn't",
+   "isn't",
+   "weren't"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Segundo condicional: if + past (weren't raining).",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1059",
+  "t": 31,
+  "stem": "Caroline ________ better at German if she worked harder.",
+  "opts": [
+   "will do",
+   "would do",
+   "would have done",
+   "will doing"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Segundo condicional: would + infinitivo.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1060",
+  "t": 24,
+  "stem": "My husband will bring you a hoody just ________ it gets colder.",
+  "opts": [
+   "if",
+   "in case",
+   "provided that",
+   "otherwise"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. In case = por si acaso.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1061",
+  "t": 24,
+  "stem": "She should raise her voice, ________ the students in the back row will not hear anything.",
+  "opts": [
+   "unless",
+   "in case",
+   "otherwise",
+   "as long as"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Otherwise = si no.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1062",
+  "t": 32,
+  "stem": "If only I ________ another degree when I had the chance! This one is so boring!",
+  "opts": [
+   "choose",
+   "would choose",
+   "chose",
+   "had chosen"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. If only + past perfect: arrepentimiento por el pasado.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1063",
+  "t": 30,
+  "stem": "You ________ a visa if you want to travel from Spain to China.",
+  "opts": [
+   "need",
+   "would need",
+   "had needed",
+   "would have needed"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Primer condicional / hecho real: if + presente, presente.",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1064",
+  "t": 24,
+  "stem": "________ you finish all your tasks for today, I will let you go to the cinema with them.",
+  "opts": [
+   "Unless",
+   "Otherwise",
+   "Provided that",
+   "In case"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Provided that = siempre que (condición).",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1065",
+  "t": 14,
+  "stem": "Simon ________ here in Spain for two weeks now and he is having a really good time.",
+  "opts": [
+   "has been",
+   "was",
+   "have been being",
+   "have been"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. for two weeks now: present perfect (has been).",
+  "fuente": "SERAS-B1-U05"
+ },
+ {
+  "qid": "FM1066",
+  "t": 20,
+  "stem": "Even though Sarah did the job ________, they sacked her after two months.",
+  "opts": [
+   "efficient",
+   "efficiently",
+   "efficientely",
+   "efficiency"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Para modificar a un verbo (did) se usa adverbio: efficiently.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1067",
+  "t": 20,
+  "stem": "She ________ thinks you are lying.",
+  "opts": [
+   "simplely",
+   "simply",
+   "simple",
+   "in a simple way"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Adverbio de simple: simply (sin -ly doble).",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1068",
+  "t": 20,
+  "stem": "We have spent ________ time working on the lab. Let's take a break and go for a drink!",
+  "opts": [
+   "much",
+   "too much",
+   "too",
+   "too many"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Time es incontable: too much (much solo no se usa en afirmativas).",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1069",
+  "t": 20,
+  "stem": "I do not have enough money to buy these earrings - they're ________ expensive for me.",
+  "opts": [
+   "so",
+   "much",
+   "too",
+   "too much"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. too + adjetivo: demasiado caro.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1070",
+  "t": 20,
+  "stem": "This year has gone by so ________ that I almost didn't notice it. Don't you think the same?",
+  "opts": [
+   "fastly",
+   "faster",
+   "fast",
+   "more fast"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. fast es adjetivo y adverbio a la vez (no existe fastly).",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1071",
+  "t": 20,
+  "stem": "My father thinks you drive far ________.",
+  "opts": [
+   "fast enough",
+   "too fastly",
+   "too fast",
+   "fastly enough"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. far too fast: demasiado rápido (fast es también adverbio).",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1072",
+  "t": 20,
+  "stem": "There aren't ________ flowers in the church. We need to contact the wedding planner.",
+  "opts": [
+   "too",
+   "too many",
+   "enough",
+   "too much"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Falta de flores: enough.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1073",
+  "t": 20,
+  "stem": "You should pick these boxes ________ because they contain my wedding glassware.",
+  "opts": [
+   "carefully",
+   "careful",
+   "carefulily",
+   "carefuly"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Adverbio de modo: carefully.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1074",
+  "t": 20,
+  "stem": "Max tried ________ to make the hotel receptionist understand him.",
+  "opts": [
+   "hardly",
+   "hard",
+   "hardely",
+   "more hard than"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. hard = con esfuerzo (hardly significa «apenas»).",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1075",
+  "t": 20,
+  "stem": "Peter turned up ________ without prior notice.",
+  "opts": [
+   "unexpectedly",
+   "unexpected",
+   "unexpectly",
+   "unexpectedly way"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Adverbio: unexpectedly.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1076",
+  "t": 20,
+  "stem": "There were ________ people waiting to be assisted that I left the shop.",
+  "opts": [
+   "such much",
+   "such many",
+   "so much",
+   "so many"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. people es contable: so many.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1077",
+  "t": 20,
+  "stem": "She shut the door after her ________.",
+  "opts": [
+   "silently",
+   "silent",
+   "silentely",
+   "silencely"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Adverbio de modo: silently.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1078",
+  "t": 20,
+  "stem": "I have been living in this house ________ for more than 20 years.",
+  "opts": [
+   "happyly",
+   "happily",
+   "happiely",
+   "happy"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. y → i + ly: happily.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1079",
+  "t": 20,
+  "stem": "The meeting at lunchtime was ________ a waste of time.",
+  "opts": [
+   "completely",
+   "completly",
+   "complete",
+   "more complete"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Adverbio: completely.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1080",
+  "t": 20,
+  "stem": "The handball team played ________ last Monday. They won the local team!",
+  "opts": [
+   "slightly well",
+   "extremely goodly",
+   "extremely well",
+   "slightly goodly"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. El adverbio de good es well (no existe goodly).",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1081",
+  "t": 20,
+  "stem": "In her speech, she defended our rights ________ than ever. I felt proud of her.",
+  "opts": [
+   "fiercer",
+   "more fiercely",
+   "fiercely",
+   "more fierce"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Comparativo del adverbio fiercely: more fiercely.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1082",
+  "t": 20,
+  "stem": "She plays the guitar ________ for her age.",
+  "opts": [
+   "well incredibly",
+   "incredible well",
+   "well incredible",
+   "incredibly well"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Adverbio de grado antes del adverbio de modo: incredibly well.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1083",
+  "t": 20,
+  "stem": "Charlie didn't drive ________ yesterday, so he was fined.",
+  "opts": [
+   "carefull",
+   "carefuly",
+   "careful",
+   "carefully"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Adverbio: carefully.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1084",
+  "t": 20,
+  "stem": "The boy behaved ________ on a school trip so the school refused to take him on any more.",
+  "opts": [
+   "bad",
+   "badly",
+   "well",
+   "good"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Adverbio de bad: badly.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1085",
+  "t": 20,
+  "stem": "Despite his health condition, he can play soccer quite ________.",
+  "opts": [
+   "good",
+   "well",
+   "bad",
+   "worse"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Adverbio de good: well.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1086",
+  "t": 20,
+  "stem": "You'll be in charge of ordering the flowers for the ceremony. Make sure you do it ________.",
+  "opts": [
+   "proper",
+   "properly",
+   "more properly",
+   "properlier"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Adverbio de modo: properly.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1087",
+  "t": 20,
+  "stem": "There was ________ noise coming from the street. I couldn't concentrate for my exam.",
+  "opts": [
+   "much",
+   "too much",
+   "too",
+   "too many"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. noise es incontable: too much.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1088",
+  "t": 20,
+  "stem": "Choose the correct sentence:",
+  "opts": [
+   "Very much I like poetry",
+   "I like very much poetry",
+   "I like poetry very much",
+   "Ninguna de las anteriores es correcta"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. very much va al final: I like poetry very much.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1089",
+  "t": 20,
+  "stem": "I know that I work hard, but my sister works even ________.",
+  "opts": [
+   "harder",
+   "hard",
+   "more hardly",
+   "hardly"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Comparativo de hard (adverbio): harder.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1090",
+  "t": 20,
+  "stem": "The little boy looked ________. I went over to comfort him and he looked at me ________.",
+  "opts": [
+   "sadly / sadly",
+   "sad / sadly",
+   "sadly / sad",
+   "sad / sad"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. looked + adjetivo (parecía triste); looked at me + adverbio (sadly).",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1091",
+  "t": 20,
+  "stem": "Could you please repeat that ________?",
+  "opts": [
+   "slow",
+   "slowly",
+   "slowely",
+   "as slow"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Adverbio de modo: slowly.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1092",
+  "t": 20,
+  "stem": "The German driver ran very ________ and he took the pole position for the Grand Prix.",
+  "opts": [
+   "fastly",
+   "faster",
+   "more fast",
+   "fast"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. fast es adverbio sin -ly.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1093",
+  "t": 20,
+  "stem": "They answered ________ to my request.",
+  "opts": [
+   "fastest",
+   "fastly",
+   "fast",
+   "fasting"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. fast es adverbio: answered fast.",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1094",
+  "t": 20,
+  "stem": "Be a ________ driver and drive ________.",
+  "opts": [
+   "careful / careful",
+   "carefully / careful",
+   "careful / carefully",
+   "carefully / carefully"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Adjetivo delante del sustantivo (careful driver); adverbio con el verbo (carefully).",
+  "fuente": "SERAS-B1-U06"
+ },
+ {
+  "qid": "FM1095",
+  "t": 28,
+  "stem": "Constable Peters ran after the thief but he ________ to catch him.",
+  "opts": [
+   "could",
+   "was able",
+   "wasn't able",
+   "couldn't"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Tras el hueco aparece «to»: be able to → wasn't able to (could/couldn't no llevan to).",
+  "fuente": "SERAS-A2-U07"
+ },
+ {
+  "qid": "FM1096",
+  "t": 28,
+  "stem": "My kids ________ wake up early today. It's a holiday.",
+  "opts": [
+   "need to",
+   "have to",
+   "don't have to",
+   "doesn't have to"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. No hay obligación: don't have to (sujeto plural).",
+  "fuente": "SERAS-A2-U07"
+ },
+ {
+  "qid": "FM1097",
+  "t": 28,
+  "stem": "Simon is not answering his phone at work. He ________ having lunch, perhaps.",
+  "opts": [
+   "may be",
+   "can be",
+   "must be",
+   "has to be"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Perhaps expresa posibilidad: may be.",
+  "fuente": "SERAS-A2-U07"
+ },
+ {
+  "qid": "FM1098",
+  "t": 28,
+  "stem": "Excuse me sir, ________ I sit here?",
+  "opts": [
+   "am I be able",
+   "needn't",
+   "would",
+   "may"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Pedir permiso formalmente: May I…?",
+  "fuente": "SERAS-A2-U07"
+ },
+ {
+  "qid": "FM1099",
+  "t": 28,
+  "stem": "Boys, you ________ shout like that!",
+  "opts": [
+   "mustn't what",
+   "mustn't to",
+   "mustn't that",
+   "mustn't"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Prohibición: mustn't + infinitivo sin to.",
+  "fuente": "SERAS-A2-U07"
+ },
+ {
+  "qid": "FM1100",
+  "t": 28,
+  "stem": "I've studied the lesson many times, but I still ________ understand it.",
+  "opts": [
+   "can",
+   "couldn't",
+   "could",
+   "can't"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Presente (still): can't.",
+  "fuente": "SERAS-A2-U07"
+ },
+ {
+  "qid": "FM1101",
+  "t": 28,
+  "stem": "Don't be sad. I've heard the weather ________ better tomorrow, but I am not sure.",
+  "opts": [
+   "have to be",
+   "must be",
+   "could be",
+   "should to be"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Posibilidad incierta: could be.",
+  "fuente": "SERAS-A2-U07"
+ },
+ {
+  "qid": "FM1102",
+  "t": 28,
+  "stem": "You ________ TV so much. It is bad for your eyes.",
+  "opts": [
+   "shouldn't watch",
+   "should watch",
+   "shouldn't watched",
+   "might not watch"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Consejo negativo: shouldn't + infinitivo.",
+  "fuente": "SERAS-A2-U07"
+ },
+ {
+  "qid": "FM1103",
+  "t": 28,
+  "stem": "________ you like me to do the shopping for you? You must be tired!",
+  "opts": [
+   "Should",
+   "Can",
+   "Would",
+   "May"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Ofrecimiento: Would you like me to…?",
+  "fuente": "SERAS-A2-U07"
+ },
+ {
+  "qid": "FM1104",
+  "t": 28,
+  "stem": "I ________ go to New York on holiday, although I am not sure.",
+  "opts": [
+   "must",
+   "can",
+   "might",
+   "don't have to"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Posibilidad poco segura: might.",
+  "fuente": "SERAS-A2-U07"
+ },
+ {
+  "qid": "FM1105",
+  "t": 28,
+  "stem": "A: ________ your car now? B: Of course!",
+  "opts": [
+   "Have I to borrow",
+   "Can I borrow",
+   "Need I borrow",
+   "Must I borrow"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Pedir permiso: Can I borrow…?",
+  "fuente": "SERAS-A2-U07"
+ },
+ {
+  "qid": "FM1106",
+  "t": 28,
+  "stem": "There is no heartbeat and the body is cold. He ________ dead.",
+  "opts": [
+   "will be",
+   "might be",
+   "have to be",
+   "must be"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Deducción segura: must be.",
+  "fuente": "SERAS-A2-U07"
+ },
+ {
+  "qid": "FM1107",
+  "t": 29,
+  "stem": "I am not sure what happened to my jacket. Someone ________ by mistake.",
+  "opts": [
+   "may have pick it up",
+   "might have pick it up",
+   "will have picked it up",
+   "might have picked it up"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Posibilidad en el pasado: might have + participio.",
+  "fuente": "SERAS-A2-U07"
+ },
+ {
+  "qid": "FM1108",
+  "t": 28,
+  "stem": "Philip's niece ________ when she was 5.",
+  "opts": [
+   "can dives",
+   "could dives",
+   "can dive",
+   "could dive"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Habilidad en el pasado: could + infinitivo.",
+  "fuente": "SERAS-A2-U07"
+ },
+ {
+  "qid": "FM1109",
+  "t": 28,
+  "stem": "Why do you ________ go to school on Saturday?",
+  "opts": [
+   "has to",
+   "must",
+   "have to",
+   "have"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Obligación externa con do: have to.",
+  "fuente": "SERAS-A2-U07"
+ },
+ {
+  "qid": "FM1110",
+  "t": 28,
+  "stem": "You ________ now, you can stay as long as you like.",
+  "opts": [
+   "can't leave",
+   "mustn't leave",
+   "don't have to leave",
+   "couldn't leave"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Ausencia de obligación: don't have to.",
+  "fuente": "SERAS-A2-U07"
+ },
+ {
+  "qid": "FM1111",
+  "t": 29,
+  "stem": "The Colchester police are still investigating, but the accident ________ caused injuries.",
+  "opts": [
+   "can be",
+   "may have",
+   "must have",
+   "should have"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Posibilidad sobre el pasado, sin certeza: may have + participio.",
+  "fuente": "SERAS-A2-U07"
+ },
+ {
+  "qid": "FM1112",
+  "t": 28,
+  "stem": "I looked everywhere for my keys but I ________ them anywhere.",
+  "opts": [
+   "shouldn't finding",
+   "mustn't find",
+   "couldn't find",
+   "can't finding"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Pasado: couldn't + infinitivo.",
+  "fuente": "SERAS-A2-U07"
+ },
+ {
+  "qid": "FM1113",
+  "t": 28,
+  "stem": "The driver ________ remember much about the accident.",
+  "opts": [
+   "can't",
+   "wasn't able",
+   "could",
+   "can"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. can't + infinitivo sin to (wasn't able exigiría to).",
+  "fuente": "SERAS-A2-U07"
+ },
+ {
+  "qid": "FM1114",
+  "t": 38,
+  "stem": "My doctor encouraged me to ________ smoking and start doing some sport.",
+  "opts": [
+   "go on",
+   "give up",
+   "give on",
+   "go up"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. give up: dejar (un hábito).",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1115",
+  "t": 38,
+  "stem": "What time does our flight ________? Should I check the tickets?",
+  "opts": [
+   "take off",
+   "takes off",
+   "take up",
+   "takes up"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Tras does va infinitivo: take off = despegar.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1116",
+  "t": 38,
+  "stem": "I suppose you have been told you ________ your grandmother, haven't you? You have her same eyes!",
+  "opts": [
+   "appear after",
+   "go after",
+   "look after",
+   "take after"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. take after: parecerse a un familiar.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1117",
+  "t": 38,
+  "stem": "I started to hear loud noises in the street. It ________ that it was a local celebration and everybody was throwing firecrackers at each other!",
+  "opts": [
+   "turned off",
+   "turned up",
+   "turned out",
+   "turned on"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. turn out: resultar (ser finalmente).",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1118",
+  "t": 38,
+  "stem": "After that terrible storm we were ________ from the main roads and we could barely go anywhere.",
+  "opts": [
+   "cut off",
+   "cut out",
+   "cut up",
+   "cut down"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. be cut off: quedar aislado.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1119",
+  "t": 38,
+  "stem": "Now take the onion and ________. After that, put all that in the frying pan.",
+  "opts": [
+   "cut it out",
+   "cut it up",
+   "cut it off",
+   "cut it over"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. cut up: cortar en trozos.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1120",
+  "t": 38,
+  "stem": "Did I tell you I ________ my primary school teacher in the supermarket! She even recognised me!",
+  "opts": [
+   "come across",
+   "came across",
+   "came around",
+   "come around"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. come across: encontrarse con (past simple came across).",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1121",
+  "t": 38,
+  "stem": "She is really looking ________ to visiting her family in Miami.",
+  "opts": [
+   "forth",
+   "up",
+   "for",
+   "forward"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. look forward to: tener ganas de.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1122",
+  "t": 38,
+  "stem": "Can you ________ any face whatever here in the photograph?",
+  "opts": [
+   "make on",
+   "make up",
+   "make in",
+   "make out"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. make out: distinguir.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1123",
+  "t": 38,
+  "stem": "My parents were on cloud ________ when they knew about my job promotion.",
+  "opts": [
+   "ninth",
+   "nine",
+   "nineteen",
+   "nineteenth"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Idiom: on cloud nine = en el séptimo cielo.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1124",
+  "t": 38,
+  "stem": "Let's start again. Difficult though as it may seem, we will not ________ the towel.",
+  "opts": [
+   "throw in",
+   "threw in",
+   "give in",
+   "gave in"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Idiom: throw in the towel = rendirse.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1125",
+  "t": 38,
+  "stem": "You should start going to the gym and stop being such a ________ potato.",
+  "opts": [
+   "coach",
+   "cow",
+   "cough",
+   "couch"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Idiom: couch potato = teleadicto/sedentario.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1126",
+  "t": 38,
+  "stem": "Are you OK? I would say you are feeling a bit ________ today.",
+  "opts": [
+   "out of the blue",
+   "walking on air",
+   "under the weather",
+   "over the moon"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Idiom: under the weather = pachucho.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1127",
+  "t": 38,
+  "stem": "Why don't you set up your own company and become self-employed? ________!",
+  "opts": [
+   "Call a spade a spade",
+   "When in Rome, do as the Romans do",
+   "Nothing ventured, nothing gained",
+   "A word is enough to the wise"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Nothing ventured, nothing gained: el que no arriesga no gana.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1128",
+  "t": 38,
+  "stem": "I know you tend to worry too much about things, but let's cross that ________ when we come to it.",
+  "opts": [
+   "bridge",
+   "boat",
+   "path",
+   "way"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Idiom: cross that bridge when we come to it.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1129",
+  "t": 38,
+  "stem": "They charged €540 for two shirts! They cost ________.",
+  "opts": [
+   "an eye of my face",
+   "an arm and a leg",
+   "an eye for an eye",
+   "a leg and a foot"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Idiom: cost an arm and a leg = costar un ojo de la cara.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1130",
+  "t": 38,
+  "stem": "Good luck for tomorrow! I will keep my ________ crossed!",
+  "opts": [
+   "arms",
+   "fingers",
+   "hands",
+   "feet"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Idiom: keep my fingers crossed.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1131",
+  "t": 38,
+  "stem": "What's his name again? It ________ my mind!",
+  "opts": [
+   "slipped",
+   "skipped",
+   "skimmed",
+   "slimmed"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Idiom: it slipped my mind = se me fue de la cabeza.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1132",
+  "t": 38,
+  "stem": "I haven't heard from Tom since he came to visit me, but I suppose ________ is good news!",
+  "opts": [
+   "this news",
+   "great news",
+   "bad news",
+   "no news"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Refrán: no news is good news.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1133",
+  "t": 38,
+  "stem": "Monica said Juan ________ her nerves whenever he comes up with a racist comment.",
+  "opts": [
+   "gets in",
+   "gets up",
+   "gets on",
+   "gets over"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. get on someone's nerves: ponerle de los nervios.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1134",
+  "t": 38,
+  "stem": "That trip sounds like a perfect plan! I get ________ just thinking of that!",
+  "opts": [
+   "goose colds",
+   "goose bumps",
+   "butterfly gumps",
+   "goose gumps"
+  ],
+  "a": 1,
+  "fb": "Respuesta correcta: <b>B</b>. Idiom: get goose bumps = ponerse la piel de gallina.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1135",
+  "t": 38,
+  "stem": "Do you understand why she said that out of the ________ in the middle of the meeting?",
+  "opts": [
+   "nothing",
+   "black",
+   "blue",
+   "anything"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Idiom: out of the blue = de repente.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1136",
+  "t": 38,
+  "stem": "Don't worry about giving birth to your daughter. It is not a big ________ after all!",
+  "opts": [
+   "deal",
+   "spade",
+   "story",
+   "mind"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Idiom: not a big deal = no es para tanto.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1137",
+  "t": 38,
+  "stem": "I can further elaborate this point, but I assume that a word is enough to the ________.",
+  "opts": [
+   "intelligent",
+   "clever",
+   "wise",
+   "smart"
+  ],
+  "a": 2,
+  "fb": "Respuesta correcta: <b>C</b>. Refrán: a word is enough to the wise.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1138",
+  "t": 38,
+  "stem": "I will not allow you to pay for the whole lunch, so please let's go ________.",
+  "opts": [
+   "Danish",
+   "Polish",
+   "French",
+   "Dutch"
+  ],
+  "a": 3,
+  "fb": "Respuesta correcta: <b>D</b>. Idiom: go Dutch = pagar a escote.",
+  "fuente": "SERAS-B2C1"
+ },
+ {
+  "qid": "FM1139",
+  "t": 38,
+  "stem": "I think when you become a parent you should always ________ an eye on your children when you are outside.",
+  "opts": [
+   "keep",
+   "have",
+   "take",
+   "make"
+  ],
+  "a": 0,
+  "fb": "Respuesta correcta: <b>A</b>. Idiom: keep an eye on = vigilar.",
+  "fuente": "SERAS-B2C1"
  }
 ]
