@@ -66,6 +66,7 @@
     return t.replace(/[✱⚠▲🎯❓🧠🖨]/g, " ").replace(/\b[123]\.º/g, function (x) { return ORD[x] || x; })
       .replace(/(\d+)\/(\d{4})/g, "$1 barra $2").replace(/\barts\./gi, "artículos").replace(/\bart\./gi, "artículo")
       .replace(/(\d+)\.([a-zñ])\)/g, "$1 letra $2").replace(/≠/g, " distinto de ").replace(/≥/g, " al menos ").replace(/→/g, ", ").replace(/×/g, " por ")
+      .replace(/(^|\s)…(?=[\s,.;:]|$)/g, " espacio en blanco")
       .replace(/\s*·\s*/g, ", ").replace(/\s+([,.;:])/g, "$1").replace(/\s+/g, " ").trim();
   }
   function trozos(t) {
@@ -116,7 +117,7 @@
           else if (/^Art/.test(nombres[0] || "")) txt = "Artículo " + primero + ". " + celdas.slice(1).map(limpio).join(": ");
           else txt = celdas.map(limpio).join(". ");
         }
-      } else { ver = envuelve(el); txt = limpio(el).replace(/^(\d+(?: bis)?)\.\s+/, "Apartado $1. ").replace(/^([a-zñ])\)\s*/, "Letra $1. "); }
+      } else { ver = envuelve(el); txt = limpio(el).replace(/^Art(?:ículo|\.) ?\d+[^.:]{0,12}[.:]\s+/i, function (x) { return h3 && /^Art/i.test(h3.t) ? "" : x; }).replace(/^(\d+(?: bis)?)\.\s+/, "Apartado $1. ").replace(/^([a-zñ])\)\s*/, "Letra $1. "); }
       txt = habla(txt); if (txt.length < 2) return;
       if (modo === "clave") {
         if (!cae(el)) return;
