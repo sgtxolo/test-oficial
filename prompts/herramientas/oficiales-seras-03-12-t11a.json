@@ -1,0 +1,574 @@
+[
+ {
+  "lote": "s11a.js",
+  "i": 35,
+  "v": "v50",
+  "t": 11,
+  "pregunta": "Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales. Los actos y disposiciones dictados por la Presidencia de la Agencia Española de Protección de Datos ponen fin a la vía administrativa. ¿Ante quién serán recurribles los referidos actos y disposiciones?:",
+  "opciones": [
+   "Directamente, ante la Sala de 10 Contencioso-administrativo de los Tribunales Superiores de Justicia.",
+   "Directamente, ante la Sala de 10 Contencioso-administrativo de la Audiencia Nacional.",
+   "Directamente, ante la Comisión de Protección de Datos Personales y garantía de los derechos digitales.",
+   "No podrán ser objetos de recurso."
+  ],
+  "correcta": 1,
+  "lila": "Art. 48 · Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+  "rojo": "6. Los actos y disposiciones dictados por la Presidencia de la Agencia Española de Protección de Datos ponen fin a la vía administrativa, siendo recurribles, directamente, ante la Sala de lo Contencioso-administrativo de la Audiencia Nacional.",
+  "exp": "Esos actos ponen fin a la vía administrativa y se recurren directamente ante la Sala de lo Contencioso-administrativo de la Audiencia Nacional.",
+  "apartado": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+  "refs": [
+   {
+    "t": 11,
+    "art": "48",
+    "f": "1-lo3.txt"
+   }
+  ],
+  "id": "11-581"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 36,
+  "v": "v50",
+  "t": 11,
+  "pregunta": "Ley del Procedimiento Administrativo común de las Administraciones Públicas. Cuando la notificación por medios electrónicos sea de carácter obligatorio, o haya sido expresamente elegida por el interesado, se entenderá rechazada cuando hayan transcurrido:",
+  "opciones": [
+   "Quince días desde la puesta a disposición de la notificación sin que se acceda a su contenido.",
+   "Veinte días desde la puesta a disposición de la notificación sin que se acceda a su contenido.",
+   "Quince días naturales desde la puesta a disposición de la notificación sin que se acceda a su contenido.",
+   "Diez días naturales desde la puesta a disposición de la notificación sin que se acceda a su contenido."
+  ],
+  "correcta": 3,
+  "lila": "Art. 43 · Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "rojo": "2. Las notificaciones por medios electrónicos se entenderán practicadas en el momento en que se produzca el acceso a su contenido. Cuando la notificación por medios electrónicos sea de carácter obligatorio, o haya sido expresamente elegida por el interesado, se entenderá rechazada cuando hayan transcurrido diez días naturales desde la puesta a disposición de la notificación sin que se acceda a su contenido.",
+  "exp": "La notificación electrónica se entiende rechazada cuando transcurren diez días naturales desde su puesta a disposición sin acceder a ella.",
+  "apartado": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "refs": [
+   {
+    "t": 11,
+    "art": "43",
+    "f": "2-l39.txt"
+   }
+  ],
+  "id": "11-582"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 38,
+  "v": "v50",
+  "t": 11,
+  "pregunta": "Ley de Régimen Jurídico del Sector Público. Principios generales. Las Administraciones Públicas deberán respetar en su actuación y relaciones los principios de, señale la opción INCORRECTA:",
+  "opciones": [
+   "Participación, objetividad y transparencia de la actuación administrativa.",
+   "Racionalización y agilidad de los procedimientos administrativos, salvo en las actividades materiales de gestión.",
+   "Planificación y dirección por objetivos y control de la gestión y evaluación de los resultados de las políticas públicas.",
+   "Cooperación, colaboración y coordinación entre las Administraciones Públicas."
+  ],
+  "correcta": 1,
+  "lila": "Art. 3 · Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "rojo": "1. Las Administraciones Públicas sirven con objetividad los intereses generales y actúan de acuerdo con los principios de eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la Constitución, a la Ley y al Derecho. Deberán respetar en su actuación y relaciones los siguientes principios: a) Servicio efectivo a los ciudadanos. b) Simplicidad, claridad y proximidad a los ciudadanos. c) Participación, objetividad y transparencia de la actuación administrativa. d) Racionalización y agilidad de los procedimientos administrativos y de las actividades materiales de gestión. e) Buena fe, confianza legítima y lealtad institucional. f) Responsabilidad por la gestión pública. g) Planificación y dirección por objetivos y control de la gestión y evaluación de los resultados de las políticas públicas. h) Eficacia en el cumplimiento de los objetivos fijados. i) Economía, suficiencia y adecuación estricta de los medios a los fines institucionales. j) Eficiencia en la asignación y utilización de los recursos públicos. k) Cooperación, colaboración y coordinación entre las Administraciones Públicas.",
+  "exp": "Entre los principios figura la racionalización y agilidad de los procedimientos administrativos y de las actividades materiales de gestión, sin la salvedad que añade la opción.",
+  "apartado": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "refs": [
+   {
+    "t": 11,
+    "art": "3",
+    "f": "3-l40.txt"
+   }
+  ],
+  "id": "11-583"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 39,
+  "v": "v50",
+  "t": 11,
+  "pregunta": "Ley de Régimen Jurídico del Sector Público. Órganos colegiados de las distintas Administraciones Públicas. Convocatorias y sesiones. Para la válida constitución del órgano, a efectos de la celebración de sesiones, deliberaciones y toma de acuerdos, se requerirá la asistencia, presencial o a distancia, del:",
+  "opciones": [
+   "Presidente o Secretario o en su caso, de quienes les suplan, y la de la mitad, al menos, de Sus miembros.",
+   "Presidente y Secretario o en Su caso, de quienes les suplan, y la de la mitad, al menos, de sus miembros.",
+   "Presidente o Secretario o en su caso, de quienes les suplan, y de más de la mitad de sus miembros.",
+   "Presidente y Secretario o en su caso, de quienes les suplan, y de más de la mitad de sus miembros."
+  ],
+  "correcta": 1,
+  "lila": "Art. 17 · Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "rojo": "2. Para la válida constitución del órgano, a efectos de la celebración de sesiones, deliberaciones y toma de acuerdos, se requerirá la asistencia, presencial o a distancia, del Presidente y Secretario o en su caso, de quienes les suplan, y la de la mitad, al menos, de sus miembros. Cuando se trate de los órganos colegiados a que se refiere el artículo 15.2, el Presidente podrá considerar válidamente constituido el órgano, a efectos de celebración de sesión, si asisten los representantes de las Administraciones Públicas y de las organizaciones representativas de intereses sociales miembros del órgano a los que se haya atribuido la condición de portavoces. Cuando estuvieran reunidos, de manera presencial o a distancia, el Secretario y todos los miembros del órgano colegiado, o en su caso las personas que les suplan, éstos podrán constituirse válidamente como órgano colegiado para la celebración de sesiones, deliberaciones y adopción de acuerdos sin necesidad de convocatoria previa cuando así lo decidan todos sus miembros.",
+  "exp": "Se requiere la presencia del Presidente y del Secretario, o de quienes los suplan, y de la mitad, al menos, de sus miembros.",
+  "apartado": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "refs": [
+   {
+    "t": 11,
+    "art": "17",
+    "f": "3-l40.txt"
+   }
+  ],
+  "id": "11-584"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 132,
+  "v": "v52",
+  "t": 11,
+  "pregunta": "Ley de transparencia, acceso a la información pública y buen gobierno. El Consejo de Transparencia y Buen Gobierno tiene por finalidad una serie de acciones. Señale cuál NO corresponde con una de ellas:",
+  "opciones": [
+   "Promover la transparencia de la actividad pública.",
+   "Velar por el cumplimiento de las obligaciones de publicidad.",
+   "Salvaguardar el ejercicio de derecho de acceso a la información pública.",
+   "Sancionar las infracciones de las que tenga conocimiento."
+  ],
+  "correcta": 3,
+  "lila": "Art. 34 · Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "rojo": "Fines. El Consejo de Transparencia y Buen Gobierno tiene por finalidad promover la transparencia de la actividad pública, velar por el cumplimiento de las obligaciones de publicidad, salvaguardar el ejercicio de derecho de acceso a la información pública y garantizar la observancia de las disposiciones de buen gobierno.",
+  "exp": "El Consejo promueve la transparencia, vela por la publicidad, salvaguarda el derecho de acceso y garantiza el buen gobierno; sancionar infracciones no es su finalidad.",
+  "apartado": "Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "refs": [
+   {
+    "t": 11,
+    "art": "34",
+    "f": "4-l19.txt"
+   }
+  ],
+  "id": "11-585"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 133,
+  "v": "v52",
+  "t": 11,
+  "pregunta": "Ley de Régimen Jurídico del Sector Público. Abstención y recusación. NO es motivo de abstención:",
+  "opciones": [
+   "Haber tenido en el último año cuestión litigiosa pendiente con algún interesado.",
+   "Tener amistad íntima o enemistad manifiesta con cualquiera de los interesados.",
+   "Haber intervenido como perito o como testigo en el procedimiento de que se trate.",
+   "Tener relación de servicio con persona natural o jurídica interesada directamente en el asunto, o haberle prestado en los dos últimos años servicios profesionales de cualquier tipo y en cualquier circunstancia o lugar."
+  ],
+  "correcta": 0,
+  "lila": "Art. 23 · Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "rojo": "2. Son motivos de abstención los siguientes: a) Tener interés personal en el asunto de que se trate o en otro en cuya resolución pudiera influir la de aquél; ser administrador de sociedad o entidad interesada, o tener cuestión litigiosa pendiente con algún interesado. b) Tener un vínculo matrimonial o situación de hecho asimilable y el parentesco de consanguinidad dentro del cuarto grado o de afinidad dentro del segundo, con cualquiera de los interesados, con los administradores de entidades o sociedades interesadas y también con los asesores, representantes legales o mandatarios que intervengan en el procedimiento, así como compartir despacho profesional o estar asociado con éstos para el asesoramiento, la representación o el mandato. c) Tener amistad íntima o enemistad manifiesta con alguna de las personas mencionadas en el apartado anterior. d) Haber intervenido como perito o como testigo en el procedimiento de que se trate. e) Tener relación de servicio con persona natural o jurídica interesada directamente en el asunto, o haberle prestado en los dos últimos años servicios profesionales de cualquier tipo y en cualquier circunstancia o lugar.",
+  "exp": "El motivo es tener cuestión litigiosa pendiente con algún interesado, no haberla tenido «en el último año».",
+  "apartado": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "refs": [
+   {
+    "t": 11,
+    "art": "23",
+    "f": "3-l40.txt"
+   }
+  ],
+  "id": "11-586"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 134,
+  "v": "v52",
+  "t": 11,
+  "pregunta": "Ley de Régimen Jurídico del Sector Público. En ningún caso podrán ser objeto de delegación las competencias relativas a:",
+  "opciones": [
+   "Los asuntos que se refieran a relaciones con los Consejos de Gobierno de las Corporaciones locales.",
+   "La adopción de disposiciones administrativas.",
+   "La resolución de recursos.",
+   "Las materias en que ast Se determine por norma con rango de Ley."
+  ],
+  "correcta": 3,
+  "lila": "Art. 9 · Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "rojo": "2. En ningún caso podrán ser objeto de delegación las competencias relativas a: a) Los asuntos que se refieran a relaciones con la Jefatura del Estado, la Presidencia del Gobierno de la Nación, las Cortes Generales, las Presidencias de los Consejos de Gobierno de las Comunidades Autónomas y las Asambleas Legislativas de las Comunidades Autónomas. b) La adopción de disposiciones de carácter general. c) La resolución de recursos en los órganos administrativos que hayan dictado los actos objeto de recurso. d) Las materias en que así se determine por norma con rango de Ley.",
+  "exp": "No pueden delegarse las materias en que así se determine por norma con rango de ley; las otras opciones alteran los asuntos del artículo.",
+  "apartado": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "refs": [
+   {
+    "t": 11,
+    "art": "9",
+    "f": "3-l40.txt"
+   }
+  ],
+  "id": "11-587"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 135,
+  "v": "v52",
+  "t": 11,
+  "pregunta": "Ley del Procedimiento Administrativo común de las Administraciones Públicas. NO ponen fin a la vía administrativa:",
+  "opciones": [
+   "Las resoluciones de los recursos de alzada.",
+   "Las resoluciones de los órganos administrativos que carezcan de superior jerárquico, salvo que una Ley establezca lo contrario.",
+   "La resolución de los procedimientos administrativos, cualquiera que fuese el tipo de relación de que derive.",
+   "Los acuerdos, pactos, convenios o contratos que tengan la consideración de finalizadores del procedimiento."
+  ],
+  "correcta": 2,
+  "lila": "Art. 114 · Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "rojo": "1. Ponen fin a la vía administrativa: a) Las resoluciones de los recursos de alzada. b) Las resoluciones de los procedimientos a que se refiere el artículo 112.2. c) Las resoluciones de los órganos administrativos que carezcan de superior jerárquico, salvo que una Ley establezca lo contrario. d) Los acuerdos, pactos, convenios o contratos que tengan la consideración de finalizadores del procedimiento. e) La resolución administrativa de los procedimientos de responsabilidad patrimonial, cualquiera que fuese el tipo de relación, pública o privada, de que derive. f) La resolución de los procedimientos complementarios en materia sancionadora a los que se refiere el artículo 90.4. g) Las demás resoluciones de órganos administrativos cuando una disposición legal o reglamentaria así lo establezca.",
+  "exp": "Ponen fin a la vía administrativa las resoluciones de recursos de alzada, las de órganos sin superior jerárquico y los acuerdos, pactos o convenios finalizadores; la opción C altera el texto.",
+  "apartado": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "refs": [
+   {
+    "t": 11,
+    "art": "114",
+    "f": "2-l39.txt"
+   }
+  ],
+  "id": "11-588"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 216,
+  "v": "v53",
+  "t": 11,
+  "pregunta": "Ley de transparencia, acceso a la información pública y buen gobiemo. ¿Por quién NO estará compuesta la Comisión de Transparencia y Buen Gobierno?:",
+  "opciones": [
+   "Por un representante de la Autoridad Independiente de Responsabilidad Fiscal.",
+   "Por un representante del Gobierno.",
+   "Por un representante de la Secretaría de Estado de Administraciones Públicas.",
+   "Por un Diputado."
+  ],
+  "correcta": 1,
+  "lila": "Art. 36 · Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "rojo": "2. Dicha Comisión estará compuesta por: a) El Presidente. b) Un Diputado. c) Un Senador. d) Un representante del Tribunal de Cuentas. e) Un representante del Defensor del Pueblo. f) Un representante de la Agencia Española de Protección de Datos. g) Un representante de la Secretaría de Estado de Administraciones Públicas. h) Un representante de la Autoridad Independiente de Responsabilidad Fiscal.",
+  "exp": "La Comisión de Transparencia se compone del Presidente, un Diputado, un Senador y representantes del Tribunal de Cuentas, Defensor del Pueblo, AEPD, AIReF y la Secretaría de Estado de Administraciones Públicas; no de un representante del Gobierno.",
+  "apartado": "Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "refs": [
+   {
+    "t": 11,
+    "art": "36",
+    "f": "4-l19.txt"
+   }
+  ],
+  "id": "11-589"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 217,
+  "v": "v53",
+  "t": 11,
+  "pregunta": "Ley de Régimen Jurídico del Sector Público. Recusación. Si el recusado niega la causa de recusación, ¿en qué plazo resolverá el superior?:",
+  "opciones": [
+   "En el plazo de veinticuatro horas.",
+   "En el plazo de dos días.",
+   "En el plazo de tres días.",
+   "Inmediatamente."
+  ],
+  "correcta": 2,
+  "lila": "Art. 24 · Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "rojo": "4. Si el recusado niega la causa de recusación, el superior resolverá en el plazo de tres días, previos los informes y comprobaciones que considere oportunos.",
+  "exp": "Si el recusado niega la causa, el superior resuelve en el plazo de tres días.",
+  "apartado": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "refs": [
+   {
+    "t": 11,
+    "art": "24",
+    "f": "3-l40.txt"
+   }
+  ],
+  "id": "11-590"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 220,
+  "v": "v53",
+  "t": 11,
+  "pregunta": "Ley del Procedimiento Administrativo común de las Administraciones Públicas. Silencio administrativo en procedimientos iniciados a solicitud del interesado. Señale la opción INCORRECTA:",
+  "opciones": [
+   "La estimación por silencio administrativo tiene a todos los efectos la consideración de acto administrativo finalizador del procedimiento.",
+   "La desestimación por silencio administrativo tiene los solos efectos de permitir a los interesados la interposición del recurso administrativo o contencioso-administrativo que resulte procedente.",
+   "En los casos de estimación por silencio administrativo, la resolución expresa posterior a la producción del acto sólo podrá dictarse de ser confirmatoria del mismo.",
+   "En los casos de desestimación por silencio administrativo, la resolución expresa posterior al vencimiento del plazo se adoptará por la Administración vinculándola al sentido del silencio."
+  ],
+  "correcta": 3,
+  "lila": "Art. 24 · Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "rojo": "2. La estimación por silencio administrativo tiene a todos los efectos la consideración de acto administrativo finalizador del procedimiento. La desestimación por silencio administrativo tiene los solos efectos de permitir a los interesados la interposición del recurso administrativo o contencioso-administrativo que resulte procedente.",
+  "exp": "En la desestimación por silencio la resolución expresa posterior se adopta sin vinculación alguna al sentido del silencio; la opción dice lo contrario.",
+  "apartado": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "refs": [
+   {
+    "t": 11,
+    "art": "24",
+    "f": "2-l39.txt"
+   }
+  ],
+  "id": "11-591"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 277,
+  "v": "v54",
+  "t": 11,
+  "pregunta": "Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales. ¿Para quiénes serán vinculantes los códigos de conducta?:",
+  "opciones": [
+   "Para todos los sujetos obligados.",
+   "Para quienes se adhieran a los mismos.",
+   "Para nadie.",
+   "Para las Administraciones Públicas."
+  ],
+  "correcta": 1,
+  "lila": "Art. 38 · Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+  "rojo": "1. Los códigos de conducta regulados por la sección 5.ª del Capítulo IV del Reglamento (UE) 2016/679 serán vinculantes para quienes se adhieran a los mismos. Dichos códigos podrán dotarse de mecanismos de resolución extrajudicial de conflictos. 2. Dichos códigos podrán promoverse, además de por las asociaciones y organismos a los que se refiere el artículo 40.2 del Reglamento (UE) 2016/679, por empresas o grupos de empresas así como por los responsables o encargados a los que se refiere el artículo 77.1 de esta ley orgánica. Asimismo, podrán ser promovidos por los organismos o entidades que asuman las funciones de supervisión y resolución extrajudicial de conflictos a los que se refiere el artículo 41 del Reglamento (UE) 2016/679. Los responsables o encargados del tratamiento que se adhieran al código de conducta se obligan a someter al organismo o entidad de supervisión las reclamaciones que les fueran formuladas por los afectados en relación con los tratamientos de datos incluidos en su ámbito de aplicación en caso de considerar que no procede atender a lo solicitado en la reclamación, sin perjuicio de lo dispuesto en el artículo 37 de esta ley orgánica. Además, sin menoscabo de las competencias atribuidas por el Reglamento (UE) 2016/679 a las autoridades de protección de datos, podrán voluntariamente y antes de llevar a cabo el tratamiento, someter al citado organismo o entidad de supervisión la verificación de la conformidad del mismo con las materias sujetas al código de conducta. En caso de que el organismo o entidad de supervisión rechace o desestime la reclamación, o si el responsable o encargado del tratamiento no somete la reclamación a su decisión, el afectado podrá formularla ante la Agencia Española de Protección de Datos o, en su caso, las autoridades autonómicas de protección de datos. La autoridad de protección de datos competente verificará que los organismos o entidades que promuevan los códigos de conducta han dotado a estos códigos de organismos de supervisión que reúnan los requisitos establecidos en el artículo 41.2 del Reglamento (UE) 2016/679.",
+  "exp": "Los códigos de conducta son vinculantes para quienes se adhieran a ellos.",
+  "apartado": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+  "refs": [
+   {
+    "t": 11,
+    "art": "38",
+    "f": "1-lo3.txt"
+   }
+  ],
+  "id": "11-592"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 279,
+  "v": "v54",
+  "t": 11,
+  "pregunta": "Ley del Procedimiento Administrativo común de las Administraciones Públicas. ¿En qué plazo deberán realizarse los trámites que deban ser cumplimentados por los interesados?:",
+  "opciones": [
+   "En todo caso, en el plazo de diez días o partir del siguiente al de la notificación del correspondiente acto.",
+   "En el plazo de diez días a partir del siguiente al de la notificación del correspondiente acto, salvo en el caso de que en la norma correspondiente se fije plazo distinto.",
+   "En todo caso, en el plazo de quince días a partir del siguiente al de la notificación del correspondiente acto.",
+   "En el plazo de quince días a partir del siguiente al de la notificación del correspondiente acto, salvo en el caso de que en la norma correspondiente se fije plazo distinto."
+  ],
+  "correcta": 1,
+  "lila": "Art. 73 · Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "rojo": "1. Los trámites que deban ser cumplimentados por los interesados deberán realizarse en el plazo de diez días a partir del siguiente al de la notificación del correspondiente acto, salvo en el caso de que en la norma correspondiente se fije plazo distinto.",
+  "exp": "Los trámites se realizan en diez días desde el siguiente a la notificación, salvo que la norma fije otro plazo.",
+  "apartado": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "refs": [
+   {
+    "t": 11,
+    "art": "73",
+    "f": "2-l39.txt"
+   }
+  ],
+  "id": "11-593"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 386,
+  "v": "v54",
+  "t": 11,
+  "pregunta": "Ley de transparencia, acceso a la información pública y buen gobierno. Régimen de impugnaciones. Reclamación ante el Consejo de Transparencia y Buen Gobierno. Frente a toda resolución expresa o presunta en materia de acceso podrá interponerse una reclamación ante el Consejo de Transparencia y Buen Gobierno, con carácter potestativo y previo a su impugnación en vía contencioso-administrativa. ¿Cuál es el máximo para resolver y notificar la resolución?:",
+  "opciones": [
+   "Tres meses, transcurrido el cual, la reclamación se entenderá desestimada.",
+   "Un mes, transcurrido el cual, la reclamación se entenderá desestimada.",
+   "Tres meses, transcurrido el cual, la reclamación se entenderá estimada.",
+   "un mes, transcurrido el cual, la reclamación se entenderá estimada."
+  ],
+  "correcta": 0,
+  "lila": "Art. 24 · Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "rojo": "4. El plazo máximo para resolver y notificar la resolución será de tres meses, transcurrido el cual, la reclamación se entenderá desestimada.",
+  "exp": "La reclamación ante el Consejo se resuelve en tres meses y, pasado ese plazo, se entiende desestimada.",
+  "apartado": "Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "refs": [
+   {
+    "t": 11,
+    "art": "24",
+    "f": "4-l19.txt"
+   }
+  ],
+  "id": "11-594"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 387,
+  "v": "v54",
+  "t": 11,
+  "pregunta": "Ley de Régimen Jurídico del Sector Público. La creación de órganos colegiados de la Administración General del Estado y de sus Organismos públicos sólo requerirá de norma específica, con publicación en cl «Boletín Oficial del Estado», en los casos en los que Se les atribuyan Competencias:",
+  "opciones": [
+   "Decisorias.",
+   "De propuesta o emisión de informes preceptivos que deban servir de base a decisiones de otros órganos administrativos.",
+   "De seguimiento o control de las actuaciones de otros órganos de la Administración General del Estado.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 22 · Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "rojo": "1. La creación de órganos colegiados de la Administración General del Estado y de sus Organismos públicos sólo requerirá de norma específica, con publicación en el «Boletín Oficial del Estado», en los casos en que se les atribuyan cualquiera de las siguientes competencias: a) Competencias decisorias. b) Competencias de propuesta o emisión de informes preceptivos que deban servir de base a decisiones de otros órganos administrativos. c) Competencias de seguimiento o control de las actuaciones de otros órganos de la Administración General del Estado.",
+  "exp": "La norma específica se exige cuando el órgano tiene competencias decisorias, de propuesta o informe preceptivo, o de seguimiento y control; son correctas todas.",
+  "apartado": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "refs": [
+   {
+    "t": 11,
+    "art": "22",
+    "f": "3-l40.txt"
+   }
+  ],
+  "id": "11-595"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 388,
+  "v": "v54",
+  "t": 11,
+  "pregunta": "Ley de Régimen Jurídico del Sector Público. ¿Qué función NO corresponderá al Presiente de los órganos colegiados en la Administración General del Estado?:",
+  "opciones": [
+   "Acordar la convocatoria de las sesiones ordinarias y extraordinarias y la fijación del orden del día, teniendo en cuenta, en su caso, las peticiones de los demás miembros, siempre que hayan sido formuladas con la suficiente antelación.",
+   "Moderar el desarrollo de los debates y suspenderlos por causas justificadas.",
+   "Autorizar las actas de las sesiones.",
+   "Asegurar el cumplimiento de las leyes."
+  ],
+  "correcta": 2,
+  "lila": "Art. 19 · Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "rojo": "2. Corresponderá a su Presidente: a) Ostentar la representación del órgano. b) Acordar la convocatoria de las sesiones ordinarias y extraordinarias y la fijación del orden del día, teniendo en cuenta, en su caso, las peticiones de los demás miembros, siempre que hayan sido formuladas con la suficiente antelación. c) Presidir las sesiones, moderar el desarrollo de los debates y suspenderlos por causas justificadas. d) Dirimir con su voto los empates, a efectos de adoptar acuerdos, excepto si se trata de los órganos colegiados a que se refiere el artículo 15.2, en los que el voto será dirimente si así lo establecen sus propias normas. e) Asegurar el cumplimiento de las leyes. f) Visar las actas y certificaciones de los acuerdos del órgano. g) Ejercer cuantas otras funciones sean inherentes a su condición de Presidente del órgano. En casos de vacante, ausencia, enfermedad, u otra causa legal, el Presidente será sustituido por el Vicepresidente que corresponda, y en su defecto, por el miembro del órgano colegiado de mayor jerarquía, antigüedad y edad, por este orden. Esta norma no será de aplicación a los órganos colegiados previstos en el artículo 15.2 en los que el régimen de sustitución del Presidente debe estar específicamente regulado en cada caso, o establecido expresamente por acuerdo del Pleno del órgano colegiado.",
+  "exp": "El Presidente visa las actas y certificaciones; no las «autoriza».",
+  "apartado": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "refs": [
+   {
+    "t": 11,
+    "art": "19",
+    "f": "3-l40.txt"
+   }
+  ],
+  "id": "11-596"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 389,
+  "v": "v54",
+  "t": 11,
+  "pregunta": "Ley del Procedimiento Administrativo común de las Administraciones Públicas. Contra los actos firmes en vía administrativa podrá interponerse el recurso extraordinario de revisión ante el órgano administrativo que los dictó, que también será competente para su resolución, cuando:",
+  "opciones": [
+   "Al dictarlos se hubiera incurrido en error de hecho, que resulte de los propios documentos incorporados al expediente.",
+   "Aparezca cualquier documento para la resolución del asunto que, salvo que sean posteriores, evidencien el error de la resolución recurrida.",
+   "En la resolución hayan podido influir documentos o testimonios declarados erróneos por sentencia judicial firme, anterior o posterior a aquella resolución.",
+   "La resolución se hubiese dictado como consecuencia de prevaricación, cohecho, violencia, maquinación fraudulenta o alguna infracción administrativa muy grave."
+  ],
+  "correcta": 0,
+  "lila": "Art. 125 · Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "rojo": "1. Contra los actos firmes en vía administrativa podrá interponerse el recurso extraordinario de revisión ante el órgano administrativo que los dictó, que también será el competente para su resolución, cuando concurra alguna de las circunstancias siguientes: a) Que al dictarlos se hubiera incurrido en error de hecho, que resulte de los propios documentos incorporados al expediente. b) Que aparezcan documentos de valor esencial para la resolución del asunto que, aunque sean posteriores, evidencien el error de la resolución recurrida. c) Que en la resolución hayan influido esencialmente documentos o testimonios declarados falsos por sentencia judicial firme, anterior o posterior a aquella resolución. d) Que la resolución se hubiese dictado como consecuencia de prevaricación, cohecho, violencia, maquinación fraudulenta u otra conducta punible y se haya declarado así en virtud de sentencia judicial firme.",
+  "exp": "Es literal el error de hecho que resulta de los propios documentos del expediente; las otras opciones cambian las causas de documentos falsos, esenciales o de conducta punible.",
+  "apartado": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "refs": [
+   {
+    "t": 11,
+    "art": "125",
+    "f": "2-l39.txt"
+   }
+  ],
+  "id": "11-597"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 390,
+  "v": "v54",
+  "t": 11,
+  "pregunta": "Ley del Procedimiento Administrativo común de las Administraciones Públicas. Las Administraciones Públicas sólo requerirán a los interesados el uso obligatorio de firma para una serie de trámites. En referencia a lo anteriormente citado, señal ei trámite INCORRECTO:",
+  "opciones": [
+   "Presentar declaraciones responsables o comunicaciones.",
+   "Desistir de acciones.",
+   "Renunciar o derechos.",
+   "Formular gestiones."
+  ],
+  "correcta": 3,
+  "lila": "Art. 11 · Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "rojo": "2. Las Administraciones Públicas sólo requerirán a los interesados el uso obligatorio de firma para: a) Formular solicitudes. b) Presentar declaraciones responsables o comunicaciones. c) Interponer recursos. d) Desistir de acciones. e) Renunciar a derechos.",
+  "exp": "La firma es obligatoria para formular solicitudes, presentar declaraciones o comunicaciones, interponer recursos, desistir y renunciar; «formular gestiones» no figura.",
+  "apartado": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "refs": [
+   {
+    "t": 11,
+    "art": "11",
+    "f": "2-l39.txt"
+   }
+  ],
+  "id": "11-598"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 449,
+  "v": "v54",
+  "t": 11,
+  "pregunta": "Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales. Tratamientos con fines de videovigilancia. Las personas físicas o jurídicas, públicas o privadas, podrán llevar a cabo el tratamiento de imágenes a través de sistemas de cámaras o videocámaras con la finalidad de preservar la seguridad de las personas y bienes, así como de sus instalaciones. ¿Cuándo serán suprimidos los datos?:",
+  "opciones": [
+   "En el plazo máximo de quince días desde su captación, salvo cuando hubieran de ser conservados para acreditar la comisión de actos que atenten contra la integridad de personas, bienes o instalaciones.",
+   "En el plazo máximo de un mes desde su captación, salvo cuando hubieran de ser conservados para acreditar la comisión de actos que atenten contra la integridad de personas, bienes o instalaciones.",
+   "En el plazo máximo de dos meses desde su captación, salvo cuando hubieran de ser conservados para acreditar la comisión de actos que atenten contra la integridad de personas, bienes o instalaciones.",
+   "En el plazo máximo de veinte días desde su captación, salvo cuando hubieran de ser conservados para acreditar la comisión de actos que atenten contra la integridad de personas, bienes o instalaciones."
+  ],
+  "correcta": 1,
+  "lila": "Art. 22 · Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+  "rojo": "1. Las personas físicas o jurídicas, públicas o privadas, podrán llevar a cabo el tratamiento de imágenes a través de sistemas de cámaras o videocámaras con la finalidad de preservar la seguridad de las personas y bienes, así como de sus instalaciones.",
+  "exp": "Los datos de videovigilancia se suprimen en el plazo máximo de un mes desde su captación, salvo conservación para acreditar actos contra personas, bienes o instalaciones.",
+  "apartado": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+  "refs": [
+   {
+    "t": 11,
+    "art": "22",
+    "f": "1-lo3.txt"
+   }
+  ],
+  "id": "11-599"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 450,
+  "v": "v54",
+  "t": 11,
+  "pregunta": "Ley del Procedimiento Administrativo común de las Administraciones Públicas. Señale la opción INCORRECTA:",
+  "opciones": [
+   "La nulidad o anulabilidad de un acto no implicará lo de los sucesivos en el procedimiento que sean independientes del primero.",
+   "La nulidad o anulabilidad en parte del acto administrativo no implicará la de las partes del mismo independientes de aquélla, salvo que la parte viciada sea de tal importancia que sin ella el acto administrativo no hubiera sido dictado.",
+   "Los actos nulos o anulables que, sin embargo, contengan los elementos constitutivos de otro distinto producirán los efectos de éste.",
+   "La Administración podrá convalidar los actos nulos o anulables, subsanando los vicios de que adolezcan."
+  ],
+  "correcta": 3,
+  "lila": "Art. 52 · Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "rojo": "1. La Administración podrá convalidar los actos anulables, subsanando los vicios de que adolezcan.",
+  "exp": "La Administración puede convalidar los actos anulables, no los nulos.",
+  "apartado": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+  "refs": [
+   {
+    "t": 11,
+    "art": "52",
+    "f": "2-l39.txt"
+   }
+  ],
+  "id": "11-600"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 452,
+  "v": "v54",
+  "t": 11,
+  "pregunta": "Ley de Régimen Jurídico del Sector Público. Relaciones interadministrativas. Relaciones de cooperación. Técnicas orgánicas de cooperación. ¿Qué forma podrá revestir las decisiones que adopte la Conferencia Sectorial?:",
+  "opciones": [
+   "Acuerdo.",
+   "Dictamen.",
+   "Circular.",
+   "Observaciones."
+  ],
+  "correcta": 0,
+  "lila": "Art. 151 · Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "rojo": "2. Las decisiones que adopte la Conferencia Sectorial podrán revestir la forma de: a) Acuerdo: supone un compromiso de actuación en el ejercicio de las respectivas competencias. Son de obligado cumplimiento y directamente exigibles de acuerdo con lo previsto en la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa, salvo para quienes hayan votado en contra mientras no decidan suscribirlos con posterioridad. El acuerdo será certificado en acta. Cuando la Administración General del Estado ejerza funciones de coordinación, de acuerdo con el orden constitucional de distribución de competencias del ámbito material respectivo, el Acuerdo que se adopte en la Conferencia Sectorial, y en el que se incluirán los votos particulares que se hayan formulado, será de obligado cumplimiento para todas las Administraciones Públicas integrantes de la Conferencia Sectorial, con independencia del sentido de su voto, siendo exigibles conforme a lo establecido en la Ley 29/1998, de 13 de julio. El acuerdo será certificado en acta. Las Conferencias Sectoriales podrán adoptar planes conjuntos, de carácter multilateral, entre la Administración General del Estado y la de las Comunidades Autónomas, para comprometer actuaciones conjuntas para la consecución de los objetivos comunes, que tendrán la naturaleza de Acuerdo de la conferencia sectorial y se publicarán en el «Boletín Oficial del Estado». El acuerdo aprobatorio de los planes deberá especificar, según su naturaleza, los siguientes elementos, de acuerdo con lo previsto en la legislación presupuestaria: 1.º Los objetivos de interés común a cumplir. 2.º Las actuaciones a desarrollar por cada Administración. 3.º Las aportaciones de medios personales y materiales de cada Administración. 4.º Los compromisos de aportación de recursos financieros. 5.º La duración, así como los mecanismos de seguimiento, evaluación y modificación. b) Recomendación: tiene como finalidad expresar la opinión de la Conferencia Sectorial sobre un asunto que se somete a su consulta. Los miembros de la Conferencia Sectorial se comprometen a orientar su actuación en esa materia de conformidad con lo previsto en la Recomendación salvo quienes hayan votado en contra mientras no decidan suscribirla con posterioridad. Si algún miembro se aparta de la Recomendación, deberá motivarlo e incorporar dicha justificación en el correspondiente expediente.",
+  "exp": "Las decisiones de la Conferencia Sectorial pueden revestir la forma de acuerdo o de recomendación.",
+  "apartado": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+  "refs": [
+   {
+    "t": 11,
+    "art": "151",
+    "f": "3-l40.txt"
+   }
+  ],
+  "id": "11-601"
+ },
+ {
+  "lote": "s11a.js",
+  "i": 453,
+  "v": "v54",
+  "t": 11,
+  "pregunta": "Ley de transparencia, acceso a la información pública y buen gobierno. Buen Gobierno. Infracciones disciplinarias. ¿Qué infracción comete el que abusare de autoridad en el ejercicio del cargo?:",
+  "opciones": [
+   "Infracción leve.",
+   "Infracción menos grave.",
+   "Infracción grave.",
+   "NO comete infracción disciplinaria."
+  ],
+  "correcta": 2,
+  "lila": "Art. 29 · Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "rojo": "2. Son infracciones graves: a) El abuso de autoridad en el ejercicio del cargo. b) La intervención en un procedimiento administrativo cuando se dé alguna de las causas de abstención legalmente señaladas. c) La emisión de informes y la adopción de acuerdos manifiestamente ilegales cuando causen perjuicio a la Administración o a los ciudadanos y no constituyan infracción muy grave. d) No guardar el debido sigilo respecto a los asuntos que se conozcan por razón del cargo, cuando causen perjuicio a la Administración o se utilice en provecho propio. e) El incumplimiento de los plazos u otras disposiciones de procedimiento en materia de incompatibilidades, cuando no suponga el mantenimiento de una situación de incompatibilidad. f) La comisión de una infracción leve cuando el autor hubiera sido sancionado por dos infracciones leves a lo largo del año anterior contra las que no quepa recurso en la vía administrativa.",
+  "exp": "El abuso de autoridad en el ejercicio del cargo es infracción grave.",
+  "apartado": "Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+  "refs": [
+   {
+    "t": 11,
+    "art": "29",
+    "f": "4-l19.txt"
+   }
+  ],
+  "id": "11-602"
+ }
+]
