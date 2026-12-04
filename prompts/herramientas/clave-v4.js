@@ -203,7 +203,18 @@ function genera(N) {
     const t = x[0].replace(/ data-[a-z]+="[^"]*"/g, "").replace(/<button[\s\S]*?<\/button>/g, ""); const key = norm(t.replace(/<[^>]+>/g, " ")).slice(0, 200); if (vistos.has(key)) continue; vistos.add(key);
     cuadros += "<h3>" + (titulo || "Cuadro") + "</h3>\n" + t + "\n"; puestos++;
   }
-  if (cuadros && process.env.CLAVE_CON_CUADROS) h += "<h2>CUADROS · para repasar y comparar</h2>\n" + cuadros;
+  if (cuadros && !process.env.CLAVE_SIN_CUADROS) h += "<h2>CUADROS · para repasar y comparar</h2>\n" + cuadros;
+  /* tabla de plazos y cifras: todo lo que lleva tu color azul (plazo) en los párrafos que han entrado */
+  { const filas = [], vistoP = new Set();
+    for (const a of arts) for (const u of a.us.filter(x => incl.has(x))) {
+      const t = u.t, c = u.c;
+      for (let i = 0; i < t.length;) { if (c[i] !== "n") { i++; continue; } let j = i; while (j < t.length && (c[j] === "n" || (t[j] === " " && c[j + 1] === "n"))) j++;
+        const frag = t.slice(i, j).trim(), k = norm(frag); i = j;
+        if (!/\d|(?<![a-záéíóúñ])(un|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|doce|quince|veinte|treinta|cuarenta|sesenta|noventa|cien|ciento)(?![a-záéíóúñ])|d[ií]as|meses|años|horas|semanas|mayor[ií]a|tercios|quintos|inmediat|plazo/i.test(frag)) continue;
+        if (frag.length < 3 || vistoP.has(a.k + "|" + k)) continue; vistoP.add(a.k + "|" + k);
+        const ant = t.slice(Math.max(0, i - frag.length - 70), i - frag.length).replace(/^\S*\s/, "").trim(), post = t.slice(i, i + 40).replace(/\s\S*$/, "").trim();
+        filas.push([a.cab, (ant ? "…" + ant + " " : "") + "<b class=\"n\">" + esc(frag) + "</b> " + esc(post) + (post ? "…" : "")]); } }
+    if (filas.length) h += "<h2>PLAZOS Y CIFRAS · lo que más se confunde</h2>\n<table>\n<tr><th style=\"width:26%\">Dónde</th><th>Plazo, cifra o mayoría (en azul)</th></tr>\n" + filas.map(f => "<tr><td><strong>" + esc(f[0]) + "</strong></td><td>" + f[1] + "</td></tr>").join("\n") + "\n</table>\n"; }
   const falsas = []; const yaF = new Set();
   for (const q of banco) { const f = (q.opciones[q.correcta] || "").trim(); if (!esFalsa(q) || generica(f)) continue; const key = words(f).join(" "); if (yaF.has(key)) continue; yaF.add(key); falsas.push([(((q.explicacion || "").match(/ref-norma">([^<]*)/) || [])[1] || "").split(" · ")[0], f]); }
   /* respuestas autosuficientes para el coche: «A y B» → sus textos */
@@ -215,7 +226,7 @@ function genera(N) {
     QA[q.id] = [q.pregunta.trim(), ok, esFalsa(q) && !generica(q.opciones[q.correcta] || "") ? 1 : 0, extra]; });
   /* preguntas oficiales cuyo párrafo no ha entrado en el cuerpo (tope de páginas): van a P&R y al test, aparte */
   const resto = banco.map(q => q.id).filter(i => !enlazadas.has(i));
-  if (resto.length) { SEC.z = { t: "Otras preguntas oficiales (su párrafo no está arriba)", ids: resto }; h += "<h2>Otras preguntas oficiales" + boton("z", resto) + "</h2>\n"; resto.forEach(i => enlazadas.add(i)); }
+  if (resto.length) { SEC.z = { t: "Otras preguntas oficiales (su párrafo no está arriba)", ids: resto }; h += "<h2 class=\"qa-fin\">Otras preguntas oficiales" + boton("z", resto) + "</h2>\n"; resto.forEach(i => enlazadas.add(i)); }
   const todos = [...enlazadas];
   const nombre = String(E.titulo || E.nombre || "").replace(/<[^>]+>/g, "").replace(/^Tema \d+\s*[·.:—-]*\s*/i, "") || [...new Set(arts.map(a => a.norma).filter(Boolean))].map(x => x.split("—")[1] || x).slice(0, 1)[0] || "";
   const titular = nombre.replace(/^[0-9]+ *[—·:-] */, "").replace(/ con las respuestas.*$/i, "").trim();
@@ -243,7 +254,7 @@ function genera(N) {
 </script>`;
   const pagina = `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tema ${N} · Esquema clave</title>
 <!--clave-v4: generado por prompts/herramientas/clave-v4.js; no editar a mano-->
-${CSS_BASE}${EXTRA}<style>@page{size:A4;margin:9mm}@media print{body{font-size:11.5px;line-height:1.3}table{font-size:11.5px}h2{font-size:14px}h3{font-size:12px}}</style></head><body>
+${CSS_BASE}${EXTRA}<style>@page{size:A4;margin:9mm}@media print{.qa-fin{display:none}body{font-size:11.5px;line-height:1.3}table{font-size:11.5px}h2{font-size:14px}h3{font-size:12px}}</style></head><body>
 <h1>Tema ${N} · ESQUEMA CLAVE${titular ? " — " + esc(titular) : ""}</h1>
 <div class="leyenda">Entra lo que lleva <b>marca en tu temario</b> o <b>pregunta del banco oficial</b>. Letra negra con fondo = tu subrayado · <mark>letra roja</mark> lo que ha sido respuesta · <span class="am">recuadro rojo</span> límites y negaciones · <span class="ex">EXOF</span> <span class="as">✱</span> <span class="e">EX</span> <span class="r">R1</span> tus marcas · <span class="q rj">×4</span> veces preguntado (rojo: 3 o más, o EXOF)</div>
 <div class="top"><a class="bt" target="_top" href="test-oficial-conocimiento.html#repasar=${todos.join(",")}&v=1">🧠 Test del esquema (${todos.length})</a><button class="bt pr" id="btnQ">❓ Preguntas y respuestas (${banco.length})</button><button class="bt" id="btnT">⚠ Opciones falsas (${falsas.length})</button><button class="bt" id="btnP">🖨 Imprimir</button></div>
