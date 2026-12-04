@@ -192,7 +192,7 @@ const sumaDias = (f, n) => { const d = new Date(f + 'T12:00:00Z'); d.setUTCDate(
 /* ---------- Curva del olvido (4/12/2026) ----------
    Cada día de estudio desde REV_DESDE se añade un bloque de repaso espaciado de 1 tema: el que lleva más tiempo sin verse (mínimo REV_GAP días desde su último estudio o repaso),
    salvo si su próxima vuelta ya cae en los siguientes REV_LOOK días de estudio. Así ningún tema pasa de unas 2-3 semanas sin tocarse. */
-const REV_DESDE = '2026-12-05', REV_GAP = 14, REV_LOOK = 6;
+const REV_DESDE = '2026-12-03', REV_GAP = 14, REV_LOOK = 6;
 const visto = {};   // tema -> fecha de la última vez que se estudió o repasó
 const bRev = N => [40, 'Refuerzo diario · Esquema clave de ' + nom(N) + ' (unas 20 págs, 30-45 min): es el tema que más tiempo llevas sin ver (curva del olvido). Léelo de corrido recordando qué viene en cada ficha y después haz 10 preguntas de «Un tema».'];
 function repasoDe(f, c, excl) {
