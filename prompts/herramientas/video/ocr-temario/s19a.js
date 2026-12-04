@@ -1,0 +1,16 @@
+module.exports = { d: [
+[51, 'D', '19~Si el error fuera vencible, se aplicará la pena inferior en uno o dos grados', 'Si el error vencible recae sobre la ilicitud del hecho, se aplica la pena inferior en uno o dos grados; el invencible excluye la responsabilidad.'],
+[293, 'A', '19~El error invencible sobre un hecho constitutivo de la infracción penal excluye la responsabilidad criminal', 'El error vencible sobre un hecho constitutivo de la infracción se castiga, en su caso, como imprudente.'],
+[55, 'D', '19~Se consideran en todo caso agresión sexual los actos de contenido sexual', 'Es agresión sexual el acto sexual con violencia o intimidación, sobre personas privadas de sentido o cuya situación mental se abuse, o cuando la víctima tenga anulada su voluntad; son correctas todas.'],
+[56, 'A', '19~El que, para descubrir un secreto de empresa se apoderare', 'Apoderarse de datos o documentos para descubrir un secreto de empresa es delito relativo al mercado y a los consumidores.'],
+[57, 'D', '19~El que altere, copie, reproduzca o de cualquier otro modo falsifique tarjetas de crédito', 'Se castiga a quien falsifica, a quien tiene tarjetas falsificadas para distribuirlas o a quien las usa sin haber intervenido; son correctas todas.'],
+[111, 'C', '19~El que, para realizar un derecho propio, actuando fuera de las vías legales', 'La realización arbitraria del propio derecho con violencia, intimidación o fuerza en las cosas es un delito contra la Administración de Justicia.'],
+[197, 'B', '19~provocando explosiones o utilizando cualquier otro medio de similar potencia destructiva', 'Provocar explosiones o usar medios de similar potencia destructiva que causen la destrucción de un local público es delito de estragos.'],
+[201, 'A', '19~Son penas privativas de libertad', 'La localización permanente es una pena privativa de libertad, junto con la prisión y la responsabilidad personal subsidiaria.'],
+[202, 'D', '19~La conspiración existe cuando dos o más personas se conciertan', 'La apología solo es delictiva como forma de provocación, no de proposición.'],
+[295, 'C', '19~Las penas impuestas por sentencia firme prescriben', 'Las penas menos graves impuestas por sentencia firme prescriben a los cinco años.'],
+[297, 'B', '19~El profesional que, estando obligado a ello, denegare asistencia sanitaria', 'Denegar asistencia sanitaria con riesgo grave para la salud es un delito de omisión del deber de socorro.'],
+[367, 'C', '19~Cuando no concurra tal peligro para la vida o integridad física de las personas', 'Si no hay peligro para la vida o integridad física, los incendios se castigan como delito de daños.'],
+[463, 'B', '19~La pena de suspensión de empleo o cargo público tendrá una duración', 'La suspensión de empleo o cargo público dura de tres meses a seis años.'],
+[464, 'A', '19~En los supuestos de concurso de infracciones o de infracciones conexas, el plazo de prescripción', 'En el concurso de infracciones o infracciones conexas, la prescripción es la del delito más grave.'],
+] };

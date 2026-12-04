@@ -1,0 +1,314 @@
+[
+ {
+  "lote": "s27a.js",
+  "i": 5,
+  "v": "v50",
+  "t": 27,
+  "pregunta": "Declaración sobre la Policía. Ética. ¿Cómo deberá actuar todo funcionario de Policía?:",
+  "opciones": [
+   "Con legalidad, imparcialidad y dignidad.",
+   "Con integridad, imparcialidad y dignidad.",
+   "Con integridad, imparcialidad y legalidad.",
+   "Con integridad, legalidad y dignidad."
+  ],
+  "correcta": 1,
+  "lila": "Resolución 690 de 1979, de la Asamblea Parlamentaria del Consejo de Europa, Declaración sobre la Policía",
+  "rojo": "2- Todo funcionario de Policía debe actuar con integridad, imparcialidad y dignidad. En particular, debe abstenerse de todo acto de corrupción y oponerse a ésa resueltamente;",
+  "exp": "El funcionario de Policía debe actuar con integridad, imparcialidad y dignidad.",
+  "apartado": "Resolución 690 de 1979, de la Asamblea Parlamentaria del Consejo de Europa, Declaración sobre la Policía",
+  "refs": [
+   {
+    "t": 27,
+    "art": null,
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "27-512"
+ },
+ {
+  "lote": "s27a.js",
+  "i": 1000,
+  "v": "v57",
+  "t": 27,
+  "pregunta": "Declaración sobre la Policía. Ética. Según establece la presente Resolución, todo funcionario de Policía debe actuar con En particular, debe abstenerse de todo acto de corrupción y oponerse a ésa resueltamente. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Dignidad.",
+   "Integridad.",
+   "Disciplina.",
+   "Imparcialidad."
+  ],
+  "correcta": 2,
+  "lila": "Resolución 690 de 1979, de la Asamblea Parlamentaria del Consejo de Europa, Declaración sobre la Policía",
+  "rojo": "2- Todo funcionario de Policía debe actuar con integridad, imparcialidad y dignidad. En particular, debe abstenerse de todo acto de corrupción y oponerse a ésa resueltamente;",
+  "exp": "El texto habla de integridad, imparcialidad y dignidad; la disciplina no figura.",
+  "apartado": "Resolución 690 de 1979, de la Asamblea Parlamentaria del Consejo de Europa, Declaración sobre la Policía",
+  "refs": [
+   {
+    "t": 27,
+    "art": null,
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "27-513"
+ },
+ {
+  "lote": "s27a.js",
+  "i": 79,
+  "v": "v52",
+  "t": 27,
+  "pregunta": "Real Decreto por el que se aprueba el Código de Conducta del personal de la Guardia Civil. Constituye la guía que define los valores, principios y normas de comportamiento que han de regir en todo momento la actuación de los miembros del Cuerpo:",
+  "opciones": [
+   "El Credo de los miembros de la Guardia Civil.",
+   "El Decálogo de los miembros de la Guardia Civil.",
+   "La Cartilla del Guardia Civil.",
+   "El Código de Conducta del personal de la Guardia Civil."
+  ],
+  "correcta": 3,
+  "lila": "Art. 2 · Real Decreto 176/2022, de 4 de marzo, por el que se aprueba el Código de Conducta del Personal de la Guardia",
+  "rojo": "1. El Código de Conducta del personal de la Guardia Civil constituye la guía que define los valores, principios y normas de comportamiento que han de regir en todo momento la actuación de los miembros del Cuerpo.",
+  "exp": "El Código de Conducta constituye la guía que define los valores, principios y normas de comportamiento de los miembros del Cuerpo.",
+  "apartado": "Real Decreto 176/2022, de 4 de marzo, por el que se aprueba el Código de Conducta del Personal de la Guardia",
+  "refs": [
+   {
+    "t": 27,
+    "art": "2",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "27-514"
+ },
+ {
+  "lote": "s27a.js",
+  "i": 167,
+  "v": "v53",
+  "t": 27,
+  "pregunta": "Código Europeo de Ética de la Policía. ¿En qué principios fundamentales debe basarse la formación del personal de policfa?:",
+  "opciones": [
+   "En la democracia.",
+   "En el Estado de Derecho.",
+   "En la protección de los derechos humanos.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Recomendación Rec. (2001) 10 del Comité de Ministros a los Estados miembros sobre el Código Europeo de Ética de la Policía",
+  "rojo": "26. La formación del personal de policía, que debe basarse en los principios fundamentales como son la democracia, el Estado de Derecho y la protección de los derechos humanos, debe concebirse en función de los objetivos de la policía.",
+  "exp": "La formación debe basarse en los principios fundamentales de la democracia, el Estado de Derecho y la protección de los derechos humanos; son correctas todas.",
+  "apartado": "Recomendación Rec. (2001) 10 del Comité de Ministros a los Estados miembros sobre el Código Europeo de Ética de la Policía",
+  "refs": [
+   {
+    "t": 27,
+    "art": null,
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "27-515"
+ },
+ {
+  "lote": "s27a.js",
+  "i": 332,
+  "v": "v54",
+  "t": 27,
+  "pregunta": "Código de Conducta del personal de la Guardia Civil. ¿En virtud de qué valor fundamental los Guardias Civiles mantendrán una disposición permanente para anteponer el bien común al suyo propio?:",
+  "opciones": [
+   "De la valentía.",
+   "De la abnegación.",
+   "Del honor.",
+   "Del espíritu de sacrificio."
+  ],
+  "correcta": 1,
+  "lila": "Art. 9 · Real Decreto 176/2022, de 4 de marzo, por el que se aprueba el Código de Conducta del Personal de la Guardia",
+  "rojo": "Mantendrán una disposición permanente para anteponer el bien común al suyo propio, aceptando con abnegación las exigencias que conlleva el cumplimiento del deber.",
+  "exp": "Anteponer el bien común al propio aceptando con abnegación las exigencias del deber es el valor de la abnegación.",
+  "apartado": "Real Decreto 176/2022, de 4 de marzo, por el que se aprueba el Código de Conducta del Personal de la Guardia",
+  "refs": [
+   {
+    "t": 27,
+    "art": "9",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "27-516"
+ },
+ {
+  "lote": "s27a.js",
+  "i": 334,
+  "v": "v54",
+  "t": 27,
+  "pregunta": "Código Europeo de Ética de la Policía. ¿De qué deberá ser personalmente responsable el personal de policía a todos los niveles de la jerarquía?:",
+  "opciones": [
+   "De sus actos.",
+   "De sus omisiones.",
+   "De las órdenes dadas a sus subordinados.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Recomendación Rec. (2001) 10 del Comité de Ministros a los Estados miembros sobre el Código Europeo de Ética de la Policía",
+  "rojo": "16. El personal de policía, a todos los niveles de la jerarquía, debe ser personalmente Responsable de sus actos, de sus omisiones o de las órdenes dadas a sus subordinados.",
+  "exp": "El personal de policía es personalmente responsable de sus actos, de sus omisiones y de las órdenes dadas a sus subordinados; son correctas todas.",
+  "apartado": "Recomendación Rec. (2001) 10 del Comité de Ministros a los Estados miembros sobre el Código Europeo de Ética de la Policía",
+  "refs": [
+   {
+    "t": 27,
+    "art": null,
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "27-517"
+ },
+ {
+  "lote": "s27a.js",
+  "i": 500,
+  "v": "v54",
+  "t": 27,
+  "pregunta": "Código Europeo de Ética de la Policía. ¿A qué personal de policía debe apoyar la autoridad pública?:",
+  "opciones": [
+   "Al acusado de forma no fundada en el ejercicio de sus funciones.",
+   "Al acusado de forma fundada en el ejercicio de sus funciones.",
+   "Al acusado de forma no fundada en cualquier situación.",
+   "Al acusado de forma fundada en cualquier situación."
+  ],
+  "correcta": 0,
+  "lila": "Recomendación Rec. (2001) 10 del Comité de Ministros a los Estados miembros sobre el Código Europeo de Ética de la Policía",
+  "rojo": "34. La autoridad pública debe apoyar al personal de la policía acusado de forma no fundada en el ejercicio de sus funciones. V. Principios directivos relativos a la acción/intervención de la policía. A. Principios generales",
+  "exp": "La autoridad pública debe apoyar al personal de policía acusado de forma no fundada en el ejercicio de sus funciones.",
+  "apartado": "Recomendación Rec. (2001) 10 del Comité de Ministros a los Estados miembros sobre el Código Europeo de Ética de la Policía",
+  "refs": [
+   {
+    "t": 27,
+    "art": null,
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "27-518"
+ },
+ {
+  "lote": "s27a.js",
+  "i": 501,
+  "v": "v55",
+  "t": 27,
+  "pregunta": "Real Decreto por el que se aprueba el Código de Conducta del personal de la Guardia Civil. Normas generales de comportamiento. En la gestión y empleo de los medios puestos a su disposición, para la consecución del interés general y de los objetivos del Cuerpo, actuarán siempre de acuerdo con una serie de principios. Señale el principio CORRECTO:",
+  "opciones": [
+   "Publicidad.",
+   "Prudencia.",
+   "Discrecionalidad.",
+   "Transparencia."
+  ],
+  "correcta": 1,
+  "lila": "Art. 26 · Real Decreto 176/2022, de 4 de marzo, por el que se aprueba el Código de Conducta del Personal de la Guardia",
+  "rojo": "1. Actuarán siempre de acuerdo con los principios de efectividad, eficacia, eficiencia, racionalidad y prudencia en la gestión y empleo de los medios puestos a su disposición para la consecución del interés general y de los objetivos del Cuerpo.",
+  "exp": "Los principios son efectividad, eficacia, eficiencia, racionalidad y prudencia; la publicidad, la discrecionalidad y la transparencia no figuran.",
+  "apartado": "Real Decreto 176/2022, de 4 de marzo, por el que se aprueba el Código de Conducta del Personal de la Guardia",
+  "refs": [
+   {
+    "t": 27,
+    "art": "26",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "27-519"
+ },
+ {
+  "lote": "s27a.js",
+  "i": 667,
+  "v": "v55",
+  "t": 27,
+  "pregunta": "Declaración sobre la Policía. De las siguientes. ¿qué debe preservar las condiciones profesionales psicológicas y materiales en las cuales el funcionario de policía ejerce sus funciones?:",
+  "opciones": [
+   "Su integridad.",
+   "Su profesionalidad.",
+   "Su status.",
+   "Su independencia."
+  ],
+  "correcta": 0,
+  "lila": "Resolución 690 de 1979, de la Asamblea Parlamentaria del Consejo de Europa, Declaración sobre la Policía",
+  "rojo": "4. Las condiciones profesionales psicológicas y materiales en las cuales el funcionario de policía ejerce sus funciones deben preservar su integridad, su imparcialidad y su dignidad;",
+  "exp": "Las condiciones profesionales deben preservar la integridad, la imparcialidad y la dignidad del funcionario de policía.",
+  "apartado": "Resolución 690 de 1979, de la Asamblea Parlamentaria del Consejo de Europa, Declaración sobre la Policía",
+  "refs": [
+   {
+    "t": 27,
+    "art": null,
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "27-520"
+ },
+ {
+  "lote": "s27a.js",
+  "i": 669,
+  "v": "v55",
+  "t": 27,
+  "pregunta": "Real Decreto por el que se aprueba el Código de Conducta del personal de la Guardia Civil. Principios institucionales. Los miembros de la Guardia Civil buscarán el bien común y la satisfacción de los intereses generales, por lo que deberán cooperar con otras personas, organismos, instituciones y entidades sociales sobre la base del principio de:",
+  "opciones": [
+   "Honor.",
+   "Lealtad institucional.",
+   "Disciplina.",
+   "Colaboración administrativa."
+  ],
+  "correcta": 1,
+  "lila": "Art. 19 · Real Decreto 176/2022, de 4 de marzo, por el que se aprueba el Código de Conducta del Personal de la Guardia",
+  "rojo": "Los miembros de la Guardia Civil buscarán el bien común y la satisfacción de los intereses generales, por lo que deberán cooperar con otras personas, organismos, instituciones y entidades sociales sobre la base del principio de lealtad institucional.",
+  "exp": "Cooperar con otras personas e instituciones se hace sobre la base del principio de lealtad institucional.",
+  "apartado": "Real Decreto 176/2022, de 4 de marzo, por el que se aprueba el Código de Conducta del Personal de la Guardia",
+  "refs": [
+   {
+    "t": 27,
+    "art": "19",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "27-521"
+ },
+ {
+  "lote": "s27a.js",
+  "i": 668,
+  "v": "v55",
+  "t": 27,
+  "pregunta": "Código Europeo de Ética de la Policía. Señale la opción CORRECTA:",
+  "opciones": [
+   "La policía debe respetar estrictamente la independencia y la imparcialidad de los jueces.",
+   "La policía no debe poner objeciones a ninguna sentencia o decisión judicial ni obstaculizar su ejecución.",
+   "La policía no podrá ejercer funciones judiciales.",
+   "La policía no podrá sustituir al personal penitenciario."
+  ],
+  "correcta": 0,
+  "lila": "Recomendación Rec. (2001) 10 del Comité de Ministros a los Estados miembros sobre el Código Europeo de Ética de la Policía",
+  "rojo": "7. La policía debe respetar estrictamente la independencia y la imparcialidad de los jueces; en particular, la policía no debe poner objeciones a sentencias o decisiones judiciales legítimas ni obstaculizar su ejecución. RECOMENDACIÓN Rec. (2001) 10 del Comité de Ministros a los Estados miembros sobre el Código Europeo de Ética de la Policía.. 2 À",
+  "exp": "La policía debe respetar estrictamente la independencia e imparcialidad de los jueces; las otras opciones endurecen o alteran el texto.",
+  "apartado": "Recomendación Rec. (2001) 10 del Comité de Ministros a los Estados miembros sobre el Código Europeo de Ética de la Policía",
+  "refs": [
+   {
+    "t": 27,
+    "art": null,
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "27-522"
+ },
+ {
+  "lote": "s27a.js",
+  "i": 336,
+  "v": "v54",
+  "t": 27,
+  "pregunta": "Principios básicos sobre el empleo de la fuerza y de armas de fuego por los funcionarios encargados de hacer cumplir la Ley. Los gobiernos y los organismos encargados de hacer cumplir la ley adoptarán y aplicarán normas y reglamentaciones sobre el empleo de la fuerza y armas de fuego contra personas por parte de funcionarios encargados de hacer cumplir la ley. ¿Qué examinarán continuamente los gobiernos y los organismos encargados de hacer cumplir la ley al establecer las normas y disposiciones referidas anteriormente?:",
+  "opciones": [
+   "Las cuestiones operativos relacionadas con el empleo de la fuerza y de armas de fuego.",
+   "Las cuestiones morales relacionadas con el empleo de la fuerza y de armas de fuego.",
+   "Las cuestiones éticas relacionadas con el empleo de la fuerza y de armas de fuego.",
+   "Las cuestiones jurídicas relacionadas con el empleo de la fuerza y de armas de fuego."
+  ],
+  "correcta": 2,
+  "lila": "Principios básicos sobre el empleo de la fuerza y de armas de fuego por los funcionarios encargados de hacer",
+  "rojo": "1. Los gobiernos y los organismos encargados de hacer cumplir la ley adoptarán y aplicarán normas y reglamentaciones sobre el empleo de la fuerza y armas de fuego contra personas por parte de funcionarios encargados de hacer cumplir la ley. Al establecer esas normas y disposiciones, los gobiernos y los organismos encargados de hacer cumplir la ley examinarán continuamente las cuestiones éticas relacionadas con el empleo de la fuerza y de armas de fuego.",
+  "exp": "Los gobiernos examinan continuamente las cuestiones éticas relacionadas con el empleo de la fuerza y de armas de fuego.",
+  "apartado": "Principios básicos sobre el empleo de la fuerza y de armas de fuego por los funcionarios encargados de hacer",
+  "refs": [
+   {
+    "t": 27,
+    "art": null,
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "27-523"
+ }
+]

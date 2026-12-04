@@ -1,0 +1,15 @@
+module.exports = { d: [
+[102, 'C', '21~La audiencia de la persona detenida se celebrará en el plazo máximo de setenta y dos horas', 'La audiencia del detenido se celebra en el plazo máximo de setenta y dos horas desde su puesta a disposición.'],
+[193, 'D', '21~Que no consten en las diligencias que se practiquen su nombre', 'El Juez puede ocultar los datos identificativos, hacer comparecer a los testigos sin posibilidad de identificarlos y fijar como domicilio la sede del órgano judicial; son correctas todas.'],
+[302, 'B', '21~En el plazo de veinticuatro horas, contadas desde que sea dictado el auto de incoación', 'Los Jueces resuelven el habeas corpus en veinticuatro horas desde el auto de incoación.'],
+[304, 'B', '21~La obligación de conservación de datos impuesta cesa a los doce meses', 'La obligación de conservar los datos cesa a los doce meses desde la comunicación, ampliable o reducible reglamentariamente.'],
+[358, 'D', '21~No cabrá recurso alguno contra la decisión de transmisión', 'Contra la decisión de transmisión de un instrumento de reconocimiento mutuo no cabe recurso alguno.'],
+[359, 'A', '21~El Tribunal, resolverá, por auto motivado, en el plazo improrrogable', 'El Tribunal resuelve por auto motivado en el plazo improrrogable de tres días desde la vista.'],
+[361, 'B', '21~será competente para conocer de la solicitud de «Habeas Corpus» el Juez Togado Militar', 'En la jurisdicción militar es competente el Juez Togado Militar de Instrucción de la circunscripción en que se efectuó la detención.'],
+[472, 'C', '21~La remisión de los datos identificativos obtenidos a partir del ADN', 'La remisión de los datos para su inscripción la efectúa la Policía Judicial.'],
+[473, 'C', '21~En todo caso, la extradición sólo se concederá atendiendo al principio de reciprocidad', 'La extradición solo se concede atendiendo al principio de reciprocidad.'],
+[474, 'B', '21~El Ministerio Fiscal es la autoridad competente en España', 'El Ministerio Fiscal es la autoridad competente en España para recibir las órdenes europeas de investigación.'],
+[525, 'D', '21~El acceso a los servicios de apoyo a las víctimas no se condicionará', 'El acceso a los servicios de apoyo no se condiciona a la denuncia previa.'],
+[526, 'A', '21~En el plazo máximo de setenta y dos horas tras su detención', 'El plazo máximo es de setenta y dos horas tras la detención.'],
+[643, 'B', '21~Las víctimas residentes en España podrán presentar ante las autoridades españolas denuncias', 'Las víctimas residentes en España pueden presentar denuncia en España por hechos cometidos fuera del territorio.'],
+] };

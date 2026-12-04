@@ -1,0 +1,16 @@
+module.exports = { d: [
+[0, 'C', '26~Ejercerá un estilo de mando basado en el ejemplo', 'El estilo de mando se basa en el ejemplo y el liderazgo personal.'],
+[2, 'A', '26~La disciplina se manifiesta externamente a través de las muestras de respeto', 'La disciplina se manifiesta externamente a través de las muestras de respeto y subordinación entre militares, la corrección en el saludo y la uniformidad, la cortesía y el tratamiento debido.'],
+[76, 'D', '26~Están excluidos del ámbito de actuación de las asociaciones', 'Quedan excluidos el derecho de huelga y sus acciones sustitutivas, la negociación colectiva y las medidas de conflicto colectivo; son correctas todas.'],
+[78, 'B', '26~Las faltas muy graves prescribirán a los tres años', 'Las faltas muy graves prescriben a los tres años, las graves a los dos y las leves a los seis meses.'],
+[84, 'D', '26~La naturaleza militar de la Guardia Civil, la condición militar de sus miembros', 'La naturaleza militar del Cuerpo, la condición militar de sus miembros y la sujeción compartida a la disciplina militar justifican esa aplicación; son correctas todas.'],
+[85, 'B', '26~La condición de guardia civil se perderá por alguna de las causas siguientes', 'La condición de guardia civil se pierde, entre otras causas, por renuncia.'],
+[171, 'C', '26~Como organización jerarquizada, disciplinada y cohesionada', 'La Guardia Civil es una organización jerarquizada, disciplinada y cohesionada.'],
+[172, 'C', '26~La carrera profesional en el Cuerpo de la Guardia Civil queda definida', 'La carrera profesional queda definida por el ascenso a los sucesivos empleos, los diferentes destinos y la progresiva capacitación para asumir puestos de mayor responsabilidad.'],
+[175, 'A', '26~Son faltas muy graves, siempre que no constituyan delito+26~La desobediencia grave o la indisciplina frente a las órdenes o instrucciones de un superior', 'La desobediencia grave a las órdenes de un superior, salvo infracción manifiesta del ordenamiento, es falta muy grave.'],
+[322, 'D', '26~Al incorporarse a su destino, los Guardias Civiles serán informados', 'Al incorporarse se informa de los fines y organización de la unidad, los riesgos específicos del destino y las funciones, deberes y responsabilidades; son correctas todas.'],
+[508, 'B', '26~Son faltas muy graves, siempre que no constituyan delito+26~Reproducir las imágenes y sonidos obtenidos con videocámaras para fines distintos', 'Reproducir las imágenes y sonidos de videocámaras para fines distintos de los previstos legalmente es falta muy grave.'],
+[510, 'B', '26~Los alumnos de los Centros Docentes de la Guardia Civil están igualmente sujetos a lo previsto en esta Ley Orgánica', 'Los alumnos de los Centros Docentes de la Guardia Civil están igualmente sujetos a la ley.'],
+[672, 'B', '26~El sábado más próximo al treinta de mayo', 'El Día de los Caídos se celebra el sábado más próximo al 30 de mayo.'],
+[323, 'D', '26~Son faltas graves, siempre que no constituyan delito o falta muy grave+26~La grave desconsideración con los superiores', 'La grave desconsideración con superiores, compañeros, subordinados o ciudadanos es falta grave, no muy grave.'],
+] };

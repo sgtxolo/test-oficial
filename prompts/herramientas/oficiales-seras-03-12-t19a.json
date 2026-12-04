@@ -1,0 +1,158 @@
+[
+ {
+  "lote": "s19a.js",
+  "i": 55,
+  "v": "v50",
+  "t": 19,
+  "pregunta": "Código Penal. En todo caso, ¿cuál de los siguientes actos de contenido sexual se considera agresión sexual?:",
+  "opciones": [
+   "Los que se ejecuten sobre personas que se hallen privadas de sentido.",
+   "Los que se ejecuten sobre personas de cuya situación mental se abusare.",
+   "Los que se realicen cuando la víctima tenga anulada por cualquier causa su voluntad.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 178 · General / Derecho Penal - Parte Especial",
+  "rojo": "2. Se consideran en todo caso agresión sexual los actos de contenido sexual que se realicen empleando violencia, intimidación o abuso de una situación de superioridad o de vulnerabilidad de la víctima, así como los que se ejecuten sobre personas que se hallen privadas de sentido o de cuya situación mental se abusare y los que se realicen cuando la víctima tenga anulada por cualquier causa su voluntad.",
+  "exp": "Es agresión sexual el acto sexual con violencia o intimidación, sobre personas privadas de sentido o cuya situación mental se abuse, o cuando la víctima tenga anulada su voluntad; son correctas todas.",
+  "apartado": "General / Derecho Penal - Parte Especial",
+  "refs": [
+   {
+    "t": 19,
+    "art": "178",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "19-586"
+ },
+ {
+  "lote": "s19a.js",
+  "i": 56,
+  "v": "v50",
+  "t": 19,
+  "pregunta": "Código Penal. El que, para descubrir un secreto de empresa se apoderare por cualquier medio de datos, documentos escritos o electrónicos, soportes informáticos u otros objetos que se refieran al mismo, ¿cómo responsable de qué será castigado?:",
+  "opciones": [
+   "Como responsable de un delito relativo al mercado y a los consumidores.",
+   "Como responsable de un delito de infidelidad en la custodia de documentos.",
+   "Como responsable de un delito de revelación de secretos.",
+   "Como responsable de un delito de otros comportamientos injustos."
+  ],
+  "correcta": 0,
+  "lila": "Art. 278 · General / Derecho Penal - Parte Especial",
+  "rojo": "1. El que, para descubrir un secreto de empresa se apoderare por cualquier medio de datos, documentos escritos o electrónicos, soportes informáticos u otros objetos que se refieran al mismo, o empleare alguno de los medios o instrumentos señalados en el apartado 1 del artículo 197, será castigado con la pena de prisión de dos a cuatro años y multa de doce a veinticuatro meses.",
+  "exp": "Apoderarse de datos o documentos para descubrir un secreto de empresa es delito relativo al mercado y a los consumidores.",
+  "apartado": "General / Derecho Penal - Parte Especial",
+  "refs": [
+   {
+    "t": 19,
+    "art": "278",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "19-587"
+ },
+ {
+  "lote": "s19a.js",
+  "i": 57,
+  "v": "v50",
+  "t": 19,
+  "pregunta": "Código Penal. De las falsedades documentales. Será castigado como responsable de un delito de falsificación de tarjetas de crédito y débito y cheques de viaje:",
+  "opciones": [
+   "El que altere, copie, reproduzca o de cualquier otro modo falsifique tarjetas de crédito o débito o cheques de viaje.",
+   "El que tuviere tarjetas de crédito o débito o cheques de viaje falsificados.",
+   "El que sin haber intervenido en la falsificación usare tarjetas de crédito o débito o cheques de viaje falsificados.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 399 bis · General / Derecho Penal - Parte Especial",
+  "rojo": "1. El que altere, copie, reproduzca o de cualquier otro modo falsifique tarjetas de crédito o débito, cheques de viaje o cualquier otro instrumento de pago distinto del efectivo, será castigado con la pena de prisión de cuatro a ocho años.",
+  "exp": "Se castiga a quien falsifica, a quien tiene tarjetas falsificadas para distribuirlas o a quien las usa sin haber intervenido; son correctas todas.",
+  "apartado": "General / Derecho Penal - Parte Especial",
+  "refs": [
+   {
+    "t": 19,
+    "art": "399 bis",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "19-588"
+ },
+ {
+  "lote": "s19a.js",
+  "i": 111,
+  "v": "v52",
+  "t": 19,
+  "pregunta": "Código Penal. El que, para realizar un derecho propio, actuando fuera de las vías legales, empleare violencia, intimidación o fuerza en las cosas, ¿qué delito comete?:",
+  "opciones": [
+   "Un delito de amenazas.",
+   "Un delito de coacciones.",
+   "Un delito contra la Administración de Justicia.",
+   "Un delito contra la libertad."
+  ],
+  "correcta": 2,
+  "lila": "Art. 455 · General / Derecho Penal - Parte Especial",
+  "rojo": "1. El que, para realizar un derecho propio, actuando fuera de las vías legales, empleare violencia, intimidación o fuerza en las cosas, será castigado con la pena de multa de seis a doce meses.",
+  "exp": "La realización arbitraria del propio derecho con violencia, intimidación o fuerza en las cosas es un delito contra la Administración de Justicia.",
+  "apartado": "General / Derecho Penal - Parte Especial",
+  "refs": [
+   {
+    "t": 19,
+    "art": "455",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "19-589"
+ },
+ {
+  "lote": "s19a.js",
+  "i": 297,
+  "v": "v54",
+  "t": 19,
+  "pregunta": "Ley Orgánica del Código Penal. ¿Qué delito comete el profesional, que estando obligado a ello, denegare asistencia sanitaria cuando de la denegación se derive riesgo grave para la salud de las personas?:",
+  "opciones": [
+   "Un delito de lesiones.",
+   "Un delito de omisión del deber de socorro.",
+   "Un delito de denegación de un servicio público.",
+   "Un delito contra las personas."
+  ],
+  "correcta": 1,
+  "lila": "Art. 196 · General / Derecho Penal - Parte Especial",
+  "rojo": "El profesional que, estando obligado a ello, denegare asistencia sanitaria o abandonare los servicios sanitarios, cuando de la denegación o abandono se derive riesgo grave para la salud de las personas, será castigado con las penas del artículo precedente en su mitad superior y con la de inhabilitación especial para empleo o cargo público, profesión u oficio, por tiempo de seis meses a tres años.",
+  "exp": "Denegar asistencia sanitaria con riesgo grave para la salud es un delito de omisión del deber de socorro.",
+  "apartado": "General / Derecho Penal - Parte Especial",
+  "refs": [
+   {
+    "t": 19,
+    "art": "196",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "19-590"
+ },
+ {
+  "lote": "s19a.js",
+  "i": 367,
+  "v": "v54",
+  "t": 19,
+  "pregunta": "Ley Orgánica del Código Penal. ¿Cómo Se Castigará a los que provocaren un incendio Cuando no concurra un peligro para la vida o la integridad física de las personas?:",
+  "opciones": [
+   "Como un delito de peligro.",
+   "Como un delito de incendios en grado de tentativa.",
+   "Como un delito de daños.",
+   "Como un delito contra la seguridad colectiva."
+  ],
+  "correcta": 2,
+  "lila": "Art. 351 · General / Derecho Penal - Parte Especial",
+  "rojo": "Cuando no concurra tal peligro para la vida o integridad física de las personas, los hechos se castigarán como daños previstos en el artículo 266 de este Código.",
+  "exp": "Si no hay peligro para la vida o integridad física, los incendios se castigan como delito de daños.",
+  "apartado": "General / Derecho Penal - Parte Especial",
+  "refs": [
+   {
+    "t": 19,
+    "art": "351",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "19-591"
+ }
+]
