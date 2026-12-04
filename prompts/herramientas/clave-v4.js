@@ -23,7 +23,7 @@ const reH2 = /if\(t==='H2'\)\{var x=[^}]*\}/;
 if (!MARCO.includes("repasoListo") || !reH2.test(COLOR)) throw new Error("no encuentro los scripts base");
 COLOR = COLOR.replace(reH2, () => "if(t==='H2'){n=(n%7)+1;}").replace(".cq-quiz", ".cq-quiz,.om,.bt,.qa");
 const v3 = fs.readFileSync("prompts/herramientas/clave-v3-t12.js", "utf8").replace(/\r/g, "");
-const VOZ = (fs.existsSync("repaso-t12-esquema-clave-nuevo.html") ? fs.readFileSync("repaso-t12-esquema-clave-nuevo.html","utf8").match(/clave-voz\.js\?v=\d+/) : null || v3.match(/clave-voz\.js\?v=\d+/))[0];
+const VOZ = "clave-voz.js?v=940";   // subir aquí y en service-worker.js cuando cambie clave-voz.js
 const EXTRA = v3.slice(v3.indexOf("const EXTRA = `") + 15, v3.indexOf("</style>`;", v3.indexOf("const EXTRA = `")) + 8);
 
 const norm = t => String(t).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9ñ]+/g, " ").trim();
@@ -201,6 +201,7 @@ function genera(N) {
     if (x[1]) { titulo = x[2].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").replace(/^Cuadro: /, "").trim(); continue; }
     if (/Falsas? típicas|Más preguntas|Pregunta \(resumida\)|Opción FALSA/i.test(titulo + x[0].slice(0, 300))) continue;
     const t = x[0].replace(/ data-[a-z]+="[^"]*"/g, "").replace(/<button[\s\S]*?<\/button>/g, ""); const key = norm(t.replace(/<[^>]+>/g, " ")).slice(0, 200); if (vistos.has(key)) continue; vistos.add(key);
+    if (puestos >= +(process.env.CLAVE_MAXCUADROS || 999)) continue;
     cuadros += "<h3>" + (titulo || "Cuadro") + "</h3>\n" + t + "\n"; puestos++;
   }
   if (cuadros && !process.env.CLAVE_SIN_CUADROS) h += "<h2>CUADROS · para repasar y comparar</h2>\n" + cuadros;
@@ -247,7 +248,7 @@ function genera(N) {
  document.addEventListener('click',function(ev){
   var b=ev.target.closest('button.bt');if(!b)return;ev.stopPropagation();
   if(b.dataset.k){caja(b.closest('h3'),SEC[b.dataset.k].ids.map(una).join(''));return;}
-  if(b.id==='btnQ'){var s=document.getElementById('pyr');if(s){if(window.parent!==window)parent.postMessage({claveScroll:s.getBoundingClientRect().top+window.pageYOffset},'*');else s.scrollIntoView({behavior:'smooth',block:'start'});}}
+  if(b.id==='btnQ'){var s=document.getElementById('pyr');if(s){if(window.parent!==window)parent.postMessage({claveScroll:s.getBoundingClientRect().top+window.pageYOffset},'*');else s.scrollIntoView(true);}}
   if(b.id==='btnT'){caja(b.parentNode,F.map(function(f){return '<p><strong>'+e(f[0])+'</strong> · FALSO: <span class="a">'+e(f[1])+'</span></p>';}).join(''));}
   if(b.id==='btnP')window.print();
  },true);
@@ -260,7 +261,7 @@ function genera(N) {
 </script>`;
   const pagina = `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tema ${N} · Esquema clave</title>
 <!--clave-v4: generado por prompts/herramientas/clave-v4.js; no editar a mano-->
-${CSS_BASE}${EXTRA}<style>.pyh{font:800 16px system-ui;background:#17324d;color:#fff;border-radius:8px;padding:10px 14px;margin:18px 0 6px}.pyt{margin:12px 0 2px!important;background:#e8f0ff!important;border-color:#1d4ed8!important}@page{size:A4;margin:9mm}@media print{.qa-fin,#pyr{display:none!important}body{font-size:11.5px;line-height:1.3}table{font-size:11.5px}h2{font-size:14px}h3{font-size:12px}}</style></head><body>
+${CSS_BASE}${EXTRA}<style>.pyh{font:800 16px system-ui;background:#17324d;color:#fff;border-radius:8px;padding:10px 14px;margin:18px 0 6px}.pyt{margin:12px 0 2px!important;background:#e8f0ff!important;border-color:#1d4ed8!important}@page{size:A4;margin:9mm}@media print{.qa-fin,#pyr{display:none!important}body{font-size:${process.env.CLAVE_FUENTE || 11.5}px;line-height:1.3}table{font-size:${process.env.CLAVE_FUENTE || 11.5}px}h2{font-size:14px}h3{font-size:12px}}</style></head><body>
 <h1>Tema ${N} · ESQUEMA CLAVE${titular ? " — " + esc(titular) : ""}</h1>
 <div class="leyenda">Entra lo que lleva <b>marca en tu temario</b> o <b>pregunta del banco oficial</b>. Letra negra con fondo = tu subrayado · <mark>letra roja</mark> lo que ha sido respuesta · <span class="am">recuadro rojo</span> límites y negaciones · <span class="ex">EXOF</span> <span class="as">✱</span> <span class="e">EX</span> <span class="r">R1</span> tus marcas · <span class="q rj">×4</span> veces preguntado (rojo: 3 o más, o EXOF)</div>
 <div class="top"><a class="bt" target="_top" href="test-oficial-conocimiento.html#repasar=${todos.join(",")}&v=1">🧠 Test del esquema (${todos.length})</a><button class="bt pr" id="btnQ">❓ Preguntas y respuestas (${banco.length})</button><button class="bt" id="btnT">⚠ Opciones falsas (${falsas.length})</button><button class="bt" id="btnP">🖨 Imprimir</button></div>

@@ -550,7 +550,7 @@ th b,th strong{font-weight:700}
  document.addEventListener('click',function(ev){
   var b=ev.target.closest('button.bt');if(!b)return;ev.stopPropagation();
   if(b.dataset.k){caja(b.closest('h3'),SEC[b.dataset.k].ids.map(una).join(''));return;}
-  if(b.id==='btnQ'){var s=document.getElementById('pyr');if(s){if(window.parent!==window)parent.postMessage({claveScroll:s.getBoundingClientRect().top+window.pageYOffset},'*');else s.scrollIntoView({behavior:'smooth',block:'start'});}}
+  if(b.id==='btnQ'){var s=document.getElementById('pyr');if(s){if(window.parent!==window)parent.postMessage({claveScroll:s.getBoundingClientRect().top+window.pageYOffset},'*');else s.scrollIntoView(true);}}
   if(b.id==='btnT'){caja(b.parentNode,F.map(function(f){return '<p><strong>'+e(f[0])+'</strong> · FALSO: <span class="a">'+e(f[1])+'</span></p>';}).join(''));}
   if(b.id==='btnP')window.print();
  },true);
