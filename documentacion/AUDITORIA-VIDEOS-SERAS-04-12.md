@@ -10,7 +10,7 @@ Solo lectura: no se ha cambiado ninguna pregunta ni ningún vídeo.
 
 - 5.435 preguntas de los lotes de vídeo (`prompts/herramientas/oficiales-seras-*.json`): **todas están en el banco, en su tema y con el mismo apartado que el lote**. 0 fallos.
 - Cada norma con vídeo tiene sus preguntas en el tema (T01.1…T27.5). T15.7 (tutela penal y procesal) fue a T19 (2) y T20 (6), porque son del Código Penal y la LECrim.
-- Vídeos sin « OK» en conocimientos: solo **T24.1 y T24.2** (subidos el 1/12, 106 preguntas; se dejaron sin OK porque el T24 no tenía materiales, que ya existen desde el 1/12).
+- Vídeos sin « OK» en conocimientos: solo **T24.1 y T24.2** (renombrados con « OK» el 4/12) (subidos el 1/12, 106 preguntas; se dejaron sin OK porque el T24 no tenía materiales, que ya existen desde el 1/12).
 
 ### Problema: el desplegable «Apartado» de la app está desfasado
 
@@ -21,7 +21,7 @@ Solo lectura: no se ha cambiado ninguna pregunta ni ningún vídeo.
 - Listas mal puestas: el desplegable del T15 trae apartados del T16 (RD 247/2024, LO 3/2007) y el del T16 trae los del T17 (LO 5/2000, RD 1774/2004), que no tienen preguntas en ese tema.
 - Hay nombres duplicados de la misma norma (p. ej. «Tratado de la Unión Europea» y «Tratado de la Unión Europea (TUE)»; «Código de fronteras Schengen» y «Reglamento (UE) 2016/399 (Código de Fronteras Schengen)»).
 
-Arreglo propuesto: unificar cada norma en un solo nombre y rehacer `PG_APARTADOS` a partir del banco.
+**ARREGLADO 4/12 (commit 0836d953):** el desplegable agrupa cada pregunta (oficial, IA y Forma) en su norma con `prompts/herramientas/apartados-reglas.js` y se monta solo con las normas que tienen preguntas, con su número. Ninguna pregunta queda fuera.
 
 ## 3. Simulacros (SIMULACROS\VIDEOS, 12 de temario + 1 de psicotécnicos)
 
@@ -50,9 +50,9 @@ El «Simulacro 01 - Psicotécnicos» está subido (PSI1164-1202).
 ## 4. Inglés (test-oficial-ingles.html)
 
 17 vídeos con « OK»: 530 preguntas FM610-FM1139, todas presentes. Repartidas por gramática (Voz pasiva 70, Relative clauses 66, Phrasal verbs 65, Preposiciones 32…). Inversion, subordinadas y gerundios no tienen tema propio: 83 fueron a «Un poco de todo 1».
-«Personalizado 004 - Inglés [ya en la app]»: está en la app, pero le falta « OK» en el nombre.
+«Personalizado 004 - Inglés [ya en la app]»: renombrado con « OK» el 4/12.
 
 ## 5. Psicotécnicos (tema 42 de la app de inglés)
 
 PSI001-PSI1221 sin huecos. Hechos con « OK»: Verbal (12) y Numérico (operaciones 1-2, problemas 1-3) y Series de números 2.
-Pendientes (sin « OK»): Espacial 17, Lógico 17 (matrices, símbolos 1-4 (algunas subidas el 4/12), razonamiento abstracto, dominós, series de figuras, series de números 1, relojes), Memoria 1, Atención 6 (8+2 subidas de texto, el resto descartado), Numérico gráficos 2, Personalizado 006. «Personalizado 003 [ya en la app]» sin « OK».
+Pendientes (sin « OK»): Espacial 17, Lógico 17 (matrices, símbolos 1-4 (algunas subidas el 4/12), razonamiento abstracto, dominós, series de figuras, series de números 1, relojes), Memoria 1, Atención 6 (8+2 subidas de texto, el resto descartado), Numérico gráficos 2, Personalizado 006. «Personalizado 003 [ya en la app]» renombrado con « OK» el 4/12.
