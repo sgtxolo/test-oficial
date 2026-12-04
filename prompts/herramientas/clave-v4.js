@@ -10,6 +10,7 @@ const msrc = fs.readFileSync("prompts/herramientas/mapa-preguntas.js", "utf8");
 const F = new Function("fs", "require", "__dirname", msrc.slice(msrc.indexOf("const ESQ ="), msrc.indexOf("// ---------- 6. Ejecutar")) + ";return {cargarEsquemas,cargarPreguntas};")(fs, require, __dirname + "/");
 const ESQS = F.cargarEsquemas();
 const MAPA = JSON.parse(fs.readFileSync("esquemas-datos/mapa-preguntas.js", "utf8").match(/MAPA_PREG=(\{[^}]*\})/)[1]);
+const FIJOS = fs.existsSync("prompts/herramientas/clave-v4-fijos.json") ? JSON.parse(fs.readFileSync("prompts/herramientas/clave-v4-fijos.json", "utf8")) : {};
 const PROPIAS = new Set(JSON.parse(fs.readFileSync("prompts/herramientas/clave-v4-propias.json", "utf8")));
 
 /* diseño (común a todos los temas): se toma del esquema anterior del T12 */
@@ -47,7 +48,7 @@ function parte(html) {
 }
 
 /* completado de colores (24/12 criterio del usuario): solo AÑADE sobre su subrayado, nunca quita */
-const AUTORIDADES = /(Consejo de Ministros|Presidente(?:s)? del Gobierno|Presidente(?:s)? del Congreso(?: de los Diputados)?|Presidente(?:s)? del Senado|Presidente(?:s)? del Tribunal (?:Supremo|Constitucional)|Presidente(?:s)? de la Audiencia Nacional|Ministro(?:s)?(?: de(?:l)? [A-ZÁÉÍÓÚ][\wáéíóúñ]+(?: [A-ZÁÉÍÓÚ][\wáéíóúñ]+)?)?|Ministerio Fiscal|Fiscal General del Estado|Cortes Generales|Congreso de los Diputados|Senado|Tribunal Supremo|Tribunal Constitucional|Tribunal de Cuentas|Defensor del Pueblo|Consejo de Estado|Consejo General del Poder Judicial|Consejo de Gobierno|Director(?:a)? General(?: de [A-ZÁÉÍÓÚ][\wáéíóúñ]+(?: [A-ZÁÉÍÓÚ][\wáéíóúñ]+)?)?|Secretari[oa](?:s)? de Estado|Secretari[oa](?:s)? General(?:es)?|Subsecretari[oa](?:s)?|Delegad[oa](?:s)? del Gobierno|Subdelegad[oa](?:s)? del Gobierno|Vicepresidente(?:s)?|Rey|Reina|Jefe del Estado|Príncipe de Asturias|Heredero de la Corona|Regente(?:s)?|Gobierno|Comunidades Autónomas|Administración General del Estado|Administración Local|Administración Pública|Juez(?:es)?|Magistrad[oa](?:s)?|Letrad[oa](?:s)? de la Administración de Justicia|Parlamento Europeo|Consejo Europeo|Comisión Europea|Tribunal de Justicia|Alto Representante|Consejo de la Unión Europea|Asamblea General|Consejo de Seguridad)(?![a-záéíóúñ])/g;
+const AUTORIDADES = /(Consejo de Ministros|Presidente(?:s)? del Gobierno|Presidente(?:s)? del Congreso(?: de los Diputados)?|Presidente(?:s)? del Senado|Presidente(?:s)? del Tribunal (?:Supremo|Constitucional)|Presidente(?:s)? de la Audiencia Nacional|Ministro(?:s)?(?: de(?:l)? [A-ZÁÉÍÓÚ][\wáéíóúñ]+(?: [A-ZÁÉÍÓÚ][\wáéíóúñ]+)?)?|Ministerio Fiscal|Fiscal General del Estado|Cortes Generales|Congreso de los Diputados|Senado|Tribunal Supremo|Tribunal Constitucional|Tribunal de Cuentas|Defensor del Pueblo|Consejo de Estado|Consejo General del Poder Judicial|Consejo de Gobierno|Director(?:a)? General(?: de [A-ZÁÉÍÓÚ][\wáéíóúñ]+(?: [A-ZÁÉÍÓÚ][\wáéíóúñ]+)?)?|Secretari[oa](?:s)? de Estado|Secretari[oa](?:s)? General(?:es)?|Subsecretari[oa](?:s)?|Delegad[oa](?:s)? del Gobierno|Subdelegad[oa](?:s)? del Gobierno|Vicepresidente(?:s)?|Rey|Reina|Jefe del Estado|Príncipe de Asturias|Heredero de la Corona|Regente(?:s)?|Gobierno|Comunidades Autónomas|Administración General del Estado|Administración Local|Administración Pública|Juez(?:es)?|Magistrad[oa](?:s)?|Letrad[oa](?:s)? de la Administración de Justicia|Parlamento Europeo|Consejo Europeo|Comisión Europea|Tribunal de Justicia|Alto Representante|Consejo de la Unión Europea|Asamblea General|Consejo de Seguridad|Fiscalía Europea|Eurojust|Europol|Frontex|Banco Central Europeo|Banco Europeo de Inversiones|Comité Económico y Social|Comité de las Regiones|Tribunal General|Abogad[oa]s? Generales?|Defensor del Pueblo Europeo|Tribunal de Cuentas Europeo|Guardia Civil|Policía Nacional|Cuerpo Nacional de Policía|Fuerzas y Cuerpos de Seguridad(?: del Estado)?|Policía Judicial|Ministerio del Interior|Ministerio de Justicia|Ministerio de Defensa|Juez(?:es)? de Instrucción|Audiencia Nacional|Audiencia Provincial|Tribunal Superior de Justicia|Alcaldes?|Ayuntamientos?|Diputación Permanente|Mesa del (?:Congreso|Senado)|Junta de Gobierno|Secretaría General|Comisario|Fiscal)(?![a-záéíóúñ])/g;
 const MODAL = "podr[áa]n?|deber[áa]n?|habr[áa]n? de|corresponder[áa]|corresponde|estar[áa]n?|ser[áa]n?";
 const INF = "[a-záéíóúñ]{3,}(?:ar|er|ir|ír)(?:se|lo|la|los|las)?";
 const LILA = new RegExp("(?<![a-záéíóúñ])(?:no )?(?:" + MODAL + ")(?: (?:no )?" + INF + ")(?:(?:, | y | e | o | y/o )(?:no )?(?:(?:" + MODAL + ") )?" + INF + ")*(?![a-záéíóúñ])", "gi");
@@ -55,7 +56,9 @@ const NARANJA = /(?<![a-záéíóúñ])(mayor[ií]a (?:absoluta|simple|cualifica
 function completa(u) {
   const t = u.t, c = u.c;
   const pinta1 = (re, col, solo) => { for (const m of t.matchAll(re)) { const a = m.index, b = a + m[0].length; for (let i = a; i < b; i++) if (!c[i] || (solo && solo.includes(c[i]))) c[i] = col; } };
-  pinta1(AUTORIDADES, "v"); pinta1(LILA, "p", ["p"]); pinta1(NARANJA, "o");
+  pinta1(AUTORIDADES, "v"); pinta1(LILA, "p", ["p"]);
+  /* lila que acaba en verbo auxiliar («será», «podrá», «estarán»…) → se alarga al participio o infinitivo que sigue («será elegido») */
+  for (const m of t.matchAll(/(?<![a-záéíóúñ])(?:no )?(?:se )?(?:ser[áa]n?|estar[áa]n?|podr[áa]n?|deber[áa]n?|quedar[áa]n?|habr[áa]n?(?: de)?)( (?:[a-záéíóúñ]+(?:ad|id|it|ech|uest|iert|ist|uelt|ort|ert)[oa]s?|[a-záéíóúñ]{3,}(?:ar|er|ir)(?:se)?))(?![a-záéíóúñ])/gi)) { const a = m.index, b = a + m[0].length; if (c[a] === "p" || c[a + m[0].length - m[1].length - 1] === "p") for (let i = a; i < b; i++) if (!c[i] || c[i] === "p") c[i] = "p"; } pinta1(NARANJA, "o");
   /* si un tramo lila queda separado de otro lila solo por «, » o « y », se unen (verbos seguidos) */
   for (let i = 1; i < t.length - 2; i++) if (!c[i] && c[i - 1] === "p") { const m = /^(, | y | e | o )/.exec(t.slice(i)); if (m && c[i + m[0].length] === "p") for (let k = 0; k < m[0].length; k++) c[i + k] = "p"; }
 }
@@ -107,20 +110,26 @@ function genera(N) {
     let p = null; for (const u of lista) { if (u.letra && p) { u.padre = p; p.hijos.push(u); } else p = u; }
     arts.push({ k, cab, norma, sub, us: lista });
   }
+  /* texto oculto de los «(…)» (huecos desplegables): cuenta para saber si la respuesta está en el párrafo */
+  { const w = {}; new Function("window", require("fs").readFileSync("esquemas-datos/huecos.js", "utf8"))(w); const H = (w.HUECOS || {})[N] || {};
+    const nk = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+    const ent = Object.entries(H).map(([k, v]) => [k.split("|")[0], v]).filter(x => x[0].length >= 15);
+    for (const u of unidades.values()) { const n = nk(u.t); u.oc = ent.filter(x => n.includes(x[0])).map(x => x[1]).join(" "); } }
   /* 2. preguntas oficiales → párrafo */
   const banco = F.cargarPreguntas(N).filter(q => !/-ia-/.test(q.id));
   const porId = new Map(banco.map(q => [q.id, q]));
   const esFalsa = q => /incorrect|fals|no es correct|no es ciert|\bNO\b|excepto/.test(q.pregunta.slice(-220));
   const generica = o => /^(todas|todos|ambas|ambos|ningun|(las? )?(respuestas? |opciones? )?[abcd] y )/i.test(o.trim());
   const familia = u => { const p = u.padre || u; return [p, ...p.hijos]; };
-  const textoFam = u => familia(u).map(x => x.t).join(" ");
+  const textoFam = u => familia(u).map(x => x.t + " " + (x.oc || "")).join(" ");
   const artDe = new Map(); arts.forEach(a => a.us.forEach(u => artDe.set(u.pid, a)));
-  const dudosas = [], sinSitio = []; let recolocadas = 0;
+  const dudosas = [], sinSitio = [], detalle = []; let recolocadas = 0;
   for (const q of banco) {
     const ok = q.opciones[q.correcta] || "";
     const lila = ((q.explicacion || "").match(/ref-norma">([^<]*)/) || [])[1] || "";
     const num = (lila.match(/art[^\d]{0,12}(\d+)/i) || [])[1];
     const mp = MAPA[q.id] ? MAPA[q.id].split("-").slice(0, 3).join("-") : null;
+    const fj = FIJOS[q.id]; if (fj && unidades.get(fj)) { unidades.get(fj).q.add(q.id); continue; }
     let u = mp ? unidades.get(mp) : null;
     const comprobable = !esFalsa(q) && !generica(ok) && words(ok).length >= 2;
     const consulta = comprobable ? ok : (esFalsa(q) ? q.opciones.filter((o, i) => i !== q.correcta).join(" ") : q.opciones.filter(o => !generica(o)).join(" "));
@@ -134,8 +143,8 @@ function genera(N) {
     const fin = extra || u;
     if (comprobable && cubre(ok, textoFam(fin) + " " + artDe.get(fin.pid).cab) < 0.5) {
       /* si el párrafo enlazado no contiene la respuesta, se añade además el que sí la contiene (a igualdad, el del artículo citado) */
-      let b = null, v = 0; for (const x of unidades.values()) { const c = cubre(ok, x.t); if (c < 0.75) continue; const n = c + (num && new RegExp("art[^0-9]{0,12}" + num + "(?![0-9])", "i").test(artDe.get(x.pid).cab) ? 0.5 : 0) + 0.3 * cubre(q.pregunta, textoFam(x) + " " + artDe.get(x.pid).cab); if (n > v) { v = n; b = x; } }
-      if (b) { b.q.add(q.id); recolocadas++; } else dudosas.push(q.id);
+      let b = null, v = 0; for (const x of unidades.values()) { const c = cubre(ok, x.t + " " + (x.oc || "")); if (c < 0.75) continue; const n = c + (num && new RegExp("art[^0-9]{0,12}" + num + "(?![0-9])", "i").test(artDe.get(x.pid).cab) ? 0.5 : 0) + 0.3 * cubre(q.pregunta, textoFam(x) + " " + artDe.get(x.pid).cab); if (n > v) { v = n; b = x; } }
+      if (b) { b.q.add(q.id); recolocadas++; } else { dudosas.push(q.id); detalle.push({ id: q.id, preg: q.pregunta, resp: ok, art: artDe.get(fin.pid).cab, pid: fin.pid, par: textoFam(fin).slice(0, 500), cands: [...unidades.values()].map(x => [nota(x), x]).sort((a, b) => b[0] - a[0]).slice(0, 3).map(([n, x]) => ({ pid: x.pid, art: artDe.get(x.pid).cab.slice(0, 90), t: (x.t + " " + (x.oc || "")).slice(0, 300) })) }); }
     }
   }
   /* 3. qué entra: marca o pregunta; las listas arrastran su encabezado y, si hace falta, sus letras */
@@ -278,6 +287,6 @@ ${COLOR}
   fs.writeFileSync("clave-tests/t" + N + "-esq.js", "/* generado por prompts/herramientas/clave-v4.js; no editar a mano */\n(window.CLAVE_ESQ=window.CLAVE_ESQ||{})[" + N + "]=" + JSON.stringify(todos) + ";\n");
   const marcadas = [...unidades.values()].filter(u => u.marcas.length || u.r.length);
   console.log("T" + N + " | oficiales " + banco.length + " enlazadas " + enlazadas.size + " | recolocadas " + recolocadas + " | a revisar " + dudosas.length + " | marcas " + marcadas.length + " dentro " + marcadas.filter(u => incl.has(u)).length + " | artículos " + nArts + "/" + arts.length + " párrafos " + nUnid + "/" + unidades.size + " | cuadros " + nCuadros + "+" + puestos);
-  fs.writeFileSync(path.join(require("os").tmpdir(), "clave-v4-t" + N + "-revisar.json"), JSON.stringify({ dudosas, sinSitio }));
+  fs.writeFileSync(path.join(require("os").tmpdir(), "clave-v4-t" + N + "-revisar.json"), JSON.stringify({ dudosas, sinSitio, detalle }));
 }
 process.argv.slice(2).map(Number).filter(Boolean).forEach(genera);
