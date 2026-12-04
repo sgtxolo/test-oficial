@@ -1,0 +1,15 @@
+module.exports = { d: [
+[416, 'B', '1:216', 'La Unión está fundada sobre los valores indivisibles y universales de la dignidad humana, la libertad, la igualdad y la solidaridad.'],
+[417, 'C', '1:65', 'La persona detenida debe ponerse a disposición del Juez Central de Instrucción sin demora y, en todo caso, en las setenta y dos horas siguientes.'],
+[418, 'A', '1:296+1:297', 'El interés superior del niño (no «del acto») es la consideración primordial en los actos relativos a los niños.'],
+[419, 'C', '1:533', 'Las deliberaciones de la Asamblea Consultiva son públicas, salvo que ella misma acuerde lo contrario; no privadas.'],
+[583, 'B', '1:60', 'Corresponde al Gobierno, por Acuerdo del Consejo de Ministros, a propuesta conjunta de Justicia y Asuntos Exteriores, acordar la impugnación de la competencia de la Corte o la admisibilidad de la causa.'],
+[846, 'D', '1:298', 'El derecho a mantener relaciones personales con ambos progenitores tiene la salvedad de que no sea contrario a sus intereses; la opción la omite.'],
+[1087, 'B', '1:1825', 'Los Títulos de la Carta son Dignidad, Libertades, Igualdad, Solidaridad, Ciudadanía y Justicia; «Democracia» no es un Título.'],
+[1090, 'D', '1:472', 'Los informes los envía el Comité de Ministros a la Asamblea Consultiva, no la Asamblea General al Comité.'],
+[1092, 'D', '1:1253', 'Para iniciar una investigación el Fiscal valora si hay fundamento suficiente, si la causa es admisible y si hay razones sustanciales; son correctas todas.'],
+[1346, 'C', '1:80', 'En la comparecencia se informa al detenido de que el consentimiento a la entrega es irrevocable.'],
+[1347, 'B', '1:1825', 'La Carta se divide en Dignidad, Libertades, Igualdad, Solidaridad, Ciudadanía y Justicia; «Seguridad» no es un Título.'],
+[1514, 'B', '1:327', 'Tiene derecho a las prestaciones de seguridad social quien resida y se desplace legalmente dentro de la Unión.'],
+[1515, 'B', '1:327', 'Tiene derecho a las prestaciones de seguridad social quien resida y se desplace legalmente dentro de la Unión.'],
+] };

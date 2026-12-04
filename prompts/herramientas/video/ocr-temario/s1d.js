@@ -1,0 +1,13 @@
+module.exports = { d: [
+[8, 'C', '1~Corresponde exclusivamente al Gobierno, mediante Acuerdo del Consejo de Ministros, a propuesta conjunta del Ministro de Asuntos Exteriores y del Ministro de Justicia, decidir', 'La denuncia de una situación ante el Fiscal de la Corte la decide el Gobierno, por Acuerdo del Consejo de Ministros, a propuesta conjunta de Asuntos Exteriores y Justicia.'],
+[9, 'C', '1:1935', 'España tiene derecho a 12 representantes en la Asamblea Consultiva.'],
+[10, 'D', '1~Los jueces serán elegidos por un periodo de nueve años', 'Los jueces son elegidos por nueve años y no son reelegibles; por eso es incorrecta la opción de seis años con reelección.'],
+[164, 'C', '1:1131+1:1132+1:1133+1:1134', 'Pueden proponer enmiendas cualquier Estado Parte, los magistrados por mayoría absoluta y el Fiscal; por eso la única opción correcta es el Fiscal.'],
+[165, 'D', '1~Toda persona tiene derecho a que las instituciones, órganos y organismos de la Unión traten sus asuntos imparcial', 'El derecho incluye ser oída antes de una medida individual desfavorable, acceder al expediente y la obligación de motivar; las tres opciones alteran el texto.', [["ser Oída","ser oída"]]],
+[249, 'A', '1~A los efectos del presente Estatuto, se entenderá por «genocidio»', 'La matanza de miembros del grupo es uno de los actos de genocidio del artículo 6.'],
+[250, 'A', '1~Salvo acuerdo en contrario del Comité de Ministros, sus reuniones se celebrarán', 'Las reuniones del Comité de Ministros son a puerta cerrada y en la sede del Consejo, no a puerta abierta.'],
+[251, 'C', '1~Concluida la vista, el Juzgado Central de Instrucción resolverá sobre la petición de entrega', 'El Juzgado Central de Instrucción resuelve sobre la entrega por auto en el plazo de tres días.'],
+[252, 'B', '1~Todo ciudadano de la Unión y toda persona física o jurídica que resida', 'Los ciudadanos de la Unión tienen derecho a acceder a los documentos de las instituciones, órganos y organismos, cualquiera que sea su soporte.', [["derecho o acceder","derecho a acceder"],["ejercic de","ejercicio de"]]],
+[253, 'A', '1:598', 'El trabajo exigido a una persona privada de libertad se refiere a las condiciones del artículo 5 o a la libertad condicional, no a una medida de seguridad.', [["uno persona","una persona"],["los condiciones previstos","las condiciones previstas"],["uno medida","una medida"],["Objeto de la","objeto de la"],["Convenio objeto","Convenio, objeto"]]],
+[254, 'D', '1~gozarán de inmunidad de jurisdicción en todas sus formas', 'La Corte, sus bienes, haberes y fondos gozan de inmunidad de jurisdicción, de allanamiento y de exención de restricciones; son correctas todas.', [["Otro forma","otra forma"]]],
+] };

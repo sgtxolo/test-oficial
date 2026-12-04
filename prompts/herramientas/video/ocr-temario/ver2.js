@@ -5,7 +5,8 @@ const A = require('./ans.js');
 const [t, d, n, rf] = [process.argv[2], +process.argv[3] || 0, +process.argv[4] || 10, process.argv[5] || 'rall-f.json'];
 const J = JSON.parse(fs.readFileSync(rf, 'utf8')).nuevas;
 const au = JSON.parse(fs.readFileSync('auto2.json', 'utf8'));
-const mias = au.filter(r => String(r.t) === String(t));
+const done = {}; for (const f of fs.readdirSync(".").filter(f => /^s[0-9]+[a-z]?.js$/.test(f))) for (const d of require("./" + f).d) done[d[0]] = 1;
+const mias = au.filter(r => String(r.t) === String(t) && !done[r.i]);
 const C = A.corpus(t);
 const STOP = new Set('de la el los las que en y a un una por con para se del al es o no su sus lo como mas'.split(' '));
 function mejores(txt, k) {
