@@ -213,13 +213,7 @@ for (let f = '2026-11-09'; f <= '2027-07-01'; f = sumaDias(f, 1)) {
   const dow = new Date(f + 'T12:00:00Z').getUTCDay();
   if (FESTIVOS[f]) { out.push({d: f, k: 'LIBRE', t: 'Festivo', n: 'Libre. Si vas atrasado, úsalo para recuperar (hasta 3 h) siguiendo el orden del calendario.'}); continue; }
   if (dow === 6) { { const bs = bSabN(sabN++, f), o = dia(f, 'SAB', 'Inglés y psicotécnicos', bs); o.ing = bs[1][2]; out.push(o); } continue; }
-  if (dow === 0) {
-    const ciclo = domN++ % 4;   // colchón · descanso · ligero · descanso  (un descanso real cada dos semanas)
-    if (ciclo === 0) out.push(dia(f, 'COLCHON', 'Domingo colchón', bColchon));
-    else if (ciclo === 2) out.push(dia(f, 'DOM', 'Domingo ligero', bDom));
-    else out.push({d: f, k: 'LIBRE', t: 'Descanso', n: 'Día libre de verdad: no estudies. Descansar también forma parte del plan (y la memoria se consolida mientras descansas).'});
-    continue;
-  }
+  if (dow === 0) { out.push({d: f, k: 'LIBRE', t: 'Descanso', n: 'Domingo de descanso: no estudies. Descansar también forma parte del plan (y la memoria se consolida mientras descansas).'}); continue; }  // 4/12/2026: todos los domingos libres
   if (f >= ROD && FIN[f]) {
     const c = FIN[f];
     if (c === 'SIM') out.push(dia(f, 'SIMULACRO', 'SIMULACRO', bSim, {sim: 1}));
