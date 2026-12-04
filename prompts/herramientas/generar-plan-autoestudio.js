@@ -33,40 +33,45 @@ function bNuevo(N, i, n, rep) {
     [20, 'Repaso corto de ' + nom(rep) + ": 10 min recordando de memoria y test de 15 preguntas ('Repasar fallos'). Solo vuelves al resumen en lo fallado."],
     [20, "Cierre: repasa los '?' y los fallos de hoy y haz 10 preguntas de 'Plazos y autoridades (tema)'."]];
 }
+/* ESTRUCTURA DEL DÍA (reformulada el 4/12/2026), de la vuelta 2 en adelante:
+   1) BLOQUE FUERTE = el tema del día estudiado por lo SUBRAYADO (60-90 min).  2) Test y fallos de ese tema.
+   3) REFUERZO DIARIO = Esquema clave (≈20 págs, 30-45 min) de un tema ya visto, elegido por la curva del olvido (repasoDe).  4) Plazos, fallos e inglés. */
 const bV2 = (N, i, n) => [CAL,
-  [40, 'Esquema de memoria de ' + nom(N) + parte(i, n) + ', sin mirar el resumen. Después compáralo y corrige.'],
-  [35, "Test del tema, 40 preguntas (modo 'Un tema'). Anota la nota abajo: si sacas menos del " + UMBRAL + ' %, el tema pasa a la lista de flojos y vuelve en 3 días.'],
-  [45, 'Vuelve al resumen solo en lo fallado o dudoso y completa tu esquema.'],
-  [25, "'Plazos y autoridades (tema)' y fichas de pregunta y respuesta del tema."],
-  [15, 'Repasar fallos del día y marcar o quitar dudas.']];
+  [80, 'Segunda pasada LENTA por lo SUBRAYADO de ' + nom(N) + parte(i, n) + ': lee en voz alta cada apartado y explícalo con tus palabras antes de seguir. Es el bloque fuerte del día.'],
+  [15, 'Esquema de memoria de ' + nom(N) + parte(i, n) + ' (solo los puntos clave), sin mirar el resumen.'],
+  [25, "Test del tema, 40 preguntas (modo 'Un tema'). Anota la nota abajo: si sacas menos del " + UMBRAL + ' %, el tema pasa a la lista de flojos y vuelve en 3 días.'],
+  [15, 'Vuelve al subrayado solo en lo fallado o dudoso.'],
+  [10, "'Plazos y autoridades (tema)'."],
+  [10, 'Repasar fallos del día y marcar o quitar dudas.']];
 const bV2lee = (N) => [CAL,
-  [110, 'Segunda pasada LENTA por lo subrayado de ' + nom(N) + ': lee en voz alta cada apartado y explícalo con tus palabras antes de seguir. Para donde llegues; lo que quede se acaba mañana.'],
-  [35, "Test del tema, 25 preguntas (modo 'Un tema'), solo de lo que has releído. Marca con '?' las dudas."],
-  [30, 'Vuelve al resumen en lo fallado y anota lo que se te escapa.'],
-  [15, "'Plazos y autoridades (tema)'."],
-  [15, 'Repasar fallos del día y marcar o quitar dudas.']];
+  [100, 'Segunda pasada LENTA por lo SUBRAYADO de ' + nom(N) + ' (primera mitad): lee en voz alta cada apartado y explícalo con tus palabras antes de seguir. Para donde llegues; lo que quede se acaba mañana.'],
+  [20, "Test del tema, 25 preguntas (modo 'Un tema'), solo de lo que has releído. Marca con '?' las dudas."],
+  [15, 'Vuelve al subrayado en lo fallado y anota lo que se te escapa.'],
+  [10, "'Plazos y autoridades (tema)'."],
+  [10, 'Repasar fallos del día y marcar o quitar dudas.']];
 const bV2cons = (N) => [CAL,
-  [40, 'Esquema de memoria de ' + nom(N) + ', sin mirar el resumen. Después compáralo y corrige.'],
-  [35, "Test del tema, 40 preguntas (modo 'Un tema'). Anota la nota abajo: si sacas menos del " + UMBRAL + ' %, el tema pasa a la lista de flojos y vuelve en 3 días.'],
-  [45, 'Vuelve al resumen solo en lo fallado o dudoso y completa tu esquema.'],
-  [25, "'Plazos y autoridades (tema)' y fichas de pregunta y respuesta del tema."],
-  [15, 'Repasar fallos del día y marcar o quitar dudas.']];
-/* Vuelta 3 un poco más lenta (4/12/2026): ~25 min más que antes, sobre todo en el resumen de lo fallado */
+  [75, 'Termina el SUBRAYADO de ' + nom(N) + ' (lo que quedó de ayer) con la misma lectura lenta y en voz alta.'],
+  [20, 'Esquema de memoria de ' + nom(N) + ', sin mirar el resumen. Después compáralo y corrige.'],
+  [25, "Test del tema, 40 preguntas (modo 'Un tema'). Anota la nota abajo: si sacas menos del " + UMBRAL + ' %, el tema pasa a la lista de flojos y vuelve en 3 días.'],
+  [15, 'Vuelve al subrayado solo en lo fallado o dudoso.'],
+  [10, "'Plazos y autoridades (tema)'."],
+  [10, 'Repasar fallos del día y marcar o quitar dudas.']];
+/* Vuelta 3: un poco más ágil que la 2, pero el subrayado sigue siendo el bloque fuerte */
 const bV3 = (N, i, n) => [CAL,
-  [40, 'Esquema de memoria de ' + nom(N) + parte(i, n) + ', sin mirar el resumen. Si ya lo dominas (nota ≥ 90 % la última vez) basta con repasarlo a la mitad de tiempo.'],
-  [35, "Test del tema, 30 preguntas. Anota la nota abajo."],
-  [50, 'Resumen solo en lo fallado; amplía tu esquema con lo que falles.'],
-  [20, "'Plazos y autoridades (tema)'."],
-  [25, "'Repaso inteligente': las preguntas que la app te pide hoy."],
-  [15, 'Repasar fallos del día y dudas.']];
-/* Vueltas 4-6 (4/12/2026): bloque FUERTE de ~90 min (2 temas, 45 cada uno; si es un solo tema, 60-75) y luego "lo demás": repaso inteligente, test mezclado, plazos generales y fallos */
+  [65, 'Tercera pasada por lo SUBRAYADO de ' + nom(N) + parte(i, n) + ': más ágil que la vuelta 2, pero explicando cada apartado. Si ya lo dominas (nota ≥ 90 % la última vez) basta con parar solo donde dudes. Es el bloque fuerte del día.'],
+  [15, 'Esquema de memoria de ' + nom(N) + parte(i, n) + ', sin mirar el resumen.'],
+  [25, "Test del tema, 30 preguntas. Anota la nota abajo."],
+  [20, 'Vuelve al subrayado solo en lo fallado; amplía tu esquema con lo que falles.'],
+  [10, "'Plazos y autoridades (tema)'."],
+  [10, 'Repasar fallos del día y dudas.']];
+/* Vueltas 4-6: bloque fuerte de unos 80 min con 2 temas (subrayado de lo que flojea + test), y el resto */
 function bPar(ns) {
-  const b = [CAL];
-  ns.forEach(N => b.push([ns.length > 1 ? 45 : 70, nom(N) + ": esquema de memoria (" + (ns.length > 1 ? 20 : 30) + " min), test de " + (ns.length > 1 ? 20 : 30) + " preguntas (" + (ns.length > 1 ? 15 : 25) + " min) y 'Plazos y autoridades (tema)' (10 min). Anota la nota abajo."]));
-  b.push([30, ns.length > 1 ? "Test de 40 preguntas mezcladas de estos dos temas y de otros anteriores (modo 'Bloques')." : "Test de 40 preguntas mezcladas de este tema y de otros anteriores (modo 'Bloques')."]);
-  b.push([35, "'Repaso inteligente' del día."]);
-  b.push([20, "'Plazos y autoridades (general)'."]);
-  b.push([20, 'Repasar fallos del día y dudas.']);
+  const b = [CAL], d = ns.length > 1;
+  ns.forEach(N => b.push([d ? 40 : 70, nom(N) + ": SUBRAYADO (" + (d ? "20" : "40") + " min: lee y explica lo que sueles fallar, no todo), esquema de memoria (" + (d ? "5" : "10") + " min) y test de " + (d ? "15" : "25") + " preguntas (" + (d ? "10" : "15") + " min). Anota la nota abajo."]));
+  b.push([30, d ? "Test de 40 preguntas mezcladas de estos dos temas y de otros anteriores (modo 'Bloques')." : "Test de 40 preguntas mezcladas de este tema y de otros anteriores (modo 'Bloques')."]);
+  b.push([20, "'Repaso inteligente' del día."]);
+  b.push([10, "'Plazos y autoridades (general)'."]);
+  b.push([10, 'Repasar fallos del día y dudas.']);
   return b;
 }
 const bRepaso = [CAL,
@@ -189,7 +194,7 @@ const sumaDias = (f, n) => { const d = new Date(f + 'T12:00:00Z'); d.setUTCDate(
    salvo si su próxima vuelta ya cae en los siguientes REV_LOOK días de estudio. Así ningún tema pasa de unas 2-3 semanas sin tocarse. */
 const REV_DESDE = '2026-12-05', REV_GAP = 14, REV_LOOK = 6;
 const visto = {};   // tema -> fecha de la última vez que se estudió o repasó
-const bRev = (N, m) => [m || 25, 'Repaso espaciado (curva del olvido): ' + nom(N) + '. Es el tema que más tiempo llevas sin ver. 10 min recordando de memoria sus puntos clave, plazos y autoridades, y test de 15 preguntas (modo «Un tema»). Solo vuelves al resumen en lo fallado.'];
+const bRev = N => [40, 'Refuerzo diario · Esquema clave de ' + nom(N) + ' (unas 20 págs, 30-45 min): es el tema que más tiempo llevas sin ver (curva del olvido). Léelo de corrido recordando qué viene en cada ficha y después haz 10 preguntas de «Un tema».'];
 function repasoDe(f, c, excl) {
   const prox = new Set(); for (let i = sig; i < Math.min(cola.length, sig + REV_LOOK); i++) cola[i].tm.forEach(N => prox.add(N));
   let mejor = null, mg = REV_GAP - 1;
@@ -203,7 +208,7 @@ function repasoDe(f, c, excl) {
 viejo.slice(0, 4).forEach(o => (o.tm || []).forEach(N => visto[N] = o.d));
 /* un tema sin fecha de estudio real no entra en el repaso espaciado hasta que su primera vuelta lo toque */
 let sig = 0, domN = 1, sabN = 0;   // sabN: 0 = sábado 14 nov 2026
-const conIng = (f, o) => { const ib = ingDiario(); o.ing = ib[2]; o.b = [...o.b, ib]; let ex = tot(o.b) - 240; for (let i = o.b.length - 2; ex > 0 && i >= 0; i--) { const q = Math.min(ex, o.b[i][0] - 10); if (q > 0) { o.b[i] = [o.b[i][0] - q, o.b[i][1]]; ex -= q; } } o.m = tot(o.b); return o; };
+const conIng = (f, o) => { const ib = ingDiario(); o.ing = ib[2]; o.b = [...o.b, ib]; let ex = tot(o.b) - 240; for (let i = o.b.length - 2; ex > 0 && i >= 0; i--) { if (/^Refuerzo diario|SUBRAYADO|^Termina/.test(o.b[i][1])) continue; const q = Math.min(ex, o.b[i][0] - 10); if (q > 0) { o.b[i] = [o.b[i][0] - q, o.b[i][1]]; ex -= q; } } o.m = tot(o.b); return o; };
 for (let f = '2026-11-09'; f <= '2027-07-01'; f = sumaDias(f, 1)) {
   const dow = new Date(f + 'T12:00:00Z').getUTCDay();
   if (FESTIVOS[f]) { out.push({d: f, k: 'LIBRE', t: 'Festivo', n: 'Libre. Si vas atrasado, úsalo para recuperar (hasta 3 h) siguiendo el orden del calendario.'}); continue; }
@@ -228,9 +233,7 @@ for (let f = '2026-11-09'; f <= '2027-07-01'; f = sumaDias(f, 1)) {
   if (SIMS.includes(f)) { const o = dia(f, 'SIMULACRO', 'SIMULACRO', bSim, {sim: 1}); if (HITOS[f]) { o.h = HITOS[f][0]; o.ht = HITOS[f][1]; } out.push(o); continue; }
   if (sig < cola.length) { const c = cola[sig]; let bb = c.b;
     const rv = f >= REV_DESDE ? repasoDe(f, c) : null;
-    if (rv) { bb = c.b.slice(); const ins = [bRev(rv, 20)]; visto[rv] = f;
-      const r2 = repasoDe(f, c, [rv]); if (r2 && (new Date(f) - new Date(visto[r2])) / 864e5 >= 21) { ins.push(bRev(r2, 15)); visto[r2] = f; }
-      bb.splice(bb.length - 1, 0, ...ins); }
+    if (rv) { bb = c.b.slice(); visto[rv] = f; bb.splice(bb.length - 2, 0, bRev(rv)); }
     sig++; c.tm.forEach(N => visto[N] = f);
     out.push(conIng(f, dia(f, c.k, c.t, bb, {id: c.id, tm: c.tm, last: c.last}))); continue; continue; }
   out.push(conIng(f, dia(f, 'REFUERZO', 'Refuerzo de puntos débiles', bRef)));
