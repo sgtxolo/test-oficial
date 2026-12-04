@@ -9736,5 +9736,734 @@
   "ex": null,
   "fb": "Respuesta correcta: <b>D</b>. La abuela tenía 60 hace 20 años; José Antonio, 30, hoy 50 y dentro de 5 años, 55.",
   "fuente": "seras-psico-3-12_ps17_125"
+ },
+ {
+  "qid": "PSI1083",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1083.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. 6 años = 2.190 días; 5 meses = 150; 3 semanas = 21; 8.712 h = 363; 864.000 s = 10; más 2 días: 2.736 días.",
+  "fuente": "seras-psico-3-12_ps18_01"
+ },
+ {
+  "qid": "PSI1084",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1084.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. Los impares del 5 al 49 son 23.",
+  "fuente": "seras-psico-3-12_ps18_03"
+ },
+ {
+  "qid": "PSI1085",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1085.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. 14 vacas (56) + 14 pollos (28) + 6 caballos (24) + 9 palomas (18) + 26 cabras (104) + 7 patos (14) + 24 ovejas (96) = 340 patas.",
+  "fuente": "seras-psico-3-12_ps18_04"
+ },
+ {
+  "qid": "PSI1086",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1086.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. Con 40 € más tendría 168 € (160 + 8); por tanto tiene 128 €.",
+  "fuente": "seras-psico-3-12_ps18_05"
+ },
+ {
+  "qid": "PSI1087",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1087.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. 17 ÷ 524 × 100 ≈ 3,2 %.",
+  "fuente": "seras-psico-3-12_ps18_06"
+ },
+ {
+  "qid": "PSI1088",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1088.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. 2/3 de 30 min = 20 min.",
+  "fuente": "seras-psico-3-12_ps18_07"
+ },
+ {
+  "qid": "PSI1089",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1089.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. 24 + (−12) = 12 y 24 − (−12) = 36.",
+  "fuente": "seras-psico-3-12_ps18_08"
+ },
+ {
+  "qid": "PSI1090",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1090.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. Con 16 gallinas y 4 patos hay 20 animales y cuatro veces más gallinas que patos.",
+  "fuente": "seras-psico-3-12_ps18_10"
+ },
+ {
+  "qid": "PSI1091",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1091.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. En 200 kg ganó 44 € (vendió a 224 €, costaron 180 €): 460 € ÷ 180 × 200 = 511,11 kg.",
+  "fuente": "seras-psico-3-12_ps18_12"
+ },
+ {
+  "qid": "PSI1092",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1092.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. 46 × 36 = 1.656 baldosas.",
+  "fuente": "seras-psico-3-12_ps18_13"
+ },
+ {
+  "qid": "PSI1093",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1093.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. 32 × 70 = 2.240 líneas; 2.240 ÷ 35 = 64 páginas.",
+  "fuente": "seras-psico-3-12_ps18_14"
+ },
+ {
+  "qid": "PSI1094",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1094.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. Debe escribir en 20 h y tarda 17 h 45 min: le sobran 135 min, que no figuran entre las opciones.",
+  "fuente": "seras-psico-3-12_ps18_16"
+ },
+ {
+  "qid": "PSI1095",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1095.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. Si le quedan 200 € tras gastar la mitad de lo que le quedaba, antes tenía 400 y al principio 800 €.",
+  "fuente": "seras-psico-3-12_ps18_17"
+ },
+ {
+  "qid": "PSI1096",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1096.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. Las partes son t, t + 20 y t + 68: 3t + 88 = 1.300, t = 404; la segunda recibe 424 €.",
+  "fuente": "seras-psico-3-12_ps18_18"
+ },
+ {
+  "qid": "PSI1097",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1097.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. 327 ÷ 3 = 109 tubos.",
+  "fuente": "seras-psico-3-12_ps18_19"
+ },
+ {
+  "qid": "PSI1098",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1098.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. (3.223 − 1.927) × 7 = 1.296 × 7 = 9.072 l.",
+  "fuente": "seras-psico-3-12_ps18_20"
+ },
+ {
+  "qid": "PSI1099",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1099.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. x + 3x = 92 da 23 y 69.",
+  "fuente": "seras-psico-3-12_ps18_21"
+ },
+ {
+  "qid": "PSI1100",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1100.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. 573 ÷ 3 = 191.",
+  "fuente": "seras-psico-3-12_ps18_22"
+ },
+ {
+  "qid": "PSI1101",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1101.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. 828 ÷ 46 = 18.",
+  "fuente": "seras-psico-3-12_ps18_23"
+ },
+ {
+  "qid": "PSI1102",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1102.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. Ida y vuelta = 8 h × 90 km/h = 720 km; la distancia entre ambas ciudades es 360 km.",
+  "fuente": "seras-psico-3-12_ps18_24"
+ },
+ {
+  "qid": "PSI1103",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1103.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. 28 páginas × 3 fotografías = 84.",
+  "fuente": "seras-psico-3-12_ps18_25"
+ },
+ {
+  "qid": "PSI1104",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1104.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. X está entre Y (a su izquierda) y Z (a su derecha).",
+  "fuente": "seras-psico-3-12_ps18_27"
+ },
+ {
+  "qid": "PSI1105",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1105.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. El 80 % de 80 = 64 cuadernos.",
+  "fuente": "seras-psico-3-12_ps18_29"
+ },
+ {
+  "qid": "PSI1106",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1106.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. Historia 25, geografía 2 × 25 + 5 = 55, economía (25 + 55) ÷ 2 = 40; derecho = 200 − 25 − 55 − 40 = 80.",
+  "fuente": "seras-psico-3-12_ps18_30"
+ },
+ {
+  "qid": "PSI1107",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1107.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. 20.000 kg × 600/1.000 = 12.000 kg.",
+  "fuente": "seras-psico-3-12_ps18_31"
+ },
+ {
+  "qid": "PSI1108",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1108.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. Cada mes ahorra 200 − 2 × 60 = 80 €; en 6 meses, 480 €.",
+  "fuente": "seras-psico-3-12_ps18_32"
+ },
+ {
+  "qid": "PSI1109",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1109.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. Gasta 20 + 30 + 40 = 90 € y se queda sin dinero.",
+  "fuente": "seras-psico-3-12_ps18_33"
+ },
+ {
+  "qid": "PSI1110",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1110.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. Se acercan a 175 km/h: en 1.750 ÷ 175 = 10 h; A recorre 75 × 10 = 750 km.",
+  "fuente": "seras-psico-3-12_ps18_34"
+ },
+ {
+  "qid": "PSI1111",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1111.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. Dos cortes dan 3 trozos de 45 m; 45 × 16 = 720 €.",
+  "fuente": "seras-psico-3-12_ps18_35"
+ },
+ {
+  "qid": "PSI1112",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1112.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. 408 ÷ 12 = 34 docenas.",
+  "fuente": "seras-psico-3-12_ps18_37"
+ },
+ {
+  "qid": "PSI1113",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1113.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. 700 ÷ 2.800 = 25 %.",
+  "fuente": "seras-psico-3-12_ps18_38"
+ },
+ {
+  "qid": "PSI1114",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1114.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. 5.000 g ÷ 125 g = 40 paquetes.",
+  "fuente": "seras-psico-3-12_ps18_39"
+ },
+ {
+  "qid": "PSI1115",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1115.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. 40 × 10 € = 400 € × 1,30 = 520 €.",
+  "fuente": "seras-psico-3-12_ps18_40"
+ },
+ {
+  "qid": "PSI1116",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1116.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. Derecho 30, agronomía 30/2 + 5 = 20, topografía (30 + 6 × 20)/3 = 50; economía = 135 − 30 − 20 − 50 = 35.",
+  "fuente": "seras-psico-3-12_ps18_41"
+ },
+ {
+  "qid": "PSI1117",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1117.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. 15 × 30 min = 7 h 30 min; desde las 10:00 termina a las 5:30 de la tarde.",
+  "fuente": "seras-psico-3-12_ps18_42"
+ },
+ {
+  "qid": "PSI1118",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1118.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. 450 × 45 = 20.250 líneas.",
+  "fuente": "seras-psico-3-12_ps18_43"
+ },
+ {
+  "qid": "PSI1119",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1119.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. 4,5³ = 91,125 cm³.",
+  "fuente": "seras-psico-3-12_ps18_45"
+ },
+ {
+  "qid": "PSI1120",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1120.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. (1.860 + 1.760 + 1.999) ÷ 3 = 1.873 €.",
+  "fuente": "seras-psico-3-12_ps18_46"
+ },
+ {
+  "qid": "PSI1121",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1121.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. (107 + 141) ÷ 8 = 31 cartuchos.",
+  "fuente": "seras-psico-3-12_ps18_50"
+ },
+ {
+  "qid": "PSI1122",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1122.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. Cada lapicero costó 48 ÷ 24 = 2 € y se vende a 2 × 1,25 = 2,5 €.",
+  "fuente": "seras-psico-3-12_ps18_51"
+ },
+ {
+  "qid": "PSI1123",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1123.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. Una hora y cuarto son 75 min: 2.000 ÷ 10 × 75 = 15.000 vueltas.",
+  "fuente": "seras-psico-3-12_ps18_52"
+ },
+ {
+  "qid": "PSI1124",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1124.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. Pepe P, Luis 2P y Juan 4P: 7P = 700, P = 100; Juan gana 400 €/día y 2.800 € en una semana.",
+  "fuente": "seras-psico-3-12_ps18_54"
+ },
+ {
+  "qid": "PSI1125",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1125.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. 4 docenas y media son 54 libros; Pedro compra el doble que Juan: Juan 18.",
+  "fuente": "seras-psico-3-12_ps18_55"
+ },
+ {
+  "qid": "PSI1126",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1126.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. Si gasta 3/4 le queda 1/4 = 128 €: tenía 512 €.",
+  "fuente": "seras-psico-3-12_ps18_57"
+ },
+ {
+  "qid": "PSI1127",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1127.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. 1.321 m² × 65 ladrillos = 85.865.",
+  "fuente": "seras-psico-3-12_ps18_58"
+ },
+ {
+  "qid": "PSI1128",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1128.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. Mayo (31) + junio (30) + julio (31) = 92 días.",
+  "fuente": "seras-psico-3-12_ps19_01"
+ },
+ {
+  "qid": "PSI1129",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1129.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. Tu amigo juega 13 de las 20 participaciones: 13/20 de 180.000 € = 117.000 €.",
+  "fuente": "seras-psico-3-12_ps19_02"
+ },
+ {
+  "qid": "PSI1130",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1130.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. Primo 90 kg; yo 45 kg (la mitad); mi hermano 90 kg (el doble que yo): 225 kg.",
+  "fuente": "seras-psico-3-12_ps19_03"
+ },
+ {
+  "qid": "PSI1131",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1131.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. (8 + 5,5 + 6,5 + 4 + 6) ÷ 5 = 6.",
+  "fuente": "seras-psico-3-12_ps19_04"
+ },
+ {
+  "qid": "PSI1132",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1132.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. 360 km ÷ 4 h = 90 km/h; en 5 h, 450 km.",
+  "fuente": "seras-psico-3-12_ps19_06"
+ },
+ {
+  "qid": "PSI1133",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1133.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. El perro corre a 20 km/h; en 3 min recorre 1 km.",
+  "fuente": "seras-psico-3-12_ps19_07"
+ },
+ {
+  "qid": "PSI1134",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1134.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. Si aprueba a veces y suspende s veces: a + s = 12 y 5a − 3s = 28 da a = 8 y s = 4.",
+  "fuente": "seras-psico-3-12_ps19_08"
+ },
+ {
+  "qid": "PSI1135",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1135.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. 0,001 + 2,02 + 1,01 + 0,201 = 3,232.",
+  "fuente": "seras-psico-3-12_ps19_09"
+ },
+ {
+  "qid": "PSI1136",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1136.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. 3/4 del dinero son 66 €: tiene 88 €.",
+  "fuente": "seras-psico-3-12_ps19_10"
+ },
+ {
+  "qid": "PSI1137",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1137.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. m.c.m. (8, 10) = 40 h; 7:45 + 40 h = 23:45 (11:45 p. m.) del día siguiente.",
+  "fuente": "seras-psico-3-12_ps19_12"
+ },
+ {
+  "qid": "PSI1138",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1138.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. 175.750 € × 0,75 = 131.812,5 €.",
+  "fuente": "seras-psico-3-12_ps19_13"
+ },
+ {
+  "qid": "PSI1139",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1139.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. El 75 % de 28 personas son 21.",
+  "fuente": "seras-psico-3-12_ps19_15"
+ },
+ {
+  "qid": "PSI1140",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1140.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. Del 10 al 100 hay 91 números y 19 múltiplos de 5: 72.",
+  "fuente": "seras-psico-3-12_ps19_16"
+ },
+ {
+  "qid": "PSI1141",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1141.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. 136 € ÷ 17 h = 8 €/h; 25 h × 8 = 200 €.",
+  "fuente": "seras-psico-3-12_ps19_19"
+ },
+ {
+  "qid": "PSI1142",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1142.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. 280 ÷ 20 = 14, que son 266 unidades menos.",
+  "fuente": "seras-psico-3-12_ps19_22"
+ },
+ {
+  "qid": "PSI1143",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1143.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. (32 − 14) + (18 − 10) = 26 litros.",
+  "fuente": "seras-psico-3-12_ps19_23"
+ },
+ {
+  "qid": "PSI1144",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1144.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. 600 × 10 s = 6.000 s = 1 h 40 min.",
+  "fuente": "seras-psico-3-12_ps19_24"
+ },
+ {
+  "qid": "PSI1145",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1145.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. 8 × 7 × 6 = 336 palabras.",
+  "fuente": "seras-psico-3-12_ps19_25"
+ },
+ {
+  "qid": "PSI1146",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1146.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. Si círculo + rombo = 7, la estrella vale 25 − 7 = 18.",
+  "fuente": "seras-psico-3-12_ps19_26"
+ },
+ {
+  "qid": "PSI1147",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1147.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. En cada fila el segundo número es el primero × 4 y el tercero es el segundo − 4: 20 − 4 = 16.",
+  "fuente": "seras-psico-3-12_ps19_27"
+ },
+ {
+  "qid": "PSI1148",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1148.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. 75 m × 40 m (4.000 cm): perímetro 230 m = 23.000 cm.",
+  "fuente": "seras-psico-3-12_ps19_28"
+ },
+ {
+  "qid": "PSI1149",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1149.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. 214 − 96 = 118.",
+  "fuente": "seras-psico-3-12_ps19_29"
+ },
+ {
+  "qid": "PSI1150",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1150.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. 270 km ÷ 45 km/h = 6 h.",
+  "fuente": "seras-psico-3-12_ps19_30"
+ },
+ {
+  "qid": "PSI1151",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1151.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. 3 habitaciones × 24 m² = 72 m²; cada tabla cubre 0,3 m²: 240 tablas.",
+  "fuente": "seras-psico-3-12_ps19_32"
+ },
+ {
+  "qid": "PSI1152",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1152.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. 496 × 24 = 11.904 huevos = 992 docenas × 4,2 € = 4.166,4 €.",
+  "fuente": "seras-psico-3-12_ps19_34"
+ },
+ {
+  "qid": "PSI1153",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1153.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. Con x y 2x: x − 20 = 2x − 50 da x = 30: 30 y 60.",
+  "fuente": "seras-psico-3-12_ps19_35"
+ },
+ {
+  "qid": "PSI1154",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1154.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. Higueras 60, perales 18 y naranjos 90 − 78 = 12.",
+  "fuente": "seras-psico-3-12_ps19_36"
+ },
+ {
+  "qid": "PSI1155",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1155.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. Gasto 73 × 85 + 445 = 6.650 € y ingreso 73 × 106 = 7.738 €: gana 1.088 €.",
+  "fuente": "seras-psico-3-12_ps19_39"
+ },
+ {
+  "qid": "PSI1156",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1156.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. 3 × 8 h × 6 l = 144 l/día × 7 = 1.008 l × 0,87 € = 876,96 €.",
+  "fuente": "seras-psico-3-12_ps19_40"
+ },
+ {
+  "qid": "PSI1157",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1157.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. 2,5 × 0,60 = 1,5 m².",
+  "fuente": "seras-psico-3-12_ps19_43"
+ },
+ {
+  "qid": "PSI1158",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1158.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. 94 l a 0,25 l/s = 376 s = 6 min 16 s.",
+  "fuente": "seras-psico-3-12_ps19_45"
+ },
+ {
+  "qid": "PSI1159",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1159.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. 26 + 16 = 42 y 26 − 16 = 10.",
+  "fuente": "seras-psico-3-12_ps19_46"
+ },
+ {
+  "qid": "PSI1160",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1160.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. 4,8 ÷ 0,4 = 12 docenas = 144 caramelos.",
+  "fuente": "seras-psico-3-12_ps19_47"
+ },
+ {
+  "qid": "PSI1161",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1161.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. Aportan 50 € y gastan 35 €: 70 %.",
+  "fuente": "seras-psico-3-12_ps19_48"
+ },
+ {
+  "qid": "PSI1162",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1162.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. 15 € × 1,15 = 17,25 €.",
+  "fuente": "seras-psico-3-12_ps19_49"
+ },
+ {
+  "qid": "PSI1163",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1163.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. 90 + x = 7,5 × 90 = 675, luego x = 585.",
+  "fuente": "seras-psico-3-12_ps19_50"
  }
 ]
