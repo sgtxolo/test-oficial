@@ -1,0 +1,506 @@
+[
+ {
+  "lote": "s26c.js",
+  "i": 326,
+  "v": "v54",
+  "t": 26,
+  "pregunta": "Ley de Régimen del Personal de la Guardia Civil. ¿Qué documento NO constará en el historial profesional individual del guardia civil?:",
+  "opciones": [
+   "La hoja de servicios.",
+   "La colección de informes profesionales.",
+   "El expediente académico.",
+   "El expediente de aptitud psicofísica."
+  ],
+  "correcta": 1,
+  "lila": "Art. 53 · Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "rojo": "Art. 53. 1. Las vicisitudes profesionales del guardia civil quedarán reflejadas en su historial profesional individual, de uso confidencial, que constará de los siguientes documentos: a) Hoja de servicios. b) Colección de informes personales. c) Expediente académico. d) Expediente de aptitud psicofísica. 1. Las vicisitudes profesionales del guardia civil quedarán reflejadas en su historial profesional individual, de uso confidencial, que constará de los siguientes documentos: a) Hoja de servicios. b) Colección de informes personales. c) Expediente académico. d) Expediente de aptitud psicofísica.",
+  "exp": "El historial contiene hoja de servicios, colección de informes personales, expediente académico y expediente de aptitud psicofísica; «informes profesionales» altera el texto.",
+  "apartado": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "53",
+    "f": "oficial.txt"
+   },
+   {
+    "t": 26,
+    "art": "53",
+    "f": "oficial.txt"
+   },
+   {
+    "t": 26,
+    "art": "53",
+    "f": "oficial.txt"
+   },
+   {
+    "t": 26,
+    "art": "53",
+    "f": "oficial.txt"
+   },
+   {
+    "t": 26,
+    "art": "53",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-761",
+  "par": "223-1",
+  "pz": "c-53"
+ },
+ {
+  "lote": "s26c.js",
+  "i": 328,
+  "v": "v54",
+  "t": 26,
+  "pregunta": "Protocolo de actuación frente al acoso laboral en la Guardia Civil. Reglas de actuación en caso de que las medidas de prevención no hayan sido suficientes. En el caso de que tras la valoración de los hechos resulte que la comunicación emitida a supuso el inicio de las actuaciones se efectuó de forma maliciosa, que se aportaron datos alejados radicalmente de la verdad o que existía ánimo de perjudicar a la otra parte, ¿quién podrá incoar o, en su caso, proponer expediente disciplinario quien resulte responsable?:",
+  "opciones": [
+   "El Director General de la Guardia Civil.",
+   "El Jefe de la Compañía o unidad similar.",
+   "El Jefe de la Comandancia o unidad similar.",
+   "El Jefe de la Zona o unidad similar."
+  ],
+  "correcta": 3,
+  "lila": "Protocolo de actuación frente al acoso laboral en la Guardia Civil",
+  "rojo": "7.5.- Comunicaciones infundadas o falsas. En el caso de que tras la valoración de los hechos resulte que la comunicación emitida que supuso el inicio de las actuaciones se efectuó de forma maliciosa, que se aportaron datos alejados radicalmente de la verdad o que existía ánimo de perjudicar a la otra parte, el Jefe de la Zona o unidad similar podrá incoar o, en su caso, proponer expediente disciplinario a quien resulte responsable.",
+  "exp": "Si la comunicación fue maliciosa o infundada, el Jefe de la Zona o unidad similar puede incoar o proponer expediente disciplinario.",
+  "apartado": "Protocolo de actuación frente al acoso laboral en la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "",
+    "f": "mio"
+   }
+  ],
+  "id": "26-762",
+  "par": "329-0",
+  "pz": "e-6d"
+ },
+ {
+  "lote": "s26c.js",
+  "i": 339,
+  "v": "v54",
+  "t": 26,
+  "pregunta": "Ley de Régimen del Personal de la Guardia Civil. Los ascensos de los guardias civiles se producirán al empleo inmediato superior, con ocasión de vacante en la escala correspondiente, siempre que se reúnan las condiciones establecidas en esta Ley y de acuerdo con una serie de principios. En referencia a lo anteriormente citado, señale el principio INCORRECTO:",
+  "opciones": [
+   "Objetividad.",
+   "Oportunidad.",
+   "Mérito.",
+   "Capacidad."
+  ],
+  "correcta": 1,
+  "lila": "Art. 62 · Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "rojo": "2. Los ascensos de los guardias civiles se producirán al empleo inmediato superior, con ocasión de vacante en la escala correspondiente, siempre que se reúnan las condiciones establecidas en esta Ley y de acuerdo con los principios de objetividad, igualdad de oportunidades, mérito y capacidad, a los que se refiere el artículo 6.1 de la Ley Orgánica 2/1986, de 13 de marzo.",
+  "exp": "Los principios son objetividad, igualdad de oportunidades, mérito y capacidad; «oportunidad» solo no es el principio.",
+  "apartado": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "62",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-763",
+  "par": "232-2"
+ },
+ {
+  "lote": "s26c.js",
+  "i": 340,
+  "v": "v54",
+  "t": 26,
+  "pregunta": "Ley de Régimen del Personal de la Guardia Civil. Los oficiales desarrollan acciones directivas, especialmente de de los servicios y de los recursos humanos, materiales y financieros. Se caracterizan por su nivel de formación y por liderazgo, iniciativa, capacidad para asumir responsabilidades y decisión para resolver:",
+  "opciones": [
+   "Mando, coordinación, planificación y gestión.",
+   "Mando, coordinación, inspección y gestión.",
+   "Mando, coordinación, inspección y control.",
+   "Mando, coordinación, planificación y control."
+  ],
+  "correcta": 1,
+  "lila": "Art. 17 · Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "rojo": "Los oficiales desarrollan acciones directivas, especialmente de mando, coordinación, inspección y gestión de los servicios y de los recursos humanos, materiales y financieros. Se caracterizan por su nivel de formación y por su liderazgo, iniciativa, capacidad para asumir responsabilidades y decisión para resolver.",
+  "exp": "Los oficiales desarrollan acciones directivas de mando, coordinación, inspección y gestión de los servicios y de los recursos.",
+  "apartado": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "17",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-764",
+  "par": "187-3",
+  "pz": "c-17"
+ },
+ {
+  "lote": "s26c.js",
+  "i": 341,
+  "v": "v54",
+  "t": 26,
+  "pregunta": "Ley Orgánica del Régimen Disciplinario de la Guardia Civil. ¿Qué Sanciones podrán imponer los Oficiales Jefes de Sección a los miembros de la Guardia Civil que estén a SuS órdenes?:",
+  "opciones": [
+   "Exclusivamente pérdida de un día de haberes.",
+   "Entre otros pérdida de un día de haberes.",
+   "Pérdida de dos días de haberes.",
+   "Exclusivamente reprensión."
+  ],
+  "correcta": 1,
+  "lila": "Art. 30 · Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "rojo": "3. Los Oficiales Comandantes de Puesto Principal, Jefes de Sección, Destacamento de Tráfico, o Unidad de categoría similar, a los miembros de la Guardia Civil que estén a sus órdenes, reprensión y pérdida de un día de haberes.",
+  "exp": "Los Oficiales Jefes de Sección pueden imponer, entre otras, la reprensión y la pérdida de un día de haberes.",
+  "apartado": "Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "30",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-765",
+  "par": "101-4",
+  "pz": "a-30"
+ },
+ {
+  "lote": "s26c.js",
+  "i": 342,
+  "v": "v54",
+  "t": 26,
+  "pregunta": "Ley Orgánica del Régimen Disciplinario de la Guardia Civil. Señale cuál de las siguientes corresponde con una infracción grave:",
+  "opciones": [
+   "La realización reiterada, en el marco de una relación de servicio, de actos de acoso psicológico u hostilidad.",
+   "La publicación o utilización indebida de secretos oficiales, declarados así con arreglo a la legislación específica en la materia.",
+   "La incomparecencia a prestar un servicio, lo ausencia de él, la desatención o la colocación en lo situación de no ser localizado para prestarlo.",
+   "Dictar órdenes a los ciudadanos no relacionadas con el servicio."
+  ],
+  "correcta": 3,
+  "lila": "Art. 8 · Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "rojo": "Art. 8. Son faltas graves, siempre que no constituyan delito o falta muy grave: 4. Ordenar a los subordinados la ejecución de prestaciones de tipo personal ajenas al servicio o dictar órdenes a los ciudadanos no relacionadas con el servicio.",
+  "exp": "Dictar órdenes a los ciudadanos no relacionadas con el servicio es falta grave; el acoso reiterado y los secretos oficiales son muy graves y la incomparecencia es leve.",
+  "apartado": "Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "8",
+    "f": "oficial.txt"
+   },
+   {
+    "t": 26,
+    "art": "8",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-766",
+  "par": "79-5",
+  "pz": "b-8"
+ },
+ {
+  "lote": "s26c.js",
+  "i": 343,
+  "v": "v54",
+  "t": 26,
+  "pregunta": "Ley Orgánica reguladora de los Derechos y Deberes de los miembros de la Guardia Civil. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Para poder afiliarse a las asociaciones profesionales, los miembros del Cuerpo de la Guardia Civil deberán encontrarse en cualquier situación administrativa en que, de acuerdo con la normativa reguladora del régimen de dicho personal, conserv derechos y obligaciones inherentes a su condición de Guardia Civil.",
+   "Los miembros del Cuerpo de la Guardia Civil sólo podrán afiliarse a asociaciones profesionales formadas exclusivamente por miembros del propio Cuerpo.",
+   "Los alumnos de los centros docentes de formación de la Guardia Civil no podrán asociarse profesionalmente.",
+   "Los Guardias Civiles sólo podrán estar afiliados a una asociación profesional."
+  ],
+  "correcta": 2,
+  "lila": "Art. 39 · Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "rojo": "3. Los alumnos de centros docentes de la Guardia Civil que no ostenten la condición de Guardia Civil no podrán asociarse.",
+  "exp": "Solo no pueden asociarse los alumnos que no ostenten ya la condición de Guardia Civil; la opción omite esa precisión.",
+  "apartado": "Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "refs": [
+   {
+    "t": 26,
+    "art": "39",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-767",
+  "par": "41-1",
+  "pz": "a-39"
+ },
+ {
+  "lote": "s26c.js",
+  "i": 344,
+  "v": "v54",
+  "t": 26,
+  "pregunta": "Ley Orgánica reguladora de los Derechos y Deberes de los miembros de la Guardia Civil. ¿A qué estará Sujeto el ejercicio del derecho a la libertad de expresión y a comunicar y recibir libremente información en asuntos del servicio o relacionadcy con la Institución?:",
+  "opciones": [
+   "A los límites derivados de la observancia de la disciplina.",
+   "A los deberes de neutralidad política y sindical.",
+   "Al deber de reserva.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 7 · Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "rojo": "2. En asuntos de servicio o relacionados con la Institución el ejercicio de estos derechos se encontrará sujeto a los límites derivados de la observancia de la disciplina, así como a los deberes de neutralidad política y sindical, y de reserva.",
+  "exp": "En asuntos de servicio la libertad de expresión se sujeta a los límites de la disciplina, la neutralidad política y sindical y el deber de reserva; son correctas todas.",
+  "apartado": "Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "refs": [
+   {
+    "t": 26,
+    "art": "7",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-768",
+  "par": "9-2",
+  "pz": "a-7"
+ },
+ {
+  "lote": "s26c.js",
+  "i": 491,
+  "v": "v54",
+  "t": 26,
+  "pregunta": "Ley Orgánica reguladora de los Derechos y Deberes de los miembros de la Guardia Civil. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Los miembros de la Guardia Civil están obligados a observar estrictamente las normas sobre el uso legítimo de la fuerza, debiendo tener siempre presente el respeto a la vida y a la integridad física y moral de la persona.",
+   "Los miembros de la Guardia Civil no podrán fundar ni afiliarse a partidos políticos o sindicatos ni realizar actividades políticas o sindicales.",
+   "En el cumplimiento de sus funciones, los Guardias Civiles deberán actuar con absoluta neutralidad política y sindical, respetando los principios de imparcialidad y no discriminación por razón de sexo, origen racial o étnico, religión o convicciones, discapacidad, edad, orientación sexual, lengua, opinión, lugar de nacimiento o vecindad o cualquier otra condición o circunstancia personal o social.",
+   "Los miembros de la Guardia Civil están sujetos a la legislación general sobre secretos oficiales y materias clasificados. Igualmente, tienen el deber de guardar secreto profesional y el debido sigilo respecto de aquellos hechos o informaciones no clasificados de los que hayan tenido conocimiento. 1."
+  ],
+  "correcta": 3,
+  "lila": "Art. 19 · Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "rojo": "Los miembros de la Guardia Civil están sujetos a la legislación general sobre secretos oficiales y materias clasificadas. Igualmente, tienen el deber de guardar secreto profesional y el debido sigilo respecto de aquellos hechos o informaciones no clasificadas de los que hayan tenido conocimiento en el ejercicio de sus funciones.",
+  "exp": "La opción D altera el texto sobre el deber de secreto, por eso es la incorrecta.",
+  "apartado": "Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "refs": [
+   {
+    "t": 26,
+    "art": "19",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-769",
+  "par": "21-1",
+  "pz": "a-19"
+ },
+ {
+  "lote": "s26c.js",
+  "i": 492,
+  "v": "v54",
+  "t": 26,
+  "pregunta": "Ley Orgánica reguladora de los Derechos y Deberes de los miembros de la Guardia Civil. Las asociaciones profesionales de Guardias Civiles tendrán derecho a convocar y celebrar reuniones en centros oficiales de la Guardia Civil como parte del ejercicio del derecho de asociación profesional. ¿Con qué antelación deberá solicitarse por escrito la autorización?:",
+  "opciones": [
+   "Con una antelación mínima de veinticuatro horas.",
+   "Con una antelación mínima de cuarenta y ocho horas.",
+   "Con una antelación mínima de setenta y dos horas.",
+   "No deberá solicitarse autorización para este tipo de reuniones."
+  ],
+  "correcta": 2,
+  "lila": "Art. 47 · Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "rojo": "Art. 47. 1. Las asociaciones profesionales de Guardias Civiles tendrán derecho a convocar y celebrar reuniones en centros oficiales de la Guardia Civil como parte del ejercicio del derecho de asociación profesional. Estas reuniones se realizarán fuera de las horas de trabajo y sin perturbar la marcha de los servicios. Su celebración requerirá solicitud previa al jefe de la unidad, centro u órgano, quien podrá denegarla, cuando considere que el servicio pueda verse afectado. 2. La autorización deberá solicitarse por escrito, con una antelación mínima de setenta y dos horas y en la misma se hará constar la fecha, hora y lugar de la reunión, y los datos de los firmantes que acrediten ostentar la representación de la asociación, conforme a sus estatutos, para convocar la reunión.",
+  "exp": "La autorización de reuniones debe solicitarse por escrito con una antelación mínima de setenta y dos horas.",
+  "apartado": "Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "refs": [
+   {
+    "t": 26,
+    "art": "47",
+    "f": "oficial.txt"
+   },
+   {
+    "t": 26,
+    "art": "47",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-770",
+  "par": "49-2",
+  "pz": "a-47"
+ },
+ {
+  "lote": "s26c.js",
+  "i": 493,
+  "v": "v54",
+  "t": 26,
+  "pregunta": "Ley Orgánica del Régimen Disciplinario de la Guardia Civil. Según establece la presente norma, qué infracción comete el Guardia Civil que diere, al inicio o durante la prestación del servicio, una tasa de alcohol en aire espirado de 0,12 miligramo por litro:",
+  "opciones": [
+   "Infracción grave.",
+   "Infracción leve.",
+   "Infracción muy grave.",
+   "No comete infracción."
+  ],
+  "correcta": 3,
+  "lila": "Art. 8 · Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "rojo": "27. La superación, al inicio o durante la prestación del servicio, de una tasa de alcohol en sangre superior a 0,3 gramos por litro o de alcohol en aire espirado superior a 0,15 miligramos por litro.",
+  "exp": "La falta grave exige más de 0,15 mg/l en aire espirado; con 0,12 mg/l no se comete infracción.",
+  "apartado": "Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "8",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-771",
+  "par": "79-31",
+  "pz": "b-8"
+ },
+ {
+  "lote": "s26c.js",
+  "i": 494,
+  "v": "v54",
+  "t": 26,
+  "pregunta": "Ley Orgánica del Régimen Disciplinario de la Guardia Civil. Desde el acuerdo de inicio, ¿dentro de qué plazo deberá completarse la tramitación del procedimiento por faltas leves?:",
+  "opciones": [
+   "Dentro de un mes.",
+   "Dentro de dos meses.",
+   "Dentro de tres meses.",
+   "Dentro de seis meses."
+  ],
+  "correcta": 1,
+  "lila": "Art. 50 · Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "rojo": "6. La tramitación del procedimiento deberá completarse dentro del plazo de dos meses desde el acuerdo de inicio.",
+  "exp": "El procedimiento por faltas leves se completa en dos meses desde el acuerdo de inicio.",
+  "apartado": "Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "50",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-772",
+  "par": "121-7",
+  "pz": "b-50"
+ },
+ {
+  "lote": "s26c.js",
+  "i": 495,
+  "v": "v54",
+  "t": 26,
+  "pregunta": "Ley de Régimen del Personal de la Guardia Civil. ¿Qué incentiva el régimen de ascensos de la Guardia Civil?:",
+  "opciones": [
+   "La expectativa de recursos humanos de la Guardia Civil.",
+   "La preparación y dedicación profesional de los Guardias Civiles.",
+   "El rendimiento laboral de los Guardias Civiles.",
+   "El mérito y la capacidad profesional de los Guardias Civiles."
+  ],
+  "correcta": 1,
+  "lila": "Art. 62 · Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "rojo": "1. El régimen de ascensos tiene como finalidad asegurar que la Guardia Civil disponga, en los distintos empleos, de los profesionales con las competencias y experiencia adecuadas, para conseguir su máxima efectividad, proporcionando oportunidades de ascenso y expectativas de progreso profesional a sus miembros. Debe potenciar el mérito y la capacidad e incentivar la preparación y dedicación profesional de los guardias civiles.",
+  "exp": "El régimen de ascensos debe potenciar el mérito y la capacidad e incentivar la preparación y dedicación profesional.",
+  "apartado": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "62",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-773",
+  "par": "232-1"
+ },
+ {
+  "lote": "s26c.js",
+  "i": 497,
+  "v": "v54",
+  "t": 26,
+  "pregunta": "Protocolo de actuación frente al acoso laboral cn la Guardia Civil. Eminentemente, ¿qué enfoque tiene cl Protocolo objeto de la pregunta?:",
+  "opciones": [
+   "Informativo.",
+   "Preventivo.",
+   "Sancionador.",
+   "Disuasivo."
+  ],
+  "correcta": 1,
+  "lila": "Protocolo de actuación frente al acoso laboral en la Guardia Civil",
+  "rojo": "El presente Protocolo tiene un enfoque eminentemente preventivo orientado a evitar que se produzcan en el seno de la Guardia Civil este tipo de comportamientos rechazables e intolerables.",
+  "exp": "El Protocolo tiene un enfoque eminentemente preventivo.",
+  "apartado": "Protocolo de actuación frente al acoso laboral en la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "",
+    "f": "mio"
+   }
+  ],
+  "id": "26-774",
+  "par": "324-0",
+  "pz": "e-6"
+ },
+ {
+  "lote": "s26c.js",
+  "i": 503,
+  "v": "v55",
+  "t": 26,
+  "pregunta": "Protocolo de actuación frente al acoso laboral en la Guardia Civil. ¿A qué orden de actuación corresponden las acciones de formación continua para mandos intermedios y superiores?:",
+  "opciones": [
+   "A la prevención primaria.",
+   "A la prevención secundaria.",
+   "A la prevención terciaria.",
+   "A la prevención cuaternaria."
+  ],
+  "correcta": 0,
+  "lila": "Protocolo de actuación frente al acoso laboral en la Guardia Civil",
+  "rojo": "Prevención primaria. Por parte de la Jefatura de Asistencia al Personal, y especialmente por sus Servicios de Psicología, Prevención y Asistencia Sanitaria, se realizarán acciones de formación continua para mandos intermedios y superiores, mediante seminarios, cursos o talleres sobre habilidades directivas, con estrategias que permitan: Mejorar la calidad del clima organizacional. Identificar factores que puedan generar reclamaciones por acoso y canalizar adecuadamente las posibles quejas en esa materia. Fomentar la responsabilidad y la competencia de los mandos a la hora de abordar los conflictos. Promover la sensibilización, información y prevención en materia de actos explícitamente hostiles y ofensivos dirigidos de manera repetida contra cualquier componente del Cuerpo en su lugar de trabajo.",
+  "exp": "Las acciones de formación continua para mandos intermedios y superiores pertenecen a la prevención primaria.",
+  "apartado": "Protocolo de actuación frente al acoso laboral en la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "",
+    "f": "mio"
+   }
+  ],
+  "id": "26-775",
+  "par": "363-1",
+  "pz": "g-7"
+ },
+ {
+  "lote": "s26c.js",
+  "i": 504,
+  "v": "v55",
+  "t": 26,
+  "pregunta": "Orden por la que se declaran de aplicación a la Guardia Civil diversas normas del ordenamiento militar sobre mando disciplina y régimen interior. El Real Decreto por el que se aprueban las Reales Ordenanzas para las Fuerzas Armadas, declare de aplicación a la Guardia Civil las mismas, ¿en qué casos?:",
+  "opciones": [
+   "En todo caso.",
+   "Con carácter general, excepto cuando contradigan o se opongan a lo previsto en su legislación específica.",
+   "En los casos de la vigencia del estado de sitio.",
+   "Con carácter general, cuando pasen a formar parte en Unidades Militares."
+  ],
+  "correcta": 2,
+  "lila": "Orden PRE/1983/2012, de 14 de septiembre, por la que se declaran de aplicación a la Guardia Civil diversas",
+  "rojo": "La disposición adicional única del Real Decreto 96/2009, de 6 de febrero, determina, asimismo, que los capítulos I, II, III y V del título IV de las Reales Ordenanzas sólo serán de aplicación a los miembros de la Guardia Civil en tiempo de conflicto bélico, durante la vigencia del estado de sitio, en cumplimiento de misiones de carácter militar o cuando se integren en unidades militares. A este respecto, el desarrollo de misiones de carácter militar por parte de los miembros de la Guardia Civil se lleva a cabo de conformidad con lo establecido en Real Decreto 1438/2010, de 5 de noviembre, sobre misiones de carácter militar que pueden encomendarse a la Guardia Civil.",
+  "exp": "Las Reales Ordenanzas solo se aplican a la Guardia Civil en conflicto bélico, estado de sitio, misiones militares o integración en unidades militares.",
+  "apartado": "Orden PRE/1983/2012, de 14 de septiembre, por la que se declaran de aplicación a la Guardia Civil diversas",
+  "refs": [
+   {
+    "t": 26,
+    "art": null,
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-776",
+  "par": "306-4",
+  "pz": "d-pre"
+ },
+ {
+  "lote": "s26c.js",
+  "i": 505,
+  "v": "v55",
+  "t": 26,
+  "pregunta": "Ley de Régimen del Personal de la Guardia Civil. ¿Quién aprobará las normas generales de régimen interior de los centros docentes de la Guardia Civil?:",
+  "opciones": [
+   "El Director General de la Guardia Civil.",
+   "El Subdirector General de Personal.",
+   "El General Jefe de la Jefatura de Enseñanza, a propuesta del Director del Centro de Enseñanza.",
+   "Los Ministros de Defensa y del Interior, conjuntamente, a propuesta del Director General de la Guardia Civil."
+  ],
+  "correcta": 0,
+  "lila": "Art. 42 · Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "rojo": "4. Las normas generales de régimen interior de los centros docentes de la Guardia Civil serán aprobadas por el Director General de la Guardia Civil.",
+  "exp": "Las normas generales de régimen interior de los centros docentes las aprueba el Director General de la Guardia Civil.",
+  "apartado": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "42",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-777",
+  "par": "212-8",
+  "pz": "a-42"
+ }
+]

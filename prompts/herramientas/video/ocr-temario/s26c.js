@@ -1,0 +1,20 @@
+const PREV = 'Prevención primaria. Por parte de la Jefatura de Asistencia al Personal, y especialmente por sus Servicios de Psicología, Prevención y Asistencia Sanitaria, se realizarán acciones de formación continua para mandos intermedios y superiores, mediante seminarios, cursos o talleres sobre habilidades directivas, con estrategias que permitan: Mejorar la calidad del clima organizacional. Identificar factores que puedan generar reclamaciones por acoso y canalizar adecuadamente las posibles quejas en esa materia. Fomentar la responsabilidad y la competencia de los mandos a la hora de abordar los conflictos. Promover la sensibilización, información y prevención en materia de actos explícitamente hostiles y ofensivos dirigidos de manera repetida contra cualquier componente del Cuerpo en su lugar de trabajo.';
+module.exports = { d: [
+[326, 'B', '26:1224+26:1225+26:1226+26:1227+26:1228', 'El historial contiene hoja de servicios, colección de informes personales, expediente académico y expediente de aptitud psicofísica; «informes profesionales» altera el texto.'],
+[328, 'D', 'L:7.5.- Comunicaciones infundadas o falsas. En el caso de que tras la valoración de los hechos resulte que la comunicación emitida que supuso el inicio de las actuaciones se efectuó de forma maliciosa, que se aportaron datos alejados radicalmente de la verdad o que existía ánimo de perjudicar a la otra parte, el Jefe de la Zona o unidad similar podrá incoar o, en su caso, proponer expediente disciplinario a quien resulte responsable.', 'Si la comunicación fue maliciosa o infundada, el Jefe de la Zona o unidad similar puede incoar o proponer expediente disciplinario.'],
+[339, 'B', '26:1272', 'Los principios son objetividad, igualdad de oportunidades, mérito y capacidad; «oportunidad» solo no es el principio.'],
+[340, 'B', '26:960', 'Los oficiales desarrollan acciones directivas de mando, coordinación, inspección y gestión de los servicios y de los recursos.'],
+[341, 'B', '26:556', 'Los Oficiales Jefes de Sección pueden imponer, entre otras, la reprensión y la pérdida de un día de haberes.'],
+[342, 'D', '26:383+26:387', 'Dictar órdenes a los ciudadanos no relacionadas con el servicio es falta grave; el acoso reiterado y los secretos oficiales son muy graves y la incomparecencia es leve.'],
+[343, 'C', '26:163', 'Solo no pueden asociarse los alumnos que no ostenten ya la condición de Guardia Civil; la opción omite esa precisión.'],
+[344, 'D', '26:59', 'En asuntos de servicio la libertad de expresión se sujeta a los límites de la disciplina, la neutralidad política y sindical y el deber de reserva; son correctas todas.'],
+[491, 'D', '26~Los miembros de la Guardia Civil están sujetos a la legislación general sobre secretos oficiales', 'La opción D altera el texto sobre el deber de secreto, por eso es la incorrecta.'],
+[492, 'C', '26:184+26:185', 'La autorización de reuniones debe solicitarse por escrito con una antelación mínima de setenta y dos horas.'],
+[493, 'D', '26:412', 'La falta grave exige más de 0,15 mg/l en aire espirado; con 0,12 mg/l no se comete infracción.'],
+[494, 'B', '26:638', 'El procedimiento por faltas leves se completa en dos meses desde el acuerdo de inicio.'],
+[495, 'B', '26:1271', 'El régimen de ascensos debe potenciar el mérito y la capacidad e incentivar la preparación y dedicación profesional.'],
+[497, 'B', 'L:El presente Protocolo tiene un enfoque eminentemente preventivo orientado a evitar que se produzcan en el seno de la Guardia Civil este tipo de comportamientos rechazables e intolerables.', 'El Protocolo tiene un enfoque eminentemente preventivo.'],
+[503, 'A', 'L:' + PREV, 'Las acciones de formación continua para mandos intermedios y superiores pertenecen a la prevención primaria.'],
+[504, 'C', '26:1734', 'Las Reales Ordenanzas solo se aplican a la Guardia Civil en conflicto bélico, estado de sitio, misiones militares o integración en unidades militares.'],
+[505, 'A', '26:1153', 'Las normas generales de régimen interior de los centros docentes las aprueba el Director General de la Guardia Civil.'],
+] };

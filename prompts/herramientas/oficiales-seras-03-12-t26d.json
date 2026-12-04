@@ -1,0 +1,498 @@
+[
+ {
+  "lote": "s26d.js",
+  "i": 506,
+  "v": "v55",
+  "t": 26,
+  "pregunta": "Ley de Régimen del Personal de la Guardia Civil. ¿Quién desarrolla las directrices generales de promoción y acenso de los guardias civiles?:",
+  "opciones": [
+   "El Consejo de Ministros.",
+   "El Ministerio del Interior.",
+   "El Ministerio de Defensa.",
+   "El Director General de la Guardia Civil."
+  ],
+  "correcta": 0,
+  "lila": "Art. 8 · Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "rojo": "Art. 8. Al Consejo de Ministros, como órgano colegiado del Gobierno, le corresponde: a) Fijar periódicamente las plantillas reglamentarias para los distintos empleos y escalas. b) Aprobar las provisiones de plazas mediante las correspondientes ofertas de empleo. c) Desarrollar las directrices generales de promoción y ascenso de los guardias civiles. d) Ejercer las demás competencias que se le atribuyen en esta Ley y en el resto del ordenamiento jurídico. Al Consejo de Ministros, como órgano colegiado del Gobierno, le corresponde: a) Fijar periódicamente las plantillas reglamentarias para los distintos empleos y escalas. b) Aprobar las provisiones de plazas mediante las correspondientes ofertas de empleo. c) Desarrollar las directrices generales de promoción y ascenso de los guardias civiles. d) Ejercer las demás competencias que se le atribuyen en esta Ley y en el resto del ordenamiento jurídico.",
+  "exp": "Corresponde al Consejo de Ministros desarrollar las directrices generales de promoción y ascenso de los guardias civiles.",
+  "apartado": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "8",
+    "f": "oficial.txt"
+   },
+   {
+    "t": 26,
+    "art": "8",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-778",
+  "par": "178-0",
+  "pz": "c-8"
+ },
+ {
+  "lote": "s26d.js",
+  "i": 507,
+  "v": "v55",
+  "t": 26,
+  "pregunta": "Ley Orgánica del Régimen Disciplinario de la Guardia Civil. Procedimiento sancionador. ¿Qué derechos NO comprende el procedimiento disciplinario?:",
+  "opciones": [
+   "El de información.",
+   "El de tipicidad.",
+   "El de defensa.",
+   "El de audiencia."
+  ],
+  "correcta": 1,
+  "lila": "Art. 38 · Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "rojo": "imparcialidad, celeridad, eficacia, publicidad, contradicción, irretroactividad, tipicidad, responsabilidad, proporcionalidad, individualización de las sanciones y culpabilidad, y comprenderá esencialmente los derechos a la presunción de inocencia, información, defensa y audiencia.",
+  "exp": "La tipicidad es un principio del procedimiento sancionador, no uno de los derechos (información, defensa, audiencia).",
+  "apartado": "Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "38",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-779",
+  "par": "109-1",
+  "pz": "b-38"
+ },
+ {
+  "lote": "s26d.js",
+  "i": 509,
+  "v": "v55",
+  "t": 26,
+  "pregunta": "Ley Orgánica reguladora de los Derechos y Deberes de los miembros de la Guardia Civil. ¿A qué tendrán derecho las asociaciones profesionales legalmente constituidas?:",
+  "opciones": [
+   "A realizar propuestas relacionadas con sus fines a las autoridades competentes.",
+   "A formular quejas a las autoridades competentes.",
+   "A elevar informes a las autoridades competentes.",
+   "A ser informados en el proceso de elaboración de proyectos normativos."
+  ],
+  "correcta": 0,
+  "lila": "Art. 38 · Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "rojo": "1. Las asociaciones profesionales legalmente constituidas tendrán derecho a realizar propuestas y dirigir peticiones relacionadas con sus fines a las autoridades competentes en los términos que reglamentariamente se determinen.",
+  "exp": "Las asociaciones profesionales tienen derecho a realizar propuestas y dirigir peticiones relacionadas con sus fines a las autoridades competentes.",
+  "apartado": "Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "refs": [
+   {
+    "t": 26,
+    "art": "38",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-780",
+  "par": "40-1",
+  "pz": "a-38"
+ },
+ {
+  "lote": "s26d.js",
+  "i": 661,
+  "v": "v55",
+  "t": 26,
+  "pregunta": "Ley Orgánica reguladora de los Derechos y Deberes de los miembros de la Guardia Civil. Los miembros de la Guardia Civil tienen garantizados los derechos a la intimidad, a la inviolabilidad del domicilio y al secreto de las comunicaciones, en los términos establecidos en la Constitución y en el resto del ordenamiento jurídico. A estos efectos, ¿qué se considerará el pabellón que tuviera asignado el Guardia Civil en su unidad?:",
+  "opciones": [
+   "Su domicilio.",
+   "Su domicilio habitual.",
+   "Su residencia.",
+   "Su residencia habitual."
+  ],
+  "correcta": 1,
+  "lila": "Art. 5 · Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "rojo": "Art. 5. 1. Los miembros de la Guardia Civil tienen garantizados los derechos a la intimidad, a la inviolabilidad del domicilio y al secreto de las comunicaciones, en los términos establecidos en la Constitución y en el resto del ordenamiento jurídico. A estos efectos el pabellón que tuviera asignado el Guardia Civil en su unidad se considerará domicilio habitual.",
+  "exp": "El pabellón asignado al Guardia Civil en su unidad se considera domicilio habitual.",
+  "apartado": "Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "refs": [
+   {
+    "t": 26,
+    "art": "5",
+    "f": "oficial.txt"
+   },
+   {
+    "t": 26,
+    "art": "5",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-781",
+  "par": "7-2",
+  "pz": "a-5"
+ },
+ {
+  "lote": "s26d.js",
+  "i": 662,
+  "v": "v55",
+  "t": 26,
+  "pregunta": "Ley Orgánica reguladora de los Derechos y Deberes de los miembros de la Guardia Civil. Señale la opción CORRECTA:",
+  "opciones": [
+   "Los miembros de la Guardia Civil sólo podrán afiliarse a asociaciones profesionales formadas exclusivamente por miembros del propio Cuerpo.",
+   "Las asociaciones profesionales de Guardias Civiles no podrán agruparse con otras que, a su vez, no estén integradas exclusivamente por miembros del referido Cuerpo.",
+   "Las asociaciones profesionales de Guardias Civiles podrán formar parte de organizaciones internacionales de su mismo carácter.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 39 · Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "rojo": "Art. 39. 2. Los miembros del Cuerpo de la Guardia Civil sólo podrán afiliarse a asociaciones profesionales formadas exclusivamente por miembros del propio Cuerpo. Dichas asociaciones no podrán agruparse con otras que, a su vez, no estén integradas exclusivamente por miembros del referido Cuerpo. No obstante, podrán formar parte de organizaciones internacionales de su mismo carácter.",
+  "exp": "Solo pueden afiliarse a asociaciones formadas por miembros del Cuerpo, que no pueden agruparse con otras y sí formar parte de organizaciones internacionales; son correctas todas.",
+  "apartado": "Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "refs": [
+   {
+    "t": 26,
+    "art": "39",
+    "f": "oficial.txt"
+   },
+   {
+    "t": 26,
+    "art": "39",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-782",
+  "par": "41-3",
+  "pz": "a-39"
+ },
+ {
+  "lote": "s26d.js",
+  "i": 663,
+  "v": "v55",
+  "t": 26,
+  "pregunta": "Ley Orgánica del Régimen Disciplinario de la Guardia Civil. ¿Qué infracción comete el Guardia Civil que tuviere drogas tóxicas, estupefacientes o sustancias psicotrópicas, durante la prestación del servicio?:",
+  "opciones": [
+   "Infracción leve.",
+   "Infracción grave.",
+   "Infracción muy grave.",
+   "La conducta descrita en el enunciado no perfecciona ninguna infracción a la presente ley."
+  ],
+  "correcta": 1,
+  "lila": "Art. 8 · Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "rojo": "28. La tenencia de drogas tóxicas, estupefacientes, sustancias psicotrópicas o similares, excepto que esa tenencia se derive de actuaciones propias del servicio.",
+  "exp": "La tenencia de drogas tóxicas, salvo la derivada del servicio, es falta grave.",
+  "apartado": "Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "8",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-783",
+  "par": "79-31",
+  "pz": "b-8"
+ },
+ {
+  "lote": "s26d.js",
+  "i": 664,
+  "v": "v55",
+  "t": 26,
+  "pregunta": "Ley Orgánica del Régimen Disciplinario de la Guardia Civil. Procedimiento disciplinario. Disposiciones generales. ¿Respetando qué principio Se llevarán a Cabo las pruebas que Se practiquen durante la tramitación del expediente?:",
+  "opciones": [
+   "El de audiencia.",
+   "El de defensa.",
+   "El de inmediatez.",
+   "El de información."
+  ],
+  "correcta": 2,
+  "lila": "Art. 46 · Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "rojo": "4. Las pruebas que se practiquen durante la tramitación del expediente, se llevarán a cabo, en todo caso, respetando el principio de inmediatez y el derecho del interesado de asistir a las mismas.",
+  "exp": "Las pruebas del procedimiento disciplinario respetan el principio de inmediatez.",
+  "apartado": "Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "46",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-784",
+  "par": "117-4",
+  "pz": "b-46"
+ },
+ {
+  "lote": "s26d.js",
+  "i": 665,
+  "v": "v55",
+  "t": 26,
+  "pregunta": "Ley de Régimen del Personal de la Guardia Civil. Señale cuál NO es una finalidad de los planes de estudios correspondientes a la enseñanza de formación:",
+  "opciones": [
+   "Promover los valores y código de conducta de la Guardia Civil.",
+   "Garantizar la formación integral y el pleno desarrollo de la personalidad.",
+   "Integrar los relaciones de disciplina militar con las propias entre profesores y alumnos.",
+   "Proporcionar lo formación requerida para el ejercicio profesional en cada escala."
+  ],
+  "correcta": 2,
+  "lila": "Art. 44 y Art. 42 · Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "rojo": "Art. 44. Los planes de estudios correspondientes a la enseñanza de formación se ajustarán a las siguientes finalidades: a) Conocer y asumir los principios y valores constitucionales, contemplando la pluralidad cultural de España, y el respeto a la igualdad de derechos fundamentales y libertades públicas y, en particular, el principio de igualdad de trato y no discriminación por razón de sexo, origen racial o étnico, religión o ideología, orientación o identidad sexual, edad, discapacidad, o cualquier otra condición o circunstancia personal o social y el principio de igualdad de oportunidades entre mujeres y hombres. b) Promover los valores y código de conducta de la Guardia Civil. c) Garantizar la formación integral y el pleno desarrollo de la personalidad. d) Proporcionar la formación requerida para el ejercicio profesional en cada escala. e) Facilitar, en su caso, la obtención de títulos del Sistema Educativo Español.<br>Art. 42. 1. La regulación del régimen interior de los centros docentes tendrá los siguientes objetivos: a) Facilitar el desarrollo de los planes de estudios de tal forma que estos se ajusten a las finalidades señaladas en el artículo 44. b) Combinar la adaptación del alumno a las características propias de la Guardia Civil, derivadas de su pertenencia a las Fuerzas y Cuerpos de Seguridad y de su naturaleza militar, con su adecuada integración en la sociedad. c) Contribuir a la formación integral del alumno, así como al conocimiento y ejercicio de sus derechos y deberes y fomentar su propia iniciativa. d) Integrar las relaciones de disciplina militar con las propias entre profesores y alumnos que se derivan del proceso de formación.",
+  "exp": "Integrar las relaciones de disciplina militar es un objetivo del régimen interior de los centros, no una finalidad de los planes de estudios.",
+  "apartado": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "44",
+    "f": "oficial.txt"
+   },
+   {
+    "t": 26,
+    "art": "42",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-785",
+  "par": "214-1",
+  "pz": "c-44"
+ },
+ {
+  "lote": "s26d.js",
+  "i": 673,
+  "v": "v56",
+  "t": 26,
+  "pregunta": "Ley de Régimen del Personal de la Guardia Civil. ¿Quién es Competente para la concesión del ascenso al empleo de Coronel?:",
+  "opciones": [
+   "El Consejo de Ministros.",
+   "El Ministro del Interior.",
+   "El Ministro de Defensa.",
+   "El Director General de la Guardia Civil."
+  ],
+  "correcta": 2,
+  "lila": "Art. 73 · Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "rojo": "2. La concesión del ascenso al empleo de Coronel, a Suboficial mayor y a Cabo mayor es competencia del Ministro de Defensa, a propuesta del Director General de la Guardia Civil, de acuerdo con lo previsto en el artículo 67.",
+  "exp": "El ascenso a Coronel lo concede el Ministro de Defensa a propuesta del Director General.",
+  "apartado": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "73",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-786",
+  "par": "243-2",
+  "pz": "c-73"
+ },
+ {
+  "lote": "s26d.js",
+  "i": 674,
+  "v": "v56",
+  "t": 26,
+  "pregunta": "Ley de Régimen del Personal de la Guardia Civil. ¿Quién aprueba las Convocatorias que regulan los procesos selectivos de ingreso en los Centros de formación de la Guardia Civil para la incorporación a la escala de Oficiales de la Guardia Civil?:",
+  "opciones": [
+   "El Ministro del Interior.",
+   "Conjuntamente, el Ministro de Defensa y el del Interior.",
+   "El Gobierno, reglamentariamente.",
+   "El Director General de la Guardia Civil."
+  ],
+  "correcta": 3,
+  "lila": "Art. 12 · Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "rojo": "Respecto a la política de personal y enseñanza del Cuerpo de la Guardia Civil, corresponde al Director General de la Guardia Civil: a) Asesorar e informar a los Ministros de Defensa y del Interior, con carácter ordinario a través del Subsecretario de Defensa y del Secretario de Estado de Seguridad, en el ámbito de sus respectivas competencias, sobre la ejecución de la política de personal y enseñanza. b) Asesorar al Secretario de Estado de Seguridad y al Subsecretario de Defensa, en el ámbito de sus competencias, en la preparación, propuesta y desarrollo de la política de personal y enseñanza, de acuerdo con las directrices emanadas de los Ministros de Defensa y del Interior. c) Planear y dirigir la instrucción y adiestramiento y desarrollar las funciones relacionadas con la enseñanza y promoción profesional, en el marco de la política de personal y enseñanza que se defina, de conformidad con lo establecido en este título. d) Definir los perfiles correspondientes al ejercicio profesional de los guardias civiles a los que debe atender la enseñanza. e) Velar por la moral, motivación, disciplina y bienestar de su personal. f) Aprobar las convocatorias que regulan los procesos selectivos de ingreso en los centros docentes de formación de la Guardia Civil para la incorporación a las distintas escalas del Cuerpo, con el informe favorable de la Dirección General de la Función Pública. g) Disponer la baja de quienes cursen enseñanzas en un centro de formación de la Guardia Civil, a excepción del supuesto recogido en el artículo 48.1.e). h) Decidir, proponer o informar, según proceda de acuerdo con lo previsto en esta Ley, en relación con los aspectos básicos que configuran la carrera profesional del personal del Cuerpo.",
+  "exp": "El Director General aprueba las convocatorias de ingreso en los centros docentes de formación.",
+  "apartado": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "12",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-787",
+  "par": "182-7",
+  "pz": "c-12"
+ },
+ {
+  "lote": "s26d.js",
+  "i": 676,
+  "v": "v56",
+  "t": 26,
+  "pregunta": "Ley Orgánica del Régimen Disciplinario de la Guardia Civil. ¿Ante quién podrán ser recurridas en alzada las resoluciones sancionadoras acordadas por los Comandantes de Puesto Principal respecto de las faltas leves impuestas por los",
+  "opciones": [
+   "Ante el Jefe de la Compañía de la Guardia Civil de que directamente dependan.",
+   "Ante el Jefe de la Comandancia de la Guardia Civil de que directamente dependan.",
+   "Ante los Generales Jefes de Unidad, Centro u Organismo de la Guardia Civil de que directamente dependan.",
+   "Ante el Director General de la Guardia Civil."
+  ],
+  "correcta": 2,
+  "lila": "Art. 74 · Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "rojo": "1. Podrán ser recurridas en alzada ante el Ministro de Defensa las resoluciones sancionadoras acordadas por el Director General de la Policía y de la Guardia Civil; ante éste, las adoptadas por los Oficiales Generales, cualquiera que fuere su jerarquía; ante los Generales Jefes de Unidad, Centro u Organismo de la Guardia Civil del que directamente dependan, las dictadas por las autoridades y mandos subordinados a los mismos a los que la presente Ley atribuya competencia sancionadora por falta leve.",
+  "exp": "Las resoluciones de mandos subordinados por falta leve se recurren en alzada ante los Generales Jefes de Unidad, Centro u Organismo de que dependan.",
+  "apartado": "Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "74",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-788",
+  "par": "145-1",
+  "pz": "b-74"
+ },
+ {
+  "lote": "s26d.js",
+  "i": 677,
+  "v": "v56",
+  "t": 26,
+  "pregunta": "Ley Orgánica del Régimen Disciplinario de la Guardia Civil. ¿Con qué se sancionará al que encubriere una falta leve?:",
+  "opciones": [
+   "Con reprensión o pérdida de uno a cuatro días de haberes con suspensión de funciones.",
+   "Con reprensión.",
+   "Con reprensión o pérdida de uno a dos días de haberes con suspensión de funciones.",
+   "La conducta descrita en el enunciado no constituye falta disciplinario a la presente ley."
+  ],
+  "correcta": 1,
+  "lila": "Art. 9 · Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "rojo": "21. El encubrimiento de la comisión de una falta grave o leve, sancionándose, en este último caso con la sanción de reprensión.",
+  "exp": "El encubrimiento de una falta leve se sanciona con reprensión.",
+  "apartado": "Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "9",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-789",
+  "par": "80-22",
+  "pz": "b-9"
+ },
+ {
+  "lote": "s26d.js",
+  "i": 678,
+  "v": "v56",
+  "t": 26,
+  "pregunta": "Ley Orgánica reguladora de los Derechos y Deberes de los miembros de la Guardia Civil. Elección a miembros del Consejo. Señale la opción CORRECTA:",
+  "opciones": [
+   "Serán elegibles los Guardias Civiles en situación de servicio activo o reserva. Serán electores los que estuvieren en situación de servicio activo en la correspondiente Escala.",
+   "Podrán presentar candidatos tanto los agrupaciones de electores como las asociaciones profesionales legalmente constituidas, siempre que la asociación esté formada, al menos, por el 10% de los efectivos incluidos en el censo electoral de 10 Escala a la que se presente la candidatura.",
+   "Mediante el sistema de representación proporcional se atribuirá a cada lista el número de puestos que le correcpondan, de conformidad con el cociente que resulte de dividir el número de votos válidos por el de puestos a cubrir. Los puestos sobrantes, en su caso, se atribuirán a las listas, en orden creciente, según el resto de votos de cada una de ellas.",
+   "La duración del mandato de los representantes será de cuatro años, pudiendo ser reelegidos en sucesivos procesos electorales. Si en ese tiempo pasaran a situación administrativa diferente del servicio activo, perderán la condición de representantes."
+  ],
+  "correcta": 3,
+  "lila": "Art. 56 · Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "rojo": "8. La duración del mandato de los representantes será de cuatro años, pudiendo ser reelegidos en sucesivos procesos electorales. Si en ese tiempo pasaran a situación administrativa diferente del servicio activo, perderán la condición de representantes.",
+  "exp": "El mandato de los representantes dura cuatro años, con posible reelección.",
+  "apartado": "Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "refs": [
+   {
+    "t": 26,
+    "art": "56",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-790",
+  "par": "58-9",
+  "pz": "a-56"
+ },
+ {
+  "lote": "s26d.js",
+  "i": 679,
+  "v": "v56",
+  "t": 26,
+  "pregunta": "Ley Orgánica reguladora de los Derechos y Deberes de los miembros de la Guardia Civil. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Los miembros de la Guardia Civil tienen el deber de respetar la Constitución y el resto del ordenamiento jurídico, así como el de proteger el libre ejercicio de los derechos y libertades y garantizar la seguridad ciudadana.",
+   "Los miembros de la Guardia Civil deberán adecuar su actuación profesional a los principios de jerarquía, disciplina y subordinación.",
+   "En ningún caso la obediencia debida podrá amparar el cumplimiento de órdenes que entrañen la ejecución de actos que constituyan delito o sean contrarios a la Constitución o a las Leyes.",
+   "Los miembros de la Guardia Civil están obligados a observar estrictamente las normas sobre el uso legítimo de lo fuerza, debiendo tener siempre presente el respeto a la vida y a la integridad físico y moral de la persona."
+  ],
+  "correcta": 2,
+  "lila": "Art. 16 · Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "rojo": "Los miembros de la Guardia Civil deberán adecuar su actuación profesional a los principios de jerarquía, disciplina y subordinación. En ningún caso la obediencia debida podrá amparar el cumplimiento de órdenes que entrañen la ejecución de actos que manifiestamente constituyan delito o sean contrarios a la Constitución o a las Leyes.",
+  "exp": "La obediencia debida no ampara órdenes que «manifiestamente» constituyan delito o sean contrarias a la Constitución o a las Leyes; la opción omite esa palabra.",
+  "apartado": "Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "refs": [
+   {
+    "t": 26,
+    "art": "16",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-791",
+  "par": "18-1",
+  "pz": "a-16"
+ },
+ {
+  "lote": "s26d.js",
+  "i": 839,
+  "v": "v56",
+  "t": 26,
+  "pregunta": "Ley Orgánica del Régimen Disciplinario de la Guardia Civil. ¿Qué tipo de recurso podrá interponerse contra las resoluciones de las autoridades y mandos a los que la presente Ley atribuyan competencia sancionadora?:",
+  "opciones": [
+   "Recurso de alzada.",
+   "Recurso contencioso-disciplinario militar ordinario.",
+   "Recurso de reposición o de alzada.",
+   "Recurso contencioso:disciplinario militar preferente y sumario."
+  ],
+  "correcta": 3,
+  "lila": "Art. 78 · Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "rojo": "2. El recurso contencioso-disciplinario militar preferente y sumario podrá interponerse contra las resoluciones de las autoridades y mandos a los que la presente Ley atribuye competencia sancionadora, en los términos que se establece en la legislación procesal militar. Disposición adicional primera. Normas de aplicación supletoria.",
+  "exp": "Contra las resoluciones sancionadoras cabe el recurso contencioso-disciplinario militar preferente y sumario.",
+  "apartado": "Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "78",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-792",
+  "par": "149-2",
+  "pz": "b-78"
+ },
+ {
+  "lote": "s26d.js",
+  "i": 840,
+  "v": "v56",
+  "t": 26,
+  "pregunta": "Ley de Régimen del Personal de la Guardia Civil. ¿Mediante qué acción se aplican los medios puestos a disposición para alcanzar los objetivos de la forma más eficiente?:",
+  "opciones": [
+   "Mediante la acción directiva.",
+   "Mediante la acción de mando.",
+   "Mediante acciones de gestión.",
+   "Mediante acciones ejecutivas."
+  ],
+  "correcta": 2,
+  "lila": "Art. 15 · Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "rojo": "2. La acción directiva se ejerce mediante la definición de objetivos y la determinación de los medios para conseguirlos, estableciendo los planes correspondientes y controlando su ejecución. Mediante acciones de gestión se aplican los medios puestos a disposición para alcanzar los objetivos de la forma más eficiente. Por medio de acciones ejecutivas se ponen en práctica los planes establecidos actuando en cumplimiento de órdenes concretas o siguiendo procedimientos preestablecidos.",
+  "exp": "Mediante acciones de gestión se aplican los medios disponibles para alcanzar los objetivos de la forma más eficiente.",
+  "apartado": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "15",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-793",
+  "par": "185-2",
+  "pz": "c-15"
+ },
+ {
+  "lote": "s26d.js",
+  "i": 837,
+  "v": "v56",
+  "t": 26,
+  "pregunta": "Ley Orgánica reguladora de los Derechos y Deberes de los miembros de la Guardia Civil. De los deberes de los miembros de la Guardia Civil. Señale la opción CORRECTA:",
+  "opciones": [
+   "En los casos de declaración de los estados de alarma, excepción o sitio, o cuando así se disponga en caso de alteración de la seguridad ciudadana, emergencia grave, situación de urgente riesgo o calamidad pública, los Guardias Civiles se presentarán en su dependencia de destino o en la más próxima y se pondrán a disposición inmediata de las autoridades correspondientes.",
+   "Siempre que se asegure el adecuado cumplimiento de las obligaciones personales, podrá autorizarse, en los términos y condiciones que reglamentariamente se establezcan, la fijación del domicilio en un municipio distinto del de destino.",
+   "El Guardia Civil tendrá la obligación de solicitar autorización a su Jefe de Unidad para modificar su lugar de domicilio habitual o temporal, con objeto de facilitar su localización.",
+   "En todo caso, se deberán facilitar los medios de localización que permitan a todo Guardia Civil atender puntualmente sus obligaciones profesionales."
+  ],
+  "correcta": 3,
+  "lila": "Art. 21 · Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "rojo": "2. El Guardia Civil tendrá la obligación de comunicar en su unidad el lugar de su domicilio habitual o temporal con objeto de facilitar su localización. En todo caso, se deberán facilitar los medios de localización que permitan a todo Guardia Civil atender puntualmente sus obligaciones profesionales.",
+  "exp": "En todo caso deben facilitarse los medios de localización que permitan atender puntualmente las obligaciones profesionales.",
+  "apartado": "Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "refs": [
+   {
+    "t": 26,
+    "art": "21",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-794",
+  "par": "23-2",
+  "pz": "a-21"
+ }
+]
