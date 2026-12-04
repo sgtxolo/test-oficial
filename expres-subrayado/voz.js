@@ -93,10 +93,10 @@
   }
   /* a qué artículo pertenece cada párrafo («Art. 8.» o, en algunas leyes, «16.1.»); null si no lo dice */
   function marcas(ps) {
-    var PUNTO = new RegExp('^\\s*(?:\\(…\\)\\s*)?(\\d+' + SUF + ')\\.\\d+\\.'), txt = ps.map(function (x) { return x.textContent; });
+    var SELLO = '(?:(?:R\\d+|EXOF|EX|✱)\\s*)*', PUNTO = new RegExp('^\\s*' + SELLO + '(?:\\(…\\)\\s*)?(\\d+' + SUF + ')\\.\\d+\\.'), txt = ps.map(function (x) { return x.textContent; });
     var punteado = txt.filter(function (x) { return PUNTO.test(x); }).length >= 2;
     return txt.map(function (x) {
-      var m = x.match(ART1) || (punteado && (x.match(PUNTO) || x.match(new RegExp('^\\s*(\\d{2,}' + SUF + ')\\.\\s'))));
+      var m = x.match(ART1) || (punteado && (x.match(PUNTO) || x.match(new RegExp('^\\s*' + SELLO + '(?:\\(…\\)\\s*)?(\\d{2,}' + SUF + ')\\.\\s'))));
       return m ? norma_(m[1]) : null;
     });
   }
@@ -183,8 +183,13 @@
       oficiales = oficiales.concat(of); todas = todas.concat(respuestas(el, entero, false));
     });
     if (!leido) {
-      var cu = []; try { cu = (C[t] || {})[p.id] || []; } catch (e) {}
-      if (cu.length) {
+      var cu = [], oc = ((window.VOZ_T || {})[t] || {})[p.id];
+      try { cu = (C[t] || {})[p.id] || []; } catch (e) {}
+      if (oc) {
+        /* el Exprés no trae este artículo: se lee el texto reconocido de la propia foto de tu temario (voz-texto-tN.js) */
+        di('Te leo este artículo tal y como viene en tu temario.');
+        oc.split('\n').forEach(function (par) { var s = limpia(par); if (s.replace(/[^a-záéíóúñ0-9]/gi, '').length > 2) di(conPunto(enumera(apartados(s))), true); }); leido++;
+      } else if (cu.length) {
         di('De este artículo no tengo el texto en el Exprés, así que te leo su cuadro de esquema.');
         cu.forEach(function (x) { var d = document.createElement('div'); d.innerHTML = x.h; var s = textoDe(d, true); if (s) di(conPunto(s), true); });
       } else di('De este artículo todavía no tengo texto para narrar. Léelo en la imagen.');
@@ -233,8 +238,16 @@
   }
 
   /* ---------- panel ---------- */
+  /* texto reconocido de las fotos (voz-texto-tN.js): se carga al abrir el zoom de un tema y, al llegar, se rehace el guion */
+  var cargando = {};
+  function cargaTexto(t) {
+    var V = window.VOZ_T = window.VOZ_T || {}; if (V[t] || cargando[t]) return; cargando[t] = 1;
+    var s = document.createElement('script'), fin = function () { cargando[t] = 0; V[t] = V[t] || {}; clave = ''; if (!vis.classList.contains('oculto')) { if (prepara() && jugando) hablar(); else pinta(); } };
+    s.src = 'expres-subrayado/voz-texto-t' + t + '.js'; s.onload = fin; s.onerror = fin; document.head.appendChild(s);
+  }
   function prepara() {
     var p = D[tema].piezas.filter(function (x) { return x.id === vlista[vi]; })[0]; if (!p) return false;
+    cargaTexto(tema);
     var ent = !p.imgr; try { ent = entera(p) || !!st.vizEnt; } catch (e) {}
     var k = tema + '/' + p.id + '/' + (ent ? 'e' : 'r'); if (k === clave) return false;
     clave = k; items = guion(tema, p, ent && !!p.imgr); pos = 0; return true;
@@ -278,7 +291,7 @@
   var abierto = 0, estaba = false;
   ['click', 'dblclick'].forEach(function (ev) { window.addEventListener(ev, function (e) { if (estaba && Date.now() - abierto < 500 && vis.contains(e.target)) { e.stopPropagation(); e.preventDefault(); } }, true); });
   /* versión a la vista: si en internet hay una más nueva, se ofrece actualizar */
-  var VERSION = 961, nueva = 0;
+  var VERSION = 974, nueva = 0;
   function compruebaVersion() {
     if (location.protocol === 'file:' || !window.fetch) return;
     fetch('service-worker.js?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.text(); }).then(function (s) { var m = s.match(/oposicion-cache-v(\d+)/); if (m && +m[1] > VERSION) { nueva = +m[1]; pinta(); } }).catch(function () {});
