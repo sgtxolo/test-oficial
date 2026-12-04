@@ -10870,5 +10870,23 @@
   "ex": null,
   "fb": "Respuesta correcta: <b>D</b>. La serie r-q-s no sigue el orden alfabético (la q va antes que la r).",
   "fuente": "seras-psico-3-12_ps23_21"
+ },
+ {
+  "qid": "PSI1209",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1209.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. 10854 ÷ 3 = 3618; con la tabla, 3 = R, 6 = E, 1 = M y 8 = A: «Rema».",
+  "fuente": "seras-psico-3-12_ps24_02"
+ },
+ {
+  "qid": "PSI1210",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1210.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. 784 × 2 = 1.568 (está entre 470 y 1.794); no es múltiplo de 3, no tiene dos cifras iguales seguidas ni es menor que 100: queda 1.568.",
+  "fuente": "seras-psico-3-12_ps24_08"
  }
 ]
