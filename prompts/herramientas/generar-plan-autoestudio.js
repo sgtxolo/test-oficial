@@ -184,6 +184,24 @@ const out = viejo.slice(0, 4).map((o, i) => i < 2 ? Object.assign({}, o, {id: 't
 
 const iso = d => d.toISOString().slice(0, 10);
 const sumaDias = (f, n) => { const d = new Date(f + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return iso(d); };
+/* ---------- Curva del olvido (4/12/2026) ----------
+   Cada día de estudio desde REV_DESDE se añade un bloque de repaso espaciado de 1 tema: el que lleva más tiempo sin verse (mínimo REV_GAP días desde su último estudio o repaso),
+   salvo si su próxima vuelta ya cae en los siguientes REV_LOOK días de estudio. Así ningún tema pasa de unas 2-3 semanas sin tocarse. */
+const REV_DESDE = '2026-12-05', REV_GAP = 14, REV_LOOK = 6;
+const visto = {};   // tema -> fecha de la última vez que se estudió o repasó
+const bRev = (N, m) => [m || 25, 'Repaso espaciado (curva del olvido): ' + nom(N) + '. Es el tema que más tiempo llevas sin ver. 10 min recordando de memoria sus puntos clave, plazos y autoridades, y test de 15 preguntas (modo «Un tema»). Solo vuelves al resumen en lo fallado.'];
+function repasoDe(f, c, excl) {
+  const prox = new Set(); for (let i = sig; i < Math.min(cola.length, sig + REV_LOOK); i++) cola[i].tm.forEach(N => prox.add(N));
+  let mejor = null, mg = REV_GAP - 1;
+  for (let N = 1; N <= 27; N++) {
+    if (c.tm.includes(N) || prox.has(N) || !visto[N] || (excl && excl.includes(N))) continue;
+    const g = (new Date(f) - new Date(visto[N])) / 864e5;
+    if (g > mg) { mg = g; mejor = N; }
+  }
+  return mejor;
+}
+viejo.slice(0, 4).forEach(o => (o.tm || []).forEach(N => visto[N] = o.d));
+/* un tema sin fecha de estudio real no entra en el repaso espaciado hasta que su primera vuelta lo toque */
 let sig = 0, domN = 1, sabN = 0;   // sabN: 0 = sábado 14 nov 2026
 const conIng = (f, o) => { const ib = ingDiario(); o.ing = ib[2]; o.b = [...o.b, ib]; let ex = tot(o.b) - 240; for (let i = o.b.length - 2; ex > 0 && i >= 0; i--) { const q = Math.min(ex, o.b[i][0] - 10); if (q > 0) { o.b[i] = [o.b[i][0] - q, o.b[i][1]]; ex -= q; } } o.m = tot(o.b); return o; };
 for (let f = '2026-11-09'; f <= '2027-07-01'; f = sumaDias(f, 1)) {
@@ -208,7 +226,13 @@ for (let f = '2026-11-09'; f <= '2027-07-01'; f = sumaDias(f, 1)) {
     continue;
   }
   if (SIMS.includes(f)) { const o = dia(f, 'SIMULACRO', 'SIMULACRO', bSim, {sim: 1}); if (HITOS[f]) { o.h = HITOS[f][0]; o.ht = HITOS[f][1]; } out.push(o); continue; }
-  if (sig < cola.length) { const c = cola[sig++]; out.push(conIng(f, dia(f, c.k, c.t, c.b, {id: c.id, tm: c.tm, last: c.last}))); continue; }
+  if (sig < cola.length) { const c = cola[sig]; let bb = c.b;
+    const rv = f >= REV_DESDE ? repasoDe(f, c) : null;
+    if (rv) { bb = c.b.slice(); const ins = [bRev(rv, 20)]; visto[rv] = f;
+      const r2 = repasoDe(f, c, [rv]); if (r2 && (new Date(f) - new Date(visto[r2])) / 864e5 >= 21) { ins.push(bRev(r2, 15)); visto[r2] = f; }
+      bb.splice(bb.length - 1, 0, ...ins); }
+    sig++; c.tm.forEach(N => visto[N] = f);
+    out.push(conIng(f, dia(f, c.k, c.t, bb, {id: c.id, tm: c.tm, last: c.last}))); continue; continue; }
   out.push(conIng(f, dia(f, 'REFUERZO', 'Refuerzo de puntos débiles', bRef)));
 }
 if (HITOS['2027-06-11']) { const o = out.find(x => x.d === '2027-06-11'); o.h = HITOS['2027-06-11'][0]; o.ht = HITOS['2027-06-11'][1]; }
