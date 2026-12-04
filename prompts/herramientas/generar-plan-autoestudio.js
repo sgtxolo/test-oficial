@@ -11,6 +11,8 @@ const NOMBRE = {1:'Derechos Humanos',2:'Terrorismo internacional',3:'Tratados de
 const PAG = {19:50, 20:49, 21:50, 22:35, 23:35, 24:30, 25:35, 26:50, 27:30};
 const NUEVOS = [19,20,21,22,23,24,25,26,27];
 const PARTES_VUELTA = new Set([4,11,19,20,21,26]);   // temas largos: en la vuelta 2 ocupan dos días
+/* Vuelta 2 más lenta (4/12/2026): estos temas (difíciles o extensos) llevan 2 días: día 1 relees lo subrayado, día 2 Esquema clave + esquema de memoria + test */
+const DOBLE_V2 = new Set([2,5,6,10,12,18,22,23]);
 const PARTES_V3 = new Set([11,19,21,26]);            // en la vuelta 3 ya los conoces mejor: T4 y T20 caben en un día
 const UMBRAL = 85;
 const CAL = [20, 'Calentamiento del día en la app: 30 preguntas (10 de hace 1 semana, 10 de hace 1 mes, 10 de fallos).'];
@@ -33,6 +35,18 @@ function bNuevo(N, i, n, rep) {
 }
 const bV2 = (N, i, n) => [CAL,
   [40, 'Esquema de memoria de ' + nom(N) + parte(i, n) + ', sin mirar el resumen. Después compáralo y corrige.'],
+  [35, "Test del tema, 40 preguntas (modo 'Un tema'). Anota la nota abajo: si sacas menos del " + UMBRAL + ' %, el tema pasa a la lista de flojos y vuelve en 3 días.'],
+  [45, 'Vuelve al resumen solo en lo fallado o dudoso y completa tu esquema.'],
+  [25, "'Plazos y autoridades (tema)' y fichas de pregunta y respuesta del tema."],
+  [15, 'Repasar fallos del día y marcar o quitar dudas.']];
+const bV2lee = (N) => [CAL,
+  [110, 'Segunda pasada LENTA por lo subrayado de ' + nom(N) + ': lee en voz alta cada apartado y explícalo con tus palabras antes de seguir. Para donde llegues; lo que quede se acaba mañana.'],
+  [35, "Test del tema, 25 preguntas (modo 'Un tema'), solo de lo que has releído. Marca con '?' las dudas."],
+  [30, 'Vuelve al resumen en lo fallado y anota lo que se te escapa.'],
+  [15, "'Plazos y autoridades (tema)'."],
+  [15, 'Repasar fallos del día y marcar o quitar dudas.']];
+const bV2cons = (N) => [CAL,
+  [40, 'Esquema de memoria de ' + nom(N) + ', sin mirar el resumen. Después compáralo y corrige.'],
   [35, "Test del tema, 40 preguntas (modo 'Un tema'). Anota la nota abajo: si sacas menos del " + UMBRAL + ' %, el tema pasa a la lista de flojos y vuelve en 3 días.'],
   [45, 'Vuelve al resumen solo en lo fallado o dudoso y completa tu esquema.'],
   [25, "'Plazos y autoridades (tema)' y fichas de pregunta y respuesta del tema."],
@@ -151,7 +165,12 @@ const cola = [];
 const rot = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]; let ri = 0;
 NUEVOS.forEach(N => { const n = partesNuevo(N); for (let i = 0; i < n; i++) { const rep = rot[ri++ % rot.length]; cola.push({k: 'NUEVO', id: 'n' + N + LETRA[i], tm: [N], last: i === n - 1, t: 'TEMA NUEVO: ' + nom(N) + parte(i, n), b: bNuevo(N, i, n, rep)}); } });
 /* (se quitó el día suelto «Repaso exprés T2 y T5»: cada día de tema nuevo ya lleva su repaso corto y la vuelta 2 empieza enseguida) */
-[['V2', bV2], ['V3', bV3]].forEach(([k, fn]) => { for (let N = 1; N <= 27; N++) { const n = (k === 'V2' ? PARTES_VUELTA : PARTES_V3).has(N) ? 2 : 1; for (let i = 0; i < n; i++) cola.push({k, id: k.toLowerCase() + '-' + N + LETRA[i], tm: [N], last: i === n - 1, t: 'Vuelta ' + k[1] + ': ' + nom(N) + parte(i, n), b: fn(N, i, n)}); } });
+for (let N = 1; N <= 27; N++) {
+  if (DOBLE_V2.has(N)) { cola.push({k: 'V2', id: 'v2-' + N + 'a', tm: [N], last: false, t: 'Vuelta 2: ' + nom(N) + ' (día 1/2: releer lo subrayado)', b: bV2lee(N)}, {k: 'V2', id: 'v2-' + N + 'b', tm: [N], last: true, t: 'Vuelta 2: ' + nom(N) + ' (día 2/2: Esquema clave y test)', b: bV2cons(N)}); continue; }
+  const n = PARTES_VUELTA.has(N) ? 2 : 1;
+  for (let i = 0; i < n; i++) cola.push({k: 'V2', id: 'v2-' + N + LETRA[i], tm: [N], last: i === n - 1, t: 'Vuelta 2: ' + nom(N) + parte(i, n), b: bV2(N, i, n)});
+}
+[['V3', bV3]].forEach(([k, fn]) => { for (let N = 1; N <= 27; N++) { const n = (k === 'V2' ? PARTES_VUELTA : PARTES_V3).has(N) ? 2 : 1; for (let i = 0; i < n; i++) cola.push({k, id: k.toLowerCase() + '-' + N + LETRA[i], tm: [N], last: i === n - 1, t: 'Vuelta ' + k[1] + ': ' + nom(N) + parte(i, n), b: fn(N, i, n)}); } });
 ['V4', 'V5', 'V6'].forEach(k => { for (let N = 1; N <= 27; N += 2) { const ns = N === 27 ? [27] : [N, N + 1]; cola.push({k, id: k.toLowerCase() + '-' + N, tm: ns, last: true, t: 'Vuelta ' + k[1] + ': ' + ns.map(nom).join(' + '), b: bPar(ns)}); } });
 
 /* ---------- los 4 primeros días se conservan del HTML ---------- */
