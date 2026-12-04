@@ -51,18 +51,21 @@ const bV2cons = (N) => [CAL,
   [45, 'Vuelve al resumen solo en lo fallado o dudoso y completa tu esquema.'],
   [25, "'Plazos y autoridades (tema)' y fichas de pregunta y respuesta del tema."],
   [15, 'Repasar fallos del día y marcar o quitar dudas.']];
+/* Vuelta 3 un poco más lenta (4/12/2026): ~25 min más que antes, sobre todo en el resumen de lo fallado */
 const bV3 = (N, i, n) => [CAL,
-  [30, 'Esquema de memoria de ' + nom(N) + parte(i, n) + '. Si ya lo dominas (nota ≥ 90 % la última vez) basta con repasarlo a la mitad de tiempo.'],
-  [30, "Test del tema, 30 preguntas. Anota la nota abajo."],
-  [35, 'Resumen solo en lo fallado; amplía tu esquema con lo que falles.'],
+  [40, 'Esquema de memoria de ' + nom(N) + parte(i, n) + ', sin mirar el resumen. Si ya lo dominas (nota ≥ 90 % la última vez) basta con repasarlo a la mitad de tiempo.'],
+  [35, "Test del tema, 30 preguntas. Anota la nota abajo."],
+  [50, 'Resumen solo en lo fallado; amplía tu esquema con lo que falles.'],
   [20, "'Plazos y autoridades (tema)'."],
-  [30, "'Repaso inteligente': las preguntas que la app te pide hoy."],
+  [25, "'Repaso inteligente': las preguntas que la app te pide hoy."],
   [15, 'Repasar fallos del día y dudas.']];
+/* Vueltas 4-6 (4/12/2026): bloque FUERTE de ~90 min (2 temas, 45 cada uno; si es un solo tema, 60-75) y luego "lo demás": repaso inteligente, test mezclado, plazos generales y fallos */
 function bPar(ns) {
   const b = [CAL];
-  ns.forEach(N => b.push([50, nom(N) + ": esquema de memoria (25 min), test de 20 preguntas (15 min) y 'Plazos y autoridades (tema)' (10 min). Anota la nota abajo."]));
-  b.push(ns.length > 1 ? [25, "Test de 30 preguntas mezcladas de los dos temas (modo 'Bloques')."] : [25, "Test de 30 preguntas mezcladas de este tema y de uno anterior (modo 'Bloques')."]);
-  b.push([30, "'Repaso inteligente' del día."]);
+  ns.forEach(N => b.push([ns.length > 1 ? 45 : 70, nom(N) + ": esquema de memoria (" + (ns.length > 1 ? 20 : 30) + " min), test de " + (ns.length > 1 ? 20 : 30) + " preguntas (" + (ns.length > 1 ? 15 : 25) + " min) y 'Plazos y autoridades (tema)' (10 min). Anota la nota abajo."]));
+  b.push([30, ns.length > 1 ? "Test de 40 preguntas mezcladas de estos dos temas y de otros anteriores (modo 'Bloques')." : "Test de 40 preguntas mezcladas de este tema y de otros anteriores (modo 'Bloques')."]);
+  b.push([35, "'Repaso inteligente' del día."]);
+  b.push([20, "'Plazos y autoridades (general)'."]);
   b.push([20, 'Repasar fallos del día y dudas.']);
   return b;
 }
