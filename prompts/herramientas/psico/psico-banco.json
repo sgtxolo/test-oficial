@@ -10888,5 +10888,104 @@
   "ex": null,
   "fb": "Respuesta correcta: <b>A</b>. 784 × 2 = 1.568 (está entre 470 y 1.794); no es múltiplo de 3, no tiene dos cifras iguales seguidas ni es menor que 100: queda 1.568.",
   "fuente": "seras-psico-3-12_ps24_08"
+ },
+ {
+  "qid": "PSI1211",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1211.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. Isuzu, Toyota y Mitsubishi llevan rojo (tres marcas); Chevrolet no está sobre Mitsubishi, Mazda es azul y solo dos marcas empiezan por C.",
+  "fuente": "seras-psico-3-12_ps04_02"
+ },
+ {
+  "qid": "PSI1212",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1212.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. El niño se cepilla los dientes con un cepillo azul y camiseta de rayas: la única afirmación correcta es la D.",
+  "fuente": "seras-psico-3-12_ps04_04"
+ },
+ {
+  "qid": "PSI1213",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1213.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. La niña se apoya en su madre (rubia como ella) y el niño en su padre, que lleva camiseta blanca.",
+  "fuente": "seras-psico-3-12_ps04_07"
+ },
+ {
+  "qid": "PSI1214",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1214.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. La receta pide 300 g de pollo y 200 g de conejo: 500 g (medio kilo). Sí hace falta ajo y agua y los caracoles pueden ser congelados.",
+  "fuente": "seras-psico-3-12_ps04_08"
+ },
+ {
+  "qid": "PSI1215",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1215.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. El Polacantus (fila 3, columna 2) está más cerca del Triceratops que el Mosasaurus (fila 1, columna 1).",
+  "fuente": "seras-psico-3-12_ps04_09"
+ },
+ {
+  "qid": "PSI1216",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1216.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. El billete es de avión y su destino es Hong Kong (New York → Hong Kong, año 2020).",
+  "fuente": "seras-psico-3-12_ps05_02"
+ },
+ {
+  "qid": "PSI1217",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1217.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. ▲ = 3 y ▽ = ▷ + 5: en la tercera columna ○ = ▽ − ▷ = 5; en la primera △ = 6 − 5 = 1; en la cuarta ■ = ▲ − △ ... = 2; en la segunda ■ + ■ = 4.",
+  "fuente": "seras-psico-3-12_ps31_01"
+ },
+ {
+  "qid": "PSI1218",
+  "stem": "Pregunta psicotécnica",
+  "a": 0,
+  "img": "ps-1218.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>A</b>. □ = 3 y □ + ○ = 4 dan ○ = 1; □ − ○ = △ da △ = 2 y ▲ = 6 + 2 = 8; ■ − ○ = 8 da ■ = 9 y ● + △ = ▲ da ● = 6; por tanto ■ − ▲ = 9 − 8 = 1.",
+  "fuente": "seras-psico-3-12_ps31_06"
+ },
+ {
+  "qid": "PSI1219",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1219.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. ○ = 2: ○ + ○ = ▲ = 4; ▲ − △ = 1 da △ = 3; △ + 2 = □ = 5; □ + ? = 9 da ? = 4.",
+  "fuente": "seras-psico-3-12_ps31_07"
+ },
+ {
+  "qid": "PSI1220",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1220.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. △ = 7. Con ▲ = ○ + ▽, □ = ▲ + ▲ y □ − △ = ▽ resulta ▽ = 1, ○ = 3 (4 − ▽), ▲ = 4 y □ = 8; entonces △ − ○ = 7 − 3 = 4.",
+  "fuente": "seras-psico-3-12_ps31_22"
+ },
+ {
+  "qid": "PSI1221",
+  "stem": "Pregunta psicotécnica",
+  "a": 2,
+  "img": "ps-1221.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>C</b>. □ + ▽ = 4 y ▼ − ▽ = □ dan ▼ = 4; ○ + 1 = ▼ + 2 da ○ = 5 y □ + ▼ = ○ da □ = 1, ▽ = 3; ● = 3 + ▽ = 6 y ● + □ = 7.",
+  "fuente": "seras-psico-3-12_ps31_29"
  }
 ]
