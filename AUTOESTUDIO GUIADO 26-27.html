@@ -193,6 +193,19 @@ const ess=t=>(t.b||[]).map((x,j)=>j).filter(j=>!esIng(t.b[j])&&!esRutina(t.b[j])
 const tickDia=(k,j)=>dia(tmk["bk|"+k+"|"+j]||(bk[k+"|"+j]===undefined?tmk["done|"+k]:0));
 const fijado=k=>done[k]&&doneOn[k]>=todayISO&&dia(tmk["done|"+k])===todayISO;
 /* Congela el estado de cada apartado antes de tocar la tarea, conservando la fecha */
+/* Días extra (4/12/2026): skip["+<id>"] = true añade tras esa tarea un día más del mismo tema; los días siguientes se desplazan solos (el último puede quedar fuera) */
+function aplicaExtras(){
+ for(let i=tasks.length-1;i>=0;i--)if(String(tasks[i].key).charAt(0)==="+")tasks.splice(i,1);
+ Object.keys(skip).filter(k=>k.charAt(0)==="+"&&skip[k]).forEach(k=>{
+  const i=tasks.findIndex(t=>t.key===k.slice(1));if(i<0)return;const b=tasks[i],tema=b.t.replace(/^[^:]*: /,"").replace(/ [(].*[)]$/,"");
+  tasks.splice(i+1,0,Object.assign({},b,{key:k,id:k,last:false,t:b.t.replace(/ [(].*[)]$/,"")+" · día extra",
+   b:[[20,"Calentamiento del día en la app: 30 preguntas (10 de hace 1 semana, 10 de hace 1 mes, 10 de fallos)."],
+      [120,"Día extra de "+tema+": termina lo que no te dio tiempo (lo subrayado, tu esquema de memoria o el Esquema clave) y vuelve a explicar en voz alta lo que te costó."],
+      [35,"Test de 30 preguntas del tema (modo 'Repasar fallos' o 'Un tema'). Anota la nota abajo."],
+      [15,"'Plazos y autoridades (tema)'."],
+      [15,"Repasar fallos del día y marcar o quitar dudas."]],m:205}));
+ });
+}
 function fija(k){const t=tasks.find(x=>x.key===k);if(!t||!t.b)return;t.b.forEach((x,j)=>{const id=k+"|"+j;if(bk[id]===undefined){bk[id]=!!done[k];if(tmk["done|"+k])tmk["bk|"+id]=tmk["done|"+k]}})}
 function cierra(){
  let hay=false;
@@ -529,6 +542,9 @@ function menuCambios(v,out){
  c.appendChild(selectorTiempo());
  if(v.pr&&!v.skipped){const nx=out.find(x=>x.d>todayISO&&x.pr&&!x.skipped&&x.key&&!x.slack&&x.e.core&&!done[x.key]);
   if(nx){const ab=document.createElement("button");ab.className="skipbtn";ab.textContent="Hoy he hecho más: adelantar «"+nx.e.t.replace(/^[^:]*: /,"")+"»";ab.onclick=()=>{done[nx.key]=true;mk("done",nx.key);save();render()};c.appendChild(ab)}
+  if(v.key&&v.e.core&&!v.slack){const base=String(v.key).replace(/^[+]/,""),ya=!!skip["+"+base];
+   const xb=document.createElement("button");xb.className="skipbtn";xb.textContent=ya?"Quitar el día extra de este tema":"Dar un día más a este tema";
+   xb.onclick=()=>{if(ya)delete skip["+"+base];else skip["+"+base]=true;mk("skip","+"+base);aplicaExtras();save();render()};c.appendChild(xb)}
   const s=document.createElement("button");s.className="skipbtn";s.textContent="Hoy no puedo estudiar";s.onclick=()=>{skip[todayISO]=true;mk("skip",todayISO);save();render()};c.appendChild(s)}
  c.appendChild(panelEstudiado(out));w.appendChild(c);return w;
 }
@@ -621,12 +637,15 @@ function render(){
 document.getElementById("goto").onclick=()=>{let id=todayISO;if(!document.getElementById("d"+id)){id=(DATA.find(o=>o.d>=todayISO)||DATA[0]).d}const e=document.getElementById("d"+id);if(e)e.scrollIntoView({block:"center"})};
 document.getElementById("hide").onclick=e=>{hideFree=!hideFree;e.target.setAttribute("aria-pressed",hideFree);render()};
 try{const s=JSON.parse(localStorage.getItem("plan-oficial2")||"null");if(s){done=s.done||{};skip=s.skip||{};doneOn=s.doneOn||{};sc=s.sc||{};bk=s.bk||{};tmk=s.t||{}}}catch(e){}
+aplicaExtras();
 // T8 (5 nov) y T18 (6 nov) ya estudiados: se marcan una sola vez y el plan sigue desde ahí
 try{if(!localStorage.getItem("plan-oficial2-seed1")){tasks.slice(0,2).forEach(t=>{done[t.key]=true;tmk["done|"+t.key]=1});localStorage.setItem("plan-oficial2-seed1","1");save()}}catch(e){}
+/* 4/12/2026: el usuario va por el día 2 del T2 en su vuelta 2: todo hasta el día 1 del T2 cuenta como hecho (una sola vez; lo que ya esté marcado o venga de la nube manda) */
+try{if(!localStorage.getItem("plan-oficial2-seed2")){const f=tasks.findIndex(t=>t.key==="v2-2a");if(f>=0){tasks.slice(0,f+1).forEach(t=>{if(done[t.key]===undefined){done[t.key]=true;tmk["done|"+t.key]=1}});localStorage.setItem("plan-oficial2-seed2","1");save()}}}catch(e){}
 render();
 setTimeout(()=>document.getElementById("goto").click(),50);
 /* Versión visible y recarga sola: el iPhone reanuda la app desde memoria y no vuelve a pedir la página */
-const VERSION="25-11 · 3";
+const VERSION="4-12 · 1";
 {const el=document.getElementById("ver");if(el)el.textContent="Versión "+VERSION}
 async function buscaVersion(){if(typeof location==="undefined"||String(location.protocol).indexOf("http")!==0)return;try{const t=await (await fetch(location.pathname,{cache:"no-store"})).text(),m=t.match(/const VERSION="([^"]+)"/);if(m&&m[1]!==VERSION&&sessionStorage.getItem("plan-recarga")!==m[1]){sessionStorage.setItem("plan-recarga",m[1]);location.reload()}}catch(e){}}
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")buscaVersion()});
@@ -672,7 +691,7 @@ async function sync(manual){
    const r=await ghApi({cache:"no-store"});let sha=null,rem={};
    if(r.status!==404){if(!r.ok)throw new Error("GitHub "+r.status+(r.status===401?" (token no válido)":""));const j=await r.json();sha=j.sha;try{rem=(JSON.parse(unb64(j.content))||{}).estado||{}}catch(e){}}
    const loc={done,skip,doneOn,sc,bk,t:tmk},mez=mezcla(loc,rem),cambia=JSON.stringify(mez)!==JSON.stringify(loc);
-   if(cambia){done=mez.done;skip=mez.skip;doneOn=mez.doneOn;sc=mez.sc;bk=mez.bk||{};tmk=mez.t;try{localStorage.setItem("plan-oficial2",JSON.stringify({done,skip,doneOn,sc,bk,t:tmk}))}catch(e){}const y=window.scrollY;render();window.scrollTo(0,y)}
+   if(cambia){done=mez.done;skip=mez.skip;doneOn=mez.doneOn;sc=mez.sc;bk=mez.bk||{};tmk=mez.t;aplicaExtras();try{localStorage.setItem("plan-oficial2",JSON.stringify({done,skip,doneOn,sc,bk,t:tmk}))}catch(e){}const y=window.scrollY;render();window.scrollTo(0,y)}
    if(JSON.stringify(mez)!==JSON.stringify(rem)){
     const body={message:"Autoestudio: sincronización "+new Date().toISOString().slice(0,16),content:b64(JSON.stringify({v:1,ts:Date.now(),estado:mez}))};if(sha)body.sha=sha;
     const w=await ghApi({method:"PUT",body:JSON.stringify(body)});if(w.status===409||w.status===422)continue;if(!w.ok)throw new Error("GitHub "+w.status+" al subir");
