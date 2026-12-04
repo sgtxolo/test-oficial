@@ -1,0 +1,18 @@
+module.exports = { d: [
+[841, 'D', '26:1001', 'Los empleos honoríficos no llevan beneficio económico ni cuentan para los derechos de Seguridad Social; la concesión es del Consejo de Ministros y el informe, del Consejo Superior.'],
+[842, 'B', 'L:a) Informar y potenciar a través del Protocolo la difusión del rechazo institucional a todo comportamiento que pueda constituir acoso laboral en el entorno profesional.|1.2', 'Es un objetivo específico, no uno de los tres generales (evitar, fijar reglas, facilitar protección).'],
+[922, 'C', '26:138', 'Las quejas van por el cauce reglado y, si no se atienden o afectan al mando inmediato, directamente al órgano de personal de la Dirección General.'],
+[923, 'C', '26:389', 'La grave desconsideración con superiores, compañeros, subordinados o ciudadanos es falta grave.'],
+[924, 'A', '26:583', 'El procedimiento disciplinario se inicia siempre de oficio por acuerdo del órgano competente.'],
+[925, 'B', '26:992', 'Las divisas las determina el Ministro de Defensa a propuesta del Director General.'],
+[926, 'A', '26:1271', 'La finalidad es que la Guardia Civil disponga de profesionales con las competencias adecuadas; las oportunidades de ascenso son un medio, no esa finalidad.'],
+[927, 'C', '26:1746', 'La disciplina se manifiesta externamente por respeto y subordinación, saludo, uniformidad, cortesía y tratamiento debido.'],
+[928, 'A', 'L:1. Quienes ostentando el mando de Unidad reciban las comunicaciones sobre una presunta situación de acoso laboral las remitirán por conducto, con la debida diligencia y sin demoras, a la Jefatura de Zona.|6.2', 'Se remiten por conducto a la Jefatura de Zona; solo si va contra un jefe, directamente por la unidad superior.'],
+[993, 'B', '26:163', 'No pueden asociarse los alumnos que no ostenten la condición de Guardia Civil, no todos los alumnos.'],
+[994, 'B', '26:406', 'Manifestaciones públicas que infrinjan la neutralidad política o sindical son falta grave.'],
+[995, 'C', '26:590', 'El parte contiene relato claro de hechos, infractor, testigos e identidad de quien lo da.'],
+[996, 'B', '26:994', 'El empleo eventual lo concede el Ministro de Defensa a propuesta del Director General.'],
+[997, 'C', '26:1502', 'Si la suspensión supera la condena o sanción, la diferencia cuenta como tiempo de servicios.'],
+[998, 'B', '26:1746', 'Entre otras, la disciplina se manifiesta en la corrección en el saludo y en la uniformidad.'],
+[999, 'B', 'L:b) Formar y sensibilizar al conjunto del personal de la Guardia Civil en materia de acoso laboral, dando pautas para identificar estos comportamientos y evitar que se originen en el ámbito profesional.|1.2', 'Formar y sensibilizar es un objetivo específico; los generales son evitar, fijar reglas y facilitar protección.'],
+]};

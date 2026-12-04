@@ -1,0 +1,449 @@
+[
+ {
+  "lote": "s26e.js",
+  "i": 841,
+  "v": "v56",
+  "t": 26,
+  "pregunta": "Ley de Régimen del Personal de la Guardia Civil. Empleos honoríficos. Señale la opción CORRECTA:",
+  "opciones": [
+   "En atención a méritos excepcionales o circunstancias especiales, el Ministro de Defensa, a propuesta del Director General de la Guardia Civil, podrá conceder, con carácter honorifico, el empleo inmediato superior del guardia civil que haya pasada retiro. Los empleos con carácter honorífico también podrán concederse o título póstumo.",
+   "La iniciativa para la concesión de empleos con carácter honorífico corresponderá al Director General de la Guardia Civil, que elevará las propuestas al Ministro de Defensa, con el informe del Consejo de la Guardia Civil, motivando los méritos y circunstancias que las justifican.",
+   "Se iniciará de oficio expediente para la concesión del empleo superior con carácter honorífico a los guardias civiles fallecidas en acto de servicio o retirados por incapacidad permanente para el servicio.",
+   "Los empleos concedidos con carácter honorífico no llevarán consigo beneficio económico de naturaleza alguna ni serán considerados a efectos de determinación de los derechos de Seguridad Social que correspondan."
+  ],
+  "correcta": 3,
+  "lila": "Art. 20 · Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "rojo": "4. Los empleos concedidos con carácter honorífico no llevarán consigo beneficio económico de naturaleza alguna ni serán considerados a efectos de determinación de los derechos de Seguridad Social que correspondan.",
+  "exp": "Los empleos honoríficos no llevan beneficio económico ni cuentan para los derechos de Seguridad Social; la concesión es del Consejo de Ministros y el informe, del Consejo Superior.",
+  "apartado": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "20",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-795",
+  "par": "190-4",
+  "pz": "c-20"
+ },
+ {
+  "lote": "s26e.js",
+  "i": 842,
+  "v": "v56",
+  "t": 26,
+  "pregunta": "Protocolo de actuación frente al acoso laboral en la Guardia Civil. Señale cuál de los siguientes NO es un objetivo general del Protocolo objeto de la pregunta:",
+  "opciones": [
+   "Establecer las medidas adecuadas dirigidas a evitar las posibles situaciones de acoso laboral en la Guardia Civil.",
+   "Informar y potenciar a través del Protocolo la difusión del rechazo institucional a todo comportamiento que pueda constituir acoso laboral en el entorno profesional.",
+   "Fijar las reglas para actuar de forma efectiva ante el conocimiento de que se ha producido una conducta de acoso laboral en el entorno profesional de los guardias civiles, garantizando su seguridad jurídica.",
+   "Facilitar la protección, asistencia y recuperación de la persona sometida a acoso una vez acreditados los hechos."
+  ],
+  "correcta": 1,
+  "lila": "Art. 1.2 · Protocolo de actuación frente al acoso laboral en la Guardia Civil",
+  "rojo": "a) Informar y potenciar a través del Protocolo la difusión del rechazo institucional a todo comportamiento que pueda constituir acoso laboral en el entorno profesional.",
+  "exp": "Es un objetivo específico, no uno de los tres generales (evitar, fijar reglas, facilitar protección).",
+  "apartado": "Protocolo de actuación frente al acoso laboral en la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "1.2",
+    "f": "mio"
+   }
+  ],
+  "id": "26-796",
+  "par": "316-5",
+  "pz": "e-1"
+ },
+ {
+  "lote": "s26e.js",
+  "i": 922,
+  "v": "v57",
+  "t": 26,
+  "pregunta": "Ley Orgánica reguladora de los Derechos y Deberes de los miembros de la Guardia Civil. Respecto a la presentación de quejas, señale la opción CORRECTA:",
+  "opciones": [
+   "El Guardia Civil podrá presentar, en el ámbito del Cuerpo, quejas relativas al régimen de personal, a las condiciones y a la calidad de vida en las unidades, siempre que no hubiese presentado recurso sobre el mismo asunto.",
+   "El procedimiento de presentación y tramitación de las quejas será regulado por la presente Ley.",
+   "Las quejas se presentarán por el cauce reglado. Si no fueran debidamente atendidas o se refiriesen al mando inmediato superior, podrán presentarse directamente ante el órgano responsable de personal de la Dirección General de la Policía y de Guardia Civil.",
+   "Las quejas se presentarán, en última instancia, ante la jurisdicción contencioso-administrativa."
+  ],
+  "correcta": 2,
+  "lila": "Art. 33 · Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "rojo": "2. Las quejas se presentarán por el cauce reglado. Si no fueran debidamente atendidas o se refiriesen al mando inmediato superior, podrán presentarse directamente ante el órgano responsable de personal de la Dirección General de la Policía y de la Guardia Civil y, en última instancia, ante los órganos de inspección de la Secretaria de Estado de Seguridad.",
+  "exp": "Las quejas van por el cauce reglado y, si no se atienden o afectan al mando inmediato, directamente al órgano de personal de la Dirección General.",
+  "apartado": "Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "refs": [
+   {
+    "t": 26,
+    "art": "33",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-797",
+  "par": "35-2",
+  "pz": "a-33"
+ },
+ {
+  "lote": "s26e.js",
+  "i": 923,
+  "v": "v57",
+  "t": 26,
+  "pregunta": "Ley Orgánica del Régimen Disciplinario de la Guardia Civil. Siempre que no constituyan delito o falta muy grave, ¿cuál de las siguientes conductas es una falta grave?:",
+  "opciones": [
+   "El encubrimiento de la comisión de una falta grave.",
+   "El abuso de atribuciones que cause grave daño a los ciudadanos, a entidades con personalidad jurídica, a los subordinados o a la Administración.",
+   "La grave desconsideración con los superiores, compañeros, subordinados o ciudadanos en el ejercicio de sus funciones, con ocasión de ellas o vistiendo de uniforme.",
+   "Reproducir las imágenes y sonidos obtenidos con videocámaras para fines distintos de los previstos legalmente."
+  ],
+  "correcta": 2,
+  "lila": "Art. 8 · Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "rojo": "6. La grave desconsideración con los superiores, compañeros, subordinados o ciudadanos en el ejercicio de sus funciones, con ocasión de ellas o vistiendo de uniforme.",
+  "exp": "La grave desconsideración con superiores, compañeros, subordinados o ciudadanos es falta grave.",
+  "apartado": "Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "8",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-798",
+  "par": "79-7",
+  "pz": "b-8"
+ },
+ {
+  "lote": "s26e.js",
+  "i": 924,
+  "v": "v57",
+  "t": 26,
+  "pregunta": "Ley Orgánica del Régimen Disciplinario de la Guardia Civil. Disposiciones generales del procedimiento sancionador. Respecto al inicio del procedimiento, señale la opción CORRECTA:",
+  "opciones": [
+   "El procedimiento se iniciará siempre de oficio por acuerdo del órgano competente.",
+   "Los órganos competentes para la imposición de una sanción serán diferentes de los que ordenen la incoación del correspondiente procedimiento.",
+   "El acuerdo de inicio expresará los hechos que lo motivan, lo falta que presuntamente se hubiere cometido, el artículo y el apartado en que se encuentro tipificada, y los htos necesarios para localizar a los testigos.",
+   "La incoación del procedimiento se notificará al interesado, así como el nombramiento de instructor y secretario con indicación de las personas designadas para desempeñar dichos cargos."
+  ],
+  "correcta": 0,
+  "lila": "Art. 39 · Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "rojo": "1. El procedimiento se iniciará siempre de oficio por acuerdo del órgano competente, bien por propia iniciativa, o en virtud de parte disciplinario, denuncia u orden superior, o a propuesta de alguna de las Autoridades que están facultadas para instar el ejercicio de la acción disciplinaria.",
+  "exp": "El procedimiento disciplinario se inicia siempre de oficio por acuerdo del órgano competente.",
+  "apartado": "Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "39",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-799",
+  "par": "110-1",
+  "pz": "b-39"
+ },
+ {
+  "lote": "s26e.js",
+  "i": 925,
+  "v": "v57",
+  "t": 26,
+  "pregunta": "Ley de Régimen del Personal de la Guardia Civil. Teniendo presente la tradición del Instituto y su naturaleza militar, ¿quién determinará las divisas de los diferentes empleos?:",
+  "opciones": [
+   "El Consejo de Ministros, a propuesta del Ministro de Defensa.",
+   "El Ministro de Defensa, a propuesta del Director General de la Guardia Civil.",
+   "El Ministro de Defensa, Oído el Ministro del Interior.",
+   "El Consejo de Ministros, a propuesta del Director General de la Guardia Civil."
+  ],
+  "correcta": 1,
+  "lila": "Art. 18 · Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "rojo": "5. El Ministro de Defensa, a propuesta del Director General de la Guardia Civil, determinará las divisas de los diferentes empleos, teniendo presente la tradición del Instituto y su naturaleza militar.",
+  "exp": "Las divisas las determina el Ministro de Defensa a propuesta del Director General.",
+  "apartado": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "18",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-800",
+  "par": "188-27",
+  "pz": "c-18"
+ },
+ {
+  "lote": "s26e.js",
+  "i": 926,
+  "v": "v57",
+  "t": 26,
+  "pregunta": "Ley de Régimen del Personal de la Guardia Civil. Respecto a las normas generales del régimen de ascensos, señale la opción INCORRECTA:",
+  "opciones": [
+   "Tiene como finalidad asegurar que los Guardias Civiles dispongan de oportunidades de ascenso.",
+   "Proporciona expectativas de progreso profesional a sus miembros.",
+   "Debe potenciar el mérito y la capacidad.",
+   "Debe incentivar la preparación y dedicación profesional de los guardias civiles."
+  ],
+  "correcta": 0,
+  "lila": "Art. 62 · Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "rojo": "1. El régimen de ascensos tiene como finalidad asegurar que la Guardia Civil disponga, en los distintos empleos, de los profesionales con las competencias y experiencia adecuadas, para conseguir su máxima efectividad, proporcionando oportunidades de ascenso y expectativas de progreso profesional a sus miembros. Debe potenciar el mérito y la capacidad e incentivar la preparación y dedicación profesional de los guardias civiles.",
+  "exp": "La finalidad es que la Guardia Civil disponga de profesionales con las competencias adecuadas; las oportunidades de ascenso son un medio, no esa finalidad.",
+  "apartado": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "62",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-801",
+  "par": "232-1"
+ },
+ {
+  "lote": "s26e.js",
+  "i": 927,
+  "v": "v57",
+  "t": 26,
+  "pregunta": "Orden por la que Se declaran de aplicación a la Guardia Civil diversas normas del ordenamiento militar Sobre mando disciplina y régimen interior. Señale la opción CORRECTA:",
+  "opciones": [
+   "La acción de mando en la Guardia Civil se refiere al ejercicio de la autoridad, con la consiguiente responsabilidad, que corresponde a todo guardia civil en razón de su cargo, empleo o servicio.",
+   "A los efectos de la continuidad en el ejercicio del mando, se considerará como más caracterizado el guardia civil destinado o comisionado en la unidad, en el que concurran los criterios establecidos en el Reglamento de de personal del Cuerpo de Guardia Civil.",
+   "La disciplina se manifiesta externamente a través de las muestras de respeto y subordinación entre militares, de la corrección en el saludo y en la uniformidad, de la cortesía en sus relaciones profesionales y del tratamiento debido a superiores y subordinados.",
+   "Para los miembros de la Guardia Civil, la obligación de saludar a la bandera de los buques de la Armada al embarcar o desembarcar, se hará extensiva a los patrulleros marítimos de la Guardia Civil."
+  ],
+  "correcta": 2,
+  "lila": "Art. 2 · Orden PRE/1983/2012, de 14 de septiembre, por la que se declaran de aplicación a la Guardia Civil diversas",
+  "rojo": "1. La disciplina se manifiesta externamente a través de las muestras de respeto y subordinación entre militares, de la corrección en el saludo y en la uniformidad, de la cortesía en sus relaciones profesionales y del tratamiento debido a superiores y subordinados.",
+  "exp": "La disciplina se manifiesta externamente por respeto y subordinación, saludo, uniformidad, cortesía y tratamiento debido.",
+  "apartado": "Orden PRE/1983/2012, de 14 de septiembre, por la que se declaran de aplicación a la Guardia Civil diversas",
+  "refs": [
+   {
+    "t": 26,
+    "art": "2",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-802",
+  "par": "308-1",
+  "pz": "d-2"
+ },
+ {
+  "lote": "s26e.js",
+  "i": 928,
+  "v": "v57",
+  "t": 26,
+  "pregunta": "Protocolo de actuación frente al acoso laboral en la Guardia Civil. Quienes ostentando el mando de Unidad reciban las comunicaciones sobre una presunta situación de acoso laboral. ¿a quién las remitirán?:",
+  "opciones": [
+   "Por conducto, a la Jefatura de Zona.",
+   "Directamente, a la autoridad competente para incoar el procedimiento disciplinario.",
+   "Por conducto, al órgano asesor de personal.",
+   "Directamente, a su unidad orgánica superior."
+  ],
+  "correcta": 0,
+  "lila": "Art. 6.2 · Protocolo de actuación frente al acoso laboral en la Guardia Civil",
+  "rojo": "1. Quienes ostentando el mando de Unidad reciban las comunicaciones sobre una presunta situación de acoso laboral las remitirán por conducto, con la debida diligencia y sin demoras, a la Jefatura de Zona.",
+  "exp": "Se remiten por conducto a la Jefatura de Zona; solo si va contra un jefe, directamente por la unidad superior.",
+  "apartado": "Protocolo de actuación frente al acoso laboral en la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "6.2",
+    "f": "mio"
+   }
+  ],
+  "id": "26-803",
+  "par": "326-0",
+  "pz": "e-6"
+ },
+ {
+  "lote": "s26e.js",
+  "i": 993,
+  "v": "v57",
+  "t": 26,
+  "pregunta": "Ley Orgánica reguladora de los Derechos y Deberes de los miembros de la Guardia Civil. Respecto a las asociaciones profesionales, señale la opción INCORRECTA:",
+  "opciones": [
+   "Las asociaciones profesionales podrán financiarse a través de las cuotas de sus afiliados u otros recursos económicos que prevean sus Estatutos. En ningún caso podrán percibir donaciones privadas.",
+   "Los alumnos de centros docentes de enseñanza de la Guardia Civil no podrán asociarse.",
+   "Las asociaciones profesionales representativas podrán formular propuestas, elevar informes, dirigir peticiones y formular quejas a las autoridades competentes.",
+   "En todas las unidades, centros u órganos se habilitarán lugares adecuados para la exposición de los anuncios o comunicaciones de las asociaciones profesionales."
+  ],
+  "correcta": 1,
+  "lila": "Art. 39 · Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "rojo": "3. Los alumnos de centros docentes de la Guardia Civil que no ostenten la condición de Guardia Civil no podrán asociarse.",
+  "exp": "No pueden asociarse los alumnos que no ostenten la condición de Guardia Civil, no todos los alumnos.",
+  "apartado": "Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "refs": [
+   {
+    "t": 26,
+    "art": "39",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-804",
+  "par": "41-4",
+  "pz": "a-39"
+ },
+ {
+  "lote": "s26e.js",
+  "i": 994,
+  "v": "v57",
+  "t": 26,
+  "pregunta": "Ley Orgánica del Régimen Disciplinario de la Guardia Civil. ¿Qué falta comete el Guardia Civil que efectué con publicidad manifestaciones que supongan infracción del deber de neutralidad política o sindical, pronunciándose o efectuando propaganda a favor o en contra de candidatos de partidos políticos o sindicatos?:",
+  "opciones": [
+   "Falta muy grave.",
+   "Falta grave.",
+   "Falta menos grave.",
+   "No comete falta."
+  ],
+  "correcta": 1,
+  "lila": "Art. 8 · Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "rojo": "21 bis. Efectuar con publicidad manifestaciones o expresar opiniones que supongan infracción del deber de neutralidad política o sindical, pronunciándose o efectuando propaganda a favor o en contra de partidos políticos o sindicatos o de sus candidatos.",
+  "exp": "Manifestaciones públicas que infrinjan la neutralidad política o sindical son falta grave.",
+  "apartado": "Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "8",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-805",
+  "par": "79-31",
+  "pz": "b-8"
+ },
+ {
+  "lote": "s26e.js",
+  "i": 995,
+  "v": "v57",
+  "t": 26,
+  "pregunta": "Ley Orgánica del Régimen Disciplinario de la Guardia Civil. Procedimiento sancionador. Respecto del parte disciplinario, señale la opción CORRECTA:",
+  "opciones": [
+   "Todo componente de la Guardia Civil que observe hechos que pudieran constituir faltas imputables a miembros de mismo, superior o inferior empleo, deberá formular parte al superior jerárquico de la persona presuntamente responsable.",
+   "Todo componente de la Guardia Civil que formule parte disciplinario deberá informar seguidamente de ello a su superior inmediato.",
+   "El parte contendrá un relato claro de los hechos, sus circunstancias, la identidad del presunto infractor, así como de los testigos, y deberá expresar claramente la identidad de quien da el parte y los datos necesarios para ser localizado.",
+   "La Autoridad o mando competente que reciba un parte acusará recibo de inmediato, notificando a su promotor del resultado del mismo."
+  ],
+  "correcta": 2,
+  "lila": "Art. 40 · Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "rojo": "2. El parte contendrá un relato claro de los hechos, sus circunstancias, la identidad del presunto infractor, así como de los testigos, y deberá expresar claramente la identidad de quien da el parte y los datos necesarios para ser localizado.",
+  "exp": "El parte contiene relato claro de hechos, infractor, testigos e identidad de quien lo da.",
+  "apartado": "Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "40",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-806",
+  "par": "111-2",
+  "pz": "b-40"
+ },
+ {
+  "lote": "s26e.js",
+  "i": 996,
+  "v": "v57",
+  "t": 26,
+  "pregunta": "Ley de Régimen del Personal de la Guardia Civil. ¿Quién podrá conceder los empleos con carácter eventual?:",
+  "opciones": [
+   "El Consejo de Ministros, a propuesta del Ministerio de Defensa.",
+   "El Ministro de Defensa, a propuesta del Director General de la Guardia Civil.",
+   "El Ministro del Interior, a propuesto del Director General de la Guardia Civil.",
+   "El Ministro de Defensa, a propuesta del Ministro del Interior."
+  ],
+  "correcta": 1,
+  "lila": "Art. 19 · Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "rojo": "1. Cuando por necesidades del servicio se designe a un guardia civil para ocupar un puesto en organizaciones internacionales u otros organismos en el extranjero, que corresponda al empleo superior al suyo, el Ministro de Defensa, a propuesta del Director General de la Guardia Civil, le podrá conceder, con carácter eventual, dicho empleo con sus atribuciones y divisas, excepción hecha de las retribuciones que serán las correspondientes a su empleo efectivo. Lo conservará hasta ascender al citado empleo superior o hasta el momento de su cese en el mencionado puesto.",
+  "exp": "El empleo eventual lo concede el Ministro de Defensa a propuesta del Director General.",
+  "apartado": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "19",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-807",
+  "par": "189-1",
+  "pz": "c-19"
+ },
+ {
+  "lote": "s26e.js",
+  "i": 997,
+  "v": "v57",
+  "t": 26,
+  "pregunta": "Ley de Régimen del Personal de la Guardia Civil. Respecto a la situación de suspensión de funciones, señale la opción CORRECTA:",
+  "opciones": [
+   "El pase a la situación de suspensión de funciones de los guardias civiles se podrá acordar como consecuencia del procesamiento, inculpación o adopción de alguna medida cautelar contra el imputado en un procedimiento penal o por la incoaciór de un expediente disciplinario por falta grave.",
+   "El período máximo de permanencia en esta situación será de un año o el de duración de la prisión preventiva, caso que se hubiere acordado por la autoridad judicial en algún momento del procedimiento y fuese superior a un año.",
+   "Cuando el período de tiempo permanecido en la situación de suspensión de funciones sea superior a la duración de la condena por sentencia firme o de la sanción disciplinaria por expediente disciplinario, la diferencia le será computable como tiempo de servicios.",
+   "A los efectos de la plantilla del Cuerpo de la Guardia Civil, los guardias civiles en la situación de suspenso de funciones contabilizarán de igual forma que los que se encuentren en la de suspenso de empleo."
+  ],
+  "correcta": 2,
+  "lila": "Art. 92 · Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "rojo": "Cuando el período de tiempo permanecido en la situación de suspensión de funciones sea superior a la duración de la condena por sentencia firme o de la sanción disciplinaria por expediente disciplinario, la diferencia le será computable como tiempo de servicios.",
+  "exp": "Si la suspensión supera la condena o sanción, la diferencia cuenta como tiempo de servicios.",
+  "apartado": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "92",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-808",
+  "par": "262-8",
+  "pz": "c-92"
+ },
+ {
+  "lote": "s26e.js",
+  "i": 998,
+  "v": "v57",
+  "t": 26,
+  "pregunta": "Orden por la que Se declaran de aplicación a la Guardia Civil diversas normas del ordenamiento militar Sobre mando disciplina y régimen interior. ¿A través de que Se manifiesta externamente la disciplina?:",
+  "opciones": [
+   "De las muestras de respeto y educación entre militares.",
+   "De lo corrección en el saludo y en la uniformidad.",
+   "De lo cortesía en sus relaciones personales.",
+   "Del tratamiento debido a superiores y colaterales."
+  ],
+  "correcta": 1,
+  "lila": "Art. 2 · Orden PRE/1983/2012, de 14 de septiembre, por la que se declaran de aplicación a la Guardia Civil diversas",
+  "rojo": "1. La disciplina se manifiesta externamente a través de las muestras de respeto y subordinación entre militares, de la corrección en el saludo y en la uniformidad, de la cortesía en sus relaciones profesionales y del tratamiento debido a superiores y subordinados.",
+  "exp": "Entre otras, la disciplina se manifiesta en la corrección en el saludo y en la uniformidad.",
+  "apartado": "Orden PRE/1983/2012, de 14 de septiembre, por la que se declaran de aplicación a la Guardia Civil diversas",
+  "refs": [
+   {
+    "t": 26,
+    "art": "2",
+    "f": "oficial.txt"
+   }
+  ],
+  "id": "26-809",
+  "par": "308-1",
+  "pz": "d-2"
+ },
+ {
+  "lote": "s26e.js",
+  "i": 999,
+  "v": "v57",
+  "t": 26,
+  "pregunta": "Protocolo de actuación frente al acoso laboral en la Guardia Civil. El Protocolo Constituye un instrumento para expresar la voluntad de actuar Con el propósito de hacer frente al acoso laboral en la Guardia Civil, a través de una serie de objetivos generales. En referencia a lo anteriormente citado, señale cuál NO corresponde con un objetivo general:",
+  "opciones": [
+   "Establecer las medidas adecuadas dirigidas a evitar las posibles situaciones de estos tipos de acoso en la Guardia Civil.",
+   "Formar y sensibilizar al conjunto del personal de la Guardia Civil en materia de acoso laboral, dando pautas para identificar estos comportamientos y evitar que se originen en el ámbito profesional.",
+   "Fijar las reglas para actuar de forma efectiva ante el conocimiento de que se ha producido una conducta de este tipo en el entorno profesional de los guardias civiles, garantizando su seguridad jurídica.",
+   "Facilitar la protección, asistencia y recuperación de la persona sometida a acoso una vez acreditados los hechos."
+  ],
+  "correcta": 1,
+  "lila": "Art. 1.2 · Protocolo de actuación frente al acoso laboral en la Guardia Civil",
+  "rojo": "b) Formar y sensibilizar al conjunto del personal de la Guardia Civil en materia de acoso laboral, dando pautas para identificar estos comportamientos y evitar que se originen en el ámbito profesional.",
+  "exp": "Formar y sensibilizar es un objetivo específico; los generales son evitar, fijar reglas y facilitar protección.",
+  "apartado": "Protocolo de actuación frente al acoso laboral en la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "1.2",
+    "f": "mio"
+   }
+  ],
+  "id": "26-810",
+  "par": "316-6",
+  "pz": "e-1"
+ }
+]
