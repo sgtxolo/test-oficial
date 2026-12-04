@@ -128,7 +128,7 @@
   }
   function recogeQA() {
     var d = window.CLAVE_VOZ_QA; if (!d) return;
-    var donde = {}; Array.prototype.forEach.call(document.querySelectorAll("[data-q]"), function (s) { if (!s.dataset.q) return; var el = s.closest("li,tr,h3") || s; if (el.tagName === "LI") el = envuelve(el); s.dataset.q.split(",").forEach(function (id) { if (!donde[id]) donde[id] = el; }); });
+    var donde = {}; Array.prototype.forEach.call(document.querySelectorAll("[data-q]"), function (s) { if (!s.dataset.q) return; var el = s.closest("li,tr,h3") || s; if (el.tagName === "LI") el = envuelve(el); s.dataset.q.split(",").forEach(function (id) { (donde[id] = donde[id] || []).push(el); }); });
     var cabs = Array.prototype.slice.call(document.querySelectorAll("h3"));
     var art = 0, n = 0;
     cabs.forEach(function (h) {
@@ -137,7 +137,8 @@
         var q = d.QA[id]; if (!q) return; n++;
         var p = habla(q[0].replace(/_{3,}/g, " espacio en blanco "));
         var r = habla(q[1]) + (q[3] ? ". Es decir: " + habla(q[3]) : "");
-        var el = donde[id] || h;
+        var cand = donde[id] || [], el = h;   /* el párrafo de ESTE artículo; si la pregunta está enlazada a otro artículo, no se salta allí */
+        for (var z = 0; z < cand.length; z++) if (dentro(h, cand[z])) { el = cand[z]; break; }
         items.push({ el: el, art: art, t: "Pregunta " + n + ". " + p, espera: 3500 });
         items.push({ el: el, art: art, t: (q[2] ? "La incorrecta es: " : "Respuesta: ") + r, espera: 1200 });
       });

@@ -159,7 +159,7 @@ function genera(N) {
   const texto = u => {
     const ids = [...u.q], n = cuenta(ids), rojo = u.marcas.includes("EXOF") || n >= 3; ids.forEach(i => enlazadas.add(i));
     const ins = insig(u.marcas, u.r);
-    completa(u);
+    completa(u); u.full = { t: u.t, c: u.c.slice() };
     if (!process.env.CLAVE_SIN_RECORTE && !u.marcas.includes("EXOF")) recorta(u, ids.map(i => porId.get(i)).map(q => q.opciones[q.correcta] || ""), +(process.env.CLAVE_MAX || 200));
     return pinta(u, ids.map(i => porId.get(i)).filter(q => !esFalsa(q)).map(q => q.opciones[q.correcta]), rojo || n >= 2) + (ins ? " " + ins : "") +
       (n ? ' <span class="q' + (rojo ? " rj" : "") + '" data-q="' + ids.join(",") + '">×' + n + "</span>" : (ids.length ? '<span data-q="' + ids.join(",") + '"></span>' : ""));
@@ -205,16 +205,20 @@ function genera(N) {
   }
   if (cuadros && !process.env.CLAVE_SIN_CUADROS) h += "<h2>CUADROS · para repasar y comparar</h2>\n" + cuadros;
   /* tabla de plazos y cifras: todo lo que lleva tu color azul (plazo) en los párrafos que han entrado */
-  { const filas = [], vistoP = new Set();
+  { const filas = [];
+    const PLZ = /\d|(?<![a-záéíóúñ])(un|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|doce|quince|veinte|treinta|cuarenta|sesenta|noventa|cien|ciento)(?![a-záéíóúñ])|d[ií]as|meses|años|horas|semanas|mayor[ií]a|tercios|quintos|inmediat|plazo/i;
     for (const a of arts) for (const u of a.us.filter(x => incl.has(x))) {
-      const t = u.t, c = u.c;
-      for (let i = 0; i < t.length;) { if (c[i] !== "n") { i++; continue; } let j = i; while (j < t.length && (c[j] === "n" || (t[j] === " " && c[j + 1] === "n"))) j++;
-        const frag = t.slice(i, j).trim(), k = norm(frag); i = j;
-        if (!/\d|(?<![a-záéíóúñ])(un|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|doce|quince|veinte|treinta|cuarenta|sesenta|noventa|cien|ciento)(?![a-záéíóúñ])|d[ií]as|meses|años|horas|semanas|mayor[ií]a|tercios|quintos|inmediat|plazo/i.test(frag)) continue;
-        if (frag.length < 3 || vistoP.has(a.k + "|" + k)) continue; vistoP.add(a.k + "|" + k);
-        const ant = t.slice(Math.max(0, i - frag.length - 70), i - frag.length).replace(/^\S*\s/, "").trim(), post = t.slice(i, i + 40).replace(/\s\S*$/, "").trim();
-        filas.push([a.cab, (ant ? "…" + ant + " " : "") + "<b class=\"n\">" + esc(frag) + "</b> " + esc(post) + (post ? "…" : "")]); } }
-    if (filas.length) h += "<h2>PLAZOS Y CIFRAS · lo que más se confunde</h2>\n<table>\n<tr><th style=\"width:26%\">Dónde</th><th>Plazo, cifra o mayoría (en azul)</th></tr>\n" + filas.map(f => "<tr><td><strong>" + esc(f[0]) + "</strong></td><td>" + f[1] + "</td></tr>").join("\n") + "\n</table>\n"; }
+      const t = (u.full || u).t, c = (u.full || u).c; const cortes = [0];
+      for (const m of t.matchAll(/[.;] (?=[A-ZÁÉÍÓÚÑ0-9a-z]\)?)/g)) cortes.push(m.index + 2); cortes.push(t.length + 1);
+      for (let k = 0; k < cortes.length - 1; k++) {
+        const x0 = cortes[k], x1 = Math.min(t.length, cortes[k + 1] - (cortes[k + 1] > t.length ? 1 : 0));
+        let azul = false; for (let i = x0; i < x1;) { if (c[i] !== "n") { i++; continue; } let j = i; while (j < x1 && c[j] === "n") j++; const fr = t.slice(i, j); if (PLZ.test(fr) && !/^Art/i.test(fr.trim())) azul = true; i = j; }
+        if (!azul || x1 - x0 < 25) continue;
+        let tt = t.slice(x0, x1).trim(), cc = c.slice(x0, x1 - (x1 - x0 - tt.length > 0 ? x1 - x0 - tt.length : 0));
+        if (tt.length > 420) { tt = tt.slice(0, 420).replace(/\s\S*$/, "") + " (…)"; cc = cc.slice(0, tt.length - 4).concat([null, null, null, null]); }
+        filas.push([a.cab, pinta({ t: tt, c: cc }, [], false)]);
+      } }
+    if (filas.length) h += "<h2>PLAZOS Y CIFRAS · lo que más se confunde</h2>\n<table>\n<tr><th style=\"width:24%\">Dónde</th><th>Frase completa (plazos, cifras y mayorías en azul)</th></tr>\n" + filas.map(f => "<tr><td><strong>" + esc(f[0]) + "</strong></td><td>" + f[1] + "</td></tr>").join("\n") + "\n</table>\n"; }
   const falsas = []; const yaF = new Set();
   for (const q of banco) { const f = (q.opciones[q.correcta] || "").trim(); if (!esFalsa(q) || generica(f)) continue; const key = words(f).join(" "); if (yaF.has(key)) continue; yaF.add(key); falsas.push([(((q.explicacion || "").match(/ref-norma">([^<]*)/) || [])[1] || "").split(" · ")[0], f]); }
   /* respuestas autosuficientes para el coche: «A y B» → sus textos */
@@ -227,6 +231,8 @@ function genera(N) {
   /* preguntas oficiales cuyo párrafo no ha entrado en el cuerpo (tope de páginas): van a P&R y al test, aparte */
   const resto = banco.map(q => q.id).filter(i => !enlazadas.has(i));
   if (resto.length) { SEC.z = { t: "Otras preguntas oficiales (su párrafo no está arriba)", ids: resto }; h += "<h2 class=\"qa-fin\">Otras preguntas oficiales" + boton("z", resto) + "</h2>\n"; resto.forEach(i => enlazadas.add(i)); }
+  const uno = id => { const q = QA[id]; return "<p>" + esc(q[0]) + ' <span class="a">→ ' + (q[2] ? "FALSO: " : "") + esc(q[1]) + (q[3] ? " (" + esc(q[3]) + ")" : "") + "</span></p>"; };
+  const PYR = '<div class="qa" id="pyr"><div class="pyh">❓ PREGUNTAS Y RESPUESTAS OFICIALES (' + banco.length + ') · aparte, no cuentan en las páginas</div>' + Object.keys(SEC).filter(k => SEC[k].ids.length).map(k => "<p class=\"pyt\"><strong>" + esc(SEC[k].t) + "</strong></p>" + SEC[k].ids.filter(i => QA[i]).map(uno).join("")).join("") + "</div>";
   const todos = [...enlazadas];
   const nombre = String(E.titulo || E.nombre || "").replace(/<[^>]+>/g, "").replace(/^Tema \d+\s*[·.:—-]*\s*/i, "") || [...new Set(arts.map(a => a.norma).filter(Boolean))].map(x => x.split("—")[1] || x).slice(0, 1)[0] || "";
   const titular = nombre.replace(/^[0-9]+ *[—·:-] */, "").replace(/ con las respuestas.*$/i, "").trim();
@@ -241,7 +247,7 @@ function genera(N) {
  document.addEventListener('click',function(ev){
   var b=ev.target.closest('button.bt');if(!b)return;ev.stopPropagation();
   if(b.dataset.k){caja(b.closest('h3'),SEC[b.dataset.k].ids.map(una).join(''));return;}
-  if(b.id==='btnQ'){var h='';for(var k in SEC)if(SEC[k].ids.length)h+='<p><strong>'+e(SEC[k].t)+'</strong></p>'+SEC[k].ids.map(una).join('');caja(b.parentNode,h);}
+  if(b.id==='btnQ'){var s=document.getElementById('pyr');if(s){if(window.parent!==window)parent.postMessage({claveScroll:s.getBoundingClientRect().top+window.pageYOffset},'*');else s.scrollIntoView({behavior:'smooth',block:'start'});}}
   if(b.id==='btnT'){caja(b.parentNode,F.map(function(f){return '<p><strong>'+e(f[0])+'</strong> · FALSO: <span class="a">'+e(f[1])+'</span></p>';}).join(''));}
   if(b.id==='btnP')window.print();
  },true);
@@ -254,11 +260,12 @@ function genera(N) {
 </script>`;
   const pagina = `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tema ${N} · Esquema clave</title>
 <!--clave-v4: generado por prompts/herramientas/clave-v4.js; no editar a mano-->
-${CSS_BASE}${EXTRA}<style>@page{size:A4;margin:9mm}@media print{.qa-fin{display:none}body{font-size:11.5px;line-height:1.3}table{font-size:11.5px}h2{font-size:14px}h3{font-size:12px}}</style></head><body>
+${CSS_BASE}${EXTRA}<style>.pyh{font:800 16px system-ui;background:#17324d;color:#fff;border-radius:8px;padding:10px 14px;margin:18px 0 6px}.pyt{margin:12px 0 2px!important;background:#e8f0ff!important;border-color:#1d4ed8!important}@page{size:A4;margin:9mm}@media print{.qa-fin,#pyr{display:none!important}body{font-size:11.5px;line-height:1.3}table{font-size:11.5px}h2{font-size:14px}h3{font-size:12px}}</style></head><body>
 <h1>Tema ${N} · ESQUEMA CLAVE${titular ? " — " + esc(titular) : ""}</h1>
 <div class="leyenda">Entra lo que lleva <b>marca en tu temario</b> o <b>pregunta del banco oficial</b>. Letra negra con fondo = tu subrayado · <mark>letra roja</mark> lo que ha sido respuesta · <span class="am">recuadro rojo</span> límites y negaciones · <span class="ex">EXOF</span> <span class="as">✱</span> <span class="e">EX</span> <span class="r">R1</span> tus marcas · <span class="q rj">×4</span> veces preguntado (rojo: 3 o más, o EXOF)</div>
 <div class="top"><a class="bt" target="_top" href="test-oficial-conocimiento.html#repasar=${todos.join(",")}&v=1">🧠 Test del esquema (${todos.length})</a><button class="bt pr" id="btnQ">❓ Preguntas y respuestas (${banco.length})</button><button class="bt" id="btnT">⚠ Opciones falsas (${falsas.length})</button><button class="bt" id="btnP">🖨 Imprimir</button></div>
 ${h}
+${PYR}
 <div id="aud"></div>
 ${MARCO}
 ${JS}
