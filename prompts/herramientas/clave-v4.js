@@ -23,7 +23,7 @@ const reH2 = /if\(t==='H2'\)\{var x=[^}]*\}/;
 if (!MARCO.includes("repasoListo") || !reH2.test(COLOR)) throw new Error("no encuentro los scripts base");
 COLOR = COLOR.replace(reH2, () => "if(t==='H2'){n=(n%7)+1;}").replace(".cq-quiz", ".cq-quiz,.om,.bt,.qa");
 const v3 = fs.readFileSync("prompts/herramientas/clave-v3-t12.js", "utf8").replace(/\r/g, "");
-const VOZ = v3.match(/clave-voz\.js\?v=\d+/)[0];
+const VOZ = (fs.existsSync("repaso-t12-esquema-clave-nuevo.html") ? fs.readFileSync("repaso-t12-esquema-clave-nuevo.html","utf8").match(/clave-voz\.js\?v=\d+/) : null || v3.match(/clave-voz\.js\?v=\d+/))[0];
 const EXTRA = v3.slice(v3.indexOf("const EXTRA = `") + 15, v3.indexOf("</style>`;", v3.indexOf("const EXTRA = `")) + 8);
 
 const norm = t => String(t).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9ñ]+/g, " ").trim();
@@ -44,6 +44,41 @@ function parte(html) {
   }
   while (t.endsWith(" ")) { t = t.slice(0, -1); c.pop(); }
   return { t, c };
+}
+
+/* completado de colores (24/12 criterio del usuario): solo AÑADE sobre su subrayado, nunca quita */
+const AUTORIDADES = /(Consejo de Ministros|Presidente(?:s)? del Gobierno|Presidente(?:s)? del Congreso(?: de los Diputados)?|Presidente(?:s)? del Senado|Presidente(?:s)? del Tribunal (?:Supremo|Constitucional)|Presidente(?:s)? de la Audiencia Nacional|Ministro(?:s)?(?: de(?:l)? [A-ZÁÉÍÓÚ][\wáéíóúñ]+(?: [A-ZÁÉÍÓÚ][\wáéíóúñ]+)?)?|Ministerio Fiscal|Fiscal General del Estado|Cortes Generales|Congreso de los Diputados|Senado|Tribunal Supremo|Tribunal Constitucional|Tribunal de Cuentas|Defensor del Pueblo|Consejo de Estado|Consejo General del Poder Judicial|Consejo de Gobierno|Director(?:a)? General(?: de [A-ZÁÉÍÓÚ][\wáéíóúñ]+(?: [A-ZÁÉÍÓÚ][\wáéíóúñ]+)?)?|Secretari[oa](?:s)? de Estado|Secretari[oa](?:s)? General(?:es)?|Subsecretari[oa](?:s)?|Delegad[oa](?:s)? del Gobierno|Subdelegad[oa](?:s)? del Gobierno|Vicepresidente(?:s)?|Rey|Reina|Jefe del Estado|Príncipe de Asturias|Heredero de la Corona|Regente(?:s)?|Gobierno|Comunidades Autónomas|Administración General del Estado|Administración Local|Administración Pública|Juez(?:es)?|Magistrad[oa](?:s)?|Letrad[oa](?:s)? de la Administración de Justicia|Parlamento Europeo|Consejo Europeo|Comisión Europea|Tribunal de Justicia|Alto Representante|Consejo de la Unión Europea|Asamblea General|Consejo de Seguridad)(?![a-záéíóúñ])/g;
+const MODAL = "podr[áa]n?|deber[áa]n?|habr[áa]n? de|corresponder[áa]|corresponde|estar[áa]n?|ser[áa]n?";
+const INF = "[a-záéíóúñ]{3,}(?:ar|er|ir|ír)(?:se|lo|la|los|las)?";
+const LILA = new RegExp("(?<![a-záéíóúñ])(?:no )?(?:" + MODAL + ")(?: (?:no )?" + INF + ")(?:(?:, | y | e | o | y/o )(?:no )?(?:(?:" + MODAL + ") )?" + INF + ")*(?![a-záéíóúñ])", "gi");
+const NARANJA = /(?<![a-záéíóúñ])(mayor[ií]a (?:absoluta|simple|cualificada|de (?:dos|tres|cuatro|cinco)[a-zéó ]{0,12})|(?:dos|tres|cuatro) (?:tercios|quintos|cuartos)|únicamente|exclusivamente|preceptivo|vinculante|no vinculante|irrenunciable|inviolable|inamovibles?|improrrogable|indelegable|necesariamente|en todo caso|en ningún caso|de oficio)(?![a-záéíóúñ])/gi;
+function completa(u) {
+  const t = u.t, c = u.c;
+  const pinta1 = (re, col, solo) => { for (const m of t.matchAll(re)) { const a = m.index, b = a + m[0].length; for (let i = a; i < b; i++) if (!c[i] || (solo && solo.includes(c[i]))) c[i] = col; } };
+  pinta1(AUTORIDADES, "v"); pinta1(LILA, "p", ["p"]); pinta1(NARANJA, "o");
+  /* si un tramo lila queda separado de otro lila solo por «, » o « y », se unen (verbos seguidos) */
+  for (let i = 1; i < t.length - 2; i++) if (!c[i] && c[i - 1] === "p") { const m = /^(, | y | e | o )/.exec(t.slice(i)); if (m && c[i + m[0].length] === "p") for (let k = 0; k < m[0].length; k++) c[i + k] = "p"; }
+}
+/* recorte de párrafos largos sin EXOF: se dejan las frases con subrayado o con la respuesta y el resto queda «(…)» */
+function recorta(u, respuestas, max) {
+  const t = u.t; if (t.length <= max) return;
+  const frases = []; let ini = 0;
+  for (const m of t.matchAll(/[.;] (?=[A-ZÁÉÍÓÚÑ0-9a-z]\)?)/g)) { frases.push([ini, m.index + 1]); ini = m.index + 2; }
+  frases.push([ini, t.length]); if (frases.length < 3) return;
+  const resp = respuestas.map(r => words(r)).filter(w => w.length);
+  const quedan = frases.map(([a, b], i) => {
+    const s = t.slice(a, b), sw = new Set(words(s));
+    const subr = u.c.slice(a, b).some(x => x && x !== "M");
+    const trae = resp.some(w => w.filter(x => sw.has(x)).length / w.length >= 0.5);
+    return i === 0 || subr || trae;
+  });
+  if (quedan.filter(Boolean).length === frases.length) return;
+  let nt = "", nc = [], omit = false;
+  frases.forEach(([a, b], i) => {
+    if (quedan[i]) { if (nt && !nt.endsWith(" ")) { nt += " "; nc.push(null); } nt += t.slice(a, b); nc.push(...u.c.slice(a, b)); omit = false; }
+    else if (!omit) { if (nt && !nt.endsWith(" ")) { nt += " "; nc.push(null); } nt += "(…)"; nc.push(null, null, null); omit = true; }
+  });
+  u.t = nt; u.c = nc;
 }
 function pinta(u, respuestas, roja) {
   const t = u.t, c = u.c.slice();
@@ -107,8 +142,9 @@ function genera(N) {
   const incl = new Set();
   for (const a of arts) for (const p of a.us.filter(u => !u.padre)) {
     const marcado = u => u.marcas.length || u.r.length;
-    if (marcado(p) || p.q.size) incl.add(p);
-    for (const h of p.hijos) if (marcado(h) || h.q.size) { incl.add(h); incl.add(p); }
+    const MINQ = +(process.env.CLAVE_MINQ || 2);
+    if (marcado(p) || p.q.size >= MINQ) incl.add(p);
+    for (const h of p.hijos) if (marcado(h) || h.q.size >= MINQ) { incl.add(h); incl.add(p); }
     if (p.hijos.length && /:$/.test(p.t)) {
       let todas = marcado(p);
       for (const id of p.q) { const q = porId.get(id), ok = q.opciones[q.correcta]; if (esFalsa(q) || generica(ok)) todas = true; else { const c = p.hijos.filter(h => cubre(ok, h.t) >= 0.6); if (c.length) c.forEach(h => incl.add(h)); else if (cubre(ok, p.t) < 0.6) todas = true; } }
@@ -123,6 +159,8 @@ function genera(N) {
   const texto = u => {
     const ids = [...u.q], n = cuenta(ids), rojo = u.marcas.includes("EXOF") || n >= 3; ids.forEach(i => enlazadas.add(i));
     const ins = insig(u.marcas, u.r);
+    completa(u);
+    if (!process.env.CLAVE_SIN_RECORTE && !u.marcas.includes("EXOF")) recorta(u, ids.map(i => porId.get(i)).map(q => q.opciones[q.correcta] || ""), +(process.env.CLAVE_MAX || 200));
     return pinta(u, ids.map(i => porId.get(i)).filter(q => !esFalsa(q)).map(q => q.opciones[q.correcta]), rojo || n >= 2) + (ins ? " " + ins : "") +
       (n ? ' <span class="q' + (rojo ? " rj" : "") + '" data-q="' + ids.join(",") + '">×' + n + "</span>" : (ids.length ? '<span data-q="' + ids.join(",") + '"></span>' : ""));
   };
@@ -153,8 +191,8 @@ function genera(N) {
     cierra();
   }
   /* cuadros comparativos del esquema anterior */
-  const previo = "repaso-t" + N + "-previo-v4.html", actual = "repaso-t" + N + "-esquema-clave-nuevo.html";
-  if (!fs.existsSync(previo)) fs.copyFileSync(actual, previo);
+  const previo = "repaso-t" + N + "-previo-v4.html", actual = process.env.CLAVE_SALIDA ? process.env.CLAVE_SALIDA.replace("{N}", N) : "repaso-t" + N + "-esquema-clave-nuevo.html";
+  if (!fs.existsSync(previo) && !process.env.CLAVE_SALIDA) fs.copyFileSync(actual, previo);
   let old = fs.readFileSync(previo, "utf8");
   const ini = old.indexOf("<h2"), finQ = old.indexOf('<button id="btnQ"');
   old = old.slice(ini, finQ > ini ? finQ : old.indexOf('<div id="aud"')).replace(/<details[\s\S]*?<\/details>/g, " ").replace(/<!--(ENL|OFN)-->[\s\S]*?<!--\/\1-->/g, " ").replace(/<div class="tr"[\s\S]*$/g, " ");
@@ -165,7 +203,7 @@ function genera(N) {
     const t = x[0].replace(/ data-[a-z]+="[^"]*"/g, "").replace(/<button[\s\S]*?<\/button>/g, ""); const key = norm(t.replace(/<[^>]+>/g, " ")).slice(0, 200); if (vistos.has(key)) continue; vistos.add(key);
     cuadros += "<h3>" + (titulo || "Cuadro") + "</h3>\n" + t + "\n"; puestos++;
   }
-  if (cuadros) h += "<h2>CUADROS · para repasar y comparar</h2>\n" + cuadros;
+  if (cuadros && process.env.CLAVE_CON_CUADROS) h += "<h2>CUADROS · para repasar y comparar</h2>\n" + cuadros;
   const falsas = []; const yaF = new Set();
   for (const q of banco) { const f = (q.opciones[q.correcta] || "").trim(); if (!esFalsa(q) || generica(f)) continue; const key = words(f).join(" "); if (yaF.has(key)) continue; yaF.add(key); falsas.push([(((q.explicacion || "").match(/ref-norma">([^<]*)/) || [])[1] || "").split(" · ")[0], f]); }
   /* respuestas autosuficientes para el coche: «A y B» → sus textos */
@@ -175,6 +213,9 @@ function genera(N) {
     else if (/^(todas|todos|ambas|ambos)\b[^.]*(incorrect|fals)|^ningun/i.test(ok)) ok += " Las descartadas eran: " + q.opciones.filter((o, i) => i !== q.correcta).join(" · ");
     else if (/^(todas|todos|ambas|ambos)\b/i.test(ok)) extra = q.opciones.filter((o, i) => i !== q.correcta).join(" · ");
     QA[q.id] = [q.pregunta.trim(), ok, esFalsa(q) && !generica(q.opciones[q.correcta] || "") ? 1 : 0, extra]; });
+  /* preguntas oficiales cuyo párrafo no ha entrado en el cuerpo (tope de páginas): van a P&R y al test, aparte */
+  const resto = banco.map(q => q.id).filter(i => !enlazadas.has(i));
+  if (resto.length) { SEC.z = { t: "Otras preguntas oficiales (su párrafo no está arriba)", ids: resto }; h += "<h2>Otras preguntas oficiales" + boton("z", resto) + "</h2>\n"; resto.forEach(i => enlazadas.add(i)); }
   const todos = [...enlazadas];
   const nombre = String(E.titulo || E.nombre || "").replace(/<[^>]+>/g, "").replace(/^Tema \d+\s*[·.:—-]*\s*/i, "") || [...new Set(arts.map(a => a.norma).filter(Boolean))].map(x => x.split("—")[1] || x).slice(0, 1)[0] || "";
   const titular = nombre.replace(/^[0-9]+ *[—·:-] */, "").replace(/ con las respuestas.*$/i, "").trim();
@@ -202,7 +243,7 @@ function genera(N) {
 </script>`;
   const pagina = `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tema ${N} · Esquema clave</title>
 <!--clave-v4: generado por prompts/herramientas/clave-v4.js; no editar a mano-->
-${CSS_BASE}${EXTRA}</head><body>
+${CSS_BASE}${EXTRA}<style>@page{size:A4;margin:9mm}@media print{body{font-size:11.5px;line-height:1.3}table{font-size:11.5px}h2{font-size:14px}h3{font-size:12px}}</style></head><body>
 <h1>Tema ${N} · ESQUEMA CLAVE${titular ? " — " + esc(titular) : ""}</h1>
 <div class="leyenda">Entra lo que lleva <b>marca en tu temario</b> o <b>pregunta del banco oficial</b>. Letra negra con fondo = tu subrayado · <mark>letra roja</mark> lo que ha sido respuesta · <span class="am">recuadro rojo</span> límites y negaciones · <span class="ex">EXOF</span> <span class="as">✱</span> <span class="e">EX</span> <span class="r">R1</span> tus marcas · <span class="q rj">×4</span> veces preguntado (rojo: 3 o más, o EXOF)</div>
 <div class="top"><a class="bt" target="_top" href="test-oficial-conocimiento.html#repasar=${todos.join(",")}&v=1">🧠 Test del esquema (${todos.length})</a><button class="bt pr" id="btnQ">❓ Preguntas y respuestas (${banco.length})</button><button class="bt" id="btnT">⚠ Opciones falsas (${falsas.length})</button><button class="bt" id="btnP">🖨 Imprimir</button></div>
