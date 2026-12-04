@@ -110,6 +110,7 @@ function genera(N) {
     let p = null; for (const u of lista) { if (u.letra && p) { u.padre = p; p.hijos.push(u); } else p = u; }
     arts.push({ k, cab, norma, sub, us: lista });
   }
+  if (process.env.CLAVE_ARTS) { for (const a of arts) console.log(a.us[0].pid, a.cab.slice(0, 90), "|", a.us.map(u => u.pid + ":" + u.t.slice(0, 50)).join(" ¦ ").slice(0, 600)); process.exit(0); }
   /* texto oculto de los «(…)» (huecos desplegables): cuenta para saber si la respuesta está en el párrafo */
   { const w = {}; new Function("window", require("fs").readFileSync("esquemas-datos/huecos.js", "utf8"))(w); const H = (w.HUECOS || {})[N] || {};
     const nk = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
