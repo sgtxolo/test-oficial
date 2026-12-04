@@ -477,12 +477,12 @@ function extrasHoy(out){
  Object.keys(sc).filter(k=>/^T\d+$/.test(k)&&sc[k].p!=null&&sc[k].d).map(k=>({n:+k.slice(1),p:sc[k].p,d:sc[k].d}))
   .filter(f=>{const id="flojo-"+f.n+"-"+f.d;return addD(f.d,3)<=todayISO&&(bk[id+"|0"]?tickDia(id,0)===todayISO:f.p<UMB)})
   .sort((a,b)=>a.p-b.p).slice(0,2).forEach(f=>{const id="flojo-"+f.n+"-"+f.d;
-   r.push({titulo:"Tema flojo",t:"T"+f.n,key:id,blks:[{x:[30,"Repaso de tema flojo T"+f.n+" ("+f.p+" %): test de 30 preguntas en modo 'Un tema' y repasa en el resumen lo fallado."],k:id,j:0}]})});
+   r.push({flojo:true,titulo:"Repaso de tema flojo",t:"T"+f.n,key:id,blks:[{x:[30,"Repaso de tema flojo T"+f.n+" ("+f.p+" %): test de 30 preguntas en modo 'Un tema' y repasa en el resumen lo fallado."],k:id,j:0}]})});
  return r.filter(g=>g.blks.length);
 }
-function pendientesHoy(out){
+function pendientesHoy(out,fl){
  const w=document.createElement("div");w.className="blks";
- extrasHoy(out).forEach(g=>{const h=document.createElement("div");h.className="mv";h.textContent=g.titulo;w.appendChild(h);
+ extrasHoy(out).filter(g=>!!g.flojo===!!fl).forEach(g=>{const h=document.createElement("div");h.className="mv";h.textContent=g.titulo;w.appendChild(h);
   const v={arr:true,d:todayISO,key:g.key,blks:g.blks};g.blks.forEach(o=>w.appendChild(filaBloque(v,o,g.t)))});
  return w;
 }
@@ -614,6 +614,7 @@ function render(){
    t.appendChild(tot);sm.append(ch,tag,document.createElement("br"),t);const ib=v.blks.find(o=>esIng(o.x)),ingTxt=ib?ib.ing:e.ing;if(ingTxt){const ig=document.createElement("div");ig.className="ingl";ig.textContent="🇬🇧 Inglés hoy: "+ingTxt;sm.appendChild(ig)}
    const bl=document.createElement("div");bl.className="blks";
    v.blks.forEach(o=>bl.appendChild(filaBloque(v,o,e.t)));
+   if(v.d===todayISO)bl.appendChild(pendientesHoy(out,true));
    det.append(sm,bl);extras(e).forEach(x=>det.appendChild(x));b.appendChild(det);
   }else{
    b.append(tag,t);
@@ -621,7 +622,7 @@ function render(){
   }
   if(v.moved){const mv=document.createElement("div");mv.className="mv";mv.textContent="Movido desde el "+dshort(v.from);b.appendChild(mv)}
   if(v.skipped){const bt=document.createElement("button");bt.className="skipbtn";bt.textContent="Deshacer";bt.onclick=()=>{delete skip[v.d];mk("skip",v.d);save();render()};b.appendChild(bt)}
-  if(v.d===todayISO){b.appendChild(pendientesHoy(out));b.appendChild(menuCambios(v,out))}
+  if(v.d===todayISO){b.appendChild(pendientesHoy(out,false));if(!(v.blks&&!v.skipped))b.appendChild(pendientesHoy(out,true));b.appendChild(menuCambios(v,out))}
   if(v.d<todayISO&&H[v.d])b.appendChild(historialDia(H[v.d]));
   r.append(cb,dt,b);grp.appendChild(r);
  });
@@ -644,7 +645,7 @@ try{if(!localStorage.getItem("plan-oficial2-seed2")){const f=tasks.findIndex(t=>
 render();
 setTimeout(()=>document.getElementById("goto").click(),50);
 /* Versión visible y recarga sola: el iPhone reanuda la app desde memoria y no vuelve a pedir la página */
-const VERSION="4-12 · 6";
+const VERSION="4-12 · 7";
 {const el=document.getElementById("ver");if(el)el.textContent="Versión "+VERSION}
 async function buscaVersion(){if(typeof location==="undefined"||String(location.protocol).indexOf("http")!==0)return;try{const t=await (await fetch(location.pathname,{cache:"no-store"})).text(),m=t.match(/const VERSION="([^"]+)"/);if(m&&m[1]!==VERSION&&sessionStorage.getItem("plan-recarga")!==m[1]){sessionStorage.setItem("plan-recarga",m[1]);location.reload()}}catch(e){}}
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")buscaVersion()});
