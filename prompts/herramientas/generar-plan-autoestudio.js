@@ -15,7 +15,7 @@ const PARTES_VUELTA = new Set([4,11,19,20,21,26]);   // temas largos: en la vuel
 const DOBLE_V2 = new Set([2,5,6,10,12,18,22,23]);
 const PARTES_V3 = new Set([11,19,21,26]);            // en la vuelta 3 ya los conoces mejor: T4 y T20 caben en un día
 const UMBRAL = 85;
-const CAL = [20, 'Calentamiento del día en la app: 50 preguntas.'];
+const CAL = [20, 'Calentamiento del día en la app («Test del día»): 50 oficiales, con repaso de 1 semana, de 2-3 semanas, de flojos y de falladas.'];
 const LETRA = 'abcdef';
 
 const tot = b => b.reduce((s, x) => s + x[0], 0);
