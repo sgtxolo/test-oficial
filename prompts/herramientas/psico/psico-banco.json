@@ -10816,5 +10816,59 @@
   "ex": null,
   "fb": "Respuesta correcta: <b>B</b>. Confuso, complicado e intrincado son parecidos; clamoroso (ruidoso) no guarda relación.",
   "fuente": "seras-simulacro01-psico-4-12_80"
+ },
+ {
+  "qid": "PSI1203",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1203.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. La muestra es «Prodamco y Schulman»; solo la opción B la reproduce exactamente.",
+  "fuente": "seras-psico-3-12_ps22_02"
+ },
+ {
+  "qid": "PSI1204",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1204.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. En un espejo solo se ven igual las palabras cuyas letras son simétricas: A, M y A (AMA).",
+  "fuente": "seras-psico-3-12_ps22_12"
+ },
+ {
+  "qid": "PSI1205",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1205.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. En orden alfabético, Gruta (G) va antes que Queso, Raspado y Salto.",
+  "fuente": "seras-psico-3-12_ps22_15"
+ },
+ {
+  "qid": "PSI1206",
+  "stem": "Pregunta psicotécnica",
+  "a": 1,
+  "img": "ps-1206.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>B</b>. C, F, K, Ñ, P, R, S, T siguen el orden alfabético; las demás series no.",
+  "fuente": "seras-psico-3-12_ps23_07"
+ },
+ {
+  "qid": "PSI1207",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1207.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. Letras de MANO en el cuadro: 5 en la primera fila, 7 en la segunda y 8 en la tercera: 20.",
+  "fuente": "seras-psico-3-12_ps23_19"
+ },
+ {
+  "qid": "PSI1208",
+  "stem": "Pregunta psicotécnica",
+  "a": 3,
+  "img": "ps-1208.jpg",
+  "ex": null,
+  "fb": "Respuesta correcta: <b>D</b>. La serie r-q-s no sigue el orden alfabético (la q va antes que la r).",
+  "fuente": "seras-psico-3-12_ps23_21"
  }
 ]
