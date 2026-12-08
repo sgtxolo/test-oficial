@@ -69,6 +69,7 @@ rep("Entra lo que lleva <b>marca en tu temario</b> o <b>pregunta del banco ofici
 rep('punto" + (f > 1 ? "s" : "") + " sin marca ni pregunta)', 'punto" + (f > 1 ? "s" : "") + " sin R ni marca)');
 rep("<script src=\"${VOZ}\"></script>", "<script src=\"${VOZ}\"></script>\n<script src=\"clave-marcas.js?v=2\" defer></script>");
 rep("</style></head><body>", "b.o{background:rgba(244,162,97,.6)!important}b.v{background:rgba(143,207,157,.65)!important}b.n{background:rgba(120,191,232,.6)!important}b.p{background:rgba(185,155,232,.55)!important}b.y{background:rgba(243,220,98,.65)!important}b.o,b.v,b.n,b.p,b.y{color:#111!important;font-weight:400;-webkit-print-color-adjust:exact;print-color-adjust:exact}li strong,td strong{font-weight:800;color:#111!important}th strong{font-weight:800}mark strong{color:inherit!important}</style></head><body>");
+require("./inyecta.js")(rep, fs);
 const mod = new (require("module"))(path.join(RAIZ, "prompts/herramientas/clave-v4.js"));
 mod.filename = mod.id; mod.paths = require("module")._nodeModulePaths(path.dirname(mod.id));
 process.argv = [process.argv[0], mod.id, "4"]; mod._compile(s, mod.id);
