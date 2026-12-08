@@ -44,7 +44,7 @@ module.exports = function PREPARA(fs, esc, N) {
   const boton = (a, ids, norma) => { const ps = piezas(a, ids, norma); a.piezas = ps; return ' <span class="idas" id="a' + a.k + '">' + ps.map(p => '<a class="bt" target="_top" href="expres-subrayado.html#t=4&p=' + p + "&vc=a" + a.k + '">🖍 Art. ' + p.slice(2).replace("anexo", "anexo ") + "</a>").join(" ") + "</span>"; };
   const cuadros = a => (a.piezas || []).filter(p => C[p] && !usados.has(p)).map(p => { usados.add(p); return C[p].map(c => c.h.replace(/class="m-(autoridad|plazo|accion|destacable|personalizado)"/g, (_, c) => 'class="mc ' + ({ autoridad: "v", plazo: "n", accion: "p", destacable: "o", personalizado: "y" })[c] + '"')).join(""); }).join("\n");
   const resumen = (a, sel, insig, marca) => {
-    const L = R[a.k]; if (!L) return null;
+    return null; const L = R[a.k];
     const por = j => a.us.find(u => u.pid.endsWith("-" + a.k + "-" + j));
     const puestos = new Set(L.flatMap(l => (l.p || []).map(por))), resto = sel.filter(u => !puestos.has(u));
     const ult = L.filter(l => l.p).pop();
