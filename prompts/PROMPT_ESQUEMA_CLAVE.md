@@ -1,7 +1,7 @@
 # Esquema clave — formato vigente (aprobado por el usuario el 08/12/2026 con los Temas 4 y 1)
 
 **Hacerlo como el Tema 4 y el Tema 1.** Modelos: `repaso-t4-esquema-clave-nuevo.html` y `repaso-t1-esquema-clave-nuevo.html`. Sustituye al prompt anterior (`PROMPT_ESQUEMA_CLAVE_anterior_10-11.md`).
-Un tema cada vez, entero. Responder siempre en español. Trabajar en `C:UsersubenDesktopHTML OFICIAL` (no en la copia de OneDrive).
+Un tema cada vez, entero. Responder siempre en español. Trabajar en la carpeta HTML OFICIAL del Escritorio (no en la copia de OneDrive).
 
 ## Qué entra
 1. Artículos y apartados con **R** (a mano o en círculo, al principio del artículo o párrafo) en el temario escaneado. **«NR» = no resumen: no entra.**
