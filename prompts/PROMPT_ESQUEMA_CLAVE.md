@@ -14,6 +14,7 @@ Un tema cada vez, entero. Responder siempre en español.
 - Redactar leyendo el párrafo entero y **comprobar contra las preguntas del artículo**: que cada respuesta esté.
 - Sin párrafos repetidos.
 - Colores: verde autoridades, azul plazos y cifras, lila acciones, naranja datos destacados, amarillo el resto. Sin letra roja. Aire entre líneas; nada apelotonado ni troceado palabra a palabra.
+- **El amarillo es obligatorio:** no entregar con solo verde, azul, lila y naranja. Se pone en las palabras de cada línea que en ese artículo están en amarillo en el temario (en T1 lo hace `t1-resumir.js`). Antes de publicar, contar cuántas líneas llevan amarillo y revisarlo en pantalla.
 
 ## Esquemas (sustituyen al artículo que cubren)
 - **Del temario del usuario:** captura REAL de la página (recorte), no pasada a texto.
