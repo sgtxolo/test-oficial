@@ -24,9 +24,10 @@ h = h.split(/(?=<h3[ >]|<h2[ >]|<div class="qa" id="pyr")/).map(t => {
 }).join("");
 /* preguntas rápidas */
 const w = {}; new Function("window", fs.readFileSync("expres/q1.js", "utf8"))(w); const Q = w.EXPRES_Q[1];
-const m = h.match(/var QA=(\{.*?\}),SEC=/); let ya = 0; for (const id in QA) if (Q[id]) { QA[id] = [Q[id][0], Q[id][1], Q[id][2] & 2 ? 1 : 0, ""]; ya++; }
+const m = h.match(/var QA=(\{.*?\}),SEC=/); let ya = 0; const src = fs.readFileSync("prompts/herramientas/preguntas-rapidas.js", "utf8").split(String.fromCharCode(13)).join(""); const corta = new Function(src.slice(src.indexOf("const limpia"), src.indexOf("function corta")) + src.slice(src.indexOf("function corta"), src.indexOf("\n}\n", src.indexOf("function corta")) + 3) + ";return corta;")(); for (const id in QA) { if (Q[id]) { QA[id] = [Q[id][0], Q[id][1], Q[id][2] & 2 ? 1 : 0, ""]; ya++; } else QA[id][0] = corta(QA[id][0]); }
 h = h.replace(m[0], () => "var QA=" + JSON.stringify(QA).replace(/</g, "\u003c") + ",SEC=").replace(/❓ P&amp;R /g, "⚡ Rápidas ")
   .replace("<title>Tema 1 · Esquema clave</title>", "<title>Tema 1 · PRUEBA esquema clave</title>").replace(/<h1>/, "<h1>PRUEBA · ");
+h = h.replace("articulado literal", "resumen en esquema").replace("Entra lo que lleva <b>marca en tu temario</b> o <b>pregunta del banco oficial</b>.","Entran los artículos con <b>R, EXOF, EX o ✱</b> en tu temario, resumidos.");
 fs.writeFileSync(P, h);
 fs.writeFileSync(process.argv[2], faltan.join("\n"));
 console.log("resumidas", n, "rápidas", ya, "de", Object.keys(QA).length, "| respuestas a revisar", faltan.length, "| sin resumen:", sinResumen.join(" · "), "| bloques sin usar:", Object.keys(R).filter(x => !usados.has(x)).join(","));
