@@ -5,13 +5,13 @@ const fs = require("fs");
 const h = fs.readFileSync("repaso-t5-anterior-v1021.html", "utf8");
 const corte = /(?=<h3[ >]|<h2[ >]|<div class="qa" id="pyr")/;
 const partes = h.split(corte);
-const NUM = { "5.1": 1, "5.2": 2, "5.3": 3, "5.5": 5 };
+const NUM = { "5.1": 1, "5.2": 2, "5.3": 3, "5.5": 5, "5.6": 6 };
 const viejo = {}, h2 = {}; let N = 0, resto = [], enResto = false;
 for (const t of partes.slice(1)) {
   if (t.startsWith("<h2")) { const m = t.match(/<h2>(5\.\d)/); N = m ? NUM[m[1]] || 0 : 0; if (N) h2[N] = t; if (/<h2>(5\.7|CUADROS)/.test(t)) enResto = true; }
   if (t.startsWith('<div class="qa"')) enResto = true;
   if (enResto) { resto.push(t); continue; }
-  if (N && t.startsWith("<h3")) { const a = t.match(/<h3[^>]*>Artículo (\d+(?: [a-z]+)?) —/); if (a) viejo[N + "#" + a[1]] = t; }
+  if (N && t.startsWith("<h3")) { const a = t.match(/<h3[^>]*>Artículo (\d+(?: [a-z]+)?) —/); if (a) viejo[N + "#" + a[1]] = t; else if (/<h3[^>]*>Anexo I /.test(t)) viejo[N + "#Anexo I"] = t; }
 }
 const w = {}; new Function("window", fs.readFileSync("expres-subrayado/datos-t5.js", "utf8"))(w);
 const piezas = new Set(w.EXSUB[5].piezas.map(p => p.id));
@@ -22,7 +22,7 @@ const secs = []; let n = 0, s = null;
 for (const l of fs.readFileSync("prompts/herramientas/clave-v5/clave-t5.txt", "utf8").split(/\r?\n/)) {
   if (!l.trim()) continue;
   if (l.startsWith("== ")) { n = +l.slice(3); continue; }
-  if (l[0] === "#") { const [a, pag, m, cajas] = l.slice(1).split("|"); secs.push(s = { n, a, pag, m, cajas: cajas === "*", lineas: [], caps: [] }); continue; }
+  if (l[0] === "#") { const [a, pag, m, cajas, tit] = l.slice(1).split("|"); secs.push(s = { n, a, pag, m, cajas: cajas === "*", tit, lineas: [], caps: [] }); continue; }
   if (l[0] === "!") { s.caps.push(l.slice(1).split(" ")); continue; }
   s.lineas.push(l);
 }
@@ -41,10 +41,10 @@ for (const x of secs) {
   const key = x.n + "#" + x.a, v = viejo[key]; usadas.add(key);
   let cab, qids = [], dk;
   if (v) { cab = v.slice(0, v.indexOf("</h3>") + 5).replace(/<span class="idas"[\s\S]*?<\/span>/, ""); qids = [...new Set([...v.matchAll(/data-q="([^"]+)"/g)].flatMap(y => y[1].split(",")))]; dk = (cab.match(/data-k="(a\d+)"/) || [])[1]; }
-  else cab = "<h3>Artículo " + x.a + "</h3>";
+  else cab = "<h3>" + (x.a.startsWith("Anexo") ? "" : "Artículo ") + x.a + (x.tit ? " — " + x.tit : "") + "</h3>";
   const id = dk || "t5n" + (++k); qids.forEach(q => SECids.add(q));
   const L = { 1: "s", 2: "v", 3: "c" }[x.n];
-  const pz = L ? L + "-" + x.pag : "e-" + Object.keys(EUR).find(p => EUR[p].includes(+x.a));
+  const pz = L ? L + "-" + x.pag : x.n === 5 ? "e-" + Object.keys(EUR).find(p => EUR[p].includes(+x.a)) : "";
   const marcas = (x.m || "").split(" ").filter(Boolean).map(m => ' <span class="' + (m === "EXOF" ? "ex" : m === "✱" ? "as" : "e") + '">' + m + "</span>").join("");
   const bot = piezas.has(pz) ? ' <span class="idas" id="' + id + '"><a class="bt" target="_top" href="expres-subrayado.html#t=5&p=' + pz + "&vc=" + id + '">🖍 Art. ' + x.a + "</a></span>" : (sinPieza.push(key), ' <span id="' + id + '"></span>');
   const li = x.lineas.map(linea);
@@ -72,9 +72,9 @@ let cabeza = partes[0];
 const ids = [...SECids];
 cabeza = cabeza.replace(/(<div class="top">[\s\S]*?#repasar=)[^&"]*/, (t, a) => a + ids.join(","))
   .replace(/<title>[^<]*<\/title>/, "<title>Tema 5 · PRUEBA esquema clave</title>")
-  .replace(/<h1>[\s\S]*?<\/h1>/, "<h1>PRUEBA · Tema 5 · ESQUEMA CLAVE — SIS, VIS, Código de visados (tu resumen) y Eurodac</h1>\n" +
+  .replace(/<h1>[\s\S]*?<\/h1>/, "<h1>PRUEBA · Tema 5 · ESQUEMA CLAVE — SIS, VIS, Código de visados y Orden AEC (tu resumen) y Eurodac 2024/1358</h1>\n" +
     '<div id="nbanco" style="margin:6px 0;padding:8px 12px;border:2px solid #1d4ed8;border-radius:8px;background:#eef4ff;font-size:14px">🎯 <b>' + ids.length + " preguntas</b> del banco enlazadas a este esquema: <b>" + ids.filter(i => !/forma/.test(i)).length + "</b> del banco oficial y <b>" + ids.filter(i => /forma/.test(i)).length + "</b> de Forma.</div>")
-  .replace(/<div class="leyenda">Entra[^<]*<b>[^<]*<\/b>[^<]*<b>[^<]*<\/b>\./, '<div class="leyenda">Entra <b>tu resumen</b> (SIS, VIS, Código de visados) y Eurodac, resumido en líneas, con tus marcas.');
+  .replace(/<div class="leyenda">Entra[^<]*<b>[^<]*<\/b>[^<]*<b>[^<]*<\/b>\./, '<div class="leyenda">Entra <b>tu resumen</b> (SIS, VIS, Código de visados, Orden AEC) y Eurodac completo, resumido en líneas, con tus marcas.');
 let o = cabeza + cuerpoNuevo + cola;
 /* preguntas rápidas */
 const z = {}; new Function("window", fs.readFileSync("expres/q5.js", "utf8"))(z); const Q = z.EXPRES_Q[5];

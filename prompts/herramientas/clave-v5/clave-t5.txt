@@ -218,6 +218,9 @@ Tras verificación manual, las respuestas positivas se notifican a la {oficina S
 #22 quindecies|22|✱|*
 2 · Urgencia excepcional (peligro inminente para la vida): tramitación inmediata y {verificación a posteriori} [✱]
 Verificación a posteriori: máximo {siete días laborables} desde la tramitación
+#22 novodecies|-|||Acceso de Europol a los datos del VIS
+1 · Europol consulta para delitos de terrorismo u {otros delitos graves de su mandato}
+4 · La imagen facial {no puede ser el único criterio} de búsqueda
 #22 vicies|22|✱|*
 1-2 · {eu-LISA} registra las operaciones; también cada Estado y Europol
 4 · Uso: solo admisibilidad, legalidad, integridad y seguridad [✱]
@@ -244,6 +247,8 @@ Verificación a posteriori: máximo {siete días laborables} desde la tramitaci�
 11-12 · Infraestructura de la PSV en los {centros técnicos de eu-LISA}; especificaciones adoptadas por su Consejo de Administración
 14 · Comité de gestión del programa (diseño de la PSV): {máximo diez miembros}: siete del Consejo de Administración de eu-LISA, presidente del grupo consultivo VIS, uno de eu-LISA y uno de la Comisión [✱]
 14 · Se reúne {al menos una vez por trimestre}
+#27|-|EXOF||Ubicación del VIS central
+Principal en {Estrasburgo (Francia)}; copia de seguridad en {Sankt Johann im Pongau (Austria)} [EXOF]
 #27 bis|25|✱|
 Interoperabilidad del VIS con {SIS, SES, SEIAV, Eurodac, ECRIS-TCN y Europol}, basada en el PEB [✱]
 #28|25||*
@@ -404,111 +409,223 @@ Quién: en principio el Estado expedidor; puede hacerlo otro, informando
 #37|36||
 1 · Los Estados organizan los servicios de visados de sus consulados
 3 · Expedientes conservados {mínimo un año} desde la decisión o hasta el fin del recurso
+#43|-|||Cooperación con proveedores de servicios externos
+6 · Examen, entrevistas, decisión, impresión y colocación de etiquetas: {competencia exclusiva del consulado}
 == 5
-#1|e||
-Finalidad: apoyar el sistema de asilo y también los objetivos del {SEIAV}
-1 e) · Condiciones para que autoridades designadas y Europol pidan comparaciones a efectos de aplicación de la ley ({terrorismo u otros delitos graves}), con datos biométricos o alfanuméricos
-1 j) · Ayudar a aplicar la {Directiva 2001/55/CE} (protección temporal)
-#2|e|EX|
-Respuesta positiva: correspondencia establecida al {comparar datos biométricos}
-Punto de Acceso Nacional y Punto de Acceso de Europol: sistemas designados que {se comunican con Eurodac} [EX]
-Delitos graves: pena o medida de internamiento de duración máxima {no inferior a tres años} [EX]
+#1|e|||Finalidad de «Eurodac»
+1 a) · Finalidad principal: apoyar el sistema de asilo y {determinar el Estado miembro responsable} (Rgto. 2024/1351)
+1 b-d) · Reasentamiento (Rgto. 2024/1350) · control de la {inmigración irregular} y movimientos secundarios · protección de menores
+1 e) · Comparaciones de datos biométricos o alfanuméricos a efectos de aplicación de la ley ({terrorismo u otros delitos graves}) por autoridades designadas y Europol
+1 f-j) · Identificar en el RCDI · apoyar {SEIAV y VIS} · estadísticas · Directiva 2001/55/CE (protección temporal)
+2 · Los datos solo se tratan para esos fines, {sin discriminación}
+#2|e|EX|*|Definiciones
+Estado miembro de origen: el que {transmite los datos} a Eurodac (y, según la categoría, recibe el resultado)
+Respuesta positiva: correspondencia al {comparar datos biométricos}
+Punto de Acceso Nacional y de Europol: sistemas designados que {se comunican con Eurodac} [EX]
+Delito grave: pena privativa de libertad o internamiento de máximo {no inferior a tres años} [EX]
 Datos dactiloscópicos: impresiones {simples y roladas de los diez dedos}, o huella latente [EX]
 Datos biométricos: dactiloscópicos o de {imagen facial}
-#3|e|EX|*
-1 · Sistema Central con plan y sistema de continuidad operativa + {Infraestructura de Comunicación segura y cifrada} [EX]
-3 · Usa la red {TESTA}; los datos personales van {encriptados}
-4 · Un {único Punto de Acceso} en cada Estado y en Europol
-#4|e|EX|*
-1 · {eu-LISA}: gestión operativa de Eurodac [EX]
-3 · eu-LISA, en la comunicación: {supervisión}, seguridad y relaciones con el proveedor [EX]
+Niño o menor: {menor de dieciocho años}
+#3|e|EX|*|Arquitectura del sistema y principios básicos
+1 · Consta de: Sistema Central (Unidad Central + plan de continuidad) · {Infraestructura de Comunicación segura y cifrada} · {RCDI} · comunicación con el portal europeo de búsqueda y el RCDI [EX]
+3 · Red {TESTA}; datos personales {encriptados}
+4 · Un {único Punto de Acceso} por Estado y otro de Europol
+6 · Los conjuntos de datos de la misma persona se {vinculan en una secuencia}
+#4|e|EX|*|Gestión operativa
+1 · {eu-LISA}: gestión operativa, 24 horas, siete días; plan de continuidad [EX]
+2 · Ensayos con datos reales: diagnóstico y reparación o nuevas tecnologías, {anonimizados} y borrados después
+3 · eu-LISA, en la comunicación: {supervisión, seguridad y coordinación con el proveedor} [EX]
 4 · {Comisión}: lo demás: presupuesto, adquisición y renovación, contratos [EX]
-#5|e||
-2 · Cada Estado tiene una {lista de sus autoridades designadas}
-#6|e||
-1 · Cada Estado designa una {autoridad verificadora} única (o unidad)
-#7|e|EX|
-1 · Europol designa una o más unidades operativas como «{autoridad designada de Europol}» [EX]
-#12|e||
-1 · eu-LISA elabora un {informe estadístico mensual}
-#13|e||
-2 · Al tomar huellas e imagen facial se respeta la {dignidad e integridad física}
-#15|e|EX|*
-1 · Solicitantes de protección internacional de {al menos seis años}: toma y transmisión en {72 horas} como máximo
-1 · Incumplir el plazo no exime de tomarlos y transmitirlos [EX]
-2 · Por razones de salud: a más tardar {48 horas} después de que desaparezcan [EX]
-#18|e|EX|
-5 · La Agencia de Asilo de la UE y las organizaciones internacionales {no tienen acceso} a Eurodac [EX]
-#19|e||
-1 i) · Se registra tipo y número del documento, código de tres letras del país y {fecha de caducidad}
-#20|e||
-1 · Al concederse protección o estatuto humanitario: a más tardar en {72 horas}
-#23|e||
-1 · Situación irregular: biométricos sin demora de quienes tengan {como mínimo seis años}
-#24|e|EX|
-10 · Desembarcados: no habrá discriminación respecto a las personas del {artículo 22.1} [EX]
-#26|e|EX|
-2 · Protección temporal: máximo {diez días} desde el registro
-3 · Incumplir el plazo no exime de transmitirlos [EX]
-#28|e||
-2 · La imagen facial puede compararse automáticamente junto con el {sexo}
-#29|e|EX|*
-1 · Solicitantes de protección internacional: {diez años} desde la transmisión
-2 · Los datos del artículo 18.1 {no se registran} [EX]
-3 · Otras categorías: {cinco años} [EX]
-4 · Otras: {tres años} [EX]
-9 · Protección temporal: se prorroga {cada año}
-Al vencer: supresión {automática}
-#31|e||
-1 · Quien concede protección internacional {marca} los datos
-#32|e||
-4 · La autoridad verificadora puede transmitir para comparar {inmediatamente} tras recibir la solicitud
-#33|e|EX|
-1 a) · Antes: comprobar bases nacionales y sistemas dactilares de {los demás Estados}
-1 b-d) · Necesaria por interés superior de seguridad pública, en un {caso concreto} y con motivos razonables
-3 · Comparación con datos {biométricos o alfanuméricos} [EX]
-#34|e||
-La autoridad designada de Europol solo pide comparación con {solicitud electrónica motivada}
-#35|e|EX|
-1 · Las comunicaciones son {seguras y electrónicas} [EX]
-#36|e||
-3 · El Estado miembro de origen responde de la {identificación final}
-#37|e||
-5 · {eu-LISA} fija los procedimientos técnicos para recibir datos inequívocos
-#38|e||
+5 · Secreto profesional, también {después de cesar}
+#5|e|||Autoridades designadas
+1 · Autoridades responsables de {terrorismo u otros delitos graves}, que piden comparaciones
+2-3 · Cada Estado tiene lista de {autoridades designadas} y de unidades operativas autorizadas
+#6|e|||Autoridades verificadoras
+1 · Cada Estado designa una {autoridad verificadora única}; puede estar en la misma organización pero actúa {con independencia} (puede haber más de una)
+2 · Comprueba las condiciones; {solo ella} transmite las solicitudes al Punto de Acceso Nacional
+#7|e|EX||Autoridad designada y verificadora de Europol
+1 · Una o más unidades operativas: «{autoridad designada de Europol}» [EX]
+2 · Verificadora: {unidad especializada}, totalmente independiente
+#8|e|||Interoperabilidad con el SEIAV
+Desde el {12 de junio de 2026}, conectado con el portal europeo de búsqueda; comparación en formato de {solo lectura}
+#9|e|||Acceso de las unidades nacionales del SEIAV
+Consultan en {solo lectura} para examinar autorizaciones de viaje; el resultado queda en el expediente SEIAV
+#10|e|||Acceso de las autoridades de visados
+Acceso en {solo lectura} para comprobar respuestas positivas del VIS y decidir visados
+#11|e|||Interoperabilidad con el VIS
+Conectado con el portal europeo de búsqueda para comparar {datos del VIS con Eurodac}
+#12|e|||Estadísticas
+1-2 · eu-LISA: informe estadístico {mensual}, publicado cada mes; datos anuales al final de año, desglosados por Estados
+3 · Estadísticas transversales mensuales (Eurodac, VIS, SEIAV, SES): sin identificar y {no bastan para denegar el acceso}
+#13|e||*|Obligación de tomar los datos biométricos
+1 · Los Estados {toman} los biométricos e informan al interesado
+2 · Respetando la {dignidad e integridad física}
+3 · Medidas administrativas del Derecho nacional, efectivas, proporcionadas y disuasorias; {coerción como último recurso}
+5 · Persona vulnerable con imposibilidad no provocada: {sin medidas}
+#14|e||*|Menores
+1 · Menores de seis años: funcionarios formados; en duda se considera menor de seis; acompañado de {familiar o representante}
+1 · {Sin fuerza}; solo coerción proporcionada como último recurso si el Derecho lo permite
+3 · Datos de menores de {catorce años}: contra él a efectos policiales solo con motivos adicionales y siendo sospechoso
+#15|e|EX|*|Solicitantes de protección internacional
+1 · Edad: {al menos seis años}
+1 · Toma al registrar la solicitud (o al formularla en frontera); transmisión en {72 horas} como máximo
+1 · Incumplir el plazo no exime [EX]; huellas de mala calidad: repetir y enviar en {48 horas}
+2 · Razones de salud: {48 horas} después de que desaparezcan [EX]
+2 · Problemas técnicos graves: ampliar {48 horas}
+3 · Pueden tomarlos la Guardia Europea de Fronteras y Costas o equipos de apoyo al asilo
+#16|e|||Información sobre el estatuto
+1-3 · Se añade el {Estado miembro responsable}, fechas de llegada, salida o expulsión
+4 · Eurodac informa a los Estados de origen en {72 horas} como máximo
+#17|e||*|Registro de datos (solicitantes)
+1 · Huellas, imagen facial, nombres y alias, nacionalidad, nacimiento, sexo, lugar y fecha de la solicitud, documento (y copia en color), {número de referencia}, fechas de toma y transmisión, operador
+2 · Además: Estado responsable o de reubicación, visado, {amenaza para la seguridad interior} (armada, violenta, indicios de delito), denegación, retorno voluntario
+4 · Si ya no hay amenaza, el Estado {suprime la alerta}; Eurodac informa en 72 horas
+#18|e|EX|*|Procedimiento de admisión (reasentamiento)
+1 · Desde {seis años}: toma lo antes posible y antes de concluir sobre la admisión
+2 · Concedida, denegada o interrumpida: transmisión en {72 horas}
+3 · Incumplir el plazo no exime
+5 · La Agencia de Asilo y las organizaciones internacionales pueden ayudar pero {no tienen acceso} a Eurodac [EX]
+#19|e|||Registro de datos (admisión)
+1 · Como en el art. 17, con fecha de concesión, denegación (y motivos) o suspensión; documento: tipo, número, país y {caducidad}
+#20|e|||Reasentamiento nacional
+1 · Desde seis años; al conceder protección o estatuto humanitario, máximo {72 horas}
+3 · Razones de salud: {48 horas}
+#21|e|||Registro de datos (reasentamiento nacional)
+Datos básicos y {fecha de concesión} de la protección o estatuto
+#22|e||*|Cruce irregular de frontera exterior
+1 · Desde {seis años}, aprehendidos y no devueltos
+2 · Transmisión antes de {72 horas} desde la aprehensión
+4 · En custodia o internamiento más de 72 horas: antes de que {termine}
+5-6 · Mala calidad o salud: {48 horas}; problemas técnicos: ampliar 48 horas
+#23|e||*|Situación irregular
+1 · Desde {como mínimo seis años}
+2 · Transmisión como máximo {72 horas} después de detectar la situación
+4-5 · Mala calidad o salud: 48 horas; problemas técnicos: ampliar {48 horas}
+#24|e|EX|*|Desembarcados tras búsqueda y salvamento
+1-2 · Desde seis años; transmisión en {72 horas} desde el desembarco
+4-5 · Mala calidad o salud: 48 horas
+6 · Afluencia repentina: ampliar {48 horas}; la notificación no excede de {un mes}
+10 · Sin discriminación respecto a las personas del {artículo 22.1} [EX]
+#25|e|||Reubicación
+1-2 · Se añade el {Estado de reubicación} y la fecha de llegada
+#26|e|EX|*|Protección temporal
+1-2 · Desde seis años; transmisión en {diez días} como máximo desde el registro
+3 · Incumplir el plazo no exime [EX]; mala calidad: 48 horas
+4 · Salud: 48 horas; problemas técnicos: ampliar 48 horas
+#27|e|||Comparación de datos biométricos
+Comparación {automática}; se devuelve respuesta positiva (con datos) o negativa (sin datos)
+La respuesta que sirve para el asilo {prevalece} sobre las demás
+#28|e|||Comparación de la imagen facial
+1 · Cuando las huellas no sirvan o no existan: se compara la {imagen facial}
+2 · Junto con el {sexo}
+#29|e|EX|*|Conservación de datos
+1 · Solicitantes de protección internacional: {diez años}
+2 · Los datos del art. 18.1 {no se registran} [EX]
+3 · Admisión concedida (18.2 a): {cinco años} [EX]
+4 · Admisión denegada o interrumpida (18.2 b y c): {tres años} [EX]
+5-8 · Reasentamiento nacional, cruce irregular, situación irregular y desembarcados: {cinco años}
+9 · Protección temporal: {un año}, prorrogado cada año
+10 · Al vencer: supresión {automática}
+#30|e|||Supresión anticipada
+1 · Quien adquiere la {nacionalidad} de un Estado miembro: se suprimen sin demora
+2 · Eurodac informa en {72 horas}
+#31|e||*|Marcado de datos
+1 · El Estado que concede protección internacional {marca} los datos
+2 · Siguen disponibles a efectos policiales {hasta su supresión}
+3 · Si se retira el estatuto, se {quita la marca}
+4 · También se marca al expedir {documento de residencia} a irregular o desembarcado
+#32|e||*|Procedimiento de comparación policial
+1-2 · Solicitud electrónica motivada a la {autoridad verificadora}, que comprueba y transmite
+4 · Urgencia excepcional: transmitir inmediatamente y {comprobar a posteriori}
+5 · Si no estaba justificado: se {suprime} la información
+#33|e|EX|*|Condiciones de acceso (autoridades designadas)
+1 a) · Comprobación previa en bases nacionales y sistemas dactilares de {los demás Estados}
+1 b-d) · Necesaria por interés superior de seguridad pública · en un {caso concreto} · motivos razonables
+2 · Si el RCDI indica que hay datos: acceso {sin comprobación previa}
+3 · Con datos {biométricos o alfanuméricos} [EX]
+#34|e||*|Condiciones de acceso de Europol
+1 · Otros sistemas no permitieron identificar · caso concreto · motivos razonables, con {solicitud electrónica motivada}
+4 · Tratar lo obtenido exige {autorización del Estado de origen}
+#35|e|EX||Comunicaciones
+1 · {Seguras y electrónicas} [EX]
+#36|e||*|Responsabilidad del tratamiento
+1 · Estado de origen: legalidad de toma y transmisión, exactitud, registro y supresión, y uso de resultados
+3 · Responde de la {identificación final}
+4 · eu-LISA asegura que Eurodac funcione conforme al Reglamento
+#37|e|||Transmisión
+2 · Por vía {electrónica} y registro automático
+4 · El número de referencia empieza por las letras del {Estado que transmite} y la categoría
+5 · {eu-LISA} fija los procedimientos para recibir datos inequívocos
+#38|e||*|Ejecución de la comparación
 2 · Por orden de llegada, en {24 horas}; urgente, en {una hora}
-#39|e||
-Los datos viajan por la {Infraestructura de Comunicación}
-#40|e||
-1 · El Estado miembro de origen tiene acceso a los datos que haya transmitido
-5 · Datos erróneos: se informa al {Estado de origen} lo antes posible
-6 · La prohibición no afecta a transferencias a terceros países regidas por el {Rgto. 2024/1351}
-#41|e|EX|
-1 · Registros: objeto, fecha y hora, datos transmitidos y usados, unidad y personas responsables [EX]
-3 · Resultado que no corresponde: se suprime y se comunica a eu-LISA en {tres días laborables}
-#42|e||
-3 · Folleto común que cada Estado puede completar con {información propia}
-#45|e||
-2 · Supervisor Europeo: auditoría de eu-LISA {al menos cada tres años}; informe a Parlamento, Consejo, Comisión, eu-LISA y autoridades de control
-#46|e||
-2 · Auditoría {anual} del tratamiento a efectos policiales por un organismo independiente
-#48|e||
-2 · Los Estados adoptan un {plan de seguridad} (protección física, planes de emergencia)
-3 · Estados y Europol informan de incidentes a eu-LISA; eu-LISA, sin demora, a Estados, Europol y Supervisor
-#49|e||
+4-5 · Un {experto} verifica; identificación final por el Estado de origen
+6 · Resultado que no corresponde: suprimir y comunicar a eu-LISA en {tres días laborables}
+#39|e|||Comunicación con Eurodac
+Por la {Infraestructura de Comunicación}
+#40|e||*|Acceso, rectificación y supresión
+1 · El Estado de origen accede a {sus datos}; no busca en los de otros
+3 · {Solo él} modifica o suprime
+5 · Datos inexactos: informar al Estado de origen lo antes posible
+6 · No se transfieren a terceros países, salvo lo previsto en el {Rgto. 2024/1351}
+#41|e|EX|*|Registros
+1 · eu-LISA registra objeto, fecha y hora, datos transmitidos y usados, unidad y responsables [EX]
+4 · Solo para control y seguridad; se suprimen {un año} después de vencer la conservación
+#42|e|||Derecho de información
+1-2 · Por escrito (y oral si hace falta), en lengua que entienda, {al tomar los biométricos}; adaptado a menores
+3 · {Folleto común} que cada Estado completa
+#43|e|||Derechos de acceso, rectificación y supresión
+2 · El acceso lo concede {un Estado miembro}
+3 · Alerta de seguridad: los derechos {pueden restringirse}
+5 · Si el Estado no rectifica, explica por escrito los motivos
+#44|e|||Autoridades de control nacionales
+Controlan la {legalidad del tratamiento}, con asesoramiento en biometría
+#45|e|||Supervisor Europeo de Protección de Datos
+2 · Auditoría de eu-LISA {al menos cada tres años}; informe a Parlamento, Consejo, Comisión, eu-LISA y autoridades de control
+#46|e|||Cooperación y auditorías
+2 · Auditoría {anual} del tratamiento policial por organismo independiente
+4 · Reuniones {al menos dos veces al año}; informe conjunto {cada dos años}
+#47|e|||Protección de datos a efectos policiales
+3 · Solo para el {caso específico}
+4 · Para otros fines, datos y registros fuera en {un mes}, salvo investigación penal en curso
+#48|e||*|Seguridad de los datos
+1-2 · El Estado de origen garantiza la seguridad y adopta un {plan de seguridad}
+3 · Estados y Europol informan de incidentes a {eu-LISA}; eu-LISA, sin demora, a Estados, Europol y Supervisor
+#49|e|||Prohibición de transferencia
 1 · Los datos {no se transfieren} a terceros países, organizaciones internacionales ni particulares
-#50|e||
-6 · Tampoco se les da acceso por el {Punto de Acceso Nacional}
-#51|e||
-1 · Registro para comprobar admisibilidad, legalidad, integridad, seguridad y control interno
-3 · Los registros con datos personales {no se usan para seguimiento y evaluación}
-#52|e||
+#50|e|||Transferencia a efectos de retorno
+6 · A terceros no se les da acceso por el {Punto de Acceso Nacional}
+#51|e|||Registro y documentación
+1 · Para admisibilidad, legalidad, integridad, seguridad y control interno
+3 · Registros con datos personales: {no para seguimiento y evaluación}
+#52|e|||Responsabilidad
 1 · Indemniza el {Estado responsable} o eu-LISA por perjuicio material o inmaterial
 2 · Responde el Estado salvo que eu-LISA u otro {no tomaran medidas}
-#55|e||
-Costes de creación y funcionamiento: {presupuesto general de la Unión}
-#57|e||
-Cada cuatro años la Comisión evalúa Eurodac, con información de {eu-LISA, los Estados miembros y Europol}
-7 · La información no pondrá en peligro métodos de trabajo ni revelará {fuentes, personal o investigaciones}
-#60|e||
-No se aplican a ciertos territorios, salvo lo relativo al {Rgto. 2024/1350}
+#55|e|||Costes
+1 · Eurodac y su comunicación: {presupuesto general de la Unión}
+2-3 · Puntos de acceso, conexión e infraestructura propia: {cada Estado y Europol}
+#57|e||*|Informes y evaluación
+1 · eu-LISA: informe {anual}
+5 · Comisión: evaluación global a más tardar el 12 de junio de 2029 y {cada cuatro años}
+7 · eu-LISA, Estados y Europol facilitan información sin revelar {fuentes, personal o investigaciones}
+8-9 · Estados y Europol: informes {bienales}; la Comisión, informe bienal
+#59|e|||Sanciones
+Administrativas o penales: {efectivas, proporcionadas y disuasorias}
+#60|e|||Ámbito territorial
+No se aplica donde no rija el Rgto. 2024/1351, salvo lo del {Rgto. 2024/1350}
+#62|e|||Derogación
+Deroga el {Rgto. 603/2013} desde el 12 de junio de 2026
+#63|e|||Entrada en vigor y aplicación
+1-2 · En vigor a los veinte días; aplicable desde el {12 de junio de 2026} (art. 26, desde el 12 de junio de 2029)
+== 6
+#2|-|EX ✱||Titular del órgano gestor del fichero VIS-Nacional
+Depende de la {Subsecretaría del Ministerio de Asuntos Exteriores y Cooperación} [EX]
+Vela por la {seguridad, integridad y confidencialidad} de los datos, y el honor e intimidad personal y familiar [✱]
+#4|-|EXOF|*|Autoridad Nacional del VIS
+Titular: el {Director General de Asuntos Consulares y Migratorios}, en la sede de su Dirección General [EXOF]
+a-b) · Determina las {autoridades designadas} (Decisión 2008/633/JAI) con acceso al VIS
+Conexión: verifica la conexión de esas autoridades con la {interfaz nacional} (en Exteriores) con la base central de Estrasburgo
+Supervisión: autocontrol del VIS, salvo protección de datos (Agencia de Protección de Datos)
+Acceso: designa los {puntos centrales} de acceso al VIS
+#Anexo I|-|||Fichero VIS-Nacional
+Finalidad: soporte de la tramitación y resolución de {visados de corta duración}
+Datos: también los identificativos de quien invita o puede {sufragar los gastos} del solicitante
