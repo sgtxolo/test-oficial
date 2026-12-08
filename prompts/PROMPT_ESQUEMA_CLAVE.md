@@ -32,10 +32,10 @@ Un tema cada vez, entero. Responder siempre en español. Trabajar en la carpeta 
 
 ## Herramientas (copiar las del Tema 1 y adaptar el número de tema)
 `prompts/herramientas/clave-v5/`, en este orden:
-1. `t1-base.js`: parte del esquema clave actual, deja los artículos con marca según `expres-subrayado/datos-tN.js` (R, EXOF, EX, ✱), conserva cuadros y «Plazos y cifras», y pone los botones «🖍 Art.». Adaptar el mapa de normas (letras de las piezas). **Parte siempre del esquema ANTERIOR guardado**, nunca de uno ya resumido (guardar la copia antes de empezar).
+1. `t1-base.js`: parte de la copia del esquema que había antes de empezar (`repaso-tN-anterior-vXXXX.html`), deja los artículos con marca según `expres-subrayado/datos-tN.js` (R, EXOF, EX, ✱), conserva cuadros y «Plazos y cifras», y pone los botones «🖍 Art.». Adaptar el mapa de normas (letras de las piezas). **Parte siempre del esquema ANTERIOR guardado**, nunca de uno ya resumido (guardar la copia antes de empezar y poner ese nombre en el script).
 2. `t1-recorte.js`: quita lo sin marca ni pregunta (`t1-volcar.js` vuelca las líneas para leerlas).
 3. `t1-resumir.js` + `clave-t1.txt` (redactar `clave-tN.txt`): líneas resumidas con colores, amarillo, rápidas y lista de respuestas oficiales a revisar.
-4. `t1-cajas.js`: esquemas PROPIOS en cajas (concepto → dato) en los apartados donde el libro de Serás (`SERAS/libro digital PDF por tema`) trae esquema; **no olvidarlos**.
+4. `t1-cajas.js`: esquemas PROPIOS en cajas (concepto → dato) en los apartados donde el libro de Serás (`SERAS/libro digital PDF por tema`) trae esquema; **no olvidarlos**. Las cajas no se salen por la derecha ni quedan cajas vacías: mirarlo en pantalla.
 5. `t1-capturas.py`: capturas reales de los esquemas del temario (buscarlos antes mirando miniaturas de todo el PDF) con texto oculto para el narrador.
 `colores-escaneado.py`, `alinear.js`, `render.js` y `hacer.js` fueron intentos descartados: **no ejecutar `hacer.js`** sobre un tema ya aprobado.
 
