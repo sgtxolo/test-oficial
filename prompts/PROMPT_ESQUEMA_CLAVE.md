@@ -28,6 +28,7 @@ Un tema cada vez, entero. Responder siempre en español. Trabajar en la carpeta 
 - «🖍 Art. N» al subrayado y vuelta al mismo artículo.
 - Marcas: palabra con un clic, frase seleccionando, cambiar color tocando.
 - Test del esquema y `clave-tests/tN-esq.js`.
+- **Al inicio, bajo el título:** cuántas preguntas del banco salen en el esquema (total, banco oficial y Forma). Lo hace el final de `t1-cajas.js`.
 
 ## Herramientas (copiar las del Tema 1 y adaptar el número de tema)
 `prompts/herramientas/clave-v5/`, en este orden:
