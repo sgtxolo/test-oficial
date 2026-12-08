@@ -1,0 +1,514 @@
+== 1
+#1|7|EXOF|
+!7 .235 .318
+Finalidad: {garantizar un alto nivel de seguridad} en el espacio de libertad, seguridad y justicia, incluidos el orden y la seguridad públicos
+También: salvaguardar la seguridad en el territorio de los Estados miembros y {garantizar la aplicación del TFUE sobre circulación de personas} [EXOF]
+#2|7||
+Objeto: condiciones y procedimientos para {introducir y tratar descripciones sobre nacionales de terceros países} e intercambiar información complementaria, a efectos de {denegación de entrada y estancia}
+También: arquitectura técnica · responsabilidades de Estados miembros y eu-LISA · tratamiento de datos · derechos · responsabilidad
+#4|7|EXOF|
+!7 .515 .722
+SIS Central: {unidad de apoyo técnico (CS-SIS)} con base de datos y copia de seguridad + {interfaz nacional uniforme (NI-SIS)} [EXOF]
+N.SIS en cada Estado: sistemas de datos nacionales; incluye al menos un {N.SIS de respaldo}, nacional o compartido
+Infraestructura de comunicación: {red virtual codificada} para datos del SIS e intercambio entre oficinas SIRENE; además, comunicación segura con PEB, SCB y DIM
+4.2 · Los Estados miembros introducen, actualizan, suprimen y consultan datos {a través de sus propios N.SIS}
+4.5 · Circunstancias excepcionales: eu-LISA puede hacer {temporalmente una copia adicional} de la base de datos
+4.7 · La CS-SIS asegura una {disponibilidad ininterrumpida}
+#5|7||
+Funcionamiento y mantenimiento del SIS Central y la comunicación: a cargo del {presupuesto general de la Unión}
+Financiación de la aplicación del Reglamento: {791 millones de euros}
+#6|8||
+!8 .048 .128
+Cada Estado responde de: crear, hacer funcionar, mantener y desarrollar su {N.SIS} y conectarlo a la NI-SIS · {disponibilidad ininterrumpida} de los datos · transmitir sus descripciones
+#7|8|✱|*
+7.1 · Oficina N.SIS: {autoridad} designada por cada Estado, con la responsabilidad central de su N.SIS [✱]
+7.2 · Oficina SIRENE: {autoridad nacional}, operativa 24 horas los siete días; garantiza la información complementaria conforme al {Manual SIRENE} [✱]
+7.2 · SIRENE: {punto de contacto único} de su Estado cuando las personas descritas son localizadas tras respuesta positiva
+7.2 · Acceso: la oficina SIRENE puede acceder fácilmente, {directa o indirectamente}, a la información nacional pertinente
+#8|8|✱|
+8.1 · Información complementaria: según el {Manual SIRENE} y por la infraestructura de comunicación
+8.3 · SIRENE responde lo antes posible y {como máximo doce horas} después de recibir la solicitud
+8.3 · Máxima prioridad: se marca «{URGENTE}» en los formularios SIRENE, especificando las razones [✱]
+#11|8||
+Confidencialidad: cada Estado aplica sus normas de {secreto profesional} u obligaciones equivalentes a quien trabaje con datos del SIS, según su {Derecho nacional}
+#12|8|EX|*
+12.1 · Registros: todos los accesos e intercambios quedan en la CS-SIS y en el {N.SIS}, para controlar la legalidad, el control interno y la integridad
+12.4 · Supresión: {tres años desde su creación} [EX]
+12.4 · Registros con historial de descripciones: {tres años desde la supresión de la descripción}
+12.5 · Plazo mayor: si son necesarios para {procedimientos de control ya en curso}
+12.6 · Acceso: autoridades nacionales de control, {previa petición} y dentro de sus competencias
+#15|9||
+!9 .083 .328
+eu-LISA: responsable de la {gestión operativa del SIS Central}, con la mejor tecnología según análisis de costes y beneficios
+Infraestructura de comunicación: supervisión · seguridad · coordinación Estados-proveedor · presupuesto · adquisición y renovación · cuestiones contractuales
+Con las oficinas SIRENE: actividades de prueba · especificaciones técnicas · {impacto de los cambios técnicos}
+#17|9||
+17.1 · eu-LISA aplica a su personal normas adecuadas de {secreto profesional} o confidencialidad
+17.4 · La gestión operativa de la CS-SIS {no se encomienda a empresas u organizaciones privadas}
+#19|9|✱|
+Campañas de información: la {Comisión}, con las autoridades de control y el Supervisor Europeo de Protección de Datos, al iniciarse la aplicación y las repite {periódicamente} [✱]
+#21|9|✱|
+Proporcionalidad: antes de introducir o prorrogar, el Estado determina si el caso es {adecuado, pertinente e importante} [✱]
+#23|9|✱|
+23.1 · Antes de introducir: se verifica si la persona {ya tiene una descripción}, también con datos dactiloscópicos
+23.2 · Cada Estado puede introducir {una única descripción por persona} [✱]
+23.3 · Nueva descripción: se verifica que {no haya incompatibilidad}
+#24|10|✱|*
+24.1 a) · Denegación: {evaluación individual} concluye amenaza para el orden público o la seguridad pública o nacional, y hay {decisión judicial o administrativa} y descripción nacional
+24.1 b) · O el Estado ha emitido una {prohibición de entrada} conforme a la Directiva 2008/115/CE
+24.2 a) · Amenaza: condena por delito con pena privativa de libertad de {un año como mínimo} [✱]
+24.2 b) · Motivos fundados de {delito grave}, en particular terrorismo, o indicios claros de intención de cometerlo
+24.2 c) · Haber eludido o intentado eludir la {normativa de entrada y estancia}
+#25|10|✱|
+25.2 · Medidas restrictivas: introduce, actualiza y suprime la autoridad del Estado que ejerza la {Presidencia del Consejo de la UE} al adoptarse la medida [✱]
+Si no tiene acceso al SIS: asume el Estado de la {siguiente Presidencia} con acceso
+#31|10|✱|
+Estadísticas: los Estados facilitan a eu-LISA {anualmente} estadísticas sobre intercambios de información [✱]
+#32|10||
+32.2 · Datos dactiloscópicos: {una a diez planas} y {una a diez rodadas}; además {hasta dos palmares}
+#35|11|✱|
+35.1 · Europol: {acceder y consultar} datos del SIS cuando sea necesario; puede intercambiar y solicitar información complementaria
+35.3 · Puede tratarla para cotejarla con sus bases y hacer {análisis estratégicos, temáticos u operativos}
+35.4 · El uso de lo obtenido requiere el {consentimiento del Estado miembro emisor}
+35.6 · Solo copia datos con {fines técnicos}, para la consulta directa de su personal autorizado
+#36|11|✱|
+36.8 · La Guardia Europea de Fronteras y Costas permite al {Supervisor Europeo de Protección de Datos} supervisar lo que hacen los equipos [✱]
+#37|11||
+!11 .440 .580
+Comisión: evalúa la utilización por Europol y los equipos {al menos cada cinco años}
+Europol y la Guardia Europea de Fronteras y Costas: garantizan el seguimiento de conclusiones y recomendaciones
+Informe de resultados y medidas: al {Parlamento Europeo y al Consejo}
+#39|11|✱|*
+39.1 · Las descripciones se conservan {solo el tiempo necesario} para sus fines [✱]
+39.2 · Revisión: máximo {tres años desde su introducción}; si la decisión nacional vale más de tres años, a los {cinco años} [✱]
+39.3 · Cada Estado puede fijar {plazos más cortos}
+39.7 · SIRENE avisa de inmediato si la descripción cumplió su objetivo; la autoridad tiene {quince días naturales} para responder
+39.7 · Sin respuesta: la oficina SIRENE asegura que {se suprima}
+#40|11||
+Supresión (denegación de entrada y estancia): cuando la decisión base haya sido {revocada o anulada}, o en su caso según el {procedimiento de consulta}
+#41|12|✱|
+41.2 · Copias: solo con {fines técnicos} para la consulta directa
+41.3 · Copias que den lugar a bases fuera de línea: {48 horas como máximo} [✱]
+41.8 · Cada Estado remite a {eu-LISA} la lista de autoridades autorizadas y sus cambios
+#42|12||
+Datos del SIS en ficheros nacionales: {máximo tres años}, salvo disposiciones nacionales específicas con plazo más largo
+#44|12||*
+44.1 · El Estado {emisor} responde de la exactitud, actualidad y legalidad
+44.3 · Solo el emisor puede {modificar, completar, rectificar, actualizar o suprimir}
+44.5 · Otro Estado con indicios de error: informa en cuanto sea posible y como máximo en {dos días laborables}
+44.6 · Sin acuerdo en {dos meses}: el Estado no emisor somete el asunto a las autoridades de control y al Supervisor Europeo de Protección de Datos
+#45|12|✱|
+45.1 · Incidente de seguridad: lo que repercuta en la seguridad del SIS o pueda causar daños o pérdidas de datos; {acceso ilegal} o peligro de disponibilidad, integridad o confidencialidad
+45.2 · Respuesta {rápida, efectiva y adecuada}
+45.5 · Colaboran los {Estados miembros y eu-LISA}
+45.6 · La {Comisión} informa de inmediato al {Parlamento Europeo y al Consejo} de los incidentes graves [✱]
+#46|12||
+46.1 · Personas con características similares: SIRENE contacta con el Estado emisor en {doce horas}
+46.3 · Si son dos personas distintas: se aprueba la segunda descripción añadiendo datos que eviten errores
+#47|12||
+Usurpación de identidad: el emisor añade datos de la víctima con su {consentimiento expreso}; puede revocarlo
+#49|13|✱|
+49.1 · SIRENE conserva referencia de las {decisiones} que dieron lugar a una descripción
+49.2 · Datos personales: solo el tiempo necesario; se suprimen como máximo {un año} después de suprimida la descripción [✱]
+#50|13||
+Terceros: los datos del SIS {no se transmiten} a terceros países ni a organizaciones internacionales
+#52|13||
+52.2 · No se informa cuando el Derecho nacional permita limitarlo: {seguridad nacional, defensa, seguridad pública} y delitos
+#54|13||
+54.1 · Recurso: toda persona puede actuar ante cualquier {autoridad competente, incluidos los órganos jurisdiccionales}: acceso, rectificación, supresión, información o indemnización
+#55|13||
+55.2 · Autoridades de control: auditoría de los N.SIS {al menos cada cuatro años}
+#56|13|EXOF ✱|
+56.1 · Supervisa a eu-LISA: el {Supervisor Europeo de Protección de Datos} [EXOF]
+56.2 · Auditoría {al menos cada cuatro años}; informe al Parlamento, Consejo, eu-LISA, Comisión y autoridades de control [✱]
+#57|13|✱|
+57.3 · Autoridades de control y Supervisor: se reúnen {al menos dos veces al año} en el Comité Europeo de Protección de Datos, que paga gastos y organización [✱]
+57.4 · El Comité envía {anualmente} informe conjunto al Parlamento, Consejo y Comisión
+#58|14||
+58.1 a) · Indemniza el {Estado miembro} por daños materiales o inmateriales por tratamiento ilegal o acto incompatible
+58.1 b) · Indemniza {eu-LISA} por los daños de sus actos incompatibles
+Exención total o parcial: si demuestran que {no son responsables} del hecho
+#59|14|EX|
+Sanciones: {efectivas, proporcionadas y disuasorias} [EX]
+== 2
+#1|15||
+Objeto: establece el {Sistema de Información de Visados (VIS)} y los procedimientos de intercambio sobre visados de corta duración, incluidas {anulación, retirada o prórroga}
+También: intercambio sobre {visados de larga duración y permisos de residencia}
+#2|15||
+2.1 · Objetivo: mejorar la política común de visados de corta duración, la {cooperación consular} y la consulta entre autoridades, facilitando el intercambio de datos
+#2 bis|15||*
+2 bis.1 · Arquitectura centralizada: {RCDI} · sistema central del VIS · interfaces nacionales (INU) · comunicación con las INU · canal seguro con el {SES} · comunicación con PEB, correspondencia biométrica, RCDI y detector de identidades múltiples
+Además: plataforma de solicitud (PSV) · {VISMail} · pasarela para transportistas · servicio web · repositorio de informes y estadísticas
+2 bis.3 · Sistema central en {Estrasburgo (Francia)}; reserva en {Sankt Johann (Austria)}
+2 bis.6 · PSV de la UE: sitio web y app · almacenamiento temporal · cuenta segura · comprobación · correo · {pago} · citas · portal de proveedores · {robot conversacional}
+2 bis.7 · Estado que aún no aplica todo Schengen: puede pedir a eu-LISA enlaces a su procedimiento mediante {URL}
+#5|16|✱|
+!16 .522 .617
+En el VIS solo: datos alfanuméricos · imágenes faciales · impresiones dactilares · copias escaneadas del documento de viaje · vínculos con otras solicitudes [✱]
+#6|16|✱|*
+6.1 · Introducir, modificar y suprimir: {exclusivamente personal autorizado} de las autoridades competentes
+6.2 bis · Huellas e imagen facial de menores: solo para {consultar el VIS} y, si hay respuesta positiva, verificar su identidad [✱]
+6.2 quinquies · Autoridades de asilo: sin acceso a datos de titulares de residencia durante {diez años o más} ininterrumpidos [✱]
+6.2 sexies · Autoridades designadas y Europol: sin acceso en el mismo caso de {diez años o más} [✱]
+6.2 septies · Guardia Europea de Fronteras y Costas, {excepto equipos de gestión de fronteras}: sin acceso en ese caso [✱]
+6.3 · Cada Estado designa las {autoridades competentes} con acceso
+#7|17|✱|
+7.1 · Utilización del VIS: {necesaria, apropiada y proporcionada} [✱]
+7.3 · {Interés superior del niño}: consideración primordial (Convención de la ONU); bienestar, seguridad, riesgo de trata, opinión según edad y madurez
+#7 bis|18||
+7 bis.1 · La PSV ofrece {información general} al público; responden Comisión y Estados miembros
+7 bis.3 · {eu-LISA} publica y actualiza la información pública
+#7 ter|18||
+7 ter.1 · Todo solicitante presenta la solicitud mediante la {PSV de la UE}
+7 ter.4 · Cuenta segura: conserva datos para solicitudes posteriores solo con {consentimiento libre y explícito}; permite varias etapas
+7 ter.5 · Datos en {caracteres latinos}
+#7 quater|18||
+Familiar de ciudadano de la Unión (o con derecho equivalente): puede pedir visado {sin la PSV}, en persona en el consulado o proveedor externo
+#7 quinquies|18|✱|*
+1 · Presentado el formulario: la PSV hace {control previo automatizado de competencia}
+2 · El solicitante puede subir copia del documento de viaje, justificativos y {seguro médico} en formato digital
+4 · Biométricos recabados en los últimos {59 meses} y mismo documento: no hace falta ir al consulado; si no, cita
+8 · Admisible: notificación al {consulado o autoridades centrales}; no admisible: informa al solicitante de lo que falta [✱]
+9-10 · Después, comprobación manual; al aceptar, los datos temporales {se eliminan}, salvo los de contacto
+#8|19|✱|
+8.1 · Solicitud admisible: la autoridad crea el expediente en el VIS en {tres días laborables} [✱]
+#9 bis|19||
+9 bis.1 · El VIS tramita cada expediente {de forma automática y por separado} para detectar respuestas positivas
+#9 ter|19|✱|
+9 ter.2 · Familiares de ciudadanos de la Unión: el VIS {no verifica} si sobrepasaron la estancia (SES) ni si están en {Eurodac} [✱]
+#9 quater|19||
+9 quater.1 · Toda respuesta positiva la {verifica manualmente} la autoridad de visados que tramita
+9 quater.2 · Acceso al expediente y vinculados, y {temporal} a SIS, SES, SEIAV, Eurodac y SLTD de Interpol mientras duren verificaciones, examen y recurso
+#9 quinquies|20|✱|
+1 · Cada Estado designa una {autoridad designada para el VIS} para verificación manual y seguimiento
+2 · Operativa al menos durante la {jornada laboral habitual} [✱]
+3 · Verifica la identidad en {dos días laborables} desde la notificación del VIS
+#9 sexies|20|✱|*
+1 · Lista de alerta rápida del SEIAV: verifica la {unidad nacional del SEIAV} que introdujo los datos (si fue Europol, la del Estado que tramita)
+2 · Plazo: {dos días laborables}
+4 · Datos de Europol: pide dictamen; Europol responde en {sesenta horas}; si no, no hay motivos para oponerse
+5 · Dictamen motivado a la autoridad de visados en {siete días naturales}; sin respuesta, no hay oposición
+#9 septies|20||
+Tras verificación manual, las respuestas positivas se notifican a la {oficina SIRENE} del Estado que tramita
+#9 octies|20|✱|
+1 · La autoridad designada puede consultar la {Oficina Central de Interpol}, Europol o la autoridad de condena
+3 · ECRIS-TCN (condenas anteriores a su funcionamiento): no cuenta terrorismo de más de {25 años} ni otros delitos graves de más de {15 años} antes de la solicitud [✱]
+#9 duodecies|21|✱|
+1 · Consejo de Detección del VIS: {funciones consultivas} en la Guardia Europea de Fronteras y Costas; un representante de cada Estado, de la Agencia y de Europol [✱]
+3 · Emite {dictámenes, directrices, recomendaciones y mejores prácticas}
+4 · Reunión cuando sea necesario y {al menos dos veces al año}; paga la Agencia [✱]
+6 · Reglamento interno: primera reunión, {mayoría simple}
+#9 terdecies|21|✱|
+3 · Consejo de Orientación sobre Derechos Fundamentales: {al menos dos veces al año}; paga y hace la secretaría la Agencia; reglamento por mayoría simple [✱]
+4-5 · Un miembro asiste al Consejo de Detección en {calidad consultiva}; {informe anual} público
+#14|21|✱|
+!21 .552 .628
+14.2 · Motivos de prórroga en el expediente: {fuerza mayor · motivos humanitarios · razones personales graves} (uno o varios) [✱]
+#20|21||
+20.1 · Controles de fronteras o territorio: búsqueda con {impresiones dactilares}, únicamente para identificar a quien pueda estar registrado o no cumpla las condiciones
+#21|21||
+21.1 · Autoridades de asilo: búsqueda con huellas del solicitante, solo para determinar el {Estado miembro responsable}
+#22 terdecies|22|✱|
+1 · Autoridades designadas: consultan para prevenir, detectar o investigar {terrorismo u otros delitos graves} [✱]
+2 · Lista comunicada a {Comisión y eu-LISA}, modificable en todo momento
+3 · {Punto de acceso central} en cada Estado (puede haber más de uno)
+#22 quaterdecies|22||
+1 · Europol designa una unidad operativa como «{autoridad designada de Europol}»; datos solo para el caso específico
+2 · Y una {unidad especializada} como punto de acceso central
+#22 quindecies|22|✱|*
+2 · Urgencia excepcional (peligro inminente para la vida): tramitación inmediata y {verificación a posteriori} [✱]
+Verificación a posteriori: máximo {siete días laborables} desde la tramitación
+#22 vicies|22|✱|*
+1-2 · {eu-LISA} registra las operaciones; también cada Estado y Europol
+4 · Uso: solo admisibilidad, legalidad, integridad y seguridad [✱]
+4 · Supresión: {un año} desde la expiración del periodo de conservación, salvo control ya iniciado
+4 · Para otros fines, datos personales fuera en {un mes}, salvo investigación penal específica en curso
+#23|23|✱ EX|
+!23 .095 .378
+1 · Cada expediente se almacena {cinco años como máximo} [✱]
+3 · Huellas e imagen de {menores de 12 años}: se suprimen al expirar el visado o permiso y, con visado, al salir de las fronteras exteriores [EX]
+#24|23|EXOF|*
+1 · Solo el {Estado miembro responsable} puede modificar (rectificar o suprimir) [EXOF]
+2 · Otro Estado con pruebas de inexactitud: informa inmediatamente
+2 · Vínculos: respuesta en {tres días laborables}; si no, el requirente rectifica y avisa por VISMail
+3 · El responsable comprueba lo antes posible y rectifica o suprime {inmediatamente}
+#25|23||
+1 · Quien adquiere la {nacionalidad} de un Estado miembro antes de vencer el periodo: se suprimen inmediatamente expedientes y vínculos
+2 · Informa sin demora al Estado responsable por {VISMail}
+#26|23|✱|
+!23 .790 .985
+1 · {eu-LISA}: gestión técnica y operativa del VIS y sus componentes [✱]
+3 · Funcionamiento {24 horas, siete días}
+6 · La Comisión informa de las delegaciones al {Parlamento y al Consejo}, antes y periódicamente
+7 · La delegación no afecta al control del {Tribunal de Justicia, Tribunal de Cuentas ni Supervisor Europeo de Protección de Datos}
+11-12 · Infraestructura de la PSV en los {centros técnicos de eu-LISA}; especificaciones adoptadas por su Consejo de Administración
+14 · Comité de gestión del programa (diseño de la PSV): {máximo diez miembros}: siete del Consejo de Administración de eu-LISA, presidente del grupo consultivo VIS, uno de eu-LISA y uno de la Comisión [✱]
+14 · Se reúne {al menos una vez por trimestre}
+#27 bis|25|✱|
+Interoperabilidad del VIS con {SIS, SES, SEIAV, Eurodac, ECRIS-TCN y Europol}, basada en el PEB [✱]
+#28|25||*
+1 · Conexión con los sistemas nacionales a través de la {INU}
+2 · Cada Estado designa la {autoridad nacional} que permite el acceso
+3 · Procedimientos de tratamiento {automatizados}
+#29|25||
+1 · El Estado responsable garantiza: {legalidad de la recogida} y de la transmisión; exactitud, actualización, calidad e integridad
+#30|25|✱|
+1 · Archivos nacionales: solo cuando sea necesario, en {casos concretos} y durante el tiempo necesario [✱]
+#31|25|✱|
+1 · Terceros países y organizaciones internacionales: {no se transmiten}, salvo la comunicación a {Interpol} en los casos previstos [✱]
+3 · La transmisión no afecta a los derechos de solicitantes y beneficiarios de protección internacional ({no devolución})
+#32|25||
+1 · El {Estado miembro responsable} garantiza la seguridad antes y durante la transmisión a la interfaz nacional; cada Estado, la de lo que reciba
+#32 bis|26|✱|
+1 · Incidente: repercute en la seguridad del VIS o puede causar daños o pérdidas; acceso sin autorización o peligro de {disponibilidad, integridad y confidencialidad} [✱]
+2 · Respuesta {rápida, efectiva y adecuada}
+3 · Sistema central: {eu-LISA} notifica a Comisión, Supervisor, Europol y Guardia Europea de Fronteras y Costas
+6 · La Comisión informa {sin demora} al Parlamento y al Consejo de los incidentes graves
+#33|26||
+2 · Perjuicio al VIS por incumplimiento: responde ese Estado, salvo que eu-LISA u otro Estado {no adoptaran las medidas adecuadas}
+#34|26||
+1-2 · Registros de las operaciones: Estados, Guardia Europea de Fronteras y Costas y {eu-LISA}
+4 · Se suprimen {un año} después de expirar el periodo de retención, salvo supervisión en curso
+#35|26||
+Autocontrol: toda autoridad habilitada cumple el Reglamento y coopera con la {autoridad nacional de control}
+#36|26|✱|
+Sanciones: {efectivas, proporcionadas y disuasorias} [✱]
+#38|27|✱|
+1 · Derecho de acceso: respuesta lo antes posible y máximo {un mes} desde la solicitud
+2 · Rectificar o suprimir: el responsable, sin demora y máximo {un mes}; confirma por escrito
+2 · Solicitud ante otro Estado: contacta con el responsable en {siete días}
+#40|27||
+1 · Acción o reclamación ante autoridades u órganos jurisdiccionales del Estado que {denegó} el derecho
+#41|27|✱|
+2 · La autoridad de control controla la {legalidad del tratamiento} por los Estados
+3 · Auditoría del sistema nacional {al menos cada cuatro años}; publica {anualmente} número de solicitudes [✱]
+#42|27||
+1-2 · El {Supervisor Europeo de Protección de Datos} supervisa a eu-LISA, Europol y la Guardia Europea de Fronteras y Costas; auditoría de eu-LISA {al menos cada cuatro años}; informe al Parlamento Europeo, Consejo, eu-LISA, Comisión y autoridades de control
+#43|27||
+3 · Autoridades de control y Supervisor: reunión {al menos dos veces al año} en el Comité Europeo de Protección de Datos
+4 · Informe conjunto de actividades {cada dos años}
+== 3
+#1|28|✱|
+!28 .252 .505
+1.1 · Procedimientos y condiciones de visados para estancias {no superiores a 90 días en cualquier periodo de 180} [✱]
+1.2 · Se aplica a nacionales de terceros países sometidos a {obligación de visado} para cruzar las fronteras exteriores
+#2|28|EXOF EX|
+!28 .515 .985
+Nacional de tercer país: quien {no sea ciudadano de la Unión}
+Visado: autorización para una estancia {de 90 días como máximo en 180} o para tránsito por zonas internacionales de aeropuertos
+Uniforme: válido en {todo el territorio} · Validez territorial limitada: {uno o más Estados, pero no todos} · Tránsito aeroportuario: zonas internacionales [EXOF]
+Marino: empleado o trabajador a bordo de un buque de navegación marítima o en aguas interiores internacionales
+Intermediario comercial: {gestoría privada, empresa de transporte o agencia de viaje} (operador turístico o minorista)
+#3|29||
+1 · Visado de tránsito aeroportuario: nacionales de los países de la lista, para pasar por {zonas internacionales de tránsito}
+2 · Urgencia por {afluencia masiva de inmigrantes ilegales}: un Estado puede exigirlo a otros nacionales
+3 · Esas notificaciones se revisan {anualmente}
+5 · Exentos: visado uniforme, de larga duración o residencia de un Estado miembro · residencia de {Andorra, Canadá, Japón, San Marino, Reino Unido o EE. UU.} con readmisión · visado válido de Estado no Schengen, Canadá, Japón o EE. UU. · familiares de ciudadanos de la Unión · {pasaportes diplomáticos} · tripulaciones de vuelo
+#4|29|✱|
+1 · Examinan y deciden: los {consulados} [✱]
+1 bis · Los Estados pueden decidir que sean las {autoridades centrales}
+#5|29|EX ✱|
+!29 .885 .999
+!30 .025 .222
+1 · Uniforme: Estado del {único destino}; varios destinos, el del destino principal (duración o finalidad); sin destino principal, el de la {frontera exterior} que se cruce [EX]
+2 · Tránsito: único Estado, ese; varios, el de la frontera exterior de entrada [✱]
+3 · Tránsito aeroportuario: el del aeropuerto; doble o múltiple, el del {primer aeropuerto de tránsito} [✱] [EX]
+#6|30||
+1 · Competente: el consulado en cuyo ámbito {resida legalmente} el solicitante
+#9|30|EX|*
+1 · No antes de {seis meses} (marinos: nueve) y como norma no menos de {quince días naturales} antes; urgencia justificada, se permite menos de quince días hábiles [EX]
+1 bis · Se presentan por la {PSV de la UE}
+1 ter · Sin PSV: motivos humanitarios · casos justificados o {fuerza mayor} · jefes de Estado y Gobierno, miembros del Gobierno, delegaciones, soberanos y familia real invitados
+2 · Cita: por regla general en {dos semanas} desde que se pide
+3 · Urgencia: {sin cita previa} o cita inmediata
+#12|30|✱|*
+1 a) · Documento válido al menos {tres meses tras la salida} prevista (exención en urgencia justificada)
+1 b) · Expedido en los {diez años} anteriores
+2 · Presentarlo en persona solo en la {primera solicitud} o si hay que tomar biométricos
+3 · Se controlan autenticidad, integridad y validez
+5 · El proveedor externo con dudas las comunica al {consulado o autoridades centrales}
+6 · Con chip: lo leen y controlan; en la PSV se cargan datos de lectura mecánica y fotografía, certificados y protocolos
+#13|31|EX ✱|
+!31 .765 .985
+1 · Biométricos: {imagen facial y diez impresiones dactilares} [EX]
+2 · En la primera solicitud y después {al menos cada 59 meses}, en persona; imagen en vivo y huellas planas digitales
+6 · Los toma personal autorizado; el proveedor externo puede, bajo supervisión del consulado
+6 bis · Menores: personal formado · acompañado de un {familiar adulto o tutor} · {nunca uso de la fuerza} [EX]
+7 · Exentos de huellas: {menores de seis y mayores de 75 años} · imposibilidad física · jefes de Estado, miembros de Gobierno, soberanos invitados · testigos ante órgano internacional en peligro grave [EX] [✱]
+#15|32|✱|
+1 · Una o dos entradas: seguro de viaje que cubra {repatriación médica o por defunción, urgencia médica y hospitalaria}
+2 · Entradas múltiples: que cubra la {primera visita prevista} [✱]
+3 · Válido en todos los Estados miembros; cobertura mínima {30.000 EUR}
+7 · {Pasaportes diplomáticos}: exentos
+#16|32|EX ✱|
+!32 .395 .622
+1-2 · Tasa {90 EUR}; niños de seis a doce años, {45 EUR}
+2 bis · {135 o 180 EUR} si el Consejo adopta decisión de ejecución (no a menores de 12)
+4 · Exentos: menores de {seis años} · estudiantes y profesores acompañantes · investigadores · representantes de ONG de no más de {25 años} [✱] [EX]
+5 · Puede eximirse: niños mayores de seis y menores de 18 · pasaportes diplomáticos y de servicio · participantes en actos de ONG de {25 años o menos}
+#22|32|✱|
+1 · Consulta previa: amenaza para el orden público, la seguridad interior, las relaciones internacionales o la salud pública; {no en tránsito aeroportuario} [✱]
+2 · Respuesta definitiva lo antes posible, máximo {siete días naturales}
+3 · Introducir o suprimir la consulta se notifica a la Comisión como máximo {25 días naturales} antes
+#23|32|✱|*
+1 · Decisión: {15 días naturales} desde la solicitud admisible [✱]
+2 · Ampliable hasta {45 días naturales} en casos concretos, si hace falta un examen más detallado
+#24|33|EX ✱|*
+!33 .245 .405
+1 · Una, dos o múltiples entradas; validez no superior a {cinco años} [EX] [✱]
+1 · Entrada única: «periodo de gracia» de {quince días naturales}; puede no concederse por orden público o relaciones internacionales
+2 · Múltiples: un año (tres visados en dos años) · dos años (visado múltiple de un año en los dos anteriores) · cinco años (múltiple de dos años en los tres anteriores) [EX]
+2 · No cuentan los de tránsito aeroportuario ni los de validez territorial limitada
+2 bis · Puede {reducirse} si hay dudas razonables
+2 bis bis · Múltiples: no limitada por la validez del documento de viaje
+#25 bis|33||
+2 · La Comisión evalúa la {cooperación en readmisión al menos una vez al año} y remite la evaluación al Consejo
+#26|33|✱|
+1 · Tránsito aeroportuario: válido para las zonas internacionales de tránsito
+2 · Periodo de gracia adicional de {15 días} (puede no concederse) [✱]
+3 · Múltiple: validez máxima de {seis meses} [✱]
+#26 bis|33||
+Visados en {formato digital}: registro en el VIS y número de visado único
+#28|33||
+Error en etiqueta (visado no digital): se invalida con {dos trazos en aspa con tinta indeleble} y se expide un visado digital
+#29|33|✱|
+1 · La etiqueta se coloca en el {documento de viaje} [✱]
+#30|33||
+La mera posesión de un visado uniforme o de validez limitada {no confiere derecho de entrada}
+#32|34|EX ✱|*
+1 a) · Se deniega: documento falso · no justifica finalidad y condiciones · sin {medios de subsistencia} [EX]
+1 a) · Ya permaneció {tres meses en el semestre} en curso con visado [✱]
+1 a) · Descripción en el SIS para denegar entrada · amenaza · sin seguro médico
+1 b) · Dudas razonables sobre documentos, declaraciones o {intención de abandonar} el territorio
+#32 bis|34||
+1 · Documento perdido, robado, expirado o invalidado: puede pedirse {confirmación del visado} en uno nuevo del mismo tipo y país
+3 · Tasa de {20 EUR}
+10 · La decisión negativa {no impide} una nueva solicitud
+#33|34||*
+1 · Se {prorrogará}: razones humanitarias o de fuerza mayor; gratuita
+2 · {Podrá} prorrogarse: razones personales graves; tasa de {30 EUR}
+6 · Puede pedirse por la PSV con impreso simplificado
+8 · La decisión se pone en la {cuenta segura} y se avisa por mensaje electrónico
+#34|35||*
+1 · {Anulación}: no se cumplían las condiciones al expedirlo (fraude)
+2 · {Retirada}: han dejado de cumplirse
+3 · Puede retirarse a {petición del titular}
+7 · Derecho de recurso (salvo retirada a petición propia) contra el Estado que decidió
+Quién: en principio el Estado expedidor; puede hacerlo otro, informando
+#35|35|EX|
+!35 .558 .718
+1 · Excepcionalmente en paso fronterizo: cumple condiciones · {no pudo pedirlo antes} por razones imprevisibles e imperiosas · retorno garantizado [EX]
+2 · Puede excepcionarse el {seguro médico}
+3 · Visado uniforme de {15 días como máximo}; en tránsito, el tiempo necesario
+8 · Puede permitirse solicitarlo por la PSV
+#37|36||
+1 · Los Estados organizan los servicios de visados de sus consulados
+3 · Expedientes conservados {mínimo un año} desde la decisión o hasta el fin del recurso
+== 5
+#1|e||
+Finalidad: apoyar el sistema de asilo y también los objetivos del {SEIAV}
+1 e) · Condiciones para que autoridades designadas y Europol pidan comparaciones a efectos de aplicación de la ley ({terrorismo u otros delitos graves}), con datos biométricos o alfanuméricos
+1 j) · Ayudar a aplicar la {Directiva 2001/55/CE} (protección temporal)
+#2|e|EX|
+Respuesta positiva: correspondencia establecida al {comparar datos biométricos}
+Punto de Acceso Nacional y Punto de Acceso de Europol: sistemas designados que {se comunican con Eurodac} [EX]
+Delitos graves: pena o medida de internamiento de duración máxima {no inferior a tres años} [EX]
+Datos dactiloscópicos: impresiones {simples y roladas de los diez dedos}, o huella latente [EX]
+Datos biométricos: dactiloscópicos o de {imagen facial}
+#3|e|EX|*
+1 · Sistema Central con plan y sistema de continuidad operativa + {Infraestructura de Comunicación segura y cifrada} [EX]
+3 · Usa la red {TESTA}; los datos personales van {encriptados}
+4 · Un {único Punto de Acceso} en cada Estado y en Europol
+#4|e|EX|*
+1 · {eu-LISA}: gestión operativa de Eurodac [EX]
+3 · eu-LISA, en la comunicación: {supervisión}, seguridad y relaciones con el proveedor [EX]
+4 · {Comisión}: lo demás: presupuesto, adquisición y renovación, contratos [EX]
+#5|e||
+2 · Cada Estado tiene una {lista de sus autoridades designadas}
+#6|e||
+1 · Cada Estado designa una {autoridad verificadora} única (o unidad)
+#7|e|EX|
+1 · Europol designa una o más unidades operativas como «{autoridad designada de Europol}» [EX]
+#12|e||
+1 · eu-LISA elabora un {informe estadístico mensual}
+#13|e||
+2 · Al tomar huellas e imagen facial se respeta la {dignidad e integridad física}
+#15|e|EX|*
+1 · Solicitantes de protección internacional de {al menos seis años}: toma y transmisión en {72 horas} como máximo
+1 · Incumplir el plazo no exime de tomarlos y transmitirlos [EX]
+2 · Por razones de salud: a más tardar {48 horas} después de que desaparezcan [EX]
+#18|e|EX|
+5 · La Agencia de Asilo de la UE y las organizaciones internacionales {no tienen acceso} a Eurodac [EX]
+#19|e||
+1 i) · Se registra tipo y número del documento, código de tres letras del país y {fecha de caducidad}
+#20|e||
+1 · Al concederse protección o estatuto humanitario: a más tardar en {72 horas}
+#23|e||
+1 · Situación irregular: biométricos sin demora de quienes tengan {como mínimo seis años}
+#24|e|EX|
+10 · Desembarcados: no habrá discriminación respecto a las personas del {artículo 22.1} [EX]
+#26|e|EX|
+2 · Protección temporal: máximo {diez días} desde el registro
+3 · Incumplir el plazo no exime de transmitirlos [EX]
+#28|e||
+2 · La imagen facial puede compararse automáticamente junto con el {sexo}
+#29|e|EX|*
+1 · Solicitantes de protección internacional: {diez años} desde la transmisión
+2 · Los datos del artículo 18.1 {no se registran} [EX]
+3 · Otras categorías: {cinco años} [EX]
+4 · Otras: {tres años} [EX]
+9 · Protección temporal: se prorroga {cada año}
+Al vencer: supresión {automática}
+#31|e||
+1 · Quien concede protección internacional {marca} los datos
+#32|e||
+4 · La autoridad verificadora puede transmitir para comparar {inmediatamente} tras recibir la solicitud
+#33|e|EX|
+1 a) · Antes: comprobar bases nacionales y sistemas dactilares de {los demás Estados}
+1 b-d) · Necesaria por interés superior de seguridad pública, en un {caso concreto} y con motivos razonables
+3 · Comparación con datos {biométricos o alfanuméricos} [EX]
+#34|e||
+La autoridad designada de Europol solo pide comparación con {solicitud electrónica motivada}
+#35|e|EX|
+1 · Las comunicaciones son {seguras y electrónicas} [EX]
+#36|e||
+3 · El Estado miembro de origen responde de la {identificación final}
+#37|e||
+5 · {eu-LISA} fija los procedimientos técnicos para recibir datos inequívocos
+#38|e||
+2 · Por orden de llegada, en {24 horas}; urgente, en {una hora}
+#39|e||
+Los datos viajan por la {Infraestructura de Comunicación}
+#40|e||
+1 · El Estado miembro de origen tiene acceso a los datos que haya transmitido
+5 · Datos erróneos: se informa al {Estado de origen} lo antes posible
+6 · La prohibición no afecta a transferencias a terceros países regidas por el {Rgto. 2024/1351}
+#41|e|EX|
+1 · Registros: objeto, fecha y hora, datos transmitidos y usados, unidad y personas responsables [EX]
+3 · Resultado que no corresponde: se suprime y se comunica a eu-LISA en {tres días laborables}
+#42|e||
+3 · Folleto común que cada Estado puede completar con {información propia}
+#45|e||
+2 · Supervisor Europeo: auditoría de eu-LISA {al menos cada tres años}; informe a Parlamento, Consejo, Comisión, eu-LISA y autoridades de control
+#46|e||
+2 · Auditoría {anual} del tratamiento a efectos policiales por un organismo independiente
+#48|e||
+2 · Los Estados adoptan un {plan de seguridad} (protección física, planes de emergencia)
+3 · Estados y Europol informan de incidentes a eu-LISA; eu-LISA, sin demora, a Estados, Europol y Supervisor
+#49|e||
+1 · Los datos {no se transfieren} a terceros países, organizaciones internacionales ni particulares
+#50|e||
+6 · Tampoco se les da acceso por el {Punto de Acceso Nacional}
+#51|e||
+1 · Registro para comprobar admisibilidad, legalidad, integridad, seguridad y control interno
+3 · Los registros con datos personales {no se usan para seguimiento y evaluación}
+#52|e||
+1 · Indemniza el {Estado responsable} o eu-LISA por perjuicio material o inmaterial
+2 · Responde el Estado salvo que eu-LISA u otro {no tomaran medidas}
+#55|e||
+Costes de creación y funcionamiento: {presupuesto general de la Unión}
+#57|e||
+Cada cuatro años la Comisión evalúa Eurodac, con información de {eu-LISA, los Estados miembros y Europol}
+7 · La información no pondrá en peligro métodos de trabajo ni revelará {fuentes, personal o investigaciones}
+#60|e||
+No se aplican a ciertos territorios, salvo lo relativo al {Rgto. 2024/1350}
