@@ -19,7 +19,7 @@ Un tema cada vez, entero. Responder siempre en español. Trabajar en la carpeta 
 - **El amarillo es obligatorio:** no entregar con solo verde, azul, lila y naranja. Se pone en las palabras de cada línea que en ese artículo están en amarillo en el temario (en T1 lo hace `t1-resumir.js`). Antes de publicar, contar cuántas líneas llevan amarillo y revisarlo en pantalla.
 
 ## Esquemas (sustituyen al artículo que cubren)
-- **Del temario del usuario:** captura REAL de la página (recorte), no pasada a texto.
+- **Del temario del usuario:** captura REAL de la página (recorte), no pasada a texto. **Solo los esquemas que él ha subrayado:** un esquema en blanco (sin fosforito) no se pone.
 - **De Serás:** versión propia (redacción y dibujo en cajas con flechas). **Nunca** imágenes de su libro (se retiraron de la web).
 
 ## Lo que debe funcionar

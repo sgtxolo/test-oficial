@@ -10,12 +10,8 @@ CAP = {
  73: ([("visados.jpg",17,.11,.70)], ["Tabla de visados: tránsito, estancia hasta tres meses por semestre, residencia sin trabajar, residencia y trabajo hasta tres meses, temporada hasta nueve meses en doce, estudios e investigación."]),
  27: ([("situaciones.jpg",23,.12,.27)], ["Estancia: no superior a 90 días. Residencia temporal: superior a 90 días e inferior a cinco años. Larga duración: residir y trabajar indefinidamente."]),
  35: ([("autoriz.jpg",33,.56,.67)], ["Residencia: corresponde al Estado.", "Autorización inicial de trabajo: Comunidades Autónomas, en coordinación con el Estado."]),
- 52: ([("competencia.jpg",46,.52,.85)], ["Quién instruye y quién sanciona las infracciones leves, graves y muy graves."]),
- 53: ([("prescrip1.jpg",47,.75,.90),("prescrip2.jpg",48,.12,.29)], ["Infracciones: muy graves tres años, graves dos años, leves seis meses.", "Sanciones: muy graves cinco años, graves dos años, leves un año."]),
- 54: ([("expulsion.jpg",55,.12,.65)], ["Tabla de infracciones: procedimiento, multa, expulsión e internamiento."]),
  59: ([("juez.jpg",56,.41,.64)], ["Autorizar el internamiento: juez de instrucción del lugar de la detención.", "Controlar la estancia: juez de instrucción del lugar del centro."]),
  63: ([("preferente.jpg",60,.12,.535)], ["Procedimiento preferente: alegaciones en 48 horas, prueba en máximo tres días, audiencia en 48 horas y propuesta de resolución."]),
- 85: ([("voluntario.jpg",61,.11,.42)], ["Plazo de cumplimiento voluntario entre siete y treinta días desde la notificación, prorrogable."]),
  119: ([("asilo.jpg",92,.37,.81)], ["Admisión a trámite: urgencia tres meses, ordinario seis meses. Instruye la Oficina de Asilo y Refugio; propone la Comisión Interministerial."]),
 }
 p = "repaso-t6-prueba-esquemas.html"; h = open(p, encoding="utf-8").read()
