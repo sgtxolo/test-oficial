@@ -162,9 +162,9 @@
     document.body.classList.toggle('cm-on', st.on); document.body.classList.toggle('cm-er', st.on && st.tool === 'er'); fab.classList.toggle('on', st.on); build();
   };
   window.claveMarcas.deshacer = undo;
-  try { if (window.parent !== window && parent.document.getElementById('tb')) { fab.style.display = 'none'; var av = parent.claveSincroniza; if (av) av(); } } catch (err) {}
-  window.claveMarcas.externa = function () { ui.style.display = 'none'; fab.style.display = 'none'; };
-  try { if (window.parent !== window && parent.document.getElementById('tb')) window.claveMarcas.externa(); } catch (err) {}
+  /* por mensajes: funciona también abriendo la app como archivo (file://) */
+  addEventListener('message', function (ev) { var d = ev.data && ev.data.marcasBarra; if (!d || ev.source !== window.parent || window.parent === window) return; fab.style.display = 'none'; ui.style.display = 'none'; window.claveMarcas(d[0], d[1], d[2]); });
+  if (window.parent !== window) parent.postMessage({ marcasListo: 1 }, '*');
 
   /* ---------- eventos ---------- */
   var tactil = false, tm;
