@@ -244,7 +244,7 @@ body.marcando .imgw img{cursor:crosshair}
 #pop .pc{border:2px solid transparent;border-radius:8px;padding:5px 12px;font-size:14px;font-weight:600;background:var(--panel-alt);color:#1f2a24}#pop .pc.on{border-color:var(--verde)}
 #pop .pb{display:block;width:100%;border-radius:12px;border:1.5px solid var(--borde);background:var(--panel);padding:10px;margin-top:8px;font-size:14px}
 #pop .pb.rojo{border-color:#d1554a;color:#d1554a}
-@media(max-width:560px){#tb{top:auto;bottom:70px;left:50%;transform:translateX(-50%);flex-direction:row;border-radius:20px;padding:6px;max-width:calc(100vw - 12px);overflow-x:auto;max-height:none}#tb hr{display:none}#tb button{flex:none}}
+@media(max-width:560px),(pointer:coarse){#tb{top:auto;bottom:calc(8px + env(safe-area-inset-bottom));left:6px;right:6px;flex-direction:row;flex-wrap:wrap;justify-content:center;border-radius:18px;padding:5px;gap:2px;max-height:none;overflow:visible;transform-origin:0 100%}#tb hr{display:none}#tb button{flex:none;width:40px;height:38px}#tb button[data-h=mano]{order:-1;width:auto;padding:0 10px;border:2px solid var(--verde)}#tb button[data-h=mano]::after{content:"Mover";font-size:12px;margin-left:4px}}
 body.marcando #pill{display:none}
 body.embed #top{display:none}body.embed #herr{top:0}body.embed #info{display:none}
 @media print{#top,#herr,#info,.acc,.nota,.toast,#vis,#pill,#mod{display:none!important}.card{box-shadow:none;break-inside:avoid;border:0;opacity:1!important}.card .cab{padding:2px 0}.card img{cursor:auto}body{background:#fff}}
@@ -1189,10 +1189,27 @@ $('#pop').addEventListener('click', e => {
   if (a === 'undo') { cierraPop(); return deshaz(); }
   cambia(a);
 });
+// ---- la barra (con la mano) se queda siempre a la vista, también con zoom o al bajar ----
+function sigueTB() {
+  const v = window.visualViewport, t = $('#tb'); if (!v || !t || !matchMedia('(max-width:560px),(pointer:coarse)').matches) return;
+  const k = 1 / v.scale;
+  t.style.right = 'auto'; t.style.left = (v.offsetLeft + 6 * k) + 'px'; t.style.width = ((v.width * v.scale) - 12) + 'px';
+  t.style.bottom = (document.documentElement.clientHeight - v.offsetTop - v.height + 8 * k) + 'px'; t.style.transform = 'scale(' + k + ')';
+}
+if (window.visualViewport) { visualViewport.addEventListener('scroll', sigueTB); visualViewport.addEventListener('resize', sigueTB); addEventListener('scroll', sigueTB, {passive: true}); }
+// con la mano puesta, un toque sobre una marca tuya permite cambiarla o quitarla
+$('#m').addEventListener('click', e => {
+  if (!marcando || !document.body.classList.contains('mano')) return;
+  for (const s of document.querySelectorAll('svg.ov, svg.ovc')) {
+    const r = s.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) continue;
+    const i = golpe(s.dataset.mk, ptSvg(e, s)); if (i >= 0) { e.preventDefault(); e.stopPropagation(); return abrePop(s.dataset.mk, i, e.clientX, e.clientY); }
+  }
+}, true);
 // ---- barra de herramientas ----
 function pintaTB() {
   $('#tb').innerHTML = HERR.map(h => '<button data-h="' + h[0] + '" title="' + h[2] + '" class="' + (herr === h[0] || (h[0] === 'mano' && document.body.classList.contains('mano')) ? 'on' : '') + '">' + h[1] + '</button>').join('')
     + '<hr><button data-h="color" title="Color"><span class="col" style="background:' + color + '"></span></button><button data-h="undo" title="Deshacer">↶</button><button data-h="trash" title="Borrar mis marcas de este tema">🗑</button><button data-h="x" title="Salir de Marcas">✕</button>';
+  sigueTB();
 }
 function salirMarcas() { marcando = false; document.body.classList.remove('marcando', 'mano', 'forma'); $('#b-marcas').classList.remove('on'); $('#tb').classList.add('oculto'); cierraPop(); }
 $('#b-marcas').onclick = () => {

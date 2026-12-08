@@ -5,9 +5,10 @@
   'use strict';
   var NT = (location.pathname.match(/repaso-t(\d+)-/) || [])[1]; if (!NT || window.__claveMarcas) return; window.__claveMarcas = 1;
   var KEY = 'clave-marcas:t' + NT, SK = '.cl-artbox,.cl-boxli,.cl-boxtr,.cl-noprint,.cq-bar,.cq-quiz,#aud,#btnQ,#rqbox,#cm-ui,#cm-pop,button,script,style,noscript,textarea,input,select';
-  var COLS = [['#bfe3c4', 'Verde · autoridad'], ['#f7c9a8', 'Naranja · destacable'], ['#f7e79a', 'Amarillo · otro dato'], ['#c9b7e0', 'Morado · acción'], ['#a9d3ea', 'Azul · plazo / cifra'], ['#ffb3c1', 'Rosa'], ['#9be7f0', 'Cian'], ['#e5383b', 'Rojo (subrayar / tachar)']];
-  var TOOLS = [['hl', '🖍', 'Resaltar'], ['ul', 'U', 'Subrayar'], ['st', 'S', 'Tachar'], ['er', '🧽', 'Borrar una marca (toca encima)']];
-  var data = { n: 0, m: [] }, st = { on: false, tool: 'hl', color: COLS[2][0] }, ui, pop;
+  var COLS = [['#f4a261', 'Naranja · destacable'], ['#8fcf9d', 'Verde · autoridad'], ['#78bfe8', 'Azul · plazo / cifra'], ['#b99be8', 'Lila · acción'], ['#f3dc62', 'Amarillo · otro dato'], ['#e53935', 'Rojo (raya, cuadro, tachar)']];   // los mismos de Exprés subrayado
+  var ORIG = 'b.o,b.v,b.n,b.p,b.y', CLS_COL = { o: 0, v: 1, n: 2, p: 3, y: 4 };
+  var TOOLS = [['hl', '🖍', 'Resaltar'], ['ul', 'U', 'Raya por debajo'], ['sq', '▭', 'Cuadrado'], ['st', 'S', 'Tachar'], ['er', '🧽', 'Borrar una marca (toca encima)']];
+  var data = { n: 0, m: [] }, st = { on: false, tool: 'hl', color: COLS[4][0] }, ui, pop;
   try { var g = JSON.parse(localStorage.getItem(KEY) || 'null'); if (g && g.m) data = g; } catch (e) {}
   function save() { try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {} }
   var rgba = function (h) { var n = parseInt(h.slice(1), 16); return 'rgba(' + (n >> 16 & 255) + ',' + (n >> 8 & 255) + ',' + (n & 255) + ',.75)'; };
@@ -25,8 +26,12 @@
     '.cm-m{border-radius:2px}.cm-hl{background:var(--cmc)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}' +
     '.cm-ul{text-decoration:underline!important;text-decoration-color:var(--cmcs);text-decoration-thickness:3px;text-underline-offset:2px}' +
     '.cm-st{text-decoration:line-through!important;text-decoration-color:var(--cmcs);text-decoration-thickness:3px}' +
+    '.cm-sq{box-shadow:0 0 0 2px var(--cmcs);-webkit-box-decoration-break:clone;box-decoration-break:clone}' +
+    '#cm-pop{position:fixed;z-index:9100;display:none;flex-wrap:wrap;gap:6px;width:236px;padding:8px;background:#fff;border:2px solid #17324d;border-radius:12px;box-shadow:0 4px 18px rgba(0,0,0,.35);font:700 13px system-ui,sans-serif;color:#000}' +
+    '#cm-pop button{min-height:36px;min-width:36px;border:1.5px solid #888;border-radius:8px;background:#f4f4f4;color:#000;font:700 13px system-ui;cursor:pointer;padding:2px 8px}' +
+    'body.cm-on b.o,body.cm-on b.v,body.cm-on b.n,body.cm-on b.p,body.cm-on b.y{cursor:pointer}' +
     'body.cm-er .cm-m{cursor:crosshair;outline:1px dashed rgba(0,0,0,.35)}' +
-    '@media print{#cm-fab,#cm-ui{display:none!important}.cm-hl{background:var(--cmc)!important}}';
+    '@media print{#cm-fab,#cm-ui,#cm-pop{display:none!important}.cm-hl{background:var(--cmc)!important}}';
   document.head.appendChild(css);
 
   /* ---------- texto: posiciones ---------- */
@@ -80,7 +85,50 @@
   function rehaz() { data.m.forEach(function (m) { unwrap(m.n); }); aplicaTodas(); }
   function borra(n) { data.m = data.m.filter(function (x) { return String(x.n) !== String(n); }); unwrap(n); save(); }
   function undo() { var u = data.m.pop(); if (!u) return; unwrap(u.n); save(); }
-  function clearAll() { if (!data.m.length || !confirm('¿Borrar TODAS tus marcas de este esquema clave?')) return; data.m.forEach(function (m) { unwrap(m.n); }); data.m = []; save(); }
+  function clearAll() { if ((!data.m.length && !Object.keys(data.o).length) || !confirm('¿Borrar TODAS tus marcas y cambios de color de este esquema clave?')) return; data.m.forEach(function (m) { unwrap(m.n); }); data.m = []; data.o = {}; origs.forEach(pintaOrig); save(); }
+
+  /* ---------- tocar un subrayado (del temario o tuyo) para cambiarlo ---------- */
+  data.o = data.o || {};
+  var origs = Array.prototype.slice.call(document.querySelectorAll(ORIG)), cuenta = {};
+  origs.forEach(function (b) { var t = b.textContent.slice(0, 40); cuenta[t] = (cuenta[t] || 0) + 1; b.setAttribute('data-ok', t + '#' + cuenta[t]); });
+  function pintaOrig(b) {
+    var x = data.o[b.getAttribute('data-ok')]; b.style.cssText = ''; if (!x) return;
+    var imp = function (p, v) { b.style.setProperty(p, v, 'important'); };
+    if (x.k === 'hl') imp('background', rgba(x.c));
+    else { imp('background', 'transparent'); if (x.k === 'ul') { imp('text-decoration', 'underline'); imp('text-decoration-color', x.c); imp('text-decoration-thickness', '3px'); } if (x.k === 'sq') imp('box-shadow', '0 0 0 2px ' + x.c); }
+  }
+  origs.forEach(pintaOrig);
+  pop = document.createElement('div'); pop.id = 'cm-pop'; document.body.appendChild(pop);
+  function cierra() { pop.style.display = 'none'; }
+  function abre(ev, fn, quitar) {
+    pop.innerHTML = '';
+    var mk = function (html, title, f, fondo) { var b = document.createElement('button'); b.type = 'button'; b.innerHTML = html; b.title = title; if (fondo) b.style.background = fondo; b.onclick = function () { f(); cierra(); }; pop.appendChild(b); };
+    COLS.slice(0, 5).forEach(function (c) { mk('', c[1], function () { fn('hl', c[0]); }, c[0]); });
+    mk('<u>Raya</u>', 'Raya por debajo', function () { fn('ul', '#e53935'); }); mk('▭ Cuadrado', 'Cuadrado', function () { fn('sq', '#e53935'); });
+    mk('✕ Quitar', 'Quitar el subrayado', quitar); mk('Cerrar', 'Cerrar', function () {});
+    pop.style.display = 'flex'; var w = pop.offsetWidth, h = pop.offsetHeight;
+    pop.style.left = Math.max(6, Math.min(ev.clientX - w / 2, document.documentElement.clientWidth - w - 6)) + 'px';
+    pop.style.top = Math.max(6, Math.min(ev.clientY + 14, innerHeight - h - 6)) + 'px';
+  }
+  document.addEventListener('click', function (e) {
+    if (!st.on || st.tool === 'er' || !e.target.closest || e.target.closest('#cm-ui,#cm-fab,#cm-pop,button,a')) return;
+    var s = window.getSelection(); if (s && !s.isCollapsed) return;
+    var m = e.target.closest('.cm-m'), b = e.target.closest('b[data-ok]'); if (!m && !b) return cierra();
+    e.preventDefault(); e.stopPropagation();
+    if (m) { var n = m.getAttribute('data-cm'); abre(e, function (k, c) { data.m.forEach(function (x) { if (String(x.n) === n) { x.k = k; x.c = c; } }); save(); rehaz(); }, function () { borra(n); }); }
+    else { var key = b.getAttribute('data-ok'); abre(e, function (k, c) { data.o[key] = { k: k, c: c }; save(); pintaOrig(b); }, function () { data.o[key] = { k: 'no' }; save(); pintaOrig(b); }); }
+  }, true);
+
+  /* la barra sigue a la pantalla: dentro de la app el esquema va en un marco sin desplazamiento propio, y con zoom «fixed» se pierde */
+  function sigue() {
+    var y = 0;
+    try { if (window.parent !== window && window.frameElement) y = Math.max(0, -window.frameElement.getBoundingClientRect().top + 50); else if (window.visualViewport) y = window.visualViewport.offsetTop; } catch (err) {}
+    if (fab) { fab.style.top = (y + 10) + 'px'; ui.style.top = (y + 48) + 'px'; }
+  }
+  addEventListener('scroll', sigue, { passive: true });
+  try { if (window.parent !== window) parent.addEventListener('scroll', sigue, { passive: true }); } catch (err) {}
+  if (window.visualViewport) { visualViewport.addEventListener('scroll', sigue); visualViewport.addEventListener('resize', sigue); }
+  setTimeout(sigue, 300);
 
   /* ---------- barra ---------- */
   var fab = document.createElement('button'); fab.id = 'cm-fab'; fab.type = 'button'; fab.textContent = '🖍 Marcas'; fab.title = 'Activar o quitar las herramientas de marcas (subrayar el esquema clave)';
