@@ -3,6 +3,8 @@
 **Hacerlo como el Tema 4 y el Tema 1.** Modelos: `repaso-t4-esquema-clave-nuevo.html` y `repaso-t1-esquema-clave-nuevo.html`. Sustituye al prompt anterior (`PROMPT_ESQUEMA_CLAVE_anterior_10-11.md`).
 Un tema cada vez, entero. Responder siempre en español. Trabajar en la carpeta HTML OFICIAL del Escritorio (no en la copia de OneDrive).
 
+**TODOS los temas que se hagan quedan como el Tema 4:** resumen corto por artículo con colores (incluido amarillo), capturas reales de los esquemas del temario, **esquemas propios en cajas de lo que Serás trae en esquema** y narración. Un tema sin los esquemas de Serás no está terminado.
+
 ## Qué entra
 1. Artículos y apartados con **R** (a mano o en círculo, al principio del artículo o párrafo) en el temario escaneado. **«NR» = no resumen: no entra.**
 2. Marcas **EXOF, examen, EX y ✱** (entran aunque no haya R).
@@ -29,7 +31,7 @@ Un tema cada vez, entero. Responder siempre en español. Trabajar en la carpeta 
 
 ## Herramientas (copiar las del Tema 1 y adaptar el número de tema)
 `prompts/herramientas/clave-v5/`, en este orden:
-1. `t1-base.js`: parte del esquema clave actual, deja los artículos con marca según `expres-subrayado/datos-tN.js` (R, EXOF, EX, ✱), conserva cuadros y «Plazos y cifras», y pone los botones «🖍 Art.». Adaptar el mapa de normas (letras de las piezas).
+1. `t1-base.js`: parte del esquema clave actual, deja los artículos con marca según `expres-subrayado/datos-tN.js` (R, EXOF, EX, ✱), conserva cuadros y «Plazos y cifras», y pone los botones «🖍 Art.». Adaptar el mapa de normas (letras de las piezas). **Parte siempre del esquema ANTERIOR guardado**, nunca de uno ya resumido (guardar la copia antes de empezar).
 2. `t1-recorte.js`: quita lo sin marca ni pregunta (`t1-volcar.js` vuelca las líneas para leerlas).
 3. `t1-resumir.js` + `clave-t1.txt` (redactar `clave-tN.txt`): líneas resumidas con colores, amarillo, rápidas y lista de respuestas oficiales a revisar.
 4. `t1-cajas.js`: esquemas PROPIOS en cajas (concepto → dato) en los apartados donde el libro de Serás (`SERAS/libro digital PDF por tema`) trae esquema; **no olvidarlos**.

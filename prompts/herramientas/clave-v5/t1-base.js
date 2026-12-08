@@ -1,7 +1,7 @@
 /* T1, paso 1: copia del esquema clave vigente dejando solo los apartados cuyos artículos tienen R, EXOF, EX o ✱.
    Pone id y botones «🖍 Art.» y vuelca las líneas de cada apartado para resumirlas. No toca la página de la app. */
 const fs = require("fs"), os = require("os"), path = require("path");
-let h = fs.readFileSync("repaso-t1-esquema-clave-nuevo.html", "utf8");
+let h = fs.readFileSync("repaso-t1-anterior-v1018.html", "utf8");
 const w = {}; new Function("window", fs.readFileSync("expres-subrayado/datos-t1.js", "utf8"))(w);
 const P = new Map(w.EXSUB[1].piezas.map(p => [p.id, p]));
 const norma = t => /ESTATUTO DE ROMA/.test(t) ? "e" : /18\/2003/.test(t) ? "l" : /CARTA DE LOS/.test(t) ? "k" : /ESTATUTO DEL CONSEJO/.test(t) ? "n" : /CONVENIO PARA/.test(t) ? "h" : /ACUERDO SOBRE PRIV/.test(t) ? "p" : /ANEXO|Otras preguntas/.test(t) ? "" : /CUADROS|PLAZOS Y/.test(t) ? "x" : null;
