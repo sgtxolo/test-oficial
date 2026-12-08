@@ -6,7 +6,7 @@
   var NT = (location.pathname.match(/repaso-t(\d+)-/) || [])[1]; if (!NT || window.__claveMarcas) return; window.__claveMarcas = 1;
   var KEY = 'clave-marcas:t' + NT, SK = '.cl-artbox,.cl-boxli,.cl-boxtr,.cl-noprint,.cq-bar,.cq-quiz,#aud,#btnQ,#rqbox,#cm-ui,#cm-pop,button,script,style,noscript,textarea,input,select';
   var COLS = [['#f4a261', 'Naranja · destacable'], ['#8fcf9d', 'Verde · autoridad'], ['#78bfe8', 'Azul · plazo / cifra'], ['#b99be8', 'Lila · acción'], ['#f3dc62', 'Amarillo · otro dato'], ['#e53935', 'Rojo (raya, cuadro, tachar)']];   // los mismos de Exprés subrayado
-  var ORIG = 'b.o,b.v,b.n,b.p,b.y', CLS_COL = { o: 0, v: 1, n: 2, p: 3, y: 4 };
+  var ORIG = 'b.o,b.v,b.n,b.p,b.y,li mark,td mark,.am', CLS_COL = { o: 0, v: 1, n: 2, p: 3, y: 4 };
   var TOOLS = [['hl', '🖍', 'Resaltar'], ['ul', 'U', 'Raya por debajo'], ['sq', '▭', 'Cuadrado'], ['st', 'S', 'Tachar'], ['er', '🧽', 'Borrar una marca (toca encima)']];
   var data = { n: 0, m: [] }, st = { on: false, tool: 'hl', color: COLS[4][0] }, ui, pop;
   try { var g = JSON.parse(localStorage.getItem(KEY) || 'null'); if (g && g.m) data = g; } catch (e) {}
@@ -82,6 +82,18 @@
     s.removeAllRanges();
     data.m.push(m); save(); rehaz();
   }
+  /* un toque sobre una palabra sin marca: se marca esa palabra con la herramienta elegida */
+  function marcaPalabra(e) {
+    var n, o; if (document.caretRangeFromPoint) { var r = document.caretRangeFromPoint(e.clientX, e.clientY); if (!r) return false; n = r.startContainer; o = r.startOffset; }
+    else if (document.caretPositionFromPoint) { var p = document.caretPositionFromPoint(e.clientX, e.clientY); if (!p) return false; n = p.offsetNode; o = p.offset; } else return false;
+    if (n.nodeType !== 3 || !n.parentElement.closest('li,td,th') || n.parentElement.closest(SK)) return false;
+    var t = n.nodeValue, a = o, b = o, L = /[0-9A-Za-zÀ-ÿ]/;
+    while (a > 0 && L.test(t.charAt(a - 1))) a--; while (b < t.length && L.test(t.charAt(b))) b++;
+    if (b <= a) return false;
+    var rg = document.createRange(); rg.setStart(n, a); rg.setEnd(n, b); var caja = rg.getBoundingClientRect();
+    if (e.clientX < caja.left - 3 || e.clientX > caja.right + 3 || e.clientY < caja.top - 3 || e.clientY > caja.bottom + 3) return false;
+    var s = window.getSelection(); s.removeAllRanges(); s.addRange(rg); marcaSeleccion(); return true;
+  }
   function rehaz() { data.m.forEach(function (m) { unwrap(m.n); }); aplicaTodas(); }
   function borra(n) { data.m = data.m.filter(function (x) { return String(x.n) !== String(n); }); unwrap(n); save(); }
   function undo() { var u = data.m.pop(); if (!u) return; unwrap(u.n); save(); }
@@ -113,7 +125,7 @@
   document.addEventListener('click', function (e) {
     if (!st.on || st.tool === 'er' || !e.target.closest || e.target.closest('#cm-ui,#cm-fab,#cm-pop,button,a')) return;
     var s = window.getSelection(); if (s && !s.isCollapsed) return;
-    var m = e.target.closest('.cm-m'), b = e.target.closest('b[data-ok]'); if (!m && !b) return cierra();
+    var m = e.target.closest('.cm-m'), b = e.target.closest('[data-ok]'); if (!m && !b) { if (pop.style.display === 'flex') return cierra(); if (marcaPalabra(e)) { e.preventDefault(); e.stopPropagation(); } return; }
     e.preventDefault(); e.stopPropagation();
     if (m) { var n = m.getAttribute('data-cm'); abre(e, function (k, c) { data.m.forEach(function (x) { if (String(x.n) === n) { x.k = k; x.c = c; } }); save(); rehaz(); }, function () { borra(n); }); }
     else { var key = b.getAttribute('data-ok'); abre(e, function (k, c) { data.o[key] = { k: k, c: c }; save(); pintaOrig(b); }, function () { data.o[key] = { k: 'no' }; save(); pintaOrig(b); }); }
@@ -144,6 +156,15 @@
   }
   fab.onclick = function () { st.on = !st.on; document.body.classList.toggle('cm-on', st.on); if (!st.on) document.body.classList.remove('cm-er'); else if (st.tool === 'er') document.body.classList.add('cm-er'); fab.classList.toggle('on', st.on); };
   build();
+  /* la barra de «Marcas» de Exprés subrayado manda aquí cuando el esquema va dentro de la app */
+  window.claveMarcas = function (on, tool, color) {
+    st.on = !!on; if (tool) st.tool = tool; if (color) st.color = color; cierra();
+    document.body.classList.toggle('cm-on', st.on); document.body.classList.toggle('cm-er', st.on && st.tool === 'er'); fab.classList.toggle('on', st.on); build();
+  };
+  window.claveMarcas.deshacer = undo;
+  try { if (window.parent !== window && parent.document.getElementById('tb')) { fab.style.display = 'none'; var av = parent.claveSincroniza; if (av) av(); } } catch (err) {}
+  window.claveMarcas.externa = function () { ui.style.display = 'none'; fab.style.display = 'none'; };
+  try { if (window.parent !== window && parent.document.getElementById('tb')) window.claveMarcas.externa(); } catch (err) {}
 
   /* ---------- eventos ---------- */
   var tactil = false, tm;

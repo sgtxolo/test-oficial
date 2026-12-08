@@ -1212,6 +1212,16 @@ function pintaTB() {
     + '<hr><button data-h="color" title="Color"><span class="col" style="background:' + color + '"></span></button><button data-h="undo" title="Deshacer">↶</button><button data-h="trash" title="Borrar mis marcas de este tema">🗑</button><button data-h="x" title="Salir de Marcas">✕</button>';
   sigueTB();
 }
+/* Esquema clave (va en un marco): la barra de Marcas actúa dentro de él */
+function claveSincroniza() {
+  const f = document.getElementById('rep-if'); if (!f || !f.contentWindow || !f.contentWindow.claveMarcas) return;
+  const MAPA = {sub: 'hl', mkr: 'hl', u: 'ul', line: 'ul', s: 'st', boxA: 'sq', rect: 'sq', borra: 'er'};
+  const on = marcando && !document.body.classList.contains('mano') && !!MAPA[herr];
+  f.contentWindow.claveMarcas(on, MAPA[herr], color);
+  if (marcando && !MAPA[herr] && herr !== 'mano') aviso('En el esquema clave: subrayador, raya, cuadro, tachar y goma');
+}
+window.claveSincroniza = claveSincroniza;
+document.addEventListener('click', e => { if (e.target.closest && e.target.closest('#tb,#b-marcas,#pop')) setTimeout(claveSincroniza, 60); });
 function salirMarcas() { marcando = false; document.body.classList.remove('marcando', 'mano', 'forma'); $('#b-marcas').classList.remove('on'); $('#tb').classList.add('oculto'); cierraPop(); }
 $('#b-marcas').onclick = () => {
   if (marcando) return salirMarcas();
