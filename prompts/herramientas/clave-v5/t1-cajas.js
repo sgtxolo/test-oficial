@@ -10,10 +10,10 @@ h = h.split(/(?=<h3[ >]|<h2[ >]|<div class="qa" id="pyr")/).map(t => {
     n++; filas += L.length;
     return '<table class="esq">\n' + L.map(l => {
       let c, r; const s = l.match(/^<strong>([\s\S]*?)<\/strong>:\s*([\s\S]*)$/);
-      if (s) [, c, r] = s; else { const a = l.match(/^((?:Art\. )?[\d.]+(?: bis| ter)?(?: [a-e]\))?|Art\. \d+(?: bis| ter)?) · ([\s\S]*)$/); if (a) [, c, r] = a; else { c = "▸"; r = l; } }
-      return "<tr><td><strong>" + c + "</strong></td><td>" + r + "</td></tr>";
+      if (s) [, c, r] = s; else { const a = l.match(/^((?:Art\. )?[\d.]+(?: bis| ter)?(?: [a-e]\))?|Art\. \d+(?: bis| ter)?) · ([\s\S]*)$/); if (a) [, c, r] = a; else { c = ""; r = l; } }
+      return c ? "<tr><td><strong>" + c + "</strong></td><td>" + r + "</td></tr>" : "<tr><td colspan=\"2\" class=\"solo\">" + r + "</td></tr>";
     }).join("\n") + "\n</table>";
   });
 }).join("");
-const CSS = '<style>table.esq{border:0!important;border-collapse:separate!important;border-spacing:14px 7px!important;width:calc(100% + 28px);margin:6px -14px!important;break-inside:auto}table.esq tr{break-inside:avoid}table.esq td{border:2px solid #b9c8da!important;border-radius:12px;padding:7px 11px!important;position:relative;background:#fff!important;vertical-align:middle}table.esq td:first-child{background:#e4f4ea!important;border-color:#2e7d57!important;text-align:center;width:24%}table.esq td:nth-child(2)::before{content:"▶";position:absolute;left:-14px;top:50%;transform:translateY(-50%);color:#2e7d57;font-size:11px}table.esq tr.leyendo td{background:#ffe97a!important;border-color:#d97706!important}table.esq td{-webkit-print-color-adjust:exact;print-color-adjust:exact}</style></head>';
+const CSS = '<style>table.esq{border:0!important;border-collapse:separate!important;border-spacing:0 7px!important;width:100%;table-layout:fixed;margin:6px 0!important;break-inside:auto}table.esq tr{break-inside:avoid}table.esq td{border:2px solid #b9c8da!important;border-radius:12px;padding:7px 14px!important;overflow-wrap:anywhere;position:relative;background:#fff!important;vertical-align:middle}table.esq td:first-child{background:#e4f4ea!important;border-color:#2e7d57!important;text-align:center;width:24%}table.esq td:nth-child(2)::before{content:"▶";position:absolute;left:2px;top:50%;transform:translateY(-50%);color:#2e7d57;font-size:11px}table.esq td.solo{background:#fff!important;border-color:#b9c8da!important;text-align:left;width:auto}table.esq tr.leyendo td{background:#ffe97a!important;border-color:#d97706!important}table.esq td{-webkit-print-color-adjust:exact;print-color-adjust:exact}</style></head>';
 fs.writeFileSync(P, h.replace("</head>", () => CSS)); console.log("esquemas propios en cajas", n, "filas", filas);
