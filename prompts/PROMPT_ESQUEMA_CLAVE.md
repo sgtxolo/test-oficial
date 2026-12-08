@@ -1,7 +1,7 @@
-# Esquema clave — formato vigente (aprobado por el usuario el 08/12/2026 con el Tema 4)
+# Esquema clave — formato vigente (aprobado por el usuario el 08/12/2026 con los Temas 4 y 1)
 
-Modelo a imitar: `repaso-t4-esquema-clave-nuevo.html`. Sustituye al prompt anterior (`PROMPT_ESQUEMA_CLAVE_anterior_10-11.md`).
-Un tema cada vez, entero. Responder siempre en español.
+**Hacerlo como el Tema 4 y el Tema 1.** Modelos: `repaso-t4-esquema-clave-nuevo.html` y `repaso-t1-esquema-clave-nuevo.html`. Sustituye al prompt anterior (`PROMPT_ESQUEMA_CLAVE_anterior_10-11.md`).
+Un tema cada vez, entero. Responder siempre en español. Trabajar en `C:UsersubenDesktopHTML OFICIAL` (no en la copia de OneDrive).
 
 ## Qué entra
 1. Artículos y apartados con **R** (a mano o en círculo, al principio del artículo o párrafo) en el temario escaneado. **«NR» = no resumen: no entra.**
@@ -27,12 +27,16 @@ Un tema cada vez, entero. Responder siempre en español.
 - Marcas: palabra con un clic, frase seleccionando, cambiar color tocando.
 - Test del esquema y `clave-tests/tN-esq.js`.
 
-## Herramientas (hechas para el T4; adaptar el número de tema)
-`prompts/herramientas/clave-v5/`: `prueba.js` (esquemas) → `prueba-capturas.py` → `recorte.js` → `resumir.js` (+ `clave-42.txt` con los resúmenes) → `voz-esquemas.js`, `voz-articulo.js`.
+## Herramientas (copiar las del Tema 1 y adaptar el número de tema)
+`prompts/herramientas/clave-v5/`, en este orden:
+1. `t1-base.js`: parte del esquema clave actual, deja los artículos con marca según `expres-subrayado/datos-tN.js` (R, EXOF, EX, ✱), conserva cuadros y «Plazos y cifras», y pone los botones «🖍 Art.». Adaptar el mapa de normas (letras de las piezas).
+2. `t1-recorte.js`: quita lo sin marca ni pregunta (`t1-volcar.js` vuelca las líneas para leerlas).
+3. `t1-resumir.js` + `clave-t1.txt` (redactar `clave-tN.txt`): líneas resumidas con colores, amarillo, rápidas y lista de respuestas oficiales a revisar.
+4. `t1-capturas.py`: capturas reales de los esquemas del temario (buscarlos antes mirando miniaturas de todo el PDF) con texto oculto para el narrador.
 `colores-escaneado.py`, `alinear.js`, `render.js` y `hacer.js` fueron intentos descartados: **no ejecutar `hacer.js`** sobre un tema ya aprobado.
 
 ## Entrega
 1. Generar primero en `repaso-tN-prueba-esquemas.html`, sin tocar la app.
 2. Comprobar en navegador (narración, botones) y que la web **ha publicado** la versión (pesa >1 GB y el despliegue puede fallar).
-3. Con su visto bueno: guardar el anterior (`repaso-tN-anterior-vXXXX.html`), sustituir, subir caché, commit y push.
+3. Con su visto bueno: guardar el anterior (`repaso-tN-anterior-vXXXX.html`), sustituir (quitando «PRUEBA» del título), regenerar `clave-tests/tN-esq.js`, subir caché, commit y push.
 4. Decir con claridad qué no se ha verificado.
