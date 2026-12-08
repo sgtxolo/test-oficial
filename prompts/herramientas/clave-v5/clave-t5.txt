@@ -588,18 +588,47 @@ Controlan la {legalidad del tratamiento}, con asesoramiento en biometría
 3 · Solo para el {caso específico}
 4 · Para otros fines, datos y registros fuera en {un mes}, salvo investigación penal en curso
 #48|e||*|Seguridad de los datos
-1-2 · El Estado de origen garantiza la seguridad y adopta un {plan de seguridad}
-3 · Estados y Europol informan de incidentes a {eu-LISA}; eu-LISA, sin demora, a Estados, Europol y Supervisor
+1 · El Estado de origen garantiza la seguridad {antes y durante la transmisión} a Eurodac
+2 · Medidas de cada Estado, incluido un {plan de seguridad de los datos}
+2 a · Protección física: planes de emergencia para {infraestructuras críticas}
+2 b-c · Control de acceso a equipos e instalaciones; control de {soportes de datos}
+2 d-f · Control de la {conservación}, del {usuario} y de la {entrada de datos}
+2 g · Acceso solo a lo autorizado: identificación {personal y de uso único} y claves confidenciales
+2 h · {Perfiles del personal}, a disposición de las autoridades de control sin demora
+2 i-k · Control de la transmisión, del registro (qué, cuándo, quién, para qué) y del transporte ({criptografiado})
+2 l-m · {Recuperación}, fiabilidad e integridad
+2 n · Control interno: detectar automáticamente en {24 horas} los incidentes de seguridad
+3 · Estados y Europol informan de incidentes a {eu-LISA}
+3 · eu-LISA informa {sin demora injustificada} a Estados, Europol y Supervisor Europeo; todos colaboran
+4 · eu-LISA adopta las medidas y su {plan de seguridad}; marco actualizado antes del uso operativo
+5 · La {Agencia de Asilo de la UE} adopta las medidas y el plan para el art. 18.4
 #49|e|||Prohibición de transferencia
-1 · Los datos {no se transfieren} a terceros países, organizaciones internacionales ni particulares
+1 · Los datos {no se transfieren} a terceros países, organizaciones internacionales ni particulares (de dentro o fuera de la UE), tampoco tras tratamiento ulterior
+2 · Entre Estados (fines policiales): no a terceros con {riesgo real} de tortura, trato inhumano o degradante u otra violación de derechos
+3 · Con Europol: igual; además solo si es {necesario y proporcionado}, dentro de su mandato y con {consentimiento del Estado de origen}
+4 · No se comunica a ningún tercer país que hubo {solicitud de protección internacional} o procedimiento de admisión
+5 · Sin perjuicio de transferir (RGPD o Directiva 2016/680) a los países a los que se aplica el {Reglamento 2024/1351}
 #50|e|||Transferencia a efectos de retorno
-6 · A terceros no se les da acceso por el {Punto de Acceso Nacional}
+1 · Excepción al art. 49: a un tercer país {previo acuerdo con el Estado miembro de origen}
+2 · Según el Derecho de la Unión (RGPD, {acuerdos de readmisión}) y el Derecho nacional del que transmite
+3 a · Solo para {identificar y expedir documento de identidad o de viaje} a un irregular con vistas al retorno
+3 b · El interesado ha sido {informado} de que sus datos pueden comunicarse a ese país
+4 · Controla la {autoridad de control independiente} del RGPD
+5 · Sin perjuicio de la {no devolución} y de la prohibición de divulgar u obtener información
+6 · Terceros países: {sin acceso directo} a Eurodac ni a través del {Punto de Acceso Nacional}
 #51|e|||Registro y documentación
-1 · Para admisibilidad, legalidad, integridad, seguridad y control interno
-3 · Registros con datos personales: {no para seguimiento y evaluación}
+1 · Estados y Europol registran las solicitudes policiales: admisibilidad, legalidad, integridad, seguridad y {control interno}
+2 a-c · Fin exacto (tipo de delito), motivos para no comparar con otros Estados (Decisión 2008/615) y {número de expediente nacional}
+2 d-f · {Fecha y hora exacta}, autoridad y persona responsable, y si hubo {procedimiento de urgencia}
+2 g-i · Datos usados, {marca identificadora} del funcionario que busca y del que ordena, y uso del portal europeo de búsqueda
+3 · Solo para controlar legalidad, integridad y seguridad; con datos personales {no sirven para seguimiento y evaluación}
+3 · Las autoridades de control nacionales acceden {previa petición}
 #52|e|||Responsabilidad
-1 · Indemniza el {Estado responsable} o eu-LISA por perjuicio material o inmaterial
-2 · Responde el Estado salvo que eu-LISA u otro {no tomaran medidas}
+1 · Quien (persona o Estado) sufra perjuicio {material o inmaterial}: indemniza el Estado responsable o eu-LISA
+1 · eu-LISA si incumple sus obligaciones o actúa {al margen o en contra de instrucciones} del Estado
+1 · Exención total o parcial si demuestran que {no son responsables}
+2 · Daños a Eurodac: responde el Estado incumplidor, salvo que eu-LISA u otro {no tomaran medidas}
+3 · Contra un Estado: su {Derecho nacional}; contra eu-LISA: los {Tratados}
 #55|e|||Costes
 1 · Eurodac y su comunicación: {presupuesto general de la Unión}
 2-3 · Puntos de acceso, conexión e infraestructura propia: {cada Estado y Europol}
