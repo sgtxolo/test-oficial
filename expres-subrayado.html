@@ -1226,8 +1226,10 @@ function claveSincroniza() {
   f.contentWindow.postMessage({marcasBarra: [on, MAPA[herr] || null, color]}, '*');
   if (marcando && !MAPA[herr] && herr !== 'mano') aviso('En el esquema clave: subrayador, raya, cuadro, tachar y goma');
 }
-window.addEventListener('message', e => { const f = document.getElementById('rep-if'); if (e.data && e.data.marcasListo && f && e.source === f.contentWindow) claveSincroniza(); });
+window.addEventListener('message', e => { const f = document.getElementById('rep-if'); if (e.data && e.data.marcasListo && f && e.source === f.contentWindow) { claveSincroniza(); const v = location.hash.match(/[#&]va=(a[0-9]+)/); if (v) f.contentWindow.postMessage({irArt: v[1]}, '*'); } });
 document.addEventListener('click', e => { if (e.target.closest && e.target.closest('#tb,#b-marcas,#pop')) setTimeout(claveSincroniza, 60); });
+/* botón «🖍 Art.» del esquema clave: abre ese artículo en el subrayado */
+window.addEventListener('message', e => { const d = e.data, f = document.getElementById('rep-if'); if (!d || typeof d.irSubrayado !== 'string' || !f || e.source !== f.contentWindow) return; location.hash = d.irSubrayado; location.reload(); });
 function salirMarcas() { marcando = false; document.body.classList.remove('marcando', 'mano', 'forma'); $('#b-marcas').classList.remove('on'); $('#tb').classList.add('oculto'); cierraPop(); }
 $('#b-marcas').onclick = () => {
   if (marcando) return salirMarcas();

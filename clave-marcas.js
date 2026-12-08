@@ -177,5 +177,18 @@
     e.preventDefault(); e.stopPropagation(); borra(m.getAttribute('data-cm'));
   }, true);
 
+  /* «🖍 Art. N»: dentro de la app el enlace solo cambiaba la dirección de la misma página y no pasaba nada */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="expres-subrayado.html#"]'); if (!a || window.parent === window) return;
+    e.preventDefault(); e.stopPropagation(); parent.postMessage({ irSubrayado: a.getAttribute('href').split('#')[1] }, '*');
+  }, true);
+
+  /* vuelta desde el subrayado: la app pide ir a ese artículo; se repite mientras cargan las capturas */
+  addEventListener('message', function (ev) {
+    var id = ev.data && ev.data.irArt; if (!id || ev.source !== window.parent || window.parent === window) return;
+    var s = document.getElementById(id), el = s && (s.closest('h3') || s); if (!el) return;
+    [200, 1200, 2500, 4000].forEach(function (t) { setTimeout(function () { parent.postMessage({ claveScroll: el.getBoundingClientRect().top + window.pageYOffset }, '*'); }, t); });
+  });
+
   aplicaTodas();
 })();
