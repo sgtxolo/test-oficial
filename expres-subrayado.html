@@ -1161,6 +1161,12 @@ function deshaz() {
   guarda(); refresca(h.vk);
 }
 // ---- menú «Cambiar este subrayado» (solo para tus marcas) ----
+/* con la letra ampliada (zoom) los px se multiplican: se mide dónde ha quedado la ventana y se mete en la pantalla */
+function dentroPantalla(p) {
+  const r = p.getBoundingClientRect(), z = p.offsetWidth ? r.width / p.offsetWidth : 1, W = document.documentElement.clientWidth;
+  const x = Math.max(8, Math.min(r.left, W - r.width - 8)), y = Math.max(8, Math.min(r.top, innerHeight - r.height - 8));
+  p.style.left = (x / z) + 'px'; p.style.top = (y / z) + 'px';
+}
 function cierraPop() { $('#pop').classList.add('oculto'); popM = null; }
 function abrePop(vk, i, cx, cy) {
   popM = {vk, i}; const m = st.marks[vk][i];
@@ -1236,7 +1242,7 @@ $('#tb').addEventListener('click', e => {
   if (h === 'trash') { if (tema && confirm('¿Borrar TODAS tus marcas de este tema? (el subrayado que ya trae tu temario no se toca)')) { ['marks', 'tm', 'cm'].forEach(s => Object.keys(st[s] || {}).filter(k => k.startsWith(tema + '/')).forEach(k => { delete st[s][k]; })); guarda(); hist = []; verTema(); aviso('Marcas borradas'); } return; }
   if (h === 'color') {
     const p = $('#pop'); p.innerHTML = '<h5>Color</h5><div class="pcs">' + CATS.map(c => '<button class="pc' + (color === c[1] ? ' on' : '') + '" style="background:' + c[1] + '" data-col="' + c[1] + '">' + c[0] + '</button>').join('') + '</div><div class="pcs">' + TRAZOS.map(c => '<button class="pc' + (color === c ? ' on' : '') + '" style="background:' + c + ';color:#fff;min-width:44px" data-col="' + c + '">●</button>').join('') + '</div>';
-    p.classList.remove('oculto'); const r = b.getBoundingClientRect(); p.style.left = Math.min(r.right + 10, innerWidth - p.offsetWidth - 8) + 'px'; p.style.top = Math.max(8, Math.min(r.top, innerHeight - p.offsetHeight - 8)) + 'px'; popM = null; return;
+    p.classList.remove('oculto'); const r = b.getBoundingClientRect(); p.style.left = Math.min(r.right + 10, innerWidth - p.offsetWidth - 8) + 'px'; p.style.top = Math.max(8, Math.min(r.top, innerHeight - p.offsetHeight - 8)) + 'px'; dentroPantalla(p); popM = null; return;
   }
   if (h === 'mano') document.body.classList.toggle('mano'); else { herr = h; document.body.classList.remove('mano'); }
   document.body.classList.toggle('forma', FORMAS.includes(herr));
