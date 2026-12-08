@@ -1,0 +1,32 @@
+/* T1, paso 3: líneas de esquema clave (clave-t1.txt) en lugar del texto; preguntas rápidas de expres/q1.js; comprueba respuestas. */
+const fs = require("fs"); const P = "repaso-t1-prueba-esquemas.html"; let h = fs.readFileSync(P, "utf8");
+const R = {}; let k = null;
+for (const l of fs.readFileSync("prompts/herramientas/clave-v5/clave-t1.txt", "utf8").split(/\r?\n/)) { const x = l.match(/^([@?])(\w+)/); if (x) R[k = x[2]] = []; else if (l.trim()) { const y = l.match(/^([\d,]*)\| (.*)$/); const marcas = (y[2].match(/\[(EXOF|EX|✱)\]/g) || []).map(m => m.slice(1, -1)); R[k].push([y[1] ? y[1].split(",").map(Number) : [], y[2].replace(/\s*\[(EXOF|EX|✱)\]/g, ""), marcas]); } }
+const COL = [["n", /(?:(?:máximo|mínimo)(?: de)? |al menos |hasta )?(?:\d+|un|una|dos|tres|cuatro|cinco|seis|siete|nueve|diez|quince|veinte|treinta|setenta y dos|ciento ochenta|diecisiete)(?: (?:primeros|últimos))? (?:horas|días|meses|mes|años?|jueces|instrumentos|Estados Partes|tercios|terceras partes)|\d{1,2}(?: de |-)\w+(?: de |-)\d{4}/g], ["v", /Sala de Cuestiones Preliminares|Sala de Primera Instancia|Consejo de Seguridad|Consejo de Ministros|Comité de Ministros|Asamblea (?:Consultiva|Parlamentaria|General)|Ministerio de (?:Justicia|Asuntos Exteriores)|Juez Central de Instrucción|Juzgado Central de Instrucción|Audiencia Nacional|Parlamento Europeo|Secretario General|Gran Sala|Presidencia|Gobierno|fiscal|Corte/g], ["p", /\b(?:puede[n]?|suspende|decide|resuelve|notifica|prohibid[oa]s?|inviolables)\b/g], ["o", /de oficio|excepcional(?:es|mente)?|salvo [^,;·:()]{3,30}|solo|unanimidad|irrevocable|exclusivamente|mayoría absoluta/g]];
+const pinta = t => { const m = []; for (const [c, re] of COL) for (const y of t.matchAll(re)) { if (m.slice(y.index, y.index + y[0].length).some(Boolean)) continue; for (let i = y.index; i < y.index + y[0].length; i++) m[i] = c; } let o = ""; for (let i = 0; i < t.length;) { let j = i; while (j < t.length && m[j] === m[i]) j++; o += m[i] ? '<b class="' + m[i] + '">' + t.slice(i, j) + "</b>" : t.slice(i, j); i = j; } return o.replace(/^([^:<]{3,55}):/, "<strong>$1</strong>:"); };
+const QA = JSON.parse(h.match(/var QA=(\{.*?\}),SEC=/)[1]);
+const nk = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const pal = s => (nk(s).match(/[a-z0-9]+/g) || []).filter(w => w.length > 3 || /^\d+$/.test(w)).map(w => w.slice(0, 6));
+let n = 0; const sinResumen = [], faltan = [], usados = new Set();
+h = h.split(/(?=<h3[ >]|<h2[ >]|<div class="qa" id="pyr")/).map(t => {
+  if (!t.startsWith("<h3")) return t;
+  const fin = t.indexOf("</h3>") + 5, cab = t.slice(0, fin), cuerpo = t.slice(fin);
+  const dk = (cab.match(/data-k="a(\d+)"/) || [])[1], tit = cab.replace(/<(a|button)[\s\S]*?<\/\1>|<[^>]+>/g, "");
+  let key = dk && R[dk] ? dk : !dk && /Protocolo n\.º 12/.test(tit) ? "Protocolo" : !dk && /^Artículo (39|41) /.test(tit) ? tit.match(/\d+/)[0] : null;
+  if (!key) { if (/^(Artículo 36 .*nota|Artículo 23 .*completo|Artículo 25 — Renuncia)/.test(tit)) return ""; if (dk) sinResumen.push(dk + " " + tit.slice(0, 40)); return t; }
+  usados.add(key); n++;
+  const lis = [...cuerpo.matchAll(/<li>((?:(?!<li>|<ul)[\s\S])*)/g)].map(x => x[1]).filter(x => x.replace(/<[^>]+>/g, "").trim());
+  const qids = [...new Set([...cuerpo.matchAll(/data-q="([^"]+)"/g)].flatMap(x => x[1].split(",")))];
+  const marcas = (ii, extra) => { const s = ii.map(i => lis[i] || "").join(""); const b = [...new Set([...[...s.matchAll(/<span class="(?:ex|as|e)">([^<]*)<\/span>/g)].map(x => x[1]), ...extra])].map(m => '<span class="' + (m === "EXOF" ? "ex" : m === "✱" ? "as" : "e") + '">' + m + "</span>").join(" "); const q = [...new Set([...s.matchAll(/data-q="([^"]+)"/g)].flatMap(x => x[1].split(",")))]; return (b ? " " + b : "") + (q.length ? ' <span class="q' + (q.length >= 3 ? " rj" : "") + '" data-q="' + q.join(",") + '">×' + q.length + "</span>" : ""); };
+  const texto = new Set(pal(tit + " " + R[key].map(x => x[1]).join(" ")));
+  for (const id of qids) { const q = QA[id]; if (!q || q[2]) continue; const w = pal(q[1]); if (w.length && w.filter(p => texto.has(p)).length / w.length < 0.6) faltan.push(key + " | " + q[0].replace(/<[^>]+>/g, "").slice(0, 110) + " → " + q[1].replace(/<[^>]+>/g, "").slice(0, 110)); }
+  return cab + "\n<ul>\n" + R[key].map(([ii, x, e]) => "<li>" + pinta(x) + marcas(ii, e) + "</li>").join("\n") + "\n</ul>\n" + (qids.length ? '<span data-q="' + qids.join(",") + '"></span>\n' : "");
+}).join("");
+/* preguntas rápidas */
+const w = {}; new Function("window", fs.readFileSync("expres/q1.js", "utf8"))(w); const Q = w.EXPRES_Q[1];
+const m = h.match(/var QA=(\{.*?\}),SEC=/); let ya = 0; for (const id in QA) if (Q[id]) { QA[id] = [Q[id][0], Q[id][1], Q[id][2] & 2 ? 1 : 0, ""]; ya++; }
+h = h.replace(m[0], () => "var QA=" + JSON.stringify(QA).replace(/</g, "\u003c") + ",SEC=").replace(/❓ P&amp;R /g, "⚡ Rápidas ")
+  .replace("<title>Tema 1 · Esquema clave</title>", "<title>Tema 1 · PRUEBA esquema clave</title>").replace(/<h1>/, "<h1>PRUEBA · ");
+fs.writeFileSync(P, h);
+fs.writeFileSync(process.argv[2], faltan.join("\n"));
+console.log("resumidas", n, "rápidas", ya, "de", Object.keys(QA).length, "| respuestas a revisar", faltan.length, "| sin resumen:", sinResumen.join(" · "), "| bloques sin usar:", Object.keys(R).filter(x => !usados.has(x)).join(","));
