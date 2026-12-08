@@ -101,7 +101,7 @@
     if (modo === "qa") return recogeQA();
     var art = 0, h2 = null, h3 = null;
     Array.prototype.forEach.call(document.querySelectorAll("h2,h3,li,tr"), function (el) {
-      if (el.closest(".qa,#aud,.leyenda,.top")) return;
+      if (el.closest(".qa,#aud,.leyenda,.top,.sinvoz")) return;
       var tag = el.tagName, txt = "", ver = el;
       if (tag === "H2") { h2 = { el: el, t: habla(limpio(el).replace(/^\d+\.\d+\s*·?\s*/, "")), art: art }; h3 = null; if (modo === "todo") items.push(h2); return; }
       if (tag === "H3") { art++; var av = avisos(el); h3 = { el: el, t: habla(limpio(el)) + ". " + av, art: art }; if (modo === "todo") items.push(h3); return; }
