@@ -24,9 +24,9 @@ A8 = caja("Art. 8.3 a) · Inspección minuciosa a la ENTRADA (terceros países)"
   fila("⑥ Amenaza", 'persona, <b>vehículo y objetos</b>: orden público, seguridad interior, salud pública, relaciones internacionales'))
 CSS = '<style>.es{border:2px solid #17324d;border-radius:10px;margin:10px 0;overflow:hidden}.est{background:#17324d;color:#fff;font-weight:800;padding:8px 10px}.f{display:flex;gap:10px;border-top:1px solid #c9d3df;padding:7px 10px}.f .e{flex:0 0 130px;font-weight:800}.dos{display:flex;gap:8px;padding:8px;flex-wrap:wrap}.dos>div{flex:1 1 240px;border:1px solid #c9d3df;border-radius:8px;padding:8px;line-height:1.7}h4{margin:0 0 4px;padding:3px 8px;border-radius:5px;text-align:center}.v{background:#b0e2aa}.o{background:#f5c5aa}mark.y{background:#f4ef75}mark.n{background:#9ddbd3}.es,mark,h4,.est{-webkit-print-color-adjust:exact;print-color-adjust:exact}</style>'
 p = "repaso-t4-muestra-recortes.html"; h = open(p, encoding="utf-8").read().replace("</head>", CSS + "</head>")
-for ancla, bloque in (('<h2 id="a-5">', A2), ('<h2 id="a-8">', A6)):
+for ancla, bloque in ():
     h = h.replace(ancla, bloque + ancla, 1)
-x = A8
+x = ""
 L = [(53,.585,.86,"Art. 25 · Espacio sin controles"), (56,.13,.565,"Arts. 25 y 25 bis · Restablecimiento de controles"), (62,.295,.725,"Art. 28 · Emergencia de salud pública")]
 for n, (i, a, b, t) in enumerate(L):
     pm = T[i].get_pixmap(dpi=140, alpha=False); im = Image.frombytes("RGB", (pm.width, pm.height), pm.samples)
