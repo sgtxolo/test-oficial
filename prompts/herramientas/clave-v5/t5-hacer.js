@@ -47,8 +47,16 @@ for (const x of secs) {
   const pz = L ? L + "-" + x.pag : "e-" + Object.keys(EUR).find(p => EUR[p].includes(+x.a));
   const marcas = (x.m || "").split(" ").filter(Boolean).map(m => ' <span class="' + (m === "EXOF" ? "ex" : m === "✱" ? "as" : "e") + '">' + m + "</span>").join("");
   const bot = piezas.has(pz) ? ' <span class="idas" id="' + id + '"><a class="bt" target="_top" href="expres-subrayado.html#t=5&p=' + pz + "&vc=" + id + '">🖍 Art. ' + x.a + "</a></span>" : (sinPieza.push(key), ' <span id="' + id + '"></span>');
-  cab = cab.replace(/<h3>(.*?)(?= <a | <button |<\/h3>)/, (t, a) => "<h3>" + a.replace(/ <span class="(ex|as|e)">[^<]*<\/span>/g, "") + marcas).replace("</h3>", bot + "</h3>");
   const li = x.lineas.map(linea);
+  /* las R del temario: van en la línea nueva que más se parece a la del esquema anterior, y en el título */
+  const erres = [];
+  for (const y of (v || "").matchAll(/<li>((?:(?!<li>)[\s\S])*?)<\/li>/g)) {
+    const rs = [...y[1].matchAll(/<span class="r">([^<]*)<\/span>/g)].map(q => q[1]); if (!rs.length) continue;
+    const p = new Set(pal(y[1].replace(/<[^>]+>/g, " ")));
+    const nota = x.lineas.map(l => pal(l).filter(q => p.has(q)).length / (pal(l).length || 1)), i = nota.indexOf(Math.max(...nota));
+    for (const r of rs) if (!erres.includes(r)) { erres.push(r); li[i] += ' <span class="r">' + r + "</span>"; }
+  }
+  cab = cab.replace(/<h3>(.*?)(?= <a | <button |<\/h3>)/, (t, a) => "<h3>" + a.replace(/ <span class="(ex|as|e)">[^<]*<\/span>/g, "") + marcas + erres.map(r => ' <span class="r">' + r + "</span>").join("")).replace("</h3>", bot + "</h3>");
   const lista = x.cajas && li.length > 1 ? '<table class="esq">\n' + li.map(l => { const m = l.match(/^<strong>([\s\S]*?)<\/strong>:\s*([\s\S]*)$/); let c, r; if (m) [, c, r] = m; else { const a = l.match(/^([\d.\-]+(?: bis| ter| quater| quinquies| sexies| septies)*(?: [a-e](?:-[a-e])?\))?) · ([\s\S]*)$/); [c, r] = a ? [a[1], a[2]] : ["", l]; } return c ? "<tr><td><strong>" + c + "</strong></td><td>" + r + "</td></tr>" : '<tr><td colspan="2" class="solo">' + r + "</td></tr>"; }).join("\n") + "\n</table>" : "<ul>\n" + li.map(l => "<li>" + l + "</li>").join("\n") + "\n</ul>";
   /* capturas del temario: el texto va oculto antes (narrador) y el resumen queda a la vista debajo */
   const plano = t => t.replace(/\[[^\]]*\]|[{}]/g, "").replace(/ · /g, ", ");
@@ -83,4 +91,5 @@ const fin = o.lastIndexOf("</body>"); o = o.slice(0, fin) + js + o.slice(fin);
 fs.writeFileSync("repaso-t5-prueba-esquemas.html", o);
 if (process.argv[2]) fs.writeFileSync(process.argv[2], faltan.join("\n"));
 console.log("apartados", secs.length, "nuevos", k, "| preguntas", ids.length, "| rápidas", ya, "| amarillo en líneas", (cuerpoNuevo.match(/class="y"/g) || []).length, "| respuestas a revisar", faltan.length);
+console.log("R en artículos:", [...new Set([...cuerpoNuevo.matchAll(/<span class="r">([^<]*)</g)].map(q => q[1]))].join(" "));
 console.log("sin botón 🖍:", sinPieza.join(" ") || "-", "\nartículos del anterior que salen:", Object.keys(viejo).filter(x => !usadas.has(x)).join(" "));
