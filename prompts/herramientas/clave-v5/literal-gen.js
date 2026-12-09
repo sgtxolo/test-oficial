@@ -48,18 +48,24 @@ const out = partes.map(t => {
     filasTot++;
     const marcas = (c2.match(/<span[^>]*(?:class="(?:q[^"]*|e|ex|as)"|data-q)[^>]*>[^<]*<\/span>/g) || []).join(" ");
     const celda = c2.replace(/<span[^>]*>[^<]*<\/span>/g, "");
-    const rc = raices(plano(c1) + " " + celda); const rcel = raices(celda); if (rcel.size < 2) return fila;
+    const rl = raices(c1), rcel = raices(celda); if (rcel.size < 1 && rl.size < 1) return fila;
     let best = -1, bs = 0;
-    R.forEach((s, i) => { if (usadas.has(i)) return; let c = 0; for (const w of rcel) if (s.has(w)) c++; let c0 = 0; for (const w of rc) if (s.has(w)) c0++; const sc = c / rcel.size; if (sc > bs && c0 >= 3) { bs = sc; best = i; } });
-    if (best < 0 || bs < 0.5) return fila;
+    /* la frase que contiene el rótulo de la fila y/o las palabras de su celda; puede servir a varias filas */
+    R.forEach((s, i) => { let l = 0, c = 0; for (const w of rl) if (s.has(w)) l++; for (const w of rcel) if (s.has(w)) c++;
+      const L = rl.size ? l / rl.size : 0, C = rcel.size ? c / rcel.size : 0; const sc = 1.5 * L + C - 0.002 * s.size; if ((L >= 0.6 || C >= 0.5) && l + c >= 2 && sc > bs) { bs = sc; best = i; } });
+    if (best < 0) return fila;
     usadas.add(best); filas++;
     const b = B[best]; const m0 = marcas ? " " + marcas : "";
     return "<tr>" + c1 + "<td" + a2 + ">" + F[best] + insignias(b) + m0 + "</td></tr>";
   });
   const ul = "<ul>\n" + F.map((f, i) => usadas.has(i) ? "" : "<li>" + f + insignias(B[i]) + "</li>").filter(Boolean).join("\n") + "\n</ul>";
   cambiadas++;
-  return primero < 0 ? t : cuerpo.replace("@@UL@@", ul);
+  return primero < 0 ? cuerpo : cuerpo.replace("@@UL@@", ul);
 });
 const sal = MODO === "escaneado" ? "repaso-t4-muestra-literal-escaneado.html" : "repaso-t4-muestra-literal.html";
 fs.writeFileSync(sal, out.join("").replace("</head>", "<style>.cua{border:1.5px solid #c1121f;border-radius:4px;padding:0 3px;font-weight:700}.ray{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:2px}b.k{background:none}</style></head>").replace("MUESTRA en frases completas", "MUESTRA con las frases de tu temario subrayado"));
+{ /* muestra solo del 4.1: cabecera + 4.1 + cierre de la página (sin 4.2 en adelante ni el bloque de preguntas oficiales) */
+  const todo = fs.readFileSync(sal, "utf8"), b = todo.indexOf("<h2>4.2"), a = todo.indexOf('<div id="aud">');
+  if (b > 0 && a > b) fs.writeFileSync(sal.replace("muestra-literal", "muestra-4-1"), todo.slice(0, b) + todo.slice(a));
+}
 console.log(MODO, "| secciones", cambiadas, "| filas de cuadro con frase literal", filas, "de", filasTot, "| sin frases:", sinFrases.length);
