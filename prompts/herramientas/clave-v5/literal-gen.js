@@ -16,6 +16,7 @@ if (MODO === "escaneado") {
   alin(ARTS, PAL, new Set(ARTS.flatMap(a => a.us)));
   for (const a of ARTS) FR[a.k] = a.us.flatMap(u => { const r = pintaEsq(u, esc); const m = r.match(/^([\s\S]*?)(?:<ul class="fr">([\s\S]*)<\/ul>)?$/); return [m[1], ...(m[2] ? [...m[2].matchAll(/<li>([\s\S]*?)<\/li>/g)].map(x => x[1]) : [])]; }).filter(f => /<(?:b|strong)[ >]/.test(f) || /class="(?:cua|ray)"/.test(f));
 } else for (const k of Object.keys(ART)) FR[k] = frases(ART[k]);
+if (process.env.COLORES) { const U = require("./colores-t4.js")(FR); for (const k in U) FR[k] = U[k]; }
 const plano = x => x.replace(/<[^>]+>/g, " ").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 const raices = x => new Set((plano(x).match(/[a-z0-9]{4,}/g) || []).map(w => w.length > 5 ? w.slice(0, w.length - 2) : w));
 let h = fs.readFileSync("repaso-t4-muestra-completa.html", "utf8");
@@ -62,11 +63,11 @@ const out = partes.map(t => {
   cambiadas++;
   return primero < 0 ? cuerpo : cuerpo.replace("@@UL@@", ul);
 });
-const sal = MODO === "escaneado" ? "repaso-t4-muestra-literal-escaneado.html" : "repaso-t4-muestra-literal.html";
+const sal = process.env.COLORES ? "repaso-t4-prueba-colores.html" : MODO === "escaneado" ? "repaso-t4-muestra-literal-escaneado.html" : "repaso-t4-muestra-literal.html";
 fs.writeFileSync(sal, out.join("").replace("</head>", "<style>.cua{border:1.5px solid #c1121f;border-radius:4px;padding:0 3px;font-weight:700}.ray{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:2px}b.k{background:none}</style></head>").replace("MUESTRA en frases completas", "MUESTRA con las frases de tu temario subrayado"));
 { /* muestra solo del 4.1: cabecera + 4.1 + cierre de la página (sin 4.2 en adelante ni el bloque de preguntas oficiales) */
   const todo = fs.readFileSync(sal, "utf8"), b = todo.indexOf("<h2>4.2"), a = todo.indexOf('<div id="aud">');
   if (b > 0 && a > b) { let corte = b, n = 0; for (const m of todo.slice(0, b).matchAll(/<h3>/g)) if (++n === 16) { corte = m.index; break; }
-  fs.writeFileSync(sal.replace("muestra-literal", "muestra-4-1"), todo.slice(0, corte) + todo.slice(a)); }
+  fs.writeFileSync((process.env.COLORES ? "repaso-t4-prueba-colores-4-1.html" : sal.replace("muestra-literal", "muestra-4-1")), todo.slice(0, corte) + todo.slice(a)); }
 }
 console.log(MODO, "| secciones", cambiadas, "| filas de cuadro con frase literal", filas, "de", filasTot, "| sin frases:", sinFrases.length);
