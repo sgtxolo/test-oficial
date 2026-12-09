@@ -49,20 +49,28 @@
     }
     return acc;
   }
-  function wrap(m) {
-    var nodes = textNodes(), acc = 0, jobs = [];
+  function wrap(m, nodes) {
+    nodes = nodes || textNodes(); var acc = 0, jobs = [];
     nodes.forEach(function (t) { var a = acc, b = acc + t.nodeValue.length; acc = b; var f = Math.max(m.s, a) - a, to = Math.min(m.e, b) - a; if (to > f && t.nodeValue.slice(f, to).trim() !== '') jobs.push([t, f, to]); });
     jobs.forEach(function (j) {
-      var t = j[0], f = j[1], to = j[2], mid = t; if (f > 0) mid = t.splitText(f); if (to - f < mid.nodeValue.length) mid.splitText(to - f);
+      var t = j[0], f = j[1], to = j[2], mid = t, rest = null, i0 = nodes.indexOf(t);
+      if (f > 0) mid = t.splitText(f); if (to - f < mid.nodeValue.length) rest = mid.splitText(to - f);
+      if (i0 >= 0) { var ins = []; if (mid !== t) ins.push(mid); if (rest) ins.push(rest); nodes.splice.apply(nodes, [i0 + 1, 0].concat(ins)); }   /* la lista de nodos sigue al día tras partir el texto */
       var s = document.createElement('span'); s.className = 'cm-m cm-' + m.k; s.setAttribute('data-cm', m.n);
-      s.style.setProperty('--cmc', rgba(m.c)); s.style.setProperty('--cmcs', m.c);
+      var sobreOrig = mid.parentNode.closest && mid.parentNode.closest(ORIG);   /* encima de un subrayado del temario el color va sólido para no mezclarse */
+      s.style.setProperty('--cmc', sobreOrig ? m.c : rgba(m.c)); s.style.setProperty('--cmcs', m.c);
       mid.parentNode.replaceChild(s, mid); s.appendChild(mid);
     });
   }
   function unwrap(n) {
     Array.prototype.slice.call(document.querySelectorAll('.cm-m[data-cm="' + n + '"]')).forEach(function (s) { var p = s.parentNode; while (s.firstChild) p.insertBefore(s.firstChild, s); p.removeChild(s); p.normalize(); });
   }
-  function aplicaTodas() { data.m.forEach(wrap); }
+  function aplicaTodas() { var nodes = textNodes(); data.m.forEach(function (m) { wrap(m, nodes); }); }
+  function quitaTodas() {   /* quita todos los tramos marcados de una vez y junta el texto partido */
+    var ps = [];
+    Array.prototype.slice.call(document.querySelectorAll('.cm-m')).forEach(function (s) { var p = s.parentNode; if (!p) return; while (s.firstChild) p.insertBefore(s.firstChild, s); p.removeChild(s); if (ps.indexOf(p) < 0) ps.push(p); });
+    ps.forEach(function (p) { p.normalize(); });
+  }
 
   /* ---------- acciones ---------- */
   function marcaSeleccion() {
@@ -80,7 +88,7 @@
       if (x.e > b) { var rr = { n: ++data.n, k: x.k, s: b, e: x.e, c: x.c }; data.m.push(rr); }
     });
     s.removeAllRanges();
-    data.m.push(m); save(); rehaz();
+    data.m.push(m); save(); rehaz(); propaga(a, b, m.k, m.c);
   }
   /* un toque sobre una palabra sin marca: se marca esa palabra con la herramienta elegida */
   function marcaPalabra(e) {
@@ -94,9 +102,38 @@
     if (e.clientX < caja.left - 3 || e.clientX > caja.right + 3 || e.clientY < caja.top - 3 || e.clientY > caja.bottom + 3) return false;
     var s = window.getSelection(); s.removeAllRanges(); s.addRange(rg); marcaSeleccion(); return true;
   }
-  function rehaz() { data.m.forEach(function (m) { unwrap(m.n); }); aplicaTodas(); }
+  function rehaz() { quitaTodas(); aplicaTodas(); }
+  /* ---- mismo color para todas las coincidencias: una palabra o dos seguidas que se cambian de color se cambian en TODO el esquema ---- */
+  var LET = /[0-9A-Za-zÀ-ÿ]/;
+  function textoPlano() { return textNodes().map(function (t) { return t.nodeValue; }).join(''); }
+  function propaga(a, b, k, c, tope) {
+    if (k !== 'hl') return;
+    var full = textoPlano(), txt = full.slice(a, b).replace(/\s+/g, ' ').trim(), pal = txt.split(' ');
+    if (!txt || pal.length > 2 || txt.length < 2) return;
+    var esc = txt.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/ /g, '\\s+'), re = new RegExp('(?:^|[^0-9A-Za-zÀ-ÿ])(' + esc + ')(?![0-9A-Za-zÀ-ÿ])', 'gi'), hits = [], m;
+    while ((m = re.exec(full))) { var s0 = m.index + m[0].length - m[1].length; hits.push([s0, s0 + m[1].length]); re.lastIndex = s0 + m[1].length; }
+    /* sólo texto de líneas y cuadros (no títulos ni botones) */
+    var nodes = textNodes(), pos = [], acc = 0; nodes.forEach(function (t) { pos.push([acc, acc + t.nodeValue.length, t]); acc += t.nodeValue.length; });
+    var enLinea = function (p) { for (var i = 0; i < pos.length; i++) if (p >= pos[i][0] && p < pos[i][1]) return !!(pos[i][2].parentElement && pos[i][2].parentElement.closest('li,td,th')); return false; };
+    hits = hits.filter(function (h) { return !(h[0] === a && h[1] === b) && enLinea(h[0]); });
+    /* subrayados del temario con exactamente ese texto: se cambian ellos, no se les pone encima otra marca */
+    var key = txt.toLowerCase(), igualesOrig = [];
+    origs.forEach(function (o) { if (o.textContent.replace(/\s+/g, ' ').trim().toLowerCase() === key) { igualesOrig.push(o); data.o[o.getAttribute('data-ok')] = { k: 'hl', c: c }; pintaOrig(o); } });
+    var ok = [];
+    hits.forEach(function (h) { var nd = null; for (var i = 0; i < pos.length; i++) if (h[0] >= pos[i][0] && h[0] < pos[i][1]) { nd = pos[i][2]; break; } var o = nd && nd.parentElement && nd.parentElement.closest(ORIG); if (o && igualesOrig.indexOf(o) >= 0) return; ok.push(h); });
+    if (ok.length > (tope || 400) && !confirm('«' + txt + '» sale ' + ok.length + ' veces. ¿Cambiar el color en todas?')) return;
+    var g = ++data.n;
+    ok.forEach(function (h) {
+      data.m.slice().forEach(function (x) {
+        if (x.k !== 'hl' || x.e <= h[0] || x.s >= h[1]) return; data.m = data.m.filter(function (y) { return y !== x; });
+        if (x.s < h[0]) data.m.push({ n: ++data.n, k: x.k, s: x.s, e: h[0], c: x.c }); if (x.e > h[1]) data.m.push({ n: ++data.n, k: x.k, s: h[1], e: x.e, c: x.c });
+      });
+      data.m.push({ n: ++data.n, k: 'hl', s: h[0], e: h[1], c: c, g: g });
+    });
+    save(); rehaz();
+  }
   function borra(n) { data.m = data.m.filter(function (x) { return String(x.n) !== String(n); }); unwrap(n); save(); }
-  function undo() { var u = data.m.pop(); if (!u) return; unwrap(u.n); save(); }
+  function undo() { var u = data.m.pop(); if (!u) return; unwrap(u.n); if (u.g) { data.m = data.m.filter(function (x) { if (x.g === u.g) { unwrap(x.n); return false; } return true; }); } save(); }
   function clearAll() { if ((!data.m.length && !Object.keys(data.o).length) || !confirm('¿Borrar TODAS tus marcas y cambios de color de este esquema clave?')) return; data.m.forEach(function (m) { unwrap(m.n); }); data.m = []; data.o = {}; origs.forEach(pintaOrig); save(); }
 
   /* ---------- tocar un subrayado (del temario o tuyo) para cambiarlo ---------- */
@@ -127,8 +164,8 @@
     var s = window.getSelection(); if (s && !s.isCollapsed) return;
     var m = e.target.closest('.cm-m'), b = e.target.closest('[data-ok]'); if (!m && !b) { if (pop.style.display === 'flex') return cierra(); if (marcaPalabra(e)) { e.preventDefault(); e.stopPropagation(); } return; }
     e.preventDefault(); e.stopPropagation();
-    if (m) { var n = m.getAttribute('data-cm'); abre(e, function (k, c) { data.m.forEach(function (x) { if (String(x.n) === n) { x.k = k; x.c = c; } }); save(); rehaz(); }, function () { borra(n); }); }
-    else { var key = b.getAttribute('data-ok'); abre(e, function (k, c) { data.o[key] = { k: k, c: c }; save(); pintaOrig(b); }, function () { data.o[key] = { k: 'no' }; save(); pintaOrig(b); }); }
+    if (m) { var n = m.getAttribute('data-cm'); abre(e, function (k, c) { data.m.forEach(function (x) { if (String(x.n) === n) { x.k = k; x.c = c; } }); save(); rehaz(); data.m.forEach(function (x) { if (String(x.n) === n) propaga(x.s, x.e, k, c); }); }, function () { borra(n); }); }
+    else { var key = b.getAttribute('data-ok'); abre(e, function (k, c) { data.o[key] = { k: k, c: c }; save(); pintaOrig(b); var nd = textNodes(), rg = document.createRange(); rg.selectNodeContents(b); propaga(offsetOf(nd, rg.startContainer, rg.startOffset), offsetOf(nd, rg.endContainer, rg.endOffset), k, c); }, function () { data.o[key] = { k: 'no' }; save(); pintaOrig(b); }); }
   }, true);
 
   /* la barra sigue a la pantalla: dentro de la app el esquema va en un marco sin desplazamiento propio, y con zoom «fixed» se pierde */
