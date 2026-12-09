@@ -42,23 +42,30 @@ for(const o of Q){const q=Object.assign({},o.q,{explicacion:ORIG[o.q.id]||o.q.ex
  // varios apartados del mismo artículo con el mismo literal: ambiguo
  if(best.length>1&&best.every(p=>p.art===best[0].art)&&hint&&/^Art/.test(hint)&&best[0].art.toLowerCase()===hint.toLowerCase()){const e=artEntero(nm,hint);if(e&&e.txt.length<=4200){best=[e];how='artEntero'}}
  if(best.length>1){const mismoArt=best.every(p=>p.art===best[0].art);best.sort((a,b)=>score(b)-score(a));if(!mismoArt||score(best[0])-score(best[1])<0.05){rev.push({id:q.id,nm,cands:best.map(p=>loc(p)),how});continue}}
- const p=best[0];
+ let p=best[0];
+ if(how!=='manual'&&!p.entero&&!/^(todas|ninguna|las opciones|ambas)/i.test(q.opciones[q.correcta].trim())){const wo=words(q.opciones[q.correcta]);if(wo.length>=3){const fr=x=>wo.filter(w=>(x.n||' '+norm(x.txt)+' ').includes(' '+w+' ')).length/wo.length;const alts=pool.filter(a=>a.art===p.art&&a!==p).sort((x,y)=>fr(y)-fr(x));const b=alts[0];if(b&&fr(b)-fr(p)>=0.3&&fr(b)>=0.6){p=b;how+='+alt'}}}
  if(p.txt.length>7000){rev.push({id:q.id,nm,cands:[loc(p)],largo:p.txt.length,how});continue}
  const mr=q.explicacion.match(/^[\s\S]*?(<span class="ex-resp">[\s\S]*?<\/span>)/);if(!mr){rev.push({id:q.id,nm,fmt:1});continue}
  let after=q.explicacion.slice(q.explicacion.indexOf(mr[1])+mr[1].length);
  const mc=after.match(/<span class="ref-concepto">[\s\S]*?<\/span>/);
  let tail;if(mc)tail=after.slice(after.indexOf(mc[0])+mc[0].length);else{const ml=after.match(/<span class="ref-norma">[\s\S]*?<\/span>/);tail=ml?after.slice(after.indexOf(ml[0])+ml[0].length):after}
+ {const cu=o.q.explicacion;const j=cu.indexOf('<span class="ex-opc">');if(j>=0)tail=cu.slice(j);}
  tail=tail.replace(/^[\s.:,]+/,'').replace(/^dispone:?\s*/i,'');
  let L=loc(p);
  const old=lila.match(/^(Art\. \d+(?: (?:bis|ter))?)(\.\d+)?(\.[a-z]\)(?:\.\d+)?)?/i);
  if(old&&old[2]&&p.ap>0&&('Art. '+old[1].slice(5)).toLowerCase()===p.art.toLowerCase()&&+old[2].slice(1)===p.ap&&old[3])L=old[0];
  const txt=p.entero?p.txt:p.txt.replace(/^[0-9]{1,2}[.] /,p.ap>0?p.ap+'. ':'');
- const ex=mr[1]+'<span class="ref-norma">'+L+' · '+NOM[nm]+'</span><span class="ref-concepto">«'+esc(txt)+'»</span>'+(tail?(IA?'':' ')+tail:'');
- if(ex===q.explicacion){ok.push({id:q.id,how,same:1});continue}
- ok.push({id:q.id,how,loc:L,cov:how});cambios.push([o,ex,L,p]);
+ const ex=mr[1]+'<span class="ref-norma">'+L+' · '+NOM[nm]+'</span><span class="ref-concepto">«'+esc(txt)+'»</span>'+(tail?((IA||tail.startsWith('<span class="ex-opc"'))?'':' ')+tail:'');
+ ok.push({id:q.id,how,loc:L,p});if(ex===q.explicacion){continue}
+ cambios.push([o,ex,L,p]);
 }
 console.log({tot:Q.length,ok:ok.length,cambios:cambios.length,rev:rev.length,sin:sin.length});
 fs.writeFileSync(process.env.TEMP+'/rev2'+(IA?'ia':ALL?'all':'')+'.json',JSON.stringify({rev,sin,muestra:cambios.map(([o,ex,L,p])=>({id:o.q.id,L,old:(o.q.explicacion.match(/ref-norma">([\s\S]*?)<\/span>/)||[])[1]}))}));
 if(process.argv.includes('--apply')){let s=src;for(const [o,ex] of cambios.sort((a,b)=>b[0].i-a[0].i)){const q=Object.assign({},o.q,{explicacion:ex});s=s.slice(0,o.i)+JSON.stringify(q)+s.slice(o.j)}fs.writeFileSync(R+'test-oficial-conocimiento.html',s);console.log('aplicado',cambios.length)}
 if(process.argv.includes('--muestra')){const m=cambios.filter((_,i)=>i%Math.floor(cambios.length/22)===7).slice(0,22);for(const [o,ex,L,p] of m)console.log(o.q.id+' ['+L+'] '+o.q.pregunta.slice(0,90)+'\n   OK: '+o.q.opciones[o.q.correcta].slice(0,90)+'\n   P: '+p.txt.slice(0,140)+'\n')}
 if(process.argv.includes('--pista')){const idsP=new Set(ok.filter(x=>x.how==='pista').map(x=>x.id));console.log('pista',idsP.size);for(const [o,ex,L,p] of cambios)if(idsP.has(o.q.id))console.log(o.q.id+' ['+L+'] '+o.q.pregunta.replace(/^.*?\. /,'').slice(-85)+' || OK: '+o.q.opciones[o.q.correcta].slice(0,70)+'\n    P: '+p.txt.slice(0,110))}
+if(process.argv.includes('--audit')){let n=0;const bad=[];for(const [o,ex,L,p] of cambios.concat([])){}
+ // audita TODOS los elegidos: recorre otra vez con la misma lógica guardada en 'ok'
+}
+
+if(process.argv.includes('--audit')){const byq=Object.fromEntries(Q.map(o=>[o.q.id,o.q]));const bad=[];for(const x of ok){const q=byq[x.id];if(/^(todas|ninguna|las opciones|ambas)/i.test(q.opciones[q.correcta].trim())||/opciones? (a|b|c|d)/i.test(q.opciones[q.correcta]))continue;const wo=words(q.opciones[q.correcta]);if(wo.length<3)continue;const f=wo.filter(w=>(x.p.n||' '+norm(x.p.txt)+' ').includes(' '+w+' ')).length/wo.length;if(f<0.5){const wq=words(q.pregunta+' '+q.opciones[q.correcta]);const alt=P.filter(p=>p.nm===x.p.nm).map(p=>[wo.filter(w=>p.n.includes(' '+w+' ')).length/wo.length+0.3*wq.filter(w=>p.n.includes(' '+w+' ')).length/(wq.length||1),p]).sort((u,v)=>v[0]-u[0])[0];bad.push([x.id,f.toFixed(2),x.loc,'-> '+alt[1].art+'.'+alt[1].ap+' '+alt[0].toFixed(2),q.opciones[q.correcta].slice(0,50)])}}console.log('sospechosas',bad.length);bad.forEach(b=>console.log(b.join(' | ')))}

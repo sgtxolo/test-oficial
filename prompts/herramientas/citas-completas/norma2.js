@@ -3,4 +3,4 @@ const H=[[/trata de personas|protocolo.*trata|Protocolo de Palermo.*trata/i,5],[
 [/Convenio del Consejo de Europa|Varsovia|Convenio (n[º°.]+ ?)?196|prevenci[oó]n del terrorismo/i,2],[/Convenci[oó]n de (las )?Naciones Unidas|Palermo|delincuencia organizada transnacional/i,4]];
 exports.H=H;
 exports.normaDe=q=>{const lila=((q.explicacion.match(/ref-norma">([\s\S]*?)<\/span>/)||[])[1]||'');const t=q.pregunta;
- for(const [r,n] of H)if(r.test(t))return n;for(const [r,n] of H)if(r.test(lila))return n;return 0};
+ const t0=t.slice(0,170);for(const [r,n] of H)if(r.test(t0))return n;for(const [r,n] of H)if(r.test(lila))return n;for(const [r,n] of H)if(r.test(t))return n;return 0};
