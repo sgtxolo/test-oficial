@@ -33,3 +33,10 @@ Hay que rehacer TODAS las preguntas del tema que no cumplan esto (rojo corto de 
 
 ## Al terminar dime
 Cuántas oficiales e IA se rehicieron, cuántas quedan sin sitio (con ids y motivo), y qué revisar a ojo.
+
+## IMPORTANTE: varias conversaciones escriben el mismo HTML de 44 MB
+Cada herramienta lee el fichero entero, lo modifica y lo escribe de golpe. Si otra conversación escribe entre tu lectura y tu escritura, **pisa tus cambios** (en el T1 pasó varias veces). Reglas:
+- Guarda cada lote de explicaciones IA en un fichero propio (`prompts/herramientas/citas-completas/lotes-tN/b-XXXX.json`, formato `{"id":[A,B,C,D]}`) y aplícalo con `node apl-opc.js N lotes-tN/*.json`: salta las ya puestas, espera y comprueba, y reaplica si alguien las pisó.
+- Al terminar el tema vuelve a ejecutar `apl-opc.js` con todos los lotes y comprueba con `dump1.js N 5` que salen 0 pendientes; repítelo unos minutos después de tu último commit.
+- Antes de tu commit final haz `git pull --rebase` y vuelve a comprobar que tus preguntas siguen rehechas.
+- El formato de la explicación por opciones: `<span class="ex-opc"><br><b>A)</b> texto…</span>` dentro de la cola (lo hace `apl-opc.js`); la correcta lleva ✓.
