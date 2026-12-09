@@ -8,7 +8,15 @@ const COL = [["n", /(?:(?:como )?(?:máximo|mínimo)(?: de)? |al menos |hasta |a
   ["p", /\b(?:pueden?|podrán|debe[n]?|DISPONDRÁN|PODRÁN DISPONERLAS)\b(?: [a-záéíóúñ]+(?:ar|er|ir|rse))?/g],
   ["o", /último recurso|legítima defensa(?: propia)?|unanimidad|dos tercios|mayoría cualificada|autorización previa|aprobación previa|sin autorización|solo|ÚNICAMENTE|nunca|excepto|salvo|tiempo indefinido|duración indefinida|reto[s]? (?:migratorio )?desproporcionado[s]?/g],
   ["y", /fronteras? (?:interiores?|exteriores?)|controles? fronterizos?|libre circulación|protección internacional|refugiados|solicitantes? de (?:asilo|protección)|Reglamento(?: \(UE\))?(?: \d{4}\/\d+)?|Directiva(?: \d{4}\/\d+\/CE)?|\bSIS\b|Schengen|visados?|EUROSUR|Frontex|retorno|nacionales? de (?:un )?terceros? países?|paso fronterizo|vigilancia fronteriza|gestión europea integrada|cuerpo permanente|operaci[oó]n(?:es)? conjunta[s]?|intervenci[oó]n(?:es)? rápida[s]?|derechos fundamentales|datos personales|análisis de riesgos?|evaluaci[oó]n de (?:la )?vulnerabilidad|funcionarios? de enlace|presupuesto|contribución|uso de la fuerza|armas?|equipos? técnicos?/gi]];
-const pinta = t => { const m = []; for (const [c, re] of COL) for (const y of t.matchAll(re)) { if (m.slice(y.index, y.index + y[0].length).some(Boolean)) continue; for (let i = y.index; i < y.index + y[0].length; i++) m[i] = c; } let o = ""; for (let i = 0; i < t.length;) { let j = i; while (j < t.length && m[j] === m[i]) j++; const s = t.slice(i, j).replace(/&/g, "&amp;"); o += m[i] ? '<b class="' + m[i] + '">' + s + "</b>" : s; i = j; } return o; };
+const strip = x => x.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&");
+const esc = x => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const pinta = (t, orig) => { const m = [];
+  if (orig) for (const y of orig.matchAll(/<b class="([nvpoy])">([\s\S]*?)<\/b>/g)) { const c = y[1], tx = strip(y[2]).trim(); if (!tx) continue;
+    const r = new RegExp(esc(tx), "i").exec(t);
+    const pon = (i, l) => { if (m.slice(i, i + l).some(Boolean)) return false; for (let j = i; j < i + l; j++) m[j] = c; return true; };
+    if (r && pon(r.index, r[0].length)) continue;
+    for (const w of tx.split(/\s+/).filter(w => w.length >= 5)) { const q = new RegExp("\\b" + esc(w.slice(0, Math.max(5, w.length - 2))) + "[a-záéíóúñ]*", "i").exec(t); if (q) pon(q.index, q[0].length); } }
+   for (const [c, re] of COL) for (const y of t.matchAll(re)) { if (m.slice(y.index, y.index + y[0].length).some(Boolean)) continue; for (let i = y.index; i < y.index + y[0].length; i++) m[i] = c; } let o = ""; for (let i = 0; i < t.length;) { let j = i; while (j < t.length && m[j] === m[i]) j++; const s = t.slice(i, j).replace(/&/g, "&amp;"); o += m[i] ? '<b class="' + m[i] + '">' + s + "</b>" : s; i = j; } return o; };
 let h = fs.readFileSync("repaso-t4-esquema-clave-nuevo.html", "utf8");
 const P = require("./lineas.js")(h); const falta = []; let n = 0;
 h = P.map(s => {
@@ -23,7 +31,7 @@ h = P.map(s => {
   if (F[s.k]) {
     if (F[s.k].length !== s.li.length) falta.push(s.k + " (" + F[s.k].length + "/" + s.li.length + ")");
     let i = 0;
-    t = t.replace(/<li>((?:(?!<li>|<ul|<\/li>)[\s\S])*)/g, (x, dentro) => { const f = F[s.k][i++]; return f ? "<li>" + pinta(f) + " " + marcas(dentro) : x; });
+    t = t.replace(/<li>((?:(?!<li>|<ul|<\/li>)[\s\S])*)/g, (x, dentro) => { const f = F[s.k][i++]; return f ? "<li>" + pinta(f, dentro) + " " + marcas(dentro) : x; });
     n++;
   } else if (s.li.length) falta.push(s.k + " sin redactar");
 //  { const nuevo = require("./tablas-a-frases.js")(s.k, t, pinta); if (nuevo) { t = nuevo; n++; const i = falta.indexOf(s.k + " sin redactar"); if (i >= 0) falta.splice(i, 1); } }
