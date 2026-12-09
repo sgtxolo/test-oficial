@@ -289,6 +289,7 @@
     panel.addEventListener('click', function (e) {
       e.stopPropagation(); var b = e.target.closest('[data-voz]'); if (!b) return; var x = b.getAttribute('data-voz');
       if (!('speechSynthesis' in window)) { alert('Este navegador no tiene voz.'); return; }
+      if (x === 'gen') return;
       if (x === 'ver') { if (nueva) location.reload(); return; }
       if (x === 'seg') { seguir = !seguir; try { localStorage.setItem('exsub-voz-seg', seguir ? '1' : '0'); } catch (er) {} return pinta(); }
       if (x === 'top' || x === 'art' || x === 'prev') {
