@@ -11,7 +11,7 @@ const pinta = t => { const m = []; for (const [c, re] of COL) for (const y of t.
 let h = fs.readFileSync("repaso-t4-esquema-clave-nuevo.html", "utf8");
 const P = require("./lineas.js")(h); const falta = []; let n = 0;
 h = P.map(s => {
-  if (!s.k) return s.t;
+  if (s.k === undefined) return s.t;
   let t = s.t.replace(/<div class="solovoz">[\s\S]*?<\/div>/g, "").replace(/ class="sinvoz"/g, "").replace(/sinvoz /g, "");
   const imgs = t.match(/<img class="cap"[^>]*>/g) || []; t = t.replace(/<img class="cap"[^>]*>\s*/g, "");
   const marcas = li => (li.match(/<span class="(?:q[^"]*|ex|as|e)"[^>]*>[^<]*<\/span>|<span data-q[^>]*><\/span>/g) || []).join(" ");
@@ -25,6 +25,7 @@ h = P.map(s => {
     t = t.replace(/<li>((?:(?!<li>|<ul|<\/li>)[\s\S])*)/g, (x, dentro) => { const f = F[s.k][i++]; return f ? "<li>" + pinta(f) + " " + marcas(dentro) : x; });
     n++;
   } else if (s.li.length) falta.push(s.k + " sin redactar");
+  { const nuevo = require("./tablas-a-frases.js")(s.k, t, pinta); if (nuevo) { t = nuevo; n++; const i = falta.indexOf(s.k + " sin redactar"); if (i >= 0) falta.splice(i, 1); } }
   if (imgs.length) t = t.replace(/\s*$/, "") + '\n<details class="foto"><summary>📷 Ver el esquema de tu temario</summary>' + imgs.join("").replace(/class="cap" /g, "") + "</details>\n";
   return t;
 }).join("");
