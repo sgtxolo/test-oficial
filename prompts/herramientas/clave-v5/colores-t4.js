@@ -54,6 +54,7 @@ module.exports = function unifica(FR) {
   /* 2. color de cada expresión: el no amarillo más repetido (si lo hay) y, si no, amarillo */
   const dic = new Map();
   for (const [key, o] of cuenta) {
+    if (Object.values(o).reduce((a, b) => a + b, 0) < 2) continue;   /* una sola marca en todo el tema: no se extiende */
     let mejor = null, bn = 0;
     for (const c of PRIO.slice(0, 4)) if ((o[c] || 0) > bn) { bn = o[c]; mejor = c; }
     const pal = key.split(" ");

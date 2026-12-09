@@ -16,7 +16,13 @@ if (MODO === "escaneado") {
   alin(ARTS, PAL, new Set(ARTS.flatMap(a => a.us)));
   for (const a of ARTS) FR[a.k] = a.us.flatMap(u => { const r = pintaEsq(u, esc); const m = r.match(/^([\s\S]*?)(?:<ul class="fr">([\s\S]*)<\/ul>)?$/); return [m[1], ...(m[2] ? [...m[2].matchAll(/<li>([\s\S]*?)<\/li>/g)].map(x => x[1]) : [])]; }).filter(f => /<(?:b|strong)[ >]/.test(f) || /class="(?:cua|ray)"/.test(f));
 } else for (const k of Object.keys(ART)) FR[k] = frases(ART[k]);
-if (process.env.COLORES) { const U = require("./colores-t4.js")(FR); for (const k in U) FR[k] = U[k]; }
+let T45 = null;
+if (process.env.COLORES) {
+  T45 = require("./t45-limpia.js"); T45.forEach((x, i) => { FR["t45:" + i] = x.frases; });
+  const U = require("./colores-t4.js")(FR); for (const k in U) if (!k.startsWith("t45:")) FR[k] = U[k];
+  T45 = T45.map((x, i) => ({ titulo: x.titulo, frases: U["t45:" + i] }));
+}
+const inserta45 = html => !T45 ? html : html.replace("<h2>4.6", '<h2>4.5 — REGLAMENTO (UE) 2024/1349 DEL PARLAMENTO EUROPEO Y DEL CONSEJO, DE 14 DE MAYO DE 2024: PROCEDIMIENTO FRONTERIZO DE RETORNO (NUEVO)</h2>\n' + T45.map(x => "<h3>" + x.titulo + "</h3>\n<ul>\n" + x.frases.map(f => "<li>" + f + "</li>").join("\n") + "\n</ul>\n").join("\n") + "\n<h2>4.6");
 const plano = x => x.replace(/<[^>]+>/g, " ").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 const raices = x => new Set((plano(x).match(/[a-z0-9]{4,}/g) || []).map(w => w.length > 5 ? w.slice(0, w.length - 2) : w));
 let h = fs.readFileSync("repaso-t4-muestra-completa.html", "utf8");
@@ -64,7 +70,7 @@ const out = partes.map(t => {
   return primero < 0 ? cuerpo : cuerpo.replace("@@UL@@", ul);
 });
 const sal = process.env.COLORES ? "repaso-t4-prueba-colores.html" : MODO === "escaneado" ? "repaso-t4-muestra-literal-escaneado.html" : "repaso-t4-muestra-literal.html";
-fs.writeFileSync(sal, out.join("").replace("</head>", "<style>.cua{border:1.5px solid #c1121f;border-radius:4px;padding:0 3px;font-weight:700}.ray{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:2px}b.k{background:none}</style></head>").replace("MUESTRA en frases completas", "MUESTRA con las frases de tu temario subrayado"));
+fs.writeFileSync(sal, inserta45(out.join("")).replace("</head>", "<style>.cua{border:1.5px solid #c1121f;border-radius:4px;padding:0 3px;font-weight:700}.ray{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:2px}b.k{background:none}</style></head>").replace("MUESTRA en frases completas", "MUESTRA con las frases de tu temario subrayado"));
 { /* muestra solo del 4.1: cabecera + 4.1 + cierre de la página (sin 4.2 en adelante ni el bloque de preguntas oficiales) */
   const todo = fs.readFileSync(sal, "utf8"), b = todo.indexOf("<h2>4.2"), a = todo.indexOf('<div id="aud">');
   if (b > 0 && a > b) { let corte = b, n = 0; for (const m of todo.slice(0, b).matchAll(/<h3>/g)) if (++n === 16) { corte = m.index; break; }
