@@ -1,0 +1,3 @@
+exports.normaDe=q=>{const t=q.pregunta+' '+((q.explicacion.match(/ref-norma">([\s\S]*?)<\/span>/)||[])[1]||'');const h=[[/Privilegios e Inmunidades/i,6],[/Estatuto de Roma/i,5],[/Estatuto del Consejo de Europa/i,3],[/Convenio (Europeo )?(para la protecci|de Roma)|Convenio Europeo de Derechos|Tribunal Europeo de Derechos Humanos/i,4],[/Carta de los Derechos Fundamentales/i,2],[/Ley Org[aá]nica 18\/2003|Cooperaci[oó]n con la Corte/i,1]];
+ for(const [r,n] of h)if(r.test(q.pregunta))return n;for(const [r,n] of h)if(r.test(t))return n;return 0};
+exports.SEC=['','Ley Orgánica 18/2003','Carta de los Derechos Fundamentales','Estatuto del Consejo de Europa','Convenio Europeo de Derechos Humanos','Estatuto de Roma','Acuerdo sobre Privilegios'];
