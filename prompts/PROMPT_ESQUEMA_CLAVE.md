@@ -1,28 +1,22 @@
-# Esquema clave — formato vigente (aprobado por el usuario el 08/12/2026 con los Temas 4 y 1)
+# Esquema clave — formato vigente (aprobado por el usuario el 09-10/12/2026 con el Tema 4)
 
-**Hacerlo como el Tema 4 y el Tema 1.** Modelos: `repaso-t4-esquema-clave-nuevo.html` y `repaso-t1-esquema-clave-nuevo.html`. Sustituye al prompt anterior (`PROMPT_ESQUEMA_CLAVE_anterior_10-11.md`).
-Un tema cada vez, entero. Responder siempre en español. Trabajar en la carpeta HTML OFICIAL del Escritorio (no en la copia de OneDrive).
+**Hacerlo como el Tema 4 de la app (`repaso-t4-esquema-clave-nuevo.html`).** Sustituye a la versión de 08/12 (que resumía en líneas cortas; guardada en `repaso-t4-anterior-v1033.html`). Un tema cada vez, entero. Responder siempre en español. Trabajar en la carpeta HTML OFICIAL del Escritorio (no en la copia de OneDrive).
 
-**TODOS los temas que se hagan quedan como el Tema 4:** resumen corto por artículo con colores (incluido amarillo), capturas reales de los esquemas del temario, **esquemas propios en cajas de lo que Serás trae en esquema** y narración. Un tema sin los esquemas de Serás no está terminado.
+## Qué cambió (lo que el usuario pidió expresamente)
+1. **Frases enteras y LITERALES del temario subrayado**, no resumen mío: cada artículo muestra las frases del texto del temario que llevan subrayado, con su numeración (24.1., 25.2.…). Nada inventado.
+2. **Los cuadros también llevan la frase literal completa** del artículo en cada fila (si la fila no tiene frase literal, se deja como estaba).
+3. **Colores como los del temario y una palabra = un color en TODO el tema:** verde autoridades y personas · lila verbos (futuro y modales: propondrá, deberá, podrá, puede…) · naranja palabras clave de examen, **solo 1 a 4 palabras seguidas** (si pasa de 4 se pone en amarillo) · azul plazos y cifras de tiempo · amarillo lo importante sin más · **recuadro**: no, ni, sin perjuicio, incluida, además, salvo, mínimo, máximo, siempre que. Si una expresión está en verde una vez, va en verde siempre; no se extiende una marca que aparece una sola vez en el tema. Sin letra roja.
+4. **Los esquemas del temario van como captura real** dentro de un desplegable «📷 Ver el esquema de tu temario». Los esquemas de Serás, solo versión propia (nunca sus imágenes).
+5. Un tema nuevo sin R ni preguntas (p. ej. 4.5) se hace igual, a partir de los colores y negritas del temario escaneado.
 
-## Qué entra
-1. Artículos y apartados con **R** (a mano o en círculo, al principio del artículo o párrafo) en el temario escaneado. **«NR» = no resumen: no entra.**
-2. Marcas **EXOF, examen, EX y ✱** (entran aunque no haya R).
-3. Dentro de eso, solo lo marcado o con pregunta del banco oficial. **Los esquemas no se quitan nunca**, tengan o no preguntas.
-4. Páginas tachadas (X) o MOD: no se usan; vale la actualización posterior.
+## Cadena de generación (carpeta `prompts/herramientas/clave-v5/`)
+- Base con insignias de preguntas (EX, ✱, ×n), cuadros y capturas: `repaso-tN-muestra-completa.html`.
+- `literal-t4.js` + `literal-gen.js`: sacan del esquema original (texto literal con marcas) las frases subrayadas de cada artículo y se las asignan a las marcas/preguntas de la línea que más se parece; las filas de cuadro llevan la frase literal más parecida.
+- `colores-t4.js`: diccionario de colores del tema y aplicación a todas las apariciones (`COLORES=1 node literal-gen.js` → `repaso-tN-prueba-colores.html`).
+- Temas sin texto en el esquema original: `t45-build.js` y `t45-limpia.js` leen el OCR (`t4-palabras.json`) con sus colores y negritas y corrigen errores típicos del OCR.
+- Pasar a la app: guardar la versión anterior como `repaso-tN-anterior-vXXXX.html`, copiar la prueba sin el rótulo «MUESTRA», regenerar `clave-tests/tN-esq.js` (ids de pregunta de la página), subir la caché del service worker y comprobar la versión publicada.
 
-## Cómo se escribe (es un ESQUEMA CLAVE, no un exprés)
-- Cada artículo **resumido** en líneas cortas («Concepto: dato»), no el texto literal recortado. Completo en datos: plazos, cifras, quién, excepciones.
-- Redactar leyendo el párrafo entero y **comprobar contra las preguntas del artículo**: que cada respuesta esté.
-- Sin párrafos repetidos.
-- Colores: verde autoridades, azul plazos y cifras, lila acciones, naranja datos destacados, amarillo el resto. Sin letra roja. Aire entre líneas; nada apelotonado ni troceado palabra a palabra.
-- **El amarillo es obligatorio:** no entregar con solo verde, azul, lila y naranja. Se pone en las palabras de cada línea que en ese artículo están en amarillo en el temario (en T1 lo hace `t1-resumir.js`). Antes de publicar, contar cuántas líneas llevan amarillo y revisarlo en pantalla.
-
-## Esquemas (sustituyen al artículo que cubren)
-- **Del temario del usuario:** captura REAL de la página (recorte), no pasada a texto. **Solo los esquemas que él ha subrayado:** un esquema en blanco (sin fosforito) no se pone.
-- **De Serás:** versión propia (redacción y dibujo en cajas con flechas). **Nunca** imágenes de su libro (se retiraron de la web).
-
-## Lo que debe funcionar
+## Lo que debe funcionar (sin cambios)
 - Narración («▶ Escuchar»): en artículos con foto lee el **artículo completo** (texto oculto `.solovoz` antes de la foto, visibles con `.sinvoz`); en el resto lee las líneas; se ve resaltado lo que lee.
 - Botón «⚡ Rápidas» (pregunta corta → respuesta, de `expres/qN.js`), no «P&R» largo.
 - «🖍 Art. N» al subrayado y vuelta al mismo artículo.
