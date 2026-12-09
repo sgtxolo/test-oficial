@@ -247,6 +247,7 @@
       /* si en 3,5 s no ha empezado a sonar, el motor está colgado: se reinicia y se repite la frase una vez; si sigue mudo, se avisa */
       setTimeout(function () {
         if (mi !== gen || empezo) return;
+        try { if (speechSynthesis.speaking || speechSynthesis.pending) return; } catch (e) {}   /* hay voces que no avisan del inicio: si el motor está hablando, no se toca */
         if (!reint) { reint = true; try { speechSynthesis.cancel(); speechSynthesis.resume(); } catch (e) {} setTimeout(function () { if (mi !== gen || empezo) return; speechSynthesis.speak(u); setTimeout(function () { if (mi === gen && !empezo) { jugando = false; sueltaWake(); pinta(); aviso('No se oye: el navegador no arranca la voz. Cierra y vuelve a abrir el artículo'); } }, 3500); }, 250); }
       }, 3500);
     }
