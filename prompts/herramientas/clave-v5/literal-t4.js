@@ -11,11 +11,16 @@ for (const a of esq.split('<div class="articulo">').slice(1)) {
   const txt = (a.match(/<div class="txt">([\s\S]*?)<\/div>\s*(?:<div class="sello-examen">[\s\S]*?<\/div>\s*)?<\/div>\s*<\/div>/) || [])[1]; if (!txt) continue;
   const k = norm(h); if (!ART[k]) ART[k] = txt;
 }
-const conv = x => x
+/* naranja = palabras sueltas o 2-4 juntas: se juntan los tramos naranjas seguidos y los que pasan de 4 palabras se vuelven amarillos */
+function naranjaCorto(h) {
+  h = h.replace(/<\/b>(\s*)<b class="o">/g, "$1");
+  return h.replace(/<b class="o">([\s\S]*?)<\/b>/g, (m, t) => (t.replace(/<[^>]+>/g, "").trim().split(/\s+/).length > 4 ? '<b class="y">' + t + "</b>" : m));
+}
+const conv = x => naranjaCorto(x
   .replace(/<span class="(?:m-nota[^"]*|tag-nuevo|m-ast|m-flecha)"[^>]*>[\s\S]*?<\/span>/g, "")
   .replace(/<mark class="?(m-[a-z]+)"?>([\s\S]*?)<\/mark>/g, (_, c, t) => '<b class="' + (MAPA[c] || "y") + '">' + t + "</b>")
   .replace(/<u class="?m-clave"?>([\s\S]*?)<\/u>/g, '<b class="o">$1</b>')
-  .replace(/<br\s*\/?>/g, " ").replace(/<(?!\/?b[ >])[^>]+>/g, "").replace(/\s+/g, " ").trim();
+  .replace(/<br\s*\/?>/g, " ").replace(/<(?!\/?b[ >])[^>]+>/g, "").replace(/\s+/g, " ").trim());
 /* frases de un artículo: cada párrafo troceado en frases; solo las que llevan subrayado */
 function frases(txt) {
   const out = [];
