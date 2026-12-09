@@ -25,7 +25,7 @@ h = P.map(s => {
     t = t.replace(/<li>((?:(?!<li>|<ul|<\/li>)[\s\S])*)/g, (x, dentro) => { const f = F[s.k][i++]; return f ? "<li>" + pinta(f) + " " + marcas(dentro) : x; });
     n++;
   } else if (s.li.length) falta.push(s.k + " sin redactar");
-  { const nuevo = require("./tablas-a-frases.js")(s.k, t, pinta); if (nuevo) { t = nuevo; n++; const i = falta.indexOf(s.k + " sin redactar"); if (i >= 0) falta.splice(i, 1); } }
+//  { const nuevo = require("./tablas-a-frases.js")(s.k, t, pinta); if (nuevo) { t = nuevo; n++; const i = falta.indexOf(s.k + " sin redactar"); if (i >= 0) falta.splice(i, 1); } }
   if (imgs.length) t = t.replace(/\s*$/, "") + '\n<details class="foto"><summary>📷 Ver el esquema de tu temario</summary>' + imgs.join("").replace(/class="cap" /g, "") + "</details>\n";
   return t;
 }).join("");
