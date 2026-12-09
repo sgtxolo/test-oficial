@@ -5,6 +5,7 @@
    Cada fila de un cuadro pasa a llevar la frase literal completa del artículo que mejor le corresponde. */
 const fs = require("fs");
 const MODO = process.env.MODO || "marcas";
+const TEMA = process.env.TEMA || "4";   /* otro tema: ESQ4=<esquema original volcado> TEMA=n COLORES=1 node literal-gen.js (entrada repaso-tN-base.html) */
 const { ART, norm, frases } = require("./literal-t4.js");
 const esc = x => x.replace(/&/g, "&amp;").replace(/</g, "&lt;");
 const limpia = x => x.replace(/<span class="(?:m-nota[^"]*|tag-nuevo|m-ast|m-flecha)"[^>]*>[\s\S]*?<\/span>/g, " ").replace(/<br\s*\/?>/g, " ").replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
@@ -18,14 +19,14 @@ if (MODO === "escaneado") {
 } else for (const k of Object.keys(ART)) FR[k] = frases(ART[k]);
 let T45 = null;
 if (process.env.COLORES) {
-  T45 = require("./t45-limpia.js"); T45.forEach((x, i) => { FR["t45:" + i] = x.frases; });
+  if (TEMA === "4") { T45 = require("./t45-limpia.js"); T45.forEach((x, i) => { FR["t45:" + i] = x.frases; }); }
   const U = require("./colores-t4.js")(FR); for (const k in U) if (!k.startsWith("t45:")) FR[k] = U[k];
-  T45 = T45.map((x, i) => ({ titulo: x.titulo, frases: U["t45:" + i] }));
+  if (T45) T45 = T45.map((x, i) => ({ titulo: x.titulo, frases: U["t45:" + i] }));
 }
 const inserta45 = html => !T45 ? html : html.replace("<h2>4.6", '<h2>4.5 — REGLAMENTO (UE) 2024/1349 DEL PARLAMENTO EUROPEO Y DEL CONSEJO, DE 14 DE MAYO DE 2024: PROCEDIMIENTO FRONTERIZO DE RETORNO (NUEVO)</h2>\n' + T45.map(x => "<h3>" + x.titulo + "</h3>\n<ul>\n" + x.frases.map(f => "<li>" + f + "</li>").join("\n") + "\n</ul>\n").join("\n") + "\n<h2>4.6");
 const plano = x => x.replace(/<[^>]+>/g, " ").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 const raices = x => new Set((plano(x).match(/[a-z0-9]{4,}/g) || []).map(w => w.length > 5 ? w.slice(0, w.length - 2) : w));
-let h = fs.readFileSync("repaso-t4-muestra-completa.html", "utf8");
+let h = fs.readFileSync(TEMA === "4" ? "repaso-t4-muestra-completa.html" : "repaso-t" + TEMA + "-base.html", "utf8");
 const partes = h.split(/(?=<h3>|<h2[ >]|<div class="qa" id="pyr")/);
 let cambiadas = 0, filas = 0, filasTot = 0, sinFrases = [];
 const insignias = b => (b.e.size ? " " + [...b.e].map(x => '<span class="e">' + x + "</span>").join(" ") : "") + (b.as ? ' <span class="as">✱</span>' : "") + (b.ids.size ? ' <span class="q" data-q="' + [...b.ids].join(",") + '">×' + b.ids.size + "</span>" : "");
@@ -69,9 +70,9 @@ const out = partes.map(t => {
   cambiadas++;
   return primero < 0 ? cuerpo : cuerpo.replace("@@UL@@", ul);
 });
-const sal = process.env.COLORES ? "repaso-t4-prueba-colores.html" : MODO === "escaneado" ? "repaso-t4-muestra-literal-escaneado.html" : "repaso-t4-muestra-literal.html";
+const sal = process.env.COLORES ? "repaso-t" + TEMA + "-prueba-colores.html" : MODO === "escaneado" ? "repaso-t4-muestra-literal-escaneado.html" : "repaso-t4-muestra-literal.html";
 fs.writeFileSync(sal, inserta45(out.join("")).replace("</head>", "<style>.cua{border:1.5px solid #c1121f;border-radius:4px;padding:0 3px;font-weight:700}.ray{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:2px}b.k{background:none}</style></head>").replace("MUESTRA en frases completas", "MUESTRA con las frases de tu temario subrayado"));
-{ /* muestra solo del 4.1: cabecera + 4.1 + cierre de la página (sin 4.2 en adelante ni el bloque de preguntas oficiales) */
+if (TEMA === "4") { /* muestra solo del 4.1: cabecera + 4.1 + cierre de la página (sin 4.2 en adelante ni el bloque de preguntas oficiales) */
   const todo = fs.readFileSync(sal, "utf8"), b = todo.indexOf("<h2>4.2"), a = todo.indexOf('<div id="aud">');
   if (b > 0 && a > b) { let corte = b, n = 0; for (const m of todo.slice(0, b).matchAll(/<h3>/g)) if (++n === 16) { corte = m.index; break; }
   fs.writeFileSync((process.env.COLORES ? "repaso-t4-prueba-colores-4-1.html" : sal.replace("muestra-literal", "muestra-4-1")), todo.slice(0, corte) + todo.slice(a)); }
