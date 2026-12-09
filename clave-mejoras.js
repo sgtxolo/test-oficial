@@ -552,7 +552,17 @@
     fr.forEach(function (x) { if ((cur + x).length > 170 && cur) { out.push(cur); cur = x; } else cur += x; });
     if (cur) out.push(cur); return out;
   }
-  function vozEs() { var v = (speechSynthesis.getVoices() || []).filter(function (x) { return /^es/i.test(x.lang); }); return v.filter(function (x) { return /es-ES/i.test(x.lang); })[0] || v[0] || null; }
+  function vozGenero(){ try { return localStorage.getItem('voz-genero') === 'm' ? 'm' : 'f'; } catch (e) { return 'f'; } }
+  function vozElegida() {
+    var todas = (speechSynthesis.getVoices() || []).filter(function (x) { return /^es/i.test(x.lang); }); if (!todas.length) return null;
+    var M = /jorge|juan|diego|pablo|carlos|enrique|raul|raúl|tomas|tomás|jose|josé|fernando|antonio|miguel|alvaro|álvaro|luciano|male|hombre/i, h = vozGenero() === 'm';
+    var pool = todas.filter(function (x) { return M.test(x.name) === h; }); if (!pool.length) pool = todas;
+    var es = pool.filter(function (x) { return /es[-_]ES/i.test(x.lang); }); if (es.length) pool = es;
+    var f = pool.filter(function (x) { return /premium|enhanced|mejorada|neural|natural/i.test(x.name); })[0];
+    return f || pool[0];
+  }
+  try { speechSynthesis.getVoices(); speechSynthesis.addEventListener && speechSynthesis.addEventListener('voiceschanged', function () { speechSynthesis.getVoices(); }); } catch (e) {}
+  function vozEs() { return vozElegida(); }
   /* dentro de la app (iframe a toda altura) el panel fijo quedaría al final de la página: lo colocamos en la parte visible de la pantalla del padre */
   var vista = null;
   function coloca() {
@@ -604,12 +614,14 @@
       + '<div class="tx"></div><div class="bar"><i></i></div>'
       + '<div class="t" style="margin-top:6px"><button id="cl-ps" title="Sección anterior">⏮</button><button id="cl-pp" title="Párrafo anterior">⏪</button><button id="cl-play" title="Reproducir / pausa">▶</button><button id="cl-np" title="Párrafo siguiente">⏩</button><button id="cl-ns" title="Sección siguiente">⏭</button><button id="cl-qa" title="Preguntas y respuestas de esta parte: te las narro cuando quieras">❓ P&R</button>'
       + '<select id="cl-vel"><option value="0.85">0,85×</option><option value="1" selected>1×</option><option value="1.1">1,1×</option><option value="1.25">1,25×</option><option value="1.4">1,4×</option></select>'
+      + '<select id="cl-gen" title="Voz"><option value="f">👩 Mujer</option><option value="m">👨 Hombre</option></select>'
       + '<select id="cl-sel">' + opts + '</select><span class="est"></span></div>';
     document.body.appendChild(panel); ponHz();
     $('#cl-play', panel).onclick = function () { jugando = !jugando; if (jugando) { pideWake(); hablar(); } else { parar(); pinta(); } };
     $('#cl-pp', panel).onclick = function () { salto(-1); }; $('#cl-np', panel).onclick = function () { salto(1); };
     $('#cl-ps', panel).onclick = function () { saltoSec(-1); }; $('#cl-ns', panel).onclick = function () { saltoSec(1); };
     $('#cl-qa', panel).onclick = function () { narrarQADeLaParteActual(); };
+    $('#cl-gen', panel).value = vozGenero(); $('#cl-gen', panel).onchange = function () { try { localStorage.setItem('voz-genero', this.value); } catch (e) {} if (jugando) hablar(); };
     $('#cl-vel', panel).onchange = function () { rate = parseFloat(this.value) || 1; if (jugando) hablar(); else pinta(); };
     $('#cl-sel', panel).onchange = function () { libre = true; var s = +this.value; for (var i = 0; i < items.length; i++) if (items[i].s === s) { pos = i; break; } if (jugando) hablar(); else pinta(); };
     $('.bar', panel).onclick = function (e) { libre = true; var r = this.getBoundingClientRect(); pos = Math.round((e.clientX - r.left) / r.width * (items.length - 1)); if (jugando) hablar(); else pinta(); };

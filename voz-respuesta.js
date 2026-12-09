@@ -10,6 +10,7 @@
 
   function elegirVoz() {
     if (voz) return voz;
+    try { var gm = localStorage.getItem('voz-genero') === 'm', all = ((window.speechSynthesis && speechSynthesis.getVoices()) || []).filter(function (x) { return /^es/i.test(x.lang); }), MM = /jorge|juan|diego|pablo|carlos|enrique|raul|raúl|tomas|tomás|jose|josé|fernando|antonio|miguel|alvaro|álvaro|luciano|male|hombre/i, pl = all.filter(function (x) { return MM.test(x.name) === gm; }), pe = pl.filter(function (x) { return /es[-_]ES/i.test(x.lang); }); if (pl.length) return (voz = pe[0] || pl[0]); } catch (e) {}
     var v = (window.speechSynthesis && speechSynthesis.getVoices()) || [];
     var es = v.filter(function (x) { return /^es[-_]ES/i.test(x.lang) || /spain|españa|castellano/i.test(x.name); });
     if (!es.length) es = v.filter(function (x) { return /^es/i.test(x.lang) && !/es[-_](MX|US|AR|CO|CL|PE|VE|419)|mexic|estados unidos|latino|argentin|colomb/i.test(x.lang + ' ' + x.name); });

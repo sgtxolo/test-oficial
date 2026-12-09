@@ -205,7 +205,17 @@
     fr.forEach(function (x) { if ((cur + x).length > 170 && cur) { out.push(cur); cur = x; } else { cur += x; if (cur.length > 90 && /[.!?;:]\s*$/.test(cur)) { out.push(cur); cur = ''; } } });
     if (cur.trim()) out.push(cur); return out;
   }
-  function vozEs() { var v = (speechSynthesis.getVoices() || []).filter(function (x) { return /^es/i.test(x.lang); }); return v.filter(function (x) { return /es[-_]ES/i.test(x.lang); })[0] || v[0] || null; }
+  function vozGenero(){ try { return localStorage.getItem('voz-genero') === 'm' ? 'm' : 'f'; } catch (e) { return 'f'; } }
+  function vozElegida() {
+    var todas = (speechSynthesis.getVoices() || []).filter(function (x) { return /^es/i.test(x.lang); }); if (!todas.length) return null;
+    var M = /jorge|juan|diego|pablo|carlos|enrique|raul|raúl|tomas|tomás|jose|josé|fernando|antonio|miguel|alvaro|álvaro|luciano|male|hombre/i, h = vozGenero() === 'm';
+    var pool = todas.filter(function (x) { return M.test(x.name) === h; }); if (!pool.length) pool = todas;
+    var es = pool.filter(function (x) { return /es[-_]ES/i.test(x.lang); }); if (es.length) pool = es;
+    var f = pool.filter(function (x) { return /premium|enhanced|mejorada|neural|natural/i.test(x.name); })[0];
+    return f || pool[0];
+  }
+  try { speechSynthesis.getVoices(); speechSynthesis.addEventListener && speechSynthesis.addEventListener('voiceschanged', function () { speechSynthesis.getVoices(); }); } catch (e) {}
+  function vozEs() { return vozElegida(); }
   function parar() { gen++; try { speechSynthesis.cancel(); } catch (e) {} }
   function pideWake() { try { if (navigator.wakeLock) navigator.wakeLock.request('screen').then(function (l) { wl = l; }).catch(function () {}); } catch (e) {} }
   function sueltaWake() { try { if (wl) wl.release(); } catch (e) {} wl = null; }
@@ -274,7 +284,7 @@
   function crea() {
     panel = document.createElement('div'); panel.id = 'vz';
     panel.innerHTML = '<div class="vz-b"><button class="vz-play" data-voz="play">▶ Escuchar</button><button data-voz="ant" title="Frase anterior">⏪</button><button data-voz="sig" title="Frase siguiente">⏩</button>'
-      + '<button data-voz="top" title="Ir al principio del tema">⏮⏮ Inicio</button><button data-voz="prev" title="Volver al artículo anterior">⏮ Artículo</button><button data-voz="ini" title="Empezar este artículo de nuevo">⟲</button><button data-voz="art" title="Pasar al artículo siguiente">Artículo ⏭</button><select title="Velocidad">' + [0.85, 1, 1.1, 1.25, 1.4].map(function (v) { return '<option value="' + v + '"' + (v === rate ? ' selected' : '') + '>' + String(v).replace('.', ',') + '×</option>'; }).join('') + '</select>'
+      + '<button data-voz="top" title="Ir al principio del tema">⏮⏮ Inicio</button><button data-voz="prev" title="Volver al artículo anterior">⏮ Artículo</button><button data-voz="ini" title="Empezar este artículo de nuevo">⟲</button><button data-voz="art" title="Pasar al artículo siguiente">Artículo ⏭</button><select title="Velocidad">' + [0.85, 1, 1.1, 1.25, 1.4].map(function (v) { return '<option value="' + v + '"' + (v === rate ? ' selected' : '') + '>' + String(v).replace('.', ',') + '×</option>'; }).join('') + '</select><select data-voz="gen" title="Voz"><option value="f">👩 Mujer</option><option value="m">👨 Hombre</option></select>'
       + '<button data-voz="seg" title="Al terminar, pasa al artículo siguiente y sigue narrando">Seguido</button><span class="vz-n"></span><button class="vz-ver" data-voz="ver" title="Versión de la app">v</button></div>';
     panel.addEventListener('click', function (e) {
       e.stopPropagation(); var b = e.target.closest('[data-voz]'); if (!b) return; var x = b.getAttribute('data-voz');
@@ -292,6 +302,7 @@
       if (x === 'ant') pos = Math.max(0, pos - 1); if (x === 'sig') pos = Math.min(items.length - 1, pos + 1); if (x === 'ini') pos = 0;
       if (jugando) hablar(); else pinta();
     });
+    var sg = panel.querySelector('select[data-voz="gen"]'); sg.value = vozGenero(); sg.onchange = function () { try { localStorage.setItem('voz-genero', this.value); } catch (e) {} if (jugando) hablar(); };
     panel.querySelector('select').onchange = function () { rate = parseFloat(this.value) || 1; try { localStorage.setItem('exsub-voz-vel', rate); } catch (e) {} if (jugando) hablar(); };
     panel.addEventListener('touchstart', function (e) { e.stopPropagation(); }, { passive: true });
     panel.addEventListener('touchend', function (e) { e.stopPropagation(); }, { passive: true });
