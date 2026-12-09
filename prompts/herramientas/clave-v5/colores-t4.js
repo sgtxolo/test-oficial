@@ -15,6 +15,8 @@ const NO_VERBO = new Set(["además", "acá", "allá", "ya", "está", "habrá", "
 const VERDES = ["consejo de administración", "comisión", "parlamento europeo", "parlamento", "consejo", "agencia", "estados miembros", "estado miembro", "director ejecutivo", "directores ejecutivos adjuntos", "directores ejecutivos", "ciudadanos", "ciudadano", "guardia de fronteras", "guardias de fronteras", "tribunal de justicia", "comité", "europol", "eurojust", "candidatos", "autoridades competentes", "autoridad competente", "funcionarios", "funcionario", "agentes"];
 /* recuadros: conectores y limitadores (se pintan siempre) */
 const CUADRO = ["sin perjuicio", "no", "ni", "incluida", "incluidas", "incluido", "incluidos", "además", "salvo", "excepto", "únicamente", "solamente", "mínimo", "máximo", "siempre que"];
+const TIEMPO = /(?<![\p{L}\d])(?:\d+|un|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|quince|veinte|veintiún|treinta|cuarenta|sesenta|noventa)\s+(?:días|día|semanas|semana|meses|mes|años|año|horas|hora)(?:\s+(?:naturales|hábiles))?(?![\p{L}\d])/giu;
+const VERBOS = /(?<![\p{L}\d])(?:\p{L}{3,}rán?|pueden?|deben?)(?![\p{L}\d])/giu;
 const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 /* "<b>1.</b> texto <b class="v">xx</b>" -> {t, c[], neg[]} */
@@ -64,7 +66,10 @@ module.exports = function unifica(FR) {
   }
   for (const v of VERDES) dic.set(v, "v");
   /* naranja fijado por el usuario en su esquema retocado de los arts. 106-107 y en el de las sanciones (art. 5) */
-  for (const o of ["mayoría de dos tercios", "mayoría cualificada", "mayoría absoluta", "unanimidad", "tres candidatos", "tres directores ejecutivos adjuntos", "totalmente independiente", "efectivas", "proporcionadas", "disuasorias", "último recurso", "legítima defensa"]) dic.set(o, "o");
+  for (const o of ["mayoría de dos tercios", "mayoría cualificada", "mayoría absoluta", "unanimidad", "tres candidatos", "tres directores ejecutivos adjuntos", "totalmente independiente", "efectivas", "proporcionadas", "disuasorias", "último recurso", "legítima defensa", "mínimo", "máximo", "ejecutar el presupuesto"]) dic.set(o, "o");
+  /* azul = plazos (retoque del usuario en 106-107: «plazo», «quince días naturales», «duración», «cinco años», «sola vez») */
+  for (const n of ["plazo", "duración", "sola vez"]) dic.set(n, "n");
+  dic.set("período", "y");
   /* 3. se aplica a todas las apariciones, primero las expresiones largas */
   const claves = [...dic.keys()].filter(k => !STOP.has(k)).sort((a, b) => b.split(" ").length - a.split(" ").length || b.length - a.length);
   const reTerm = new Map(claves.map(k => [k, new RegExp("(?<![\\p{L}\\d])" + escRe(k).replace(/ /g, "\\s+") + "(?![\\p{L}\\d])", "giu")]));
@@ -75,6 +80,10 @@ module.exports = function unifica(FR) {
     /* primero lo que tiene color propio (verde, lila, naranja, azul); el amarillo solo rellena lo que queda libre */
     for (const amarillo of [false, true]) for (const key of claves) { if ((dic.get(key) === "y") !== amarillo) continue; const re = reTerm.get(key); re.lastIndex = 0; let m;
       while ((m = re.exec(s.t))) { const a = m.index, b = a + m[0].length; if (!amarillo && lock.slice(a, b).some(Boolean)) continue; for (let i = a; i < b; i++) if (!lock[i]) { s.c[i] = dic.get(key); lock[i] = !amarillo || lock[i]; } } }
+    /* cifras de tiempo: siempre azul */
+    for (const m of s.t.matchAll(TIEMPO)) for (let i = m.index; i < m.index + m[0].length; i++) s.c[i] = "n";
+    /* verbos (futuro y modales): siempre lila, salvo sobre verde o naranja */
+    for (const m of s.t.matchAll(VERBOS)) for (let i = m.index; i < m.index + m[0].length; i++) if (!s.c[i] || s.c[i] === "y") s.c[i] = "p";
     s.q = new Array(s.t.length).fill(0);
     for (const re of cuadros) { re.lastIndex = 0; let m; while ((m = re.exec(s.t))) for (let i = m.index; i < m.index + m[0].length; i++) s.q[i] = 1; }
     return escribir(s);
