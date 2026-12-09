@@ -17,7 +17,8 @@ const loc=(p)=>{const a=p.art;const ap=p.ap>0?p.ap:0;if(/^Art\./.test(a))return 
 const IA=process.argv.includes('--ia'),ALL=process.argv.includes('--all');
 const Q=preguntas(2).filter(x=>ALL||x.q.id.includes('-ia-')===IA);
 const rev=[],ok=[],sin=[],cambios=[];
-for(const o of Q){const q=o.q;
+const ORIG=JSON.parse(fs.readFileSync(process.env.TEMP+"/orig2.json","utf8"));
+for(const o of Q){const q=Object.assign({},o.q,{explicacion:ORIG[o.q.id]||o.q.explicacion});
  const lila=(q.explicacion.match(/<span class="ref-norma">([\s\S]*?)<\/span>/)||[])[1]||'';
  const r=((q.explicacion.match(/<span class="ref-concepto">([\s\S]*?)<\/span>/)||[])[1]||'').replace(/<[^>]+>/g,'');
  const MAN=fs.existsSync(__dirname+'/man2.json')?JSON.parse(fs.readFileSync(__dirname+'/man2.json','utf8')):{};

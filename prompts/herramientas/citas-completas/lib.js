@@ -1,7 +1,7 @@
 const fs=require('fs');const R='C:/Users/ruben/Desktop/HTML OFICIAL/';
 const BS=String.fromCharCode(92);
 exports.R=R;
-exports.src=fs.readFileSync(R+'test-oficial-conocimiento.html','utf8');
+exports.src=fs.readFileSync(process.env.HTML_SRC||(R+'test-oficial-conocimiento.html'),'utf8');
 const s=exports.src;
 function fin(i){let d=0,str=false,e=false;for(let j=i;j<s.length;j++){const c=s[j];if(str){if(e)e=false;else if(c===BS)e=true;else if(c==='"')str=false;continue}if(c==='"')str=true;else if(c==='{')d++;else if(c==='}'){if(!--d)return j+1}}}
 exports.fin=fin;
