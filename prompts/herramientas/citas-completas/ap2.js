@@ -12,6 +12,7 @@ const hintArt=l=>{const t=l.toLowerCase();let m;
  if(/exposici[oó]n de motivos|pre[aá]mbulo/.test(t))return 'Exposición de motivos';
  if((m=t.match(/art(?:[íi]culo|\.)?\s*(\d+)(?:\s*(bis|ter))?/)))return 'Art. '+m[1]+(m[2]?' '+m[2]:'');return null};
 const hintAp=l=>{const t=l.toLowerCase();const m=t.match(/art(?:[íi]culo|[.])?\s*(\d+)(?:\s*(bis|ter))?[.](\d+)/);return m?['Art. '+m[1]+(m[2]?' '+m[2]:''),+m[3]]:null};
+const artEntero=(nm,art)=>{const ps=P.filter(p=>p.nm===nm&&p.art.toLowerCase()===art.toLowerCase());if(!ps.length)return null;return {nm,art:ps[0].art,ap:0,txt:ps.map(p=>p.txt).join(' '),entero:1}};
 const loc=(p)=>{const a=p.art;const ap=p.ap>0?p.ap:0;if(/^Art\./.test(a))return a+(ap?'.'+ap:'');if(/^Exposición/.test(a))return a;return a+(ap?', apartado '+ap:'')};
 const IA=process.argv.includes('--ia'),ALL=process.argv.includes('--all');
 const Q=preguntas(2).filter(x=>ALL||x.q.id.includes('-ia-')===IA);
@@ -25,7 +26,7 @@ for(const o of Q){const q=o.q;
  const hint=hintArt(lila);
  let pool=P.filter(p=>p.nm===nm);
  let best=[],how='';
- if(MAN[q.id]){const [,ar,apn]=MAN[q.id].split('|');best=pool.filter(p=>p.art===ar&&p.ap===+(apn||0));how='manual';if(!best.length)throw new Error('manual sin párrafo '+q.id+' '+MAN[q.id])}
+ if(MAN[q.id]){const [,ar,apn]=MAN[q.id].split('|');best=apn==='*'?[artEntero(nm,ar)]:pool.filter(p=>p.art===ar&&p.ap===+(apn||0));how='manual';if(!best.length)throw new Error('manual sin párrafo '+q.id+' '+MAN[q.id])}
  for(const c of best.length?[]:[lit,op].filter(x=>x.length>=18)){const sc=pool.map(p=>[cov(c,p),p]).filter(([v])=>v>=0.8).sort((a,b)=>b[0]-a[0]);if(sc.length){const top=sc[0][0];best=sc.filter(([v])=>v>=top-0.02).map(([,p])=>p);how='literal';break}}
  const w=words(q.pregunta+' '+q.opciones[q.correcta]+' '+r);
  const score=p=>w.filter(x=>p.n.includes(' '+x+' ')).length/(w.length||1);
@@ -33,10 +34,12 @@ for(const o of Q){const q=o.q;
  if(!best.length){for(const c of [lit,op].filter(x=>x.length>=24)){const sc=P.map(p=>[cov(c,p),p]).filter(([v])=>v>=0.9).sort((x,y)=>y[0]-x[0]);if(sc.length){const top=sc.filter(([v])=>v>=sc[0][0]-0.02).map(([,p])=>p);if(new Set(top.map(p=>p.nm)).size===1){best=top;nm=top[0].nm;pool=P.filter(p=>p.nm===nm);how='xnorma';break}}}}
  const hap=hintAp(lila);if(!best.length&&hap){const c=pool.filter(p=>p.art.toLowerCase()===hap[0].toLowerCase()&&p.ap===hap[1]);if(c.length===1){best=c;how='pistaAp'}}
  if(!best.length&&hint){const cand=pool.filter(p=>p.art.toLowerCase()===hint.toLowerCase()||(hint==='Exposición de motivos'&&/^Exposición/.test(p.art)));if(cand.length===1){best=cand;how='pista'}else if(cand.length>1){const w2=words(q.pregunta+' '+q.opciones[q.correcta]+' '+r+' '+q.opciones[q.correcta]);const s2=p=>w2.filter(x=>p.n.includes(' '+x+' ')).length/(w2.length||1);const sc=cand.map(p=>[s2(p),p]).sort((x,y)=>y[0]-x[0]);if(sc[0][0]>=0.55&&sc[0][0]-sc[1][0]>=0.1){best=[sc[0][1]];how='pista'}}}
+ if(!best.length&&hint&&/^Art/.test(hint)){const e=artEntero(nm,hint);if(e&&e.txt.length<=4200){best=[e];how='artEntero'}}
  if(!best.length){sin.push({id:q.id,why:'texto',nm,hint});continue}
  if(best.length>1){const h=hint&&best.filter(p=>p.art.toLowerCase()===hint.toLowerCase());if(h&&h.length)best=h}
  if(best.length>1&&hap){const h=best.filter(p=>p.art.toLowerCase()===hap[0].toLowerCase()&&p.ap===hap[1]);if(h.length===1){best=h;how+='+ap'}}
  // varios apartados del mismo artículo con el mismo literal: ambiguo
+ if(best.length>1&&best.every(p=>p.art===best[0].art)&&hint&&/^Art/.test(hint)&&best[0].art.toLowerCase()===hint.toLowerCase()){const e=artEntero(nm,hint);if(e&&e.txt.length<=4200){best=[e];how='artEntero'}}
  if(best.length>1){const mismoArt=best.every(p=>p.art===best[0].art);best.sort((a,b)=>score(b)-score(a));if(!mismoArt||score(best[0])-score(best[1])<0.05){rev.push({id:q.id,nm,cands:best.map(p=>loc(p)),how});continue}}
  const p=best[0];
  if(p.txt.length>7000){rev.push({id:q.id,nm,cands:[loc(p)],largo:p.txt.length,how});continue}
@@ -48,7 +51,7 @@ for(const o of Q){const q=o.q;
  let L=loc(p);
  const old=lila.match(/^(Art\. \d+(?: (?:bis|ter))?)(\.\d+)?(\.[a-z]\)(?:\.\d+)?)?/i);
  if(old&&old[2]&&p.ap>0&&('Art. '+old[1].slice(5)).toLowerCase()===p.art.toLowerCase()&&+old[2].slice(1)===p.ap&&old[3])L=old[0];
- const txt=p.txt.replace(/^\d{1,2}\. /,p.ap>0?p.ap+'. ':'');
+ const txt=p.entero?p.txt:p.txt.replace(/^[0-9]{1,2}[.] /,p.ap>0?p.ap+'. ':'');
  const ex=mr[1]+'<span class="ref-norma">'+L+' · '+NOM[nm]+'</span><span class="ref-concepto">«'+esc(txt)+'»</span>'+(tail?(IA?'':' ')+tail:'');
  if(ex===q.explicacion){ok.push({id:q.id,how,same:1});continue}
  ok.push({id:q.id,how,loc:L,cov:how});cambios.push([o,ex,L,p]);
