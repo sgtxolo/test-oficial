@@ -66,6 +66,7 @@ const sal = MODO === "escaneado" ? "repaso-t4-muestra-literal-escaneado.html" : 
 fs.writeFileSync(sal, out.join("").replace("</head>", "<style>.cua{border:1.5px solid #c1121f;border-radius:4px;padding:0 3px;font-weight:700}.ray{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:2px}b.k{background:none}</style></head>").replace("MUESTRA en frases completas", "MUESTRA con las frases de tu temario subrayado"));
 { /* muestra solo del 4.1: cabecera + 4.1 + cierre de la página (sin 4.2 en adelante ni el bloque de preguntas oficiales) */
   const todo = fs.readFileSync(sal, "utf8"), b = todo.indexOf("<h2>4.2"), a = todo.indexOf('<div id="aud">');
-  if (b > 0 && a > b) fs.writeFileSync(sal.replace("muestra-literal", "muestra-4-1"), todo.slice(0, b) + todo.slice(a));
+  if (b > 0 && a > b) { let corte = b, n = 0; for (const m of todo.slice(0, b).matchAll(/<h3>/g)) if (++n === 16) { corte = m.index; break; }
+  fs.writeFileSync(sal.replace("muestra-literal", "muestra-4-1"), todo.slice(0, corte) + todo.slice(a)); }
 }
 console.log(MODO, "| secciones", cambiadas, "| filas de cuadro con frase literal", filas, "de", filasTot, "| sin frases:", sinFrases.length);
