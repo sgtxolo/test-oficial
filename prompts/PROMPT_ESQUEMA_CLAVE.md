@@ -14,6 +14,8 @@
 - `literal-t4.js` + `literal-gen.js`: sacan del esquema original (texto literal con marcas) las frases subrayadas de cada artículo y se las asignan a las marcas/preguntas de la línea que más se parece; las filas de cuadro llevan la frase literal más parecida.
 - `colores-t4.js`: diccionario de colores del tema y aplicación a todas las apariciones (`COLORES=1 node literal-gen.js` → `repaso-tN-prueba-colores.html`).
 - Temas sin texto en el esquema original: `t45-build.js` y `t45-limpia.js` leen el OCR (`t4-palabras.json`) con sus colores y negritas y corrigen errores típicos del OCR.
+- Otro tema (hecho con el T1): volcar su esquema original (`cargarEsquemas()[N-1].html`, ver `esq-virtual.js` y `mapa-preguntas.js`), `node base-clave.js N`, y `ESQ4=<volcado> TEMA=N COLORES=1 node literal-gen.js` → `repaso-tN-prueba-colores.html`.
+- Marcas (v7): al cambiar el color de una palabra o dos seguidas, se cambian todas las coincidencias del esquema; el deshacer quita el grupo entero.
 - Pasar a la app: guardar la versión anterior como `repaso-tN-anterior-vXXXX.html`, copiar la prueba sin el rótulo «MUESTRA», regenerar `clave-tests/tN-esq.js` (ids de pregunta de la página), subir la caché del service worker y comprobar la versión publicada.
 
 ## Lo que debe funcionar (sin cambios)
