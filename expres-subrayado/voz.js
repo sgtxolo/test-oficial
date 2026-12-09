@@ -228,29 +228,32 @@
     var tot = 0, ya = 0; items.forEach(function (x, k) { if (!x.lit) return; tot += x.t.length; if (k < i) ya += x.t.length; });
     return tot ? (ya + (items[i].lit ? trozo : 0)) / tot : 0;
   }
+  var enCurso = null, ig = 0;   /* ig: versión del guion; enCurso: apartado que está sonando ahora (una llamada repetida a hablar() NO lo reinicia, así no se repiten título y avisos) */
   function hablar() {
+    if (jugando && enCurso && enCurso === pos + '|' + clave + '|' + ig) return;
     parar(); if (!jugando) return pinta();
     if (!items.length) { jugando = false; pos = 0; sueltaWake(); pinta(); if (window.VOZ_T && VOZ_T[tema] && !cargando[tema]) aviso('No hay texto para narrar este artículo'); return; }
     if (pos >= items.length) {
       if (seguir && vi < vlista.length - 1) { pos = 0; var sig_ = vis.querySelector('.bar.abajo [data-v=">"]'); if (sig_) { sig_.click(); return; } }
       jugando = false; pos = 0; sueltaWake(); return pinta();
     }
-    var mi = gen, partes = troceo(items[pos].t), i = 0, leidos = 0; pinta();
+    var mi = gen, partes = troceo(items[pos].t), i = 0, leidos = 0; enCurso = pos + '|' + clave + '|' + ig; pinta();
     /* cancel() y speak() seguidos hacen que el navegador se «coma» la locución (silencio): se espera un instante y se reanuda el motor */
     setTimeout(function () { if (mi !== gen) return; try { speechSynthesis.resume(); } catch (e) {} sig(); }, 150);
     function sig() {
       if (mi !== gen) return;
-      if (i >= partes.length) { pos++; return hablar(); }
+      if (i >= partes.length) { enCurso = null; pos++; return hablar(); }
       if (items[pos].lit) desplaza(avance(pos, leidos));
       var u = new SpeechSynthesisUtterance(partes[i]); leidos += partes[i].length; i++;
       u.lang = 'es-ES'; u.rate = rate; var v = vozEs(); if (v) u.voice = v;
       var empezo = false, reint = false;
       u.onstart = function () { empezo = true; };
-      u.onend = function () { empezo = true; if (mi === gen) sig(); };
+      var avanzado = false, avanza = function () { if (avanzado) return; avanzado = true; if (mi === gen) sig(); };   /* fin y error del mismo trozo no deben lanzar dos cadenas */
+      u.onend = function () { empezo = true; avanza(); };
       u.onerror = function (e) {
         if (mi !== gen) return;
         if (e.error === 'not-allowed') { jugando = false; parar(); sueltaWake(); pinta(); aviso('El navegador ha bloqueado la voz: pulsa Escuchar otra vez'); return; }
-        if (e.error !== 'canceled' && e.error !== 'interrupted') sig();
+        if (e.error !== 'canceled' && e.error !== 'interrupted') avanza();
       };
       actual = u;   // se guarda la referencia: algunos navegadores pierden el aviso de fin si se libera
       speechSynthesis.speak(u);
@@ -270,7 +273,7 @@
     cargaTexto(tema);
     var ent = !p.imgr; try { ent = entera(p) || !!st.vizEnt; } catch (e) {}
     var k = tema + '/' + p.id + '/' + (ent ? 'e' : 'r'); if (k === clave) return false;
-    clave = k; items = guion(tema, p, ent && !!p.imgr); pos = 0; return true;
+    clave = k; ig++; enCurso = null; items = guion(tema, p, ent && !!p.imgr); pos = 0; return true;
   }
   function pinta() {
     if (!panel) return;
@@ -287,7 +290,7 @@
       + '<button data-voz="top" title="Ir al principio del tema">⏮⏮ Inicio</button><button data-voz="prev" title="Volver al artículo anterior">⏮ Artículo</button><button data-voz="ini" title="Empezar este artículo de nuevo">⟲</button><button data-voz="art" title="Pasar al artículo siguiente">Artículo ⏭</button><select title="Velocidad">' + [0.85, 1, 1.1, 1.25, 1.4].map(function (v) { return '<option value="' + v + '"' + (v === rate ? ' selected' : '') + '>' + String(v).replace('.', ',') + '×</option>'; }).join('') + '</select><select data-voz="gen" title="Voz"><option value="f">👩 Mujer</option><option value="m">👨 Hombre</option></select>'
       + '<button data-voz="seg" title="Al terminar, pasa al artículo siguiente y sigue narrando">Seguido</button><span class="vz-n"></span><button class="vz-ver" data-voz="ver" title="Versión de la app">v</button></div>';
     panel.addEventListener('click', function (e) {
-      e.stopPropagation(); var b = e.target.closest('[data-voz]'); if (!b) return; var x = b.getAttribute('data-voz');
+      e.stopPropagation(); var b = e.target.closest('[data-voz]'); if (!b) return; var x = b.getAttribute('data-voz'); if (x !== 'gen' && x !== 'ver' && x !== 'seg') enCurso = null;   /* una orden tuya sí reinicia el apartado */
       if (!('speechSynthesis' in window)) { alert('Este navegador no tiene voz.'); return; }
       if (x === 'gen') return;
       if (x === 'ver') { if (nueva) location.reload(); return; }
@@ -303,8 +306,8 @@
       if (x === 'ant') pos = Math.max(0, pos - 1); if (x === 'sig') pos = Math.min(items.length - 1, pos + 1); if (x === 'ini') pos = 0;
       if (jugando) hablar(); else pinta();
     });
-    var sg = panel.querySelector('select[data-voz="gen"]'); sg.value = vozGenero(); sg.onchange = function () { try { localStorage.setItem('voz-genero', this.value); } catch (e) {} if (jugando) hablar(); };
-    panel.querySelector('select').onchange = function () { rate = parseFloat(this.value) || 1; try { localStorage.setItem('exsub-voz-vel', rate); } catch (e) {} if (jugando) hablar(); };
+    var sg = panel.querySelector('select[data-voz="gen"]'); sg.value = vozGenero(); sg.onchange = function () { enCurso = null; try { localStorage.setItem('voz-genero', this.value); } catch (e) {} if (jugando) hablar(); };
+    panel.querySelector('select').onchange = function () { enCurso = null; rate = parseFloat(this.value) || 1; try { localStorage.setItem('exsub-voz-vel', rate); } catch (e) {} if (jugando) hablar(); };
     panel.addEventListener('touchstart', function (e) { e.stopPropagation(); }, { passive: true });
     panel.addEventListener('touchend', function (e) { e.stopPropagation(); }, { passive: true });
   }
@@ -320,7 +323,7 @@
   }
   function revisa() {
     var ahora = !vis.classList.contains('oculto'); if (ahora && !estaba) { abierto = Date.now(); compruebaVersion(); } estaba = ahora;
-    if (vis.classList.contains('oculto')) { if (jugando || clave) { jugando = false; parar(); sueltaWake(); clave = ''; items = []; pos = 0; } return; }
+    if (vis.classList.contains('oculto')) { enCurso = null; if (jugando || clave) { jugando = false; parar(); sueltaWake(); clave = ''; items = []; pos = 0; } return; }
     var abajo = vis.querySelector('.bar.abajo'); if (!abajo) return;
     if (!panel) crea();
     if (panel.parentNode !== vis) vis.insertBefore(panel, abajo);
