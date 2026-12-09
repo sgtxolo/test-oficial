@@ -220,21 +220,36 @@
   }
   function hablar() {
     parar(); if (!jugando) return pinta();
+    if (!items.length) { jugando = false; pos = 0; sueltaWake(); pinta(); if (window.VOZ_T && VOZ_T[tema] && !cargando[tema]) aviso('No hay texto para narrar este artículo'); return; }
     if (pos >= items.length) {
       if (seguir && vi < vlista.length - 1) { pos = 0; var sig_ = vis.querySelector('.bar.abajo [data-v=">"]'); if (sig_) { sig_.click(); return; } }
       jugando = false; pos = 0; sueltaWake(); return pinta();
     }
     var mi = gen, partes = troceo(items[pos].t), i = 0, leidos = 0; pinta();
-    (function sig() {
+    /* cancel() y speak() seguidos hacen que el navegador se «coma» la locución (silencio): se espera un instante y se reanuda el motor */
+    setTimeout(function () { if (mi !== gen) return; try { speechSynthesis.resume(); } catch (e) {} sig(); }, 150);
+    function sig() {
       if (mi !== gen) return;
       if (i >= partes.length) { pos++; return hablar(); }
       if (items[pos].lit) desplaza(avance(pos, leidos));
       var u = new SpeechSynthesisUtterance(partes[i]); leidos += partes[i].length; i++;
       u.lang = 'es-ES'; u.rate = rate; var v = vozEs(); if (v) u.voice = v;
-      u.onend = function () { if (mi === gen) sig(); }; u.onerror = function (e) { if (mi === gen && e.error !== 'canceled' && e.error !== 'interrupted') sig(); };
+      var empezo = false, reint = false;
+      u.onstart = function () { empezo = true; };
+      u.onend = function () { empezo = true; if (mi === gen) sig(); };
+      u.onerror = function (e) {
+        if (mi !== gen) return;
+        if (e.error === 'not-allowed') { jugando = false; parar(); sueltaWake(); pinta(); aviso('El navegador ha bloqueado la voz: pulsa Escuchar otra vez'); return; }
+        if (e.error !== 'canceled' && e.error !== 'interrupted') sig();
+      };
       actual = u;   // se guarda la referencia: algunos navegadores pierden el aviso de fin si se libera
       speechSynthesis.speak(u);
-    })();
+      /* si en 3,5 s no ha empezado a sonar, el motor está colgado: se reinicia y se repite la frase una vez; si sigue mudo, se avisa */
+      setTimeout(function () {
+        if (mi !== gen || empezo) return;
+        if (!reint) { reint = true; try { speechSynthesis.cancel(); speechSynthesis.resume(); } catch (e) {} setTimeout(function () { if (mi !== gen || empezo) return; speechSynthesis.speak(u); setTimeout(function () { if (mi === gen && !empezo) { jugando = false; sueltaWake(); pinta(); aviso('No se oye: el navegador no arranca la voz. Cierra y vuelve a abrir el artículo'); } }, 3500); }, 250); }
+      }, 3500);
+    }
   }
 
   /* ---------- panel ---------- */
