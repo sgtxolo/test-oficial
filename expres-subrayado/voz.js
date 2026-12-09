@@ -228,36 +228,42 @@
     var tot = 0, ya = 0; items.forEach(function (x, k) { if (!x.lit) return; tot += x.t.length; if (k < i) ya += x.t.length; });
     return tot ? (ya + (items[i].lit ? trozo : 0)) / tot : 0;
   }
-  var enCurso = null, ig = 0;   /* ig: versión del guion; enCurso: apartado que está sonando ahora (una llamada repetida a hablar() NO lo reinicia, así no se repiten título y avisos) */
+  /* Narración: TODOS los trozos del artículo se encolan de golpe y el motor los dice uno tras otro (encadenar cada trozo al aviso de fin del anterior fallaba en el móvil:
+     se cortaba, no arrancaba o repetía frases). La posición (pos) y el desplazamiento de la foto se actualizan con el aviso de INICIO de cada trozo.
+     enCurso: si ya está sonando este artículo, una llamada repetida a hablar() no lo reinicia. */
+  var enCurso = null, ig = 0, cola = [];
+  function finArticulo() {
+    enCurso = null; cola = [];
+    if (seguir && vi < vlista.length - 1) { pos = 0; var sig_ = vis.querySelector('.bar.abajo [data-v=">"]'); if (sig_) { sig_.click(); return; } }
+    jugando = false; pos = 0; sueltaWake(); pinta();
+  }
   function hablar() {
-    if (jugando && enCurso && enCurso === pos + '|' + clave + '|' + ig) return;
+    if (jugando && enCurso && enCurso === clave + '|' + ig) return;
     parar(); if (!jugando) return pinta();
     if (!items.length) { jugando = false; pos = 0; sueltaWake(); pinta(); if (window.VOZ_T && VOZ_T[tema] && !cargando[tema]) aviso('No hay texto para narrar este artículo'); return; }
-    if (pos >= items.length) {
-      if (seguir && vi < vlista.length - 1) { pos = 0; var sig_ = vis.querySelector('.bar.abajo [data-v=">"]'); if (sig_) { sig_.click(); return; } }
-      jugando = false; pos = 0; sueltaWake(); return pinta();
-    }
-    var mi = gen, partes = troceo(items[pos].t), i = 0, leidos = 0; enCurso = pos + '|' + clave + '|' + ig; pinta();
-    /* cancel() y speak() seguidos hacen que el navegador se «coma» la locución (silencio): se espera un instante y se reanuda el motor */
-    setTimeout(function () { if (mi !== gen) return; try { speechSynthesis.resume(); } catch (e) {} sig(); }, 150);
-    function sig() {
+    if (pos >= items.length) return finArticulo();
+    var mi = gen, trozos = [], k, j, ps, ya;
+    enCurso = clave + '|' + ig; pinta();
+    for (k = pos; k < items.length; k++) { ps = troceo(items[k].t); ya = 0; for (j = 0; j < ps.length; j++) { trozos.push({ k: k, t: ps[j], ya: ya }); ya += ps[j].length; } }
+    if (!trozos.length) return finArticulo();
+    /* cancel() y speak() seguidos hacen que el navegador se «coma» la locución: se espera un instante y se reanuda el motor */
+    setTimeout(function () {
       if (mi !== gen) return;
-      if (i >= partes.length) { enCurso = null; pos++; return hablar(); }
-      if (items[pos].lit) desplaza(avance(pos, leidos));
-      var u = new SpeechSynthesisUtterance(partes[i]); leidos += partes[i].length; i++;
-      u.lang = 'es-ES'; u.rate = rate; var v = vozEs(); if (v) u.voice = v;
-      var empezo = false, reint = false;
-      u.onstart = function () { empezo = true; };
-      var avanzado = false, avanza = function () { if (avanzado) return; avanzado = true; if (mi === gen) sig(); };   /* fin y error del mismo trozo no deben lanzar dos cadenas */
-      u.onend = function () { empezo = true; avanza(); };
-      u.onerror = function (e) {
-        if (mi !== gen) return;
-        if (e.error === 'not-allowed') { jugando = false; parar(); sueltaWake(); pinta(); aviso('El navegador ha bloqueado la voz: pulsa Escuchar otra vez'); return; }
-        if (e.error !== 'canceled' && e.error !== 'interrupted') avanza();
-      };
-      actual = u;   // se guarda la referencia: algunos navegadores pierden el aviso de fin si se libera
-      speechSynthesis.speak(u);
-    }
+      try { speechSynthesis.resume(); } catch (e) {}
+      var v = vozEs(); cola = [];
+      trozos.forEach(function (x, n) {
+        var u = new SpeechSynthesisUtterance(x.t); u.lang = 'es-ES'; u.rate = rate; if (v) u.voice = v;
+        u.onstart = function () { if (mi !== gen) return; if (pos !== x.k) { pos = x.k; pinta(); } if (items[x.k] && items[x.k].lit) desplaza(avance(x.k, x.ya)); };
+        if (n === trozos.length - 1) {
+          var fin = false, acaba = function () { if (fin || mi !== gen) return; fin = true; finArticulo(); };
+          u.onend = acaba; u.onerror = function (e) { if (e.error !== 'canceled' && e.error !== 'interrupted') acaba(); };
+        } else {
+          u.onerror = function (e) { if (mi === gen && e.error === 'not-allowed') { jugando = false; parar(); sueltaWake(); enCurso = null; pinta(); aviso('El navegador ha bloqueado la voz: pulsa Escuchar otra vez'); } };
+        }
+        cola.push(u);   // se guarda la referencia: algunos navegadores pierden los avisos si se libera
+        speechSynthesis.speak(u);
+      });
+    }, 150);
   }
 
   /* ---------- panel ---------- */
