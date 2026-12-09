@@ -17,6 +17,7 @@ const ERR = [[/\bE[I!l]\b/g, "El"], [/\be[Il]\b/g, "el"], [/\bdei\b/g, "del"], [
   [/CONSEJO LA UNIÓN/g, "CONSEJO DE LA UNIÓN"], [/\bPor 10 tanto\b/g, "Por lo tanto"], [/\ben 10 que\b/g, "en lo que"], [/\b[dD]irectiva\b/g, "Directiva"], [/11 5\/CE/g, "115/CE"], [/\bT FUE\b/g, "TFUE"],
   [/(?<![\p{L}])éctuar(?![\p{L}])/gu, "efectuar"], [/(?<![\p{L}])induirá(?![\p{L}])/gu, "incluirá"], [/(?<![\p{L}])direcüva(?![\p{L}])/gu, "Directiva"], [/\blos bros\b/g, "los Estados miembros"], [/\b10 (dispuesto|anterior|siguiente|previsto|establecido)\b/g, "lo $1"],
   [/(?<![\d\/])\b10 (?!días|semanas|meses|años|horas|de |por |millones|y )(?=[a-záéíóú])/g, "lo "],
+  [/\b10((?:<\/b>)?) regule\b/g, "lo$1 regule"],
   [/\b7 r apartados/g, "7, apartados"], [/\bentregara\b/g, "entregar a"], [/«1 1\)/g, "«11)"],
   /* apartado de referencias al Reglamento 2024/1348: el OCR dejó la frase desordenada */
   [/^<b>2024\/1348\.<\/b> 2024\/1348, las referencias del <b>En<\/b> el <b>caso de<\/b> los (.*?) por el Reglamento \(UE\) <b class="y">presente Reglamento<\/b> a las /, '<b>En</b> el <b>caso de</b> los $1 por el Reglamento (UE) 2024/1348, las referencias del <b class="y">presente Reglamento</b> a las ']];
