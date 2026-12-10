@@ -6,7 +6,7 @@
 const fs = require("fs");
 const MODO = process.env.MODO || "marcas";
 const TEMA = process.env.TEMA || "4";   /* otro tema: ESQ4=<esquema original volcado> TEMA=n COLORES=1 node literal-gen.js (entrada repaso-tN-base.html) */
-const { ART, norm, frases } = require("./literal-t4.js");
+const { ART, HEAD, norm, frases } = require("./literal-t4.js");
 const esc = x => x.replace(/&/g, "&amp;").replace(/</g, "&lt;");
 const limpia = x => x.replace(/<span class="(?:m-nota[^"]*|tag-nuevo|m-ast|m-flecha)"[^>]*>[\s\S]*?<\/span>/g, " ").replace(/<br\s*\/?>/g, " ").replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
 const FR = {}, MK = {};   /* MK: marcas del propio temario (✱, EX, EXOF) de cada frase */
@@ -30,10 +30,11 @@ let h = fs.readFileSync(TEMA === "4" ? "repaso-t4-muestra-completa.html" : "repa
 const partes = h.split(/(?=<h3>|<h2[ >]|<div class="qa" id="pyr")/);
 let cambiadas = 0, filas = 0, filasTot = 0, sinFrases = [];
 const insignias = b => (b.e.size ? " " + [...b.e].map(x => '<span class="e">' + x + "</span>").join(" ") : "") + (b.as ? ' <span class="as">✱</span>' : "") + (b.ids.size ? ' <span class="q" data-q="' + [...b.ids].join(",") + '">×' + b.ids.size + "</span>" : "");
-const out = partes.map(t => {
+const usada = {};   /* clave de artículo -> índice de la parte donde ya está */
+const out = partes.map((t, idx) => {
   if (!t.startsWith("<h3>")) return t;
   const titulo = (t.match(/^<h3>([\s\S]*?)(?:<a class="bt"|<\/h3>)/) || [])[1]; if (!titulo) return t;
-  const kk = norm(titulo); if (!ART[kk]) return t;
+  const kk = norm(titulo); if (!ART[kk]) return t; usada[kk] = idx;
   const F = FR[kk]; if (!F.length) { sinFrases.push(titulo.trim()); return t; }
   const quitadas = []; let primero = -1;
   const sinUl = t.replace(/<ul(?! class="comp")[^>]*>[\s\S]*?<\/ul>(?:\s*<\/li>\s*<\/ul>)*/g, (m, off) => { if (primero < 0) primero = off; quitadas.push(m); return primero === off ? "@@UL@@" : ""; });
@@ -72,8 +73,30 @@ const out = partes.map(t => {
   const li = F.map((f, i) => usadas.has(i) || !(process.env.TODAS || (process.env.CON_R && conR) || marcada(B[i])) ? "" : "<li>" + f + insignias(B[i]) + "</li>").filter(Boolean);
   const ul = li.length ? "<ul>\n" + li.join("\n") + "\n</ul>" : "";
   cambiadas++;
-  return primero < 0 ? cuerpo : cuerpo.replace("@@UL@@", ul);
+  if (primero >= 0) return cuerpo.replace("@@UL@@", ul);
+  /* apartado de solo cuadros: las frases marcadas que no cupieron en filas van debajo, antes de la captura */
+  if (!ul) return cuerpo;
+  const fd = cuerpo.indexOf('<details class="foto">');
+  return fd >= 0 ? cuerpo.slice(0, fd) + ul + "\n" + cuerpo.slice(fd) : cuerpo.replace(/\s*$/, "\n") + ul + "\n";
 });
+/* artículos del temario con párrafos marcados (✱, EX, EXOF) que no tienen apartado en el esquema clave: apartado nuevo solo con sus frases marcadas */
+{
+  const claves = Object.keys(ART), titulosApp = partes.filter(p => p.startsWith("<h3>")).map(p => norm((p.match(/^<h3>([\s\S]*?)(?:<a class="bt"|<\/h3>)/) || [])[1] || ""));
+  /* un apartado de la app llamado solo "Artículo 25" cubre al artículo del esquema "Artículo 25 — título" si es el único */
+  const cubierta = new Set(); for (const tt of titulosApp) { if (ART[tt]) continue; const c = claves.filter(k => k.startsWith(tt + " ")); if (c.length === 1) cubierta.add(c[0]); }
+  const nuevas = {}; let creadas = 0, frasesNuevas = 0;
+  claves.forEach((k, pos) => {
+    if (usada[k] !== undefined || cubierta.has(k)) return;
+    const idx = (MK[k] || []).map((m, i) => m ? i : -1).filter(i => i >= 0); if (!idx.length) return;
+    let prev = -1; for (let j = pos - 1; j >= 0; j--) if (usada[claves[j]] !== undefined) { prev = usada[claves[j]]; break; }
+    const lis = idx.map(i => { const b = { e: new Set(), as: false, ids: new Set() }; for (const x of MK[k][i].split(",")) { if (x === "*") b.as = true; else if (x) b.e.add(x); } return "<li>" + FR[k][i] + insignias(b) + "</li>"; });
+    (nuevas[prev] = nuevas[prev] || []).push("<h3>" + esc(HEAD[k]) + ' <span class="ex">nuevo · marcado en tu temario</span></h3>\n<ul>\n' + lis.join("\n") + "\n</ul>\n");
+    creadas++; frasesNuevas += lis.length;
+  });
+  const primeraH3 = out.findIndex(p => p.startsWith("<h3>"));
+  for (const k of Object.keys(nuevas).map(Number).sort((x, y) => y - x)) { const donde = k < 0 ? primeraH3 : k + 1; out.splice(donde, 0, ...nuevas[k]); }
+  console.log("apartados nuevos por párrafos marcados:", creadas, "| frases:", frasesNuevas);
+}
 const sal = process.env.COLORES ? "repaso-t" + TEMA + "-prueba-colores.html" : MODO === "escaneado" ? "repaso-t4-muestra-literal-escaneado.html" : "repaso-t4-muestra-literal.html";
 fs.writeFileSync(sal, inserta45(out.join("")).replace("</head>", "<style>.cua{border:1.5px solid #c1121f;border-radius:4px;padding:0 3px;font-weight:700}.ray{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:2px}b.k{background:none}</style></head>").replace("MUESTRA en frases completas", "MUESTRA con las frases de tu temario subrayado"));
 if (TEMA === "4") { /* muestra solo del 4.1: cabecera + 4.1 + cierre de la página (sin 4.2 en adelante ni el bloque de preguntas oficiales) */

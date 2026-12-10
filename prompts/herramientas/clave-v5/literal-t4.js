@@ -5,11 +5,11 @@ const SC = process.env.ESQ4 || "C:/Users/ruben/AppData/Local/Temp/claude/s/71043
 const esq = fs.readFileSync(SC, "utf8");
 const norm = t => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/<[^>]+>/g, "").replace(/\s*·\s*r\d+\s*$/i, "").replace(/[^a-z0-9]+/g, " ").trim().replace(/(?:\s+(?:exof|ex|examen|r\d+))+$/, "");   /* marcas al final del título (EXOF, EX, ✱, R3…) no cuentan */
 const MAPA = { "m-personalizado": "y", "m-destacable": "o", "m-autoridad": "v", "m-plazo": "n", "m-accion": "p", "m-resp": "o", "m-clave": "o" };
-const ART = {};
+const ART = {}, HEAD = {};   /* HEAD: título original del artículo en el esquema del temario */
 for (const a of esq.split('<div class="articulo">').slice(1)) {
   const h = (a.match(/articulo-head">([^<]*)/) || [])[1]; if (!h) continue;
   const txt = (a.match(/<div class="txt">([\s\S]*?)<\/div>\s*(?:<div class="sello-examen">[\s\S]*?<\/div>\s*)?<\/div>\s*<\/div>/) || [])[1]; if (!txt) continue;
-  const k = norm(h); if (!ART[k]) ART[k] = txt;
+  const k = norm(h); if (!ART[k]) { ART[k] = txt; HEAD[k] = h.replace(/\s*·\s*R\d+\s*$/, ""); }
 }
 /* naranja = palabras sueltas o 2-4 juntas: se juntan los tramos naranjas seguidos y los que pasan de 4 palabras se vuelven amarillos */
 function naranjaCorto(h) {
@@ -25,12 +25,12 @@ const conv = x => naranjaCorto(x
 function frases(txt) {
   const out = []; out.marks = [];   /* out.marks[i]: marca del temario en el párrafo de la frase i ("*", "EX", "EXOF"…) */
   for (const p of txt.matchAll(/<p([^>]*)>([\s\S]*?)<\/p>/g)) {
-    const t = conv(p[2]); if (!/<b class=/.test(t)) continue;
-    for (const f of t.split(/(?<=[.;:])\s+(?=(?:<b[^>]*>)?[A-ZÁÉÍÓÚ0-9])/)) if (/<b class=/.test(f)) { out.push(f.trim()); out.marks.push((p[1].match(/data-ex="([^"]*)"/) || [])[1] || ""); }
+    const t = conv(p[2]), mk = (p[1].match(/data-ex="([^"]*)"/) || [])[1] || ""; if (!/<b class=/.test(t) && !mk) continue;
+    for (const f of t.split(/(?<=[.;:])\s+(?=(?:<b[^>]*>)?[A-ZÁÉÍÓÚ0-9])/)) if (/<b class=/.test(f) || mk) { out.push(f.trim()); out.marks.push(mk); }
   }
   return out;
 }
-module.exports = { ART, frases, norm, conv };
+module.exports = { ART, HEAD, frases, norm, conv };
 if (require.main === module) {
   const h = fs.readFileSync("repaso-t4-muestra-completa.html", "utf8");
   const tit = [...h.matchAll(/<h3>([\s\S]*?)(?:<a class="bt"|<\/h3>)/g)].map(x => x[1].trim());
