@@ -70,6 +70,13 @@ module.exports = function unifica(FR) {
   /* azul = plazos (retoque del usuario en 106-107: «plazo», «quince días naturales», «duración», «cinco años», «sola vez») */
   for (const n of ["plazo", "duración", "sola vez"]) dic.set(n, "n");
   dic.set("período", "y");
+  if (process.env.TEMA && process.env.TEMA !== "4") {   /* otros temas: el azul es solo de plazos y cifras de tiempo y el lila solo de verbos; lo demás baja a amarillo */
+    for (const [k, c] of [...dic]) {
+      if (c === "n" && !/plazo|duraci|d[ií]as?|mes(?:es)?|años?|horas?|semanas?|sola vez|trimestre/.test(k)) dic.set(k, "y");
+      if (c === "p" && !(VERBO.test(k.split(" ")[0]) || /^(?:puede|deb|podr)/.test(k))) dic.set(k, "y");
+    }
+    if (process.env.TEMA === "7") for (const k of ["tribunal constitucional", "pleno", "magistrado", "magistrados", "presidente del tribunal", "vicepresidente", "ministerio fiscal", "fiscal general del estado", "defensor del pueblo", "cortes generales", "congreso de los diputados", "senado", "consejo de estado", "consejo general del poder judicial", "gobierno", "abogado del estado", "letrado", "partes", "demandante", "rey", "juez", "jueces"]) dic.set(k, "v");
+  }
   /* 3. se aplica a todas las apariciones, primero las expresiones largas */
   const claves = [...dic.keys()].filter(k => !STOP.has(k)).sort((a, b) => b.split(" ").length - a.split(" ").length || b.length - a.length);
   const reTerm = new Map(claves.map(k => [k, new RegExp("(?<![\\p{L}\\d])" + escRe(k).replace(/ /g, "\\s+") + "(?![\\p{L}\\d])", "giu")]));
@@ -88,6 +95,7 @@ module.exports = function unifica(FR) {
     for (const re of cuadros) { re.lastIndex = 0; let m; while ((m = re.exec(s.t))) for (let i = m.index; i < m.index + m[0].length; i++) s.q[i] = 1; }
     return escribir(s);
   });
+  if (process.env.DICT) for (const [k,c] of [...dic].sort()) console.log(c, k);
   console.log("expresiones con color fijo:", dic.size, "| verdes:", [...dic.values()].filter(c => c === "v").length, "| lila:", [...dic.values()].filter(c => c === "p").length, "| naranja:", [...dic.values()].filter(c => c === "o").length, "| azul:", [...dic.values()].filter(c => c === "n").length);
   return salida;
 };

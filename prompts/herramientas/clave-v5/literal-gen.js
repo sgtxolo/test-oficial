@@ -44,7 +44,9 @@ const out = partes.map((t, idx) => {
   usada[kk] = idx;
   const F = FR[kk]; if (!F.length) { sinFrases.push(titulo.trim()); return t; }
   const quitadas = []; let primero = -1;
-  const sinUl = t.replace(/<ul(?! class="comp")[^>]*>[\s\S]*?<\/ul>(?:\s*<\/li>\s*<\/ul>)*/g, (m, off) => { if (primero < 0) primero = off; quitadas.push(m); return primero === off ? "@@UL@@" : ""; });
+  let sinUl = t.replace(/<ul(?! class="comp")[^>]*>[\s\S]*?<\/ul>(?:\s*<\/li>\s*<\/ul>)*/g, (m, off) => { if (primero < 0) primero = off; quitadas.push(m); return primero === off ? "@@UL@@" : ""; });
+  /* lista anidada: lo que queda del <li> exterior tras la primera </ul> (resto de puntos del artículo) se trata como lista quitada */
+  sinUl = sinUl.replace(/@@UL@@((?:\s*<span class="om">[^<]*<\/span>)?\s*<\/li>(?:\s*<li>(?:(?!<ul|<\/li>)[\s\S])*<\/li>)*\s*<\/ul>)/, (m, r) => { quitadas.push(r); return "@@UL@@"; });
   const lis = []; for (const u of quitadas) for (const li of u.matchAll(/<li>((?:(?!<li>|<ul|<\/li>)[\s\S])*)/g)) lis.push(li[1]);
   const R = F.map(raices);
   const B = F.map(() => ({ e: new Set(), as: false, ids: new Set() }));
@@ -109,10 +111,13 @@ const out = partes.map((t, idx) => {
   console.log("apartados nuevos por párrafos marcados:", creadas, "| frases:", frasesNuevas);
 }
 const sal = process.env.COLORES ? "repaso-t" + TEMA + "-prueba-colores.html" : MODO === "escaneado" ? "repaso-t4-muestra-literal-escaneado.html" : "repaso-t4-muestra-literal.html";
+/* listas anidadas: si al quitar la lista exterior sobran cierres </li></ul>, se quitan (solo en apartados descuadrados) */
+for (let i = 0; i < out.length; i++) if (out[i].startsWith("<h3>")) { const c = r => (out[i].match(r) || []).length; if (c(/<\/ul>/g) > c(/<ul[ >]/g)) out[i] = out[i].replace(/(<\/ul>\s*<span class="om">[^<]*<\/span>)<\/li>\s*<\/ul>/g, "$1"); }
 fs.writeFileSync(sal, inserta45(out.join("")).replace("</head>", "<style>.cua{border:1.5px solid #c1121f;border-radius:4px;padding:0 3px;font-weight:700}.ray{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:2px}b.k{background:none}</style></head>").replace("MUESTRA en frases completas", ""));
 if (TEMA === "4") { /* muestra solo del 4.1: cabecera + 4.1 + cierre de la página (sin 4.2 en adelante ni el bloque de preguntas oficiales) */
   const todo = fs.readFileSync(sal, "utf8"), b = todo.indexOf("<h2>4.2"), a = todo.indexOf('<div id="aud">');
   if (b > 0 && a > b) { let corte = b, n = 0; for (const m of todo.slice(0, b).matchAll(/<h3>/g)) if (++n === 16) { corte = m.index; break; }
   fs.writeFileSync((process.env.COLORES ? "repaso-t4-prueba-colores-4-1.html" : sal.replace("muestra-literal", "muestra-4-1")), todo.slice(0, corte) + todo.slice(a)); }
 }
+if (sinFrases.length) console.log("SIN FRASES:", sinFrases.join(" || "));
 console.log(MODO, "| secciones", cambiadas, "| filas de cuadro con frase literal", filas, "de", filasTot, "| sin frases:", sinFrases.length);
