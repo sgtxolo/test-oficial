@@ -1,6 +1,6 @@
-# Esquema clave — prompt vigente (rehecho el 10/12/2026 con todo lo acordado hasta hoy)
+# Esquema clave — prompt vigente (versión definitiva del 10/12/2026, con la R manuscrita)
 
-**Un tema por conversación (TEMA = N), entero, y siempre las DOS partes: A) esquema clave y B) preguntas del tema.** Un tema no se da por cerrado hasta tener las dos. Responder siempre en español. Trabajar SOLO en `C:\Users\ruben\Desktop\HTML OFICIAL` (nunca en la copia de OneDrive). Modelo de referencia: Tema 4 (`repaso-t4-esquema-clave-nuevo.html`) y T1-T6, que ya están en este formato. Versión anterior de este prompt: `PROMPT_ESQUEMA_CLAVE_anterior_10-12.md`.
+**Un tema por conversación (TEMA = N), entero, y siempre las DOS partes: A) esquema clave y B) preguntas del tema.** Un tema no se da por cerrado hasta tener las dos. Responder siempre en español. Trabajar SOLO en `C:\Users\ruben\Desktop\HTML OFICIAL` (nunca en la copia de OneDrive). **Modelos de referencia: para el ESQUEMA, el Tema 4 (`repaso-t4-esquema-clave-nuevo.html`); para las PREGUNTAS (rojo y amarillo), el Tema 1.** Si algo no está claro, copiar lo que hace el Tema 4 / el Tema 1 en vez de inventar. Versión anterior de este prompt: `PROMPT_ESQUEMA_CLAVE_anterior_10-12.md`.
 
 ---
 
