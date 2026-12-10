@@ -14,6 +14,8 @@ El esquema se construye **sobre los apartados con marca R** del temario del usua
 
 No entra nada más: tener una pregunta no basta si la frase no está subrayada, y los apartados «NR» (no resumen) no entran. Si un tema no tiene R (p. ej. un apartado nuevo como el 4.5), se hace igual a partir de los colores y negritas del temario escaneado. **Antes de generar, listar los apartados con R del tema y comprobar con el usuario que coinciden con su papel.** (Ojo: `literal-gen.js` por defecto NO conserva los artículos con R enteros; hay que lanzarlo con `CON_R=1` o ajustar el criterio, y comprobar que los títulos con R salen en la prueba.)
 
+**Las fichas «RECUERDA / preguntas R» del final del tema NO van como apartado aparte en el esquema clave** (quitar esos bloques, p. ej. «RECUERDA del temario — R1 a R13»). La R se deja **como marca al principio del artículo o apartado** (insignia «R2», etc., junto al título) o citada en él, y el artículo se estudia en su sitio.
+
 ### A2. FORMATO (aprobado con el Tema 4, 09-10/12/2026)
 1. **Frases enteras y LITERALES del temario subrayado**, con su numeración (24.1., 25.2…). Nada resumido ni inventado.
 2. **Cuadros**: cada fila lleva la frase literal completa del artículo (si no hay frase literal, la fila se deja como estaba).
