@@ -13,8 +13,10 @@ h = h.split(/(?=<h3[ >])/).map(t => {
   botones++;
   return t.replace("</h3>", () => ' <span class="idas" id="' + k + '"><a class="bt" target="_top" href="expres-subrayado.html#t=7&p=' + id + "&vc=" + k + '">🖍 Art. ' + m[1] + "</a></span></h3>");
 }).join("");
+/* QUITAR (por defecto): desplegables 📷 y texto oculto de narración. Con ESQUEMAS=1 se ponen (solo si las imágenes son esquemas reales recortados). */
+if (!process.env.ESQUEMAS) { h = h.replace(/\n?<details class="foto">[\s\S]*?<\/details>\n?/g, "\n").replace(/<div class="solovoz">[\s\S]*?<\/div>\n?/g, "").replace(/ class="sinvoz"/g, "").replace(/sinvoz /g, ""); }
 /* 📷 esquema del temario: la imagen de la pieza (artículo con cuadro) en un desplegable al final del apartado */
-const cu = new Set(w.EXSUB[7].piezas.filter(p => p.cu).map(p => p.id)); let fotos = 0; let pos = 0;
+const cu = new Set(process.env.ESQUEMAS ? w.EXSUB[7].piezas.filter(p => p.cu).map(p => p.id) : []); let fotos = 0; let pos = 0;
 h = h.split(/(?=<h3[ >])/).map(t => {
   if (!t.startsWith("<h3")) return t;
   const m = t.match(/^<h3>Art[ií]culo (\d+)(?![\d])/); const k = h.indexOf(t.slice(0, 120), pos); pos = Math.max(pos, k); const pre = corte > 0 && k > corte ? "c" : "a";
@@ -29,7 +31,7 @@ const esc = x => x.replace(/&/g, "&amp;").replace(/</g, "&lt;");
 h = h.split(/(?=<h3[ >])/).map(t => {
   if (!t.startsWith("<h3")) return t;
   const m = t.match(/^<h3>Art[ií]culo (\d+)(?![\d])/); const k = h.indexOf(t.slice(0, 120), pos); pos = Math.max(pos, k); const pre = corte > 0 && k > corte ? "c" : "a";
-  if (!m || !/details class="foto"/.test(t) || /class="solovoz"/.test(t)) return t;
+  if (!process.env.ESQUEMAS || !m || !/details class="foto"/.test(t) || /class="solovoz"/.test(t)) return t;
   const ps = PAR.filter(q => q.nm === (pre === "a" ? 1 : 2) && q.art === m[1]); if (!ps.length) return t;
   narr++;
   let u = t.replace(/<(ul|table)(?![^>]*sinvoz)([^>]*)>/g, (x, tag, at) => /class="/.test(at) ? "<" + tag + at.replace('class="', 'class="sinvoz ') + ">" : "<" + tag + ' class="sinvoz"' + at + ">");
