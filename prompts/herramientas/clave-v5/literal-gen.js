@@ -66,7 +66,10 @@ const out = partes.map(t => {
     const b = B[best]; const m0 = marcas ? " " + marcas : "";
     return "<tr>" + c1 + "<td" + a2 + ">" + F[best] + insignias(b) + m0 + "</td></tr>";
   });
-  const ul = "<ul>\n" + F.map((f, i) => usadas.has(i) ? "" : "<li>" + f + insignias(B[i]) + "</li>").filter(Boolean).join("\n") + "\n</ul>";
+  /* criterio del esquema clave: solo lo marcado (EXOF, EX, ✱) o con pregunta del banco; en los artículos con R (resumen) entran todas sus frases */
+  const conR = /\bR\d+\b/.test(titulo.replace(/<[^>]+>/g, " ")), marcada = b => b.e.size || b.as || b.ids.size;
+  const li = F.map((f, i) => usadas.has(i) || !(process.env.TODAS || conR || marcada(B[i])) ? "" : "<li>" + f + insignias(B[i]) + "</li>").filter(Boolean);
+  const ul = li.length ? "<ul>\n" + li.join("\n") + "\n</ul>" : "";
   cambiadas++;
   return primero < 0 ? cuerpo : cuerpo.replace("@@UL@@", ul);
 });
