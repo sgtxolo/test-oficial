@@ -36,7 +36,7 @@ No entra nada más: tener una pregunta no basta si la frase no está subrayada, 
 4. `CON_R=1 ESQ4=<volcado> TEMA=N COLORES=1 node literal-gen.js` → `repaso-tN-prueba-colores.html` (frases subrayadas asignadas a marcas/preguntas, cuadros con frase literal, colores del tema; `colores-t4.js` ajusta azul=solo plazos, lila=solo verbos y verdes propios del tema: añadirlos para el tema nuevo).
 5. A mano sobre la prueba: quitar el bloque «RECUERDA» final y las frases/artículos con NR.
 6. Copiar `t7-final.js` → `tN-final.js` y adaptar (datos-tN.js, `expres/qN.js`, ids de pieza `a-N`/`c-N`, corte entre normas). Hace, de forma repetible: botones «🖍 Art. N» al subrayado · «❓ P&R» → «⚡ Rápidas» · recuento de preguntas del banco bajo el título · (desplegables «📷» y narración del artículo completo SOLO con `ESQUEMAS=1` y capturas de esquemas reales recortadas; por defecto el script los quita) · limpieza de letras repetidas «a) a)», ✱ duplicados y notas «(n puntos sin marca ni pregunta)».
-7. **Preguntas rápidas escritas a mano**: las que no están en `expres/qN.js` salen acortadas por una herramienta y quedan mal; reescribirlas todas (pregunta corta → respuesta corta; en «señale la incorrecta» / «cuál NO», la respuesta es el enunciado FALSO con su aclaración, bandera 1) en `rapidas-tN/r*.json` y aplicarlas a `expres/qN.js` y a la página (ver el script de aplicación del T7).
+7. **Preguntas rápidas escritas a mano**: las que no están en `expres/qN.js` salen acortadas por una herramienta y quedan mal; reescribirlas todas (pregunta corta → respuesta corta; en «señale la incorrecta» / «cuál NO», la respuesta es el enunciado FALSO con su aclaración, bandera 1) en `rapidas-tN/r*.json` y aplicarlas a `expres/qN.js` y a la página (script de aplicación: `rapidas-t7/aplicar.js`, adaptarlo: carga los `r*.json`, actualiza `expres/qN.js` y la variable `QA` de la página).
 8. Esquemas: capturas reales recortadas del temario (solo esquemas, ver A2.4) y, si el libro de Serás trae uno donde no hay captura, versión propia en cajas `table.esq`. En el T7 no se puso ninguno (no había esquemas recortados) y es lo correcto: mejor sin esquema que con un artículo disfrazado.
 9. **No ejecutar `hacer.js`, `alinear.js`, `render.js` ni `colores-escaneado.py`** (descartados).
 
@@ -47,15 +47,24 @@ No entra nada más: tener una pregunta no basta si la frase no está subrayada, 
 
 ---
 
-## PARTE B — PREGUNTAS DEL TEMA (citas completas, como quedó el Tema 1)
+## PARTE B — PREGUNTAS DEL TEMA (citas completas, como quedó el Tema 7)
 Detalle técnico en `prompts/PROMPT_CITAS_COMPLETAS.md` (leerlo entero). En `test-oficial-conocimiento.html`, ids `N-…` (oficiales) y `N-ia-…` (IA). **Modelo a mirar antes de empezar: el Tema 7** (rojo completo, amarillo dentro y A/B/C/D; el Tema 1 también vale).
 1. Orden de la explicación: `ex-resp` (no se toca) → lila `ref-norma` («Art. X.Y · norma completa») → rojo `ref-concepto` → solo en IA, explicación A/B/C/D.
-2. **El rojo es el texto LITERAL del temario donde está la respuesta: el apartado (o artículo sin apartados) COMPLETO, entre « », sin recortarlo y sin límite de caracteres** (en el T1 la mediana es ~400 caracteres, pero llega a 2.500). Si el apartado tiene lista a), b), c)…, la lista entera. Literal del temario limpio (`prompts/temario-limpio/temaN/`), nunca parafraseado ni del PDF subrayado. **No se recorta a 650 ni se pone «(…)» para acortar** (eso se hizo por error en T6/T7/T8 y hay que deshacerlo).
+2. **El rojo es el texto LITERAL del temario donde está la respuesta: el apartado (o artículo sin apartados) COMPLETO, entre « », sin recortarlo y sin límite de caracteres** (en el T7 la mediana es ~320 caracteres y llega a 1.900; en el T1 a 2.500). Si el apartado tiene lista a), b), c)…, la lista entera. Literal del temario limpio (`prompts/temario-limpio/temaN/`), nunca parafraseado ni del PDF subrayado. **No se recorta a 650 ni se pone «(…)» para acortar** (eso se hizo por error en T6/T7/T8 y hay que deshacerlo).
 3. **Amarillo = DENTRO del rojo, la parte que contesta a la pregunta**: dentro de ese texto literal largo se subraya con `<mark class="ex-key">…</mark>` solo la frase/palabras de la respuesta correcta (no en «incorrecta» ni «todas son correctas»). Se aplica con `node prompts/herramientas/citas-completas/rojo-corto.js N --solo-amarillo --apply` (**siempre con `--solo-amarillo`: sin ese flag recorta**).
 4. IA: tras el rojo, una línea corta por opción (`<span class="ex-opc">`: «Correcta: …» / «Falla: …», en negativas la «Correcta» es la afirmación falsa), la correcta con ✓ y **nunca la opción más larga**. Lotes de ~40 en `lotes-tN/b-XXXX.json` con `{"id":[A,B,C,D]}`, aplicados con `apl-opc.js N lotes-tN/*.json`.
 5. Ninguna pregunta se borra; lo que no tenga sitio en el temario se deja y se lista al final con el motivo.
 6. Orden de trabajo: trocear (`parN.js`, copiar el más parecido: par3/par6/par7/parT6; si el lila de la pregunta ya trae «Art. N.ap · norma», se puede rehacer el rojo directamente por ese localizador, como hace `restoreT6.js`) → `normaN.js` (de qué norma habla cada pregunta) → `apN.js --literal --frag --apply` (oficiales y `--ia`; antes comprobar que `JSON.stringify(q)` reproduce cada pregunta) → dudosas a mano (`appN.js` con `{id:[norma,art,ap]}`) → **auditoría** (`audN.js`: el rojo contiene las palabras de la respuesta; revisar a ojo 15-20 al azar y las marcadas) → opciones IA por lotes (la correcta nunca la más larga: comprobarlo con un script) → amarillo (`rojo-corto.js N --solo-amarillo --apply`) → `dump1.js N 5` = 0 pendientes.
 7. Varias conversaciones escriben el mismo HTML de 44 MB y se pisan: `git pull` antes de escribir, reaplicar y comprobar tras el commit. **`git add` SOLO de lo propio** (el HTML de preguntas, el service worker y las herramientas `*N.js` de tu tema; nunca carpetas enteras como `citas-completas/` ni `clave-v5/`, que contienen trabajo de otros temas). Al final: `git pull --rebase`, bump de caché (`node prompts/herramientas/bump-cache.js`), commit y push.
+
+---
+
+## ESTADO Y NORMAS DE TRABAJO (10-11/12/2026)
+- **Hecho con este prompt completo: solo el Tema 7** (esquema sin esquemas «📷», preguntas con rojo completo + amarillo + A/B/C/D, 146 rápidas a mano). **No tocar el Tema 7.**
+- T1-T6 y T8 tienen esquema y/o preguntas hechos con versiones anteriores: rehacer el esquema con el criterio de R manuscrita/NR y las preguntas cuyo rojo esté recortado o con «(…)» de recorte (T6 ya restaurado; T8 lo llevaba otra conversación). Partir siempre de la copia ANTERIOR guardada y no pisar lo que ya está bien.
+- Un tema por conversación. **No pedir confirmación entre pasos**: hacer el tema entero y dejar las dudas (qué es R/NR, respuestas del banco dudosas, apartados sueltos) anotadas en el informe final.
+- Lo que NO se verifica no se da por hecho: abrir la página en navegador (ver A4) antes de decir que funciona.
+- Fallos conocidos a vigilar al generar (vistos en T1/T4): filas repetidas en un cuadro, apartados sueltos «x) …» sin contexto, frases cortadas con «(…)» a medias; revisarlos en la prueba y arreglarlos.
 
 ---
 
