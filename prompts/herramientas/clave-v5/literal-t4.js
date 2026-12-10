@@ -3,7 +3,7 @@
 const fs = require("fs"), path = require("path");
 const SC = process.env.ESQ4 || "C:/Users/ruben/AppData/Local/Temp/claude/s/710434076378/scratchpad/esq4.html";
 const esq = fs.readFileSync(SC, "utf8");
-const norm = t => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/<[^>]+>/g, "").replace(/\s*·\s*r\d+\s*$/i, "").replace(/[^a-z0-9]+/g, " ").trim();
+const norm = t => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/<[^>]+>/g, "").replace(/\s*·\s*r\d+\s*$/i, "").replace(/[^a-z0-9]+/g, " ").trim().replace(/(?:\s+(?:exof|ex|examen|r\d+))+$/, "");   /* marcas al final del título (EXOF, EX, ✱, R3…) no cuentan */
 const MAPA = { "m-personalizado": "y", "m-destacable": "o", "m-autoridad": "v", "m-plazo": "n", "m-accion": "p", "m-resp": "o", "m-clave": "o" };
 const ART = {};
 for (const a of esq.split('<div class="articulo">').slice(1)) {
