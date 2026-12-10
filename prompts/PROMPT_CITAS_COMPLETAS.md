@@ -67,3 +67,14 @@ Herramientas ya hechas, en `prompts/herramientas/citas-completas/`. Para el tema
 3. Orden de trabajo por tema: (a) trocear, (b) rojo automático, (c) opciones de las IA por lotes de 40, (d) rojo manual, (e) auditoría, (f) bump de caché, commit y push, (g) actualizar la memoria `citas-completas-por-tema`.
 4. Antes de commit: `git pull --rebase` (otra conversación escribe el mismo HTML de 44 MB; si el pull se queja de cambios sin commitear, haz commit primero). Después comprueba con `dump1.js N 5` que siguen 0 pendientes.
 5. En Windows/Git Bash: los `sed` con barras invertidas fallan; edita los scripts con un `node` auxiliar usando `String.fromCharCode(92)`. Los scripts usan `$TEMP` (carpeta temporal) para sus JSON intermedios: regenera `parN.json` si se borra.
+
+
+---
+
+## ACTUALIZACIÓN 10/12/2026 (tarde) — REGLAS NUEVAS, LÉELAS ANTES QUE TODO LO DE ARRIBA
+
+1. **El rojo NO puede ser un artículo entero.** Para temas nuevos: rojo = solo el apartado (o las frases) donde está la respuesta, máximo ~650 caracteres; si el apartado es más largo, recorta a las frases que contienen la respuesta con «(…)» en lo omitido (con la letra/apartado delante). Nada de pegar 8 apartados (ejemplo malo: Reglamento 2019/1896 art. 82 entero). Ejemplo bueno: «1. La Guardia Europea… realizará la gestión europea integrada…» (art. 7.1, un solo apartado).
+2. **Subrayado amarillo dentro del rojo:** la frase que responde a la pregunta va envuelta en `<mark class="ex-key">…</mark>` dentro del `ref-concepto` (no en preguntas «incorrecta» ni «todas son correctas»).
+3. **Explicación A/B/C/D de las IA breve:** una línea corta por opción.
+4. Herramienta: `node prompts/herramientas/citas-completas/rojo-corto.js N --apply` (recorta >650 y subraya); `--solo-amarillo` solo subraya sin recortar (es lo que se aplicó a los temas ya hechos, T1-T27, para no cambiar lo existente). Tras `--apply`: bump de caché, commit y push.
+5. Temas ya hechos: no recortar, solo amarillo. Temas nuevos: recorte + amarillo desde el principio (puedes llamar a rojo-corto.js al final de cada tema).
