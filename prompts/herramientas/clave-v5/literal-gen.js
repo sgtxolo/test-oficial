@@ -23,7 +23,7 @@ if (process.env.COLORES) {
   const U = require("./colores-t4.js")(FR); for (const k in U) if (!k.startsWith("t45:")) FR[k] = U[k];
   if (T45) T45 = T45.map((x, i) => ({ titulo: x.titulo, frases: U["t45:" + i] }));
 }
-const inserta45 = html => !T45 ? html : html.replace("<h2>4.6", '<h2>4.5 — REGLAMENTO (UE) 2024/1349 DEL PARLAMENTO EUROPEO Y DEL CONSEJO, DE 14 DE MAYO DE 2024: PROCEDIMIENTO FRONTERIZO DE RETORNO (NUEVO)</h2>\n' + T45.map(x => "<h3>" + x.titulo + "</h3>\n<ul>\n" + x.frases.map(f => "<li>" + f + "</li>").join("\n") + "\n</ul>\n").join("\n") + "\n<h2>4.6");
+const inserta45 = html => !T45 ? html : html.replace("<h2>4.6", '<h2>4.5 — REGLAMENTO (UE) 2024/1349 DEL PARLAMENTO EUROPEO Y DEL CONSEJO, DE 14 DE MAYO DE 2024: PROCEDIMIENTO FRONTERIZO DE RETORNO (NUEVO)</h2>\n' + T45.filter(x => !/^Considerandos/.test(x.titulo)).map(x => "<h3>" + x.titulo + "</h3>\n<ul>\n" + x.frases.map(f => "<li>" + f + "</li>").join("\n") + "\n</ul>\n").join("\n") + "\n<h2>4.6");
 const plano = x => x.replace(/<[^>]+>/g, " ").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 const raices = x => new Set((plano(x).match(/[a-z0-9]{4,}/g) || []).map(w => w.length > 5 ? w.slice(0, w.length - 2) : w));
 let h = fs.readFileSync(TEMA === "4" ? "repaso-t4-muestra-completa.html" : "repaso-t" + TEMA + "-base.html", "utf8");
@@ -66,9 +66,9 @@ const out = partes.map(t => {
     const b = B[best]; const m0 = marcas ? " " + marcas : "";
     return "<tr>" + c1 + "<td" + a2 + ">" + F[best] + insignias(b) + m0 + "</td></tr>";
   });
-  /* criterio del esquema clave: solo lo marcado (EXOF, EX, ✱) o con pregunta del banco; en los artículos con R (resumen) entran todas sus frases */
+  /* criterio del esquema clave: solo lo marcado (EXOF, EX, ✱) o con pregunta del banco; los artículos con R se resumen aparte desde el temario subrayado (CON_R=1 los deja enteros) */
   const conR = /\bR\d+\b/.test(titulo.replace(/<[^>]+>/g, " ")), marcada = b => b.e.size || b.as || b.ids.size;
-  const li = F.map((f, i) => usadas.has(i) || !(process.env.TODAS || conR || marcada(B[i])) ? "" : "<li>" + f + insignias(B[i]) + "</li>").filter(Boolean);
+  const li = F.map((f, i) => usadas.has(i) || !(process.env.TODAS || (process.env.CON_R && conR) || marcada(B[i])) ? "" : "<li>" + f + insignias(B[i]) + "</li>").filter(Boolean);
   const ul = li.length ? "<ul>\n" + li.join("\n") + "\n</ul>" : "";
   cambiadas++;
   return primero < 0 ? cuerpo : cuerpo.replace("@@UL@@", ul);
