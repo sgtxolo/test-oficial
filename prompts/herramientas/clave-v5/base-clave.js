@@ -3,7 +3,7 @@
    a un desplegable «📷 Ver el esquema de tu temario». Uso: node base-clave.js N  ->  repaso-tN-base.html */
 const fs = require("fs");
 const N = process.argv[2]; if (!N) throw new Error("falta el número de tema");
-let h = fs.readFileSync("repaso-t" + N + "-esquema-clave-nuevo.html", "utf8");
+let h = fs.readFileSync(process.env.IN || ("repaso-t" + N + "-esquema-clave-nuevo.html"), "utf8");
 const partes = h.split(/(?=<h3>|<h2[ >]|<div class="qa" id="pyr")/);
 let fotos = 0;
 h = partes.map(t => {
