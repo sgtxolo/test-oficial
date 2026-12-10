@@ -222,7 +222,7 @@ function normalizarExplicacion(id,h){
   var ARTRE="(?:art(?:[íi]culos?|s?\\.)?)";
   var norma="",lit="",pre="",deAp=false;
   rest=rest.replace(/<span class="ref-norma">([\s\S]*?)<\/span>/,function(x,a){norma=txt(a);return "\u0001N"});
-  rest=rest.replace(/<span class="ref-concepto">([\s\S]*?)<\/span>/,function(x,a){lit=txt(a);return "\u0001C"});
+  rest=rest.replace(/<span class="ref-concepto">([\s\S]*?)<\/span>/,function(x,a){lit=txt(a.replace(/<mark class=\\?"ex-key\\?">/g,"\u0002").replace(/<\/mark>/g,"\u0003"));return "\u0001C"});
   // quitar el pegamento «El / Según el … dispone:» que rodeaba a los spans
   rest=rest.replace(new RegExp("(?:Seg[uú]n (?:lo dispuesto en )?(?:el|la|los|las)?|Lo dispuesto en (?:el|la|los|las)?|El|La)\\s*\u0001N\\s*(?:"+VERBO+"\\s*)?:?\\s*","i"),"");
   rest=rest.replace("\u0001N","").replace(/\u0001C\s*\.?/,"").replace(new RegExp("^\\s*"+VERBO+"\\s*:\\s*","i"),"").trim();
@@ -266,7 +266,7 @@ function normalizarExplicacion(id,h){
   if(rest&&plano(rest)===plano((head.match(/<mark[^>]*>([\s\S]*?)<\/mark>/)||[])[1]||""))rest="";
   var out=head;
   if(norma)out+='<span class="ref-norma">'+esc(norma)+'</span> ';
-  if(lit)out+='<span class="ref-concepto">«'+esc(cita(lit))+'»</span> ';
+  if(lit)out+='<span class="ref-concepto">«'+esc(cita(lit)).replace(/\u0002/g,'<mark class="ex-key">').replace(/\u0003/g,'</mark>')+'»</span> ';
   if(rest)out+='<span class="ex-ia">'+rest+'</span> ';
   return out+etiqueta;
 }
