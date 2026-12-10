@@ -1,5 +1,4 @@
-{
-"8472":["Falla: no se limita a la provincia.","Falla: no es superior al de la comunidad.","Falla: no se habla de dos comunidades.","Correcta: conflictos de ámbito no superior al de la comunidad autónoma."],
+{"8472":["Falla: no se limita a la provincia.","Falla: no es superior al de la comunidad.","Falla: no se habla de dos comunidades.","Correcta: conflictos de ámbito no superior al de la comunidad autónoma."],
 "8473":["Falla: no entre Salas de distintas comunidades.","Falla: no entre Secciones de lo Social y de lo Mercantil.","Correcta: entre las Secciones de lo Social de los Tribunales de Instancia de la comunidad.","Falla: no entre los Tribunales de Instancia y la Audiencia Nacional."],
 "8474":["Falla: no siempre; hay una excepción.","Correcta: cuando la competencia no corresponda a la Sala especial del artículo siguiente.","Falla: no se refiere solo a su Presidente.","Falla: más de dos magistrados recusados es competencia de la Sala especial."],
 "8475":["Correcta: cuando se recusen dos o más Magistrados de una Sala o Sección o de una Audiencia Provincial.","Falla: más de dos Magistrados de una Sala es la regla del Supremo.","Falla: no basta cualquier Magistrado.","Falla: no son tres o más de una misma Sala."],
@@ -19,7 +18,7 @@
 "8489":["Falla: no son tres magistrados designados por el Presidente.","Falla: no la Sección Civil completa.","Correcta: con un solo magistrado o magistrada, mediante turno de reparto.","Falla: no son Presidente y dos magistrados."],
 "8490":["Falla: no es solo la Comunidad Valenciana ni se llaman de Propiedad Industrial.","Correcta: extienden su jurisdicción a todo el territorio nacional y se denominan Tribunales de Marca de la Unión Europea.","Falla: no actúan como Sala de la Audiencia Nacional.","Falla: no se limitan a la costa mediterránea."],
 "8491":["Correcta: de un mismo o distinto Tribunal de Instancia de la provincia.","Falla: no de distintas provincias de la comunidad.","Falla: no entre Audiencia Provincial y Audiencia Nacional.","Falla: no entre Secciones de lo Social de la provincia."],
-"8492":["Falla: no son tres años.","Falla: no son ocho.","Falla: no son diez.","Correcta: el acuerdo se adopta con cinco años de antelación a su efecto."],
+"8492":["Falla: no son tres plazas.","Falla: no son ocho plazas.","Falla: no son diez plazas.","Correcta: cuando las plazas de magistrado de las Secciones de lo Mercantil de la provincia sean más de cinco."],
 "8493":["Falla: no desde el día siguiente a su publicación.","Falla: no desde el inicio del año judicial siguiente.","Correcta: desde el inicio del año siguiente al de su adopción, salvo urgencia razonada.","Falla: no a los tres meses de su publicación."],
 "8494":["Falla: no es la Ley de Enjuiciamiento Criminal.","Correcta: se regula en la Ley Orgánica del Tribunal del Jurado.","Falla: no es el Código Penal.","Falla: no es esta misma ley orgánica."],
 "8495":["Correcta: tomará su nombre de la capital.","Falla: no se trata de dependencia orgánica.","Falla: no se trata de extensión de jurisdicción.","Falla: no se trata de medios materiales."],
@@ -38,5 +37,4 @@
 "8609":["Correcta: a dos o más partidos dentro de la misma provincia.","Falla: no a toda la comunidad.","Falla: no a provincias limítrofes.","Falla: no a toda la provincia."],
 "8610":["Falla: no a la Sección de lo Mercantil.","Falla: no a la Sección de Violencia sobre la Mujer.","Falla: no a la Audiencia Provincial.","Correcta: a uno de los jueces de la Sección Civil, o Civil y de Instrucción que constituya Sección Única."],
 "8611":["Falla: no depende de la Sala de Gobierno.","Falla: la existencia de Sección de Violencia no es el supuesto.","Correcta: siempre que no se hubiere creado una Sección de Familia, Infancia y Capacidad.","Falla: no depende del real decreto del Gobierno."],
-"8612":["Falla: no es concurrente con la Sección Civil.","Correcta: jurisdicción exclusiva y excluyente en las materias que enumera la ley.","Falla: no es subsidiaria.","Falla: es excluyente, no solo exclusiva."]
-}
+"8612":["Falla: no es concurrente con la Sección Civil.","Correcta: jurisdicción exclusiva y excluyente en las materias que enumera la ley.","Falla: no es subsidiaria.","Falla: es excluyente, no solo exclusiva."]}
