@@ -13,6 +13,16 @@ h = h.split(/(?=<h3[ >])/).map(t => {
   botones++;
   return t.replace("</h3>", () => ' <span class="idas" id="' + k + '"><a class="bt" target="_top" href="expres-subrayado.html#t=7&p=' + id + "&vc=" + k + '">🖍 Art. ' + m[1] + "</a></span></h3>");
 }).join("");
+/* 📷 esquema del temario: la imagen de la pieza (artículo con cuadro) en un desplegable al final del apartado */
+const cu = new Set(w.EXSUB[7].piezas.filter(p => p.cu).map(p => p.id)); let fotos = 0; let pos = 0;
+h = h.split(/(?=<h3[ >])/).map(t => {
+  if (!t.startsWith("<h3")) return t;
+  const m = t.match(/^<h3>Art[ií]culo (\d+)(?![\d])/); const k = h.indexOf(t.slice(0, 120), pos); pos = Math.max(pos, k); const pre = corte > 0 && k > corte ? "c" : "a";
+  if (!m || !cu.has(pre + "-" + m[1]) || /details class="foto"/.test(t)) return t;
+  fotos++;
+  return t.replace(/\s*$/, "") + '\n<details class="foto"><summary>📷 Ver el esquema de tu temario</summary><img src="expres-subrayado/img/t7/' + pre + "-" + m[1] + '.jpg" alt="Esquema de tu temario"></details>\n';
+}).join("");
+if (!/details\.foto/.test(h)) h = h.replace("</head>", "<style>details.foto{margin:8px 0}details.foto summary{cursor:pointer;font:700 13px system-ui;color:#17324d}details.foto img{display:block;width:100%;height:auto;margin:8px 0;border:1px solid #cdd8e5;border-radius:8px}</style></head>");
 /* ⚡ Rápidas */
 const q = {}; new Function("window", fs.readFileSync("expres/q7.js", "utf8"))(q); const Q = q.EXPRES_Q[7];
 const src = fs.readFileSync("prompts/herramientas/preguntas-rapidas.js", "utf8").split(String.fromCharCode(13)).join("");
@@ -25,4 +35,8 @@ h = h.replace(/❓ P&amp;R /g, "⚡ Rápidas ");
 /* recuento del banco */
 let x = h.replace(/<div id="nbanco"[\s\S]*?<\/div>\n?/, ""); const idsq = [...new Set([...x.slice(x.indexOf("<body")).matchAll(/data-q="([^"]+)"/g)].flatMap(y => y[1].split(",")))]; const fo = idsq.filter(i => /forma/.test(i)).length;
 x = x.replace("</h1>", () => '</h1>\n<div id="nbanco" style="margin:6px 0;padding:8px 12px;border:2px solid #1d4ed8;border-radius:8px;background:#eef4ff;font-size:14px">🎯 <b>' + idsq.length + " preguntas</b> del banco enlazadas a este esquema: <b>" + (idsq.length - fo) + "</b> del banco oficial y <b>" + fo + "</b> de Forma.</div>");
-fs.writeFileSync(P, x); console.log("botones Art.", botones, "| rápidas del exprés", ya, "acortadas", cort, "| banco", idsq.length, "oficial", idsq.length - fo, "forma", fo);
+/* limpieza: letra repetida en las filas de cuadro (a) a) …), ✱ duplicados y notas «(n puntos sin marca ni pregunta)» */
+x = x.replace(/(<td[^>]*><strong>([^<]{1,6})<\/strong><\/td><td[^>]*>)\2 /g, "$1");
+x = x.replace(/(<span class="as">✱<\/span>)(?: <span class="as">✱<\/span>)+/g, "$1");
+x = x.replace(/ ?<span class="om">[^<]*<\/span>/g, "");
+fs.writeFileSync(P, x); console.log("fotos", fotos, "| botones Art.", botones, "| rápidas del exprés", ya, "acortadas", cort, "| banco", idsq.length, "oficial", idsq.length - fo, "forma", fo);
