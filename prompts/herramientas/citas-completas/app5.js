@@ -8,13 +8,14 @@ const words=x=>[...new Set(norm(x).split(' ').filter(w=>w.length>3&&!sw.has(w)))
 const AUTO=process.argv.includes('--auto'),APPLY=process.argv.includes('--apply');
 const ids=new Set(JSON.parse(fs.readFileSync(process.env.TEMP+'/rest5.json','utf8')));
 const Q=preguntas(4).filter(o=>ids.has(o.q.id));const cambios=[],pend=[];
-for(const o of Q){const q=o.q;const nm=normaDe(q);const r=((q.explicacion.match(/ref-concepto">([\s\S]*?)<\/span>/)||[])[1]||'').replace(/<[^>]+>/g,'');
+for(const o of Q){const q=o.q;if(MAN[q.id]===null){pend.push(q.id);continue}const nm=normaDe(q);const r=((q.explicacion.match(/ref-concepto">([\s\S]*?)<\/span>/)||[])[1]||'').replace(/<[^>]+>/g,'');
  let sel=null;
  if(MAN[q.id]){const [art,ap,nm2]=MAN[q.id];const n=nm2||nm;sel=P.filter(p=>p.nm===n&&p.art===String(art)&&(ap===0||p.ap===ap));sel=sel.filter((p,i)=>sel.findIndex(x=>x.txt===p.txt)===i)}
+ else if(process.argv.includes('--sug')&&nm){const gen=/^(todas|ninguna|a y b|b y c|a y c|todos)/i.test(norm(q.opciones[q.correcta]))||q.pregunta.replace(/^[^.]*.s*/,'').length<25;const w=words(q.pregunta.replace(/^[^.]*.s*/,'')+' '+q.opciones.join(' '));const sc=P.map((p,i)=>[p.nm===nm?w.filter(x=>p.n.includes(' '+x+' ')).length/(w.length||1):0,i]).sort((x,y)=>y[0]-x[0]);if(!gen&&sc[0][0]>=0.58&&sc[0][0]-sc[1][0]>=0.04&&P[sc[0][1]].txt.length<3500)sel=[P[sc[0][1]]]}
  else if(AUTO&&nm){const neg=/incorrect|falsa|\bNO\b|excepto|salvo/i.test(q.pregunta);
   const w=words(q.pregunta.replace(/^[^.]*\.\s*/,'')+' '+(neg?'':q.opciones[q.correcta])+' '+r);
   const sc=P.map((p,i)=>[p.nm===nm&&true?w.filter(x=>p.n.includes(' '+x+' ')).length/(w.length||1):0,i]).sort((a,b)=>b[0]-a[0]);
-  if(sc[0][0]>=0.75&&sc[0][0]-sc[1][0]>=0.08)sel=[P[sc[0][1]]]}
+  const LAX=process.argv.includes('--lax');if(sc[0][0]>=(LAX?0.55:0.75)&&sc[0][0]-sc[1][0]>=(LAX?0.05:0.08)&&!(LAX&&/^anexo/.test(P[sc[0][1]].art)))sel=[P[sc[0][1]]]}
  if(!sel||!sel.length){pend.push(q.id);continue}
  const mr=q.explicacion.match(/^[\s\S]*?(<span class="ex-resp">[\s\S]*?<\/span>)/);if(!mr){pend.push(q.id);continue}
  let tail=q.explicacion.replace(/^[\s\S]*?<span class="ex-resp">[\s\S]*?<\/span>/,'');const mc=tail.match(/<span class="ref-concepto">[\s\S]*?<\/span>/);
