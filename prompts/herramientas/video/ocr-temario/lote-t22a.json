@@ -1,0 +1,352 @@
+[
+ {
+  "lote": "s22a.js",
+  "i": 62,
+  "v": "v50",
+  "t": 22,
+  "pregunta": "Ley Orgánica reguladora del derecho de reunión. La celebración de reuniones en lugares de tránsito público y de manifestaciones deberán ser comunicadas por escrito a la autoridad gubernativa correspondiente por los organizadores o promotores de aquéllas, ¿con qué antelación?:",
+  "opciones": [
+   "De cinco días naturales, como mínimo y veinte como máximo.",
+   "De diez días naturales, como mínimo y veinte como máximo.",
+   "De diez días naturales, como mínimo y treinta como máximo.",
+   "De quince días naturales, como mínimo y treinta como máximo."
+  ],
+  "correcta": 2,
+  "lila": "Art. 8 · Ley Orgánica 9/1983 del Derecho de Reunión",
+  "rojo": "La celebración de reuniones en lugares de tránsito público y de manifestaciones deberán ser comunicadas por escrito a la autoridad gubernativa correspondiente por los organizadores o promotores de aquéllas, con una antelación de diez días naturales, como mínimo y treinta como máximo. Si se tratare de personas jurídicas la comunicación deberá hacerse por su representante.",
+  "exp": "La comunicación se presenta con una antelación de diez días naturales, como mínimo, y treinta, como máximo.",
+  "apartado": "Ley Orgánica 9/1983 del Derecho de Reunión",
+  "refs": [
+   {
+    "t": 22,
+    "art": "8",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s22a.js",
+  "i": 65,
+  "v": "v50",
+  "t": 22,
+  "pregunta": "Ley Orgánica de protección de la seguridad ciudadana. ¿Qué infracción es la celebración de espectáculos públicos o actividades recreativas quebrantando la prohibición o suspensión ordenada por la autoridad correspondiente por razones de seguridad pública?:",
+  "opciones": [
+   "Una infracción leve.",
+   "Una infracción muy grave.",
+   "Una infracción menos grave.",
+   "Una infracción grave."
+  ],
+  "correcta": 1,
+  "lila": "Art. 35 · Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "rojo": "3. La celebración de espectáculos públicos o actividades recreativas quebrantando la prohibición o suspensión ordenada por la autoridad correspondiente por razones de seguridad pública.",
+  "exp": "Celebrar espectáculos o actividades recreativas quebrantando la prohibición o suspensión ordenada es infracción muy grave.",
+  "apartado": "Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "refs": [
+   {
+    "t": 22,
+    "art": "35",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s22a.js",
+  "i": 355,
+  "v": "v54",
+  "t": 22,
+  "pregunta": "Ley Orgánica de protección de la seguridad ciudadana. ¿Qué infracción comete el que proyecte haces de luz, mediante cualquier tipo de dispositivo, sobre los pilotos o conductores de medios de transporte?:",
+  "opciones": [
+   "Infracción muy grave.",
+   "Infracción grave.",
+   "Infracción leve.",
+   "No comete infracción."
+  ],
+  "correcta": 0,
+  "lila": "Art. 19 · Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "rojo": "Junto a las infracciones tipificadas por el legislador de 1992, la Ley sanciona conductas que, sin ser constitutivas de delito, atentan gravemente contra la seguridad ciudadana, como son las reuniones o manifestaciones prohibidas en lugares que tengan la condición de infraestructuras e instalaciones en las que se prestan servicios básicos para la comunidad y los actos de intrusión en éstas, cuando se ocasione un riesgo para las personas; la proyección de haces de luz sobre los conductores o pilotos de medios de transporte con riesgo de provocar un accidente, o la celebración de espectáculos públicos o actividades recreativas a pesar de la prohibición o suspensión acordada por la autoridad por razones de seguridad, entre otras. Se sancionan igualmente conductas que representan un ejercicio extralimitado del derecho de reunión y manifestación, así como la perturbación del ejercicio de este derecho fundamental cuando no constituyan delito. Otras infracciones tienen por objeto preservar el legítimo ejercicio de sus funciones por las autoridades y sus agentes, así como por los servicios de emergencia.",
+  "exp": "Proyectar haces de luz sobre pilotos o conductores de medios de transporte, con riesgo para la seguridad, es infracción muy grave.",
+  "apartado": "Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "refs": [
+   {
+    "t": 22,
+    "art": "19",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s22a.js",
+  "i": 100,
+  "v": "v52",
+  "t": 22,
+  "pregunta": "Ley Orgánica de protección de la seguridad ciudadana. ¿Cuándo prescribirán las infracciones administrativas tipificadas en la presente Ley?:",
+  "opciones": [
+   "Al año, a los dos años o a los tres años de haberse cometido, según sean leves, graves o muy graves, respectivamente.",
+   "A los seis meses, al año o a los dos años de haberse cometido, según sean leves, graves o muy graves, respectivamente.",
+   "Al año, a los tres años o a los cuatro años de haberse cometido, según sean leves, graves o muy graves, respectivamente.",
+   "A los seis meses, a los dos años o a los tres años de haberse cometido, según sean leves, graves o muy graves, respectivamente."
+  ],
+  "correcta": 1,
+  "lila": "Art. 38 · Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "rojo": "1. Las infracciones administrativas tipificadas en esta Ley prescribirán a los seis meses, al año o a los dos años de haberse cometido, según sean leves, graves o muy graves, respectivamente.",
+  "exp": "Las infracciones prescriben a los seis meses, al año o a los dos años según sean leves, graves o muy graves.",
+  "apartado": "Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "refs": [
+   {
+    "t": 22,
+    "art": "38",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s22a.js",
+  "i": 307,
+  "v": "v54",
+  "t": 22,
+  "pregunta": "Ley Orgánica de protección de la seguridad ciudadana. Registros corporales externos. Los registros corporales externos podrán llevarse a cabo Contra la voluntad del afectado, adoptando las medidas de compulsión indispensables, ¿conforme a qué principios?:",
+  "opciones": [
+   "Injerencia mínima, necesidad y proporcionalidad.",
+   "Proporcionalidad, necesidad e idoneidad.",
+   "Igualdad de trato, necesidad y proporcionalidad.",
+   "Idoneidad, no discriminación y proporcionalidad."
+  ],
+  "correcta": 1,
+  "lila": "Art. 20 · Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "rojo": "4. Los registros a los que se refiere este artículo podrán llevarse a cabo contra la voluntad del afectado, adoptando las medidas de compulsión indispensables, conforme a los principios de idoneidad, necesidad y proporcionalidad.",
+  "exp": "Los registros contra la voluntad del afectado se hacen con las medidas de compulsión indispensables, conforme a los principios de idoneidad, necesidad y proporcionalidad.",
+  "apartado": "Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "refs": [
+   {
+    "t": 22,
+    "art": "20",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s22a.js",
+  "i": 188,
+  "v": "v53",
+  "t": 22,
+  "pregunta": "Ley Orgánica de protección de la seguridad ciudadana. Sujetos responsables. Señale la opción CORRECTA:",
+  "opciones": [
+   "La responsabilidad por las infracciones cometidas recaerá directamente en el autor del hecho en que consista lo infracción.",
+   "Estarán exentos de responsabilidad por las infracciones cometidas los menores de dieciocho años.",
+   "En caso de que la infracción sea cometida por un menor de dieciocho años, la autoridad competente lo pondrá en conocimiento del Ministerio Fiscal para que inicie, en su caso, las actuaciones oportunas.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 0,
+  "lila": "Art. 30 · Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "rojo": "1. La responsabilidad por las infracciones cometidas recaerá directamente en el autor del hecho en que consista la infracción.",
+  "exp": "La responsabilidad recae directamente en el autor del hecho; los menores no están exentos, sino que se pone en conocimiento del Ministerio Fiscal si son menores de catorce años.",
+  "apartado": "Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "refs": [
+   {
+    "t": 22,
+    "art": "30",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s22a.js",
+  "i": 191,
+  "v": "v53",
+  "t": 22,
+  "pregunta": "Ley Orgánica reguladora del derecho de reunión. A los efectos de la presente Ley, ¿qué se entiende por reunión?:",
+  "opciones": [
+   "La concurrencia concertada y temporal de 20 o más personas, con finalidad determinada.",
+   "La concurrencia concertada y temporal de 20 o más personas, con finalidad indeterminada.",
+   "La concurrencia concertada y temporal de más de 20 personas, con finalidad determinada.",
+   "La concurrencia concertada y temporal de más de 20 personas, con finalidad indeterminada."
+  ],
+  "correcta": 2,
+  "lila": "Art. 1 · Ley Orgánica 9/1983 del Derecho de Reunión",
+  "rojo": "2. Alos efectos de la presente Ley, se entiende por reunión la concurrencia concertada y temporal de más de 20 personas, con finalidad determinada.",
+  "exp": "Reunión es la concurrencia concertada y temporal de más de veinte personas, con finalidad determinada.",
+  "apartado": "Ley Orgánica 9/1983 del Derecho de Reunión",
+  "refs": [
+   {
+    "t": 22,
+    "art": "1",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s22a.js",
+  "i": 309,
+  "v": "v54",
+  "t": 22,
+  "pregunta": "Ley Orgánica de protección de la seguridad ciudadana. ¿Qué infracción constituyen las faltas de respeto y consideración cuyo destinatario sea un miembro de las Fuerzas y Cuerpos de Seguridad en el ejercicio de sus funciones de protección de seguridad?:",
+  "opciones": [
+   "Son infracciones leves a la Ley objeto de la pregunta, en todo caso.",
+   "Son infracciones graves o la Ley Objeto de la pregunta.",
+   "Son infracciones leves o la Ley objeto de la pregunta, salvo que sean constitutivas de infracción penal.",
+   "La conducta descrita en el enunciado no perfecciona ninguna infracción a la Ley Orgánica 4/2015."
+  ],
+  "correcta": 2,
+  "lila": "Art. 37 · Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "rojo": "4. Las faltas de respeto y consideración cuyo destinatario sea un miembro de las Fuerzas y Cuerpos de Seguridad en el ejercicio de sus funciones de protección de la seguridad, cuando estas conductas no sean constitutivas de infracción penal.",
+  "exp": "Esas faltas de respeto son infracción leve, salvo que sean constitutivas de infracción penal.",
+  "apartado": "Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "refs": [
+   {
+    "t": 22,
+    "art": "37",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s22a.js",
+  "i": 475,
+  "v": "v54",
+  "t": 22,
+  "pregunta": "Ley Orgánica reguladora del derecho de reunión. ¿En qué artículo de la Constitución está reconocido el derecho de reunión pacífica y sin armas?:",
+  "opciones": [
+   "En el artículo 18.",
+   "En el artículo 19.",
+   "En ei artículo 21.",
+   "En ei artículo 22."
+  ],
+  "correcta": 2,
+  "lila": "Art. 1 · Ley Orgánica 9/1983 del Derecho de Reunión",
+  "rojo": "1. El derecho de reunión pacífica y sin armas, reconocido en el artículo 21 de la Constitución, se ejercerá conforme a lo dispuesto en la presente Ley Orgánica.",
+  "exp": "El derecho de reunión pacífica y sin armas lo reconoce el artículo 21 de la Constitución.",
+  "apartado": "Ley Orgánica 9/1983 del Derecho de Reunión",
+  "refs": [
+   {
+    "t": 22,
+    "art": "1",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s22a.js",
+  "i": 478,
+  "v": "v54",
+  "t": 22,
+  "pregunta": "Ley Orgánica de protección de la seguridad ciudadana. Sin perjuicio de las competencias atribuidas a otras administraciones públicas, ¿a quién corresponde la preparación, dirección y ejecución de la política en relación con la administración general de la seguridad ciudadana?:",
+  "opciones": [
+   "Al Gobierno.",
+   "Al Estado.",
+   "A los ciudadanos.",
+   "Las opciones a) y c) son correctas."
+  ],
+  "correcta": 0,
+  "lila": "Art. 5 · Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "rojo": "1. Corresponde al Gobierno, a través del Ministerio del Interior y de los demás órganos y autoridades competentes y de las Fuerzas y Cuerpos de Seguridad a sus órdenes, la preparación, dirección y ejecución de la política en relación con la administración general de la seguridad ciudadana, sin perjuicio de las competencias atribuidas a otras administraciones públicas en dicha materia.",
+  "exp": "La preparación, dirección y ejecución de la política del Gobierno en materia de seguridad ciudadana corresponde al Gobierno, a través del Ministerio del Interior.",
+  "apartado": "Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "refs": [
+   {
+    "t": 22,
+    "art": "5",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s22a.js",
+  "i": 479,
+  "v": "v54",
+  "t": 22,
+  "pregunta": "Ley Orgánica de protección de la seguridad ciudadana. ¿Qué infracción comete el que usare datos personales de miembros de las Fuerzas y Cuerpos de Seguridad que pueda poner en peligro la seguridad personal de los agentes?:",
+  "opciones": [
+   "Infracción leve a la Ley Objeto de la pregunta.",
+   "Infracción grave a la Ley objeto de la pregunta.",
+   "Infracción a la Ley Orgánica de Protección de Datos de Carácter Personal.",
+   "No comete infracción."
+  ],
+  "correcta": 1,
+  "lila": "Art. 36 · Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "rojo": "23. El uso no autorizado de imágenes o datos personales o profesionales de autoridades o miembros de las Fuerzas y Cuerpos de Seguridad que pueda poner en peligro la seguridad personal o familiar de los agentes, de las instalaciones protegidas o en riesgo el éxito de una operación, con respeto al derecho fundamental a la información.",
+  "exp": "El uso no autorizado de imágenes o datos personales o profesionales de miembros de las Fuerzas y Cuerpos de Seguridad que ponga en peligro su seguridad es infracción grave.",
+  "apartado": "Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "refs": [
+   {
+    "t": 22,
+    "art": "36",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s22a.js",
+  "i": 520,
+  "v": "v55",
+  "t": 22,
+  "pregunta": "Ley Orgánica de protección de la seguridad ciudadana. En relación con las actuaciones previas, señale la opción CORRECTA:",
+  "opciones": [
+   "La práctica de actuaciones previas no interrumpirá la prescripción de las infracciones.",
+   "Las actuaciones previas no se incorporarán al procedimiento sancionador.",
+   "Las actuaciones previas no podrán desarrollarse sin intervención del presunto responsable.",
+   "Las actuaciones previas se podrán realizar una vez dictada la orden de incoación del procedimiento con objeto de determinar la responsabilidad de quien aparece en la denuncia como presunto responsable de los hechos constitutivos de la infracción."
+  ],
+  "correcta": 0,
+  "lila": "Art. 48 · Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "rojo": "3. La práctica de actuaciones previas no interrumpirá la prescripción de las infracciones.",
+  "exp": "La práctica de actuaciones previas no interrumpe la prescripción de las infracciones.",
+  "apartado": "Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "refs": [
+   {
+    "t": 22,
+    "art": "48",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s22a.js",
+  "i": 645,
+  "v": "v55",
+  "t": 22,
+  "pregunta": "Ley Orgánica reguladora del derecho de reunión. Si la autoridad gubernativa considerase que existen razones fundadas de que puedan producirse alteracioneslàel orden público, con peligro para personas o bienes, podrá prohibir la reunión o manifestación o, en su caso, proponer la modificación de la fecha, lugar, duración o itinerario de la reunión o manifestación. ¿En qué plazo máximo deberá adoptarse y notificarse la resolución?:",
+  "opciones": [
+   "En el de veinticuatro horas desde la comunicación.",
+   "En el de cuarenta y ocho horas desde la comunicación.",
+   "En el de setenta y dos horas desde la comunicación.",
+   "En el de noventa y seis horas desde la comunicación."
+  ],
+  "correcta": 2,
+  "lila": "Art. 10 · Ley Orgánica 9/1983 del Derecho de Reunión",
+  "rojo": "Si la autoridad gubernativa considerase que existen razones fundadas de que puedan producirse alteraciones del orden público, con peligro para personas o bienes, podrá prohibir la reunión o manifestación o, en su caso, proponer la modificación de la fecha, lugar, duración o itinerario de la reunión o manifestación. La resolución deberá adoptarse en forma motivada y notificarse en el plazo máximo de setenta y dos horas desde la comunicación prevista en el artículo 8, de acuerdo con los requisitos establecidos en la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.",
+  "exp": "Si hay razones fundadas de alteración del orden público con peligro para personas o bienes, la autoridad puede prohibir la reunión y debe comunicarlo en setenta y dos horas.",
+  "apartado": "Ley Orgánica 9/1983 del Derecho de Reunión",
+  "refs": [
+   {
+    "t": 22,
+    "art": "10",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s22a.js",
+  "i": 648,
+  "v": "v55",
+  "t": 22,
+  "pregunta": "Ley Orgánica de protección de la seguridad ciudadana. En el cumplimiento de sus funciones de indagación y prevención delictiva, así como para la sanción de infracciones penales y administrativas, los agentes de las Fuerzas y Cuerpos de Seguridad podrán requerir la identificación de las personas:",
+  "opciones": [
+   "Cuando existan sospechas de que han podido participar en la comisión de una infracción.",
+   "Cuando, en atención a las circunstancias concurrentes, se considere razonablemente necesario que acrediten su identidad para prevenir la comisión de una infracción.",
+   "Cuando existan indicios de que han podido participar en la comisión de una infracción.",
+   "Cuando, en atención a la información disponible, se considere razonablemente necesario que acrediten su identidad para sancionar la comisión de un delito."
+  ],
+  "correcta": 2,
+  "lila": "Art. 16 · Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "rojo": "1. En el cumplimiento de sus funciones de indagación y prevención delictiva, así como para la sanción de infracciones penales y administrativas, los agentes de las Fuerzas y Cuerpos de Seguridad podrán requerir la identificación de las personas en los siguientes supuestos: a) Cuando existan indicios de que han podido participar en la comisión de una infracción. b) Cuando, en atención a las circunstancias concurrentes, se considere razonablemente necesario que acrediten su identidad para prevenir la comisión de un delito.",
+  "exp": "Se puede requerir la identificación cuando existan indicios de que han podido participar en la comisión de una infracción, o cuando sea razonablemente necesario para prevenir un delito.",
+  "apartado": "Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana",
+  "refs": [
+   {
+    "t": 22,
+    "art": "16",
+    "f": "oficial.txt"
+   }
+  ]
+ }
+]

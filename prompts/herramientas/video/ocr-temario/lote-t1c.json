@@ -1,0 +1,452 @@
+[
+ {
+  "lote": "s1c.js",
+  "i": 1348,
+  "v": "v59",
+  "t": 1,
+  "pregunta": "Estatuto del Consejo de Europa. Con respecto a la Asamblea Consultiva, señale la opción INCORRECTA:",
+  "opciones": [
+   "La Asamblea Consultiva es el órgano deliberante del Consejo de Europa.",
+   "Deliberará acerca de los asuntos que sean de su competencia, tal como esta queda definida en el presente Estatuto, y transmitirá sus conclusiones a los diferentes Gobiernos bajo la forma de recomendaciones.",
+   "El Presidente de la Asamblea decidirá, en caso de duda, si una cuestión suscitada en el curso de una reunión se considera o no incluida en el programa de la Asamblea.",
+   "La Asamblea Consultiva podrá, constituir Comités o Comisiones encargados de examinar todos los asuntos de su competencia."
+  ],
+  "correcta": 1,
+  "lila": "Art. 22 · Estatuto del Consejo de Europa",
+  "rojo": "La Asamblea Consultiva es el órgano deliberante del Consejo de Europa. Deliberará acerca de los asuntos que sean de su competencia, tal como ésta queda definida en el presente Estatuto, y transmitirá sus conclusiones al Comité de Ministros bajo la forma de recomendaciones.",
+  "exp": "La Asamblea transmite sus conclusiones al Comité de Ministros, no «a los diferentes Gobiernos».",
+  "apartado": "Estatuto del Consejo de Europa",
+  "refs": [
+   {
+    "t": 1,
+    "art": "22",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1c.js",
+  "i": 1349,
+  "v": "v59",
+  "t": 1,
+  "pregunta": "Convenio para la Protección de los Derechos Humanos y de las Libertades Fundamentales. Cuando el Tribunal esté constituido en formación de juez único, ¿por quién estará asistido?:",
+  "opciones": [
+   "De ponentes, que actuarán bajo la autoridad del Presidente del Tribunal. Formarán parte de la Secretaría del Tribunal.",
+   "De asesores, que actuarán bajo la autoridad del Presidente del Tribunal. Formarán porte de la Secretaría del Tribunal.",
+   "De ponentes, que actuarán bajo la autoridad del Presidente del Tribunal. NO formarán porte de la Secretaría del Tribunal.",
+   "De asistentes, que actuarán bajo la autoridad del Presidente del Tribunal. No formarán parte de la Secretaría del Tribunal."
+  ],
+  "correcta": 0,
+  "lila": "Art. 24 · Convenio Europeo de Derechos Humanos",
+  "rojo": "2. Cuando esté constituido en formación de juez único, el Tribunal estará asistido de ponentes, que actuarán bajo la autoridad del Presidente del Tribunal. Formarán parte de la Secretaría del Tribunal.",
+  "exp": "En formación de juez único, el Tribunal está asistido de ponentes que actúan bajo la autoridad del Presidente y forman parte de la Secretaría.",
+  "apartado": "Convenio Europeo de Derechos Humanos",
+  "refs": [
+   {
+    "t": 1,
+    "art": "24",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1c.js",
+  "i": 1350,
+  "v": "v59",
+  "t": 1,
+  "pregunta": "Estatuto de Roma de la Corte Penal Internacional. Si la ejecución inmediata de una solicitud de asistencia interfiere una investigación o enjuiciamiento en curso de un asunto distintos de aquel al que se refiera la solicitud, el Estado requerido aplazar la ejecución por el tiempo que acuerde con la Corte. No obstante, el aplazamiento no excederá de:",
+  "opciones": [
+   "24 horas.",
+   "72 horas.",
+   "96 horas. 1.",
+   "Lo necesario para concluir la investigación o el enjuiciamiento de que se trate en el Estado requerido."
+  ],
+  "correcta": 3,
+  "lila": "Art. 94 · Estatuto de Roma de la Corte Penal Internacional",
+  "rojo": "1. Si la ejecución inmediata de una solicitud de asistencia interfiere una investigación o enjuiciamiento en curso de un asunto distinto de aquel al que se refiera la solicitud, el Estado requerido podrá aplazar la ejecución por el tiempo que acuerde con la Corte. No obstante, el aplazamiento no excederá de lo necesario para concluir la investigación o el enjuiciamiento de que se trate en el Estado requerido. Antes de tomar la decisión de aplazar la ejecución de la solicitud, el Estado requerido debería considerar si se podrá prestar inmediatamente la asistencia con sujeción a ciertas condiciones.",
+  "exp": "El aplazamiento se acuerda con la Corte y no excede de lo necesario para concluir la investigación o el enjuiciamiento en el Estado requerido; las horas no figuran en el texto.",
+  "apartado": "Estatuto de Roma de la Corte Penal Internacional",
+  "refs": [
+   {
+    "t": 1,
+    "art": "94",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1c.js",
+  "i": 1512,
+  "v": "v60",
+  "t": 1,
+  "pregunta": "Estatuto del Consejo de Europa. Respecto de la Asamblea Consultiva, señale la opción INCORRECTA:",
+  "opciones": [
+   "Las deliberaciones de la Asamblea Consultiva serán privadas, a menos que ella misma acuerde lo contrario.",
+   "La Asamblea Consultiva podrá convocarse para una sesión extraordinaria por iniciativa del Comité de Ministros o del Presidente de la Asamblea, previo acuerdo entre se extenderá asimismo a la fecha y lugar de la sesión.",
+   "Las sesiones ordinarias de la Asamblea Consultiva se celebrarán en la sede del Consejo, salvo decisión en contrario adoptada de común acuerdo por la Asamblea y el Comité de Ministros.",
+   "La Asamblea Consultiva celebrará cada año una sesión ordinaria, cuya fecha y cuya duración determinará la Asamblea de manera que se evite, en cuanto sea posible, cualquier coincidencia con las sesiones parlamentarias y con las de la Asamblea General de las Naciones Unidas."
+  ],
+  "correcta": 0,
+  "lila": "Art. 35 · Estatuto del Consejo de Europa",
+  "rojo": "Las deliberaciones de la Asamblea Consultiva serán públicas, a menos que ella misma acuerde lo contrario.8",
+  "exp": "Las deliberaciones son públicas, a menos que la Asamblea acuerde lo contrario; no «privadas».",
+  "apartado": "Estatuto del Consejo de Europa",
+  "refs": [
+   {
+    "t": 1,
+    "art": "35",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1c.js",
+  "i": 1513,
+  "v": "v60",
+  "t": 1,
+  "pregunta": "Carta de los Derechos Fundamentales de la Unión Europea. ¿Qué personas tienen derecho a las prestaciones de seguridad social y a las ventajas sociales de conformidad con el Derecho de la Unión y con las legislaciones y prácticas",
+  "opciones": [
+   "Todos.",
+   "Las que residan y se desplacen legalmente dentro de la Unión.",
+   "Las que estén autorizadas a trabajar en el territorio de los Estados miembros.",
+   "Las que ostenten un permiso de residencia de larga duración."
+  ],
+  "correcta": 1,
+  "lila": "Art. 34 · Carta de los Derechos Fundamentales de la Unión Europea",
+  "rojo": "2. Toda persona que resida y se desplace legalmente dentro de la Unión tiene derecho a las prestaciones de seguridad social y a las ventajas sociales de conformidad con el Derecho de la Unión y con las legislaciones y prácticas nacionales.",
+  "exp": "Tiene derecho a esas prestaciones toda persona que resida y se desplace legalmente dentro de la Unión.",
+  "apartado": "Carta de los Derechos Fundamentales de la Unión Europea",
+  "refs": [
+   {
+    "t": 1,
+    "art": "34",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1c.js",
+  "i": 1596,
+  "v": "v60",
+  "t": 1,
+  "pregunta": "Estatuto de Roma de la Corte Penal Internacional. ¿Por quién serán aprobados los Elementos de los Crímenes?:",
+  "opciones": [
+   "Por el Fiscal.",
+   "Por una mayoría de dos tercios de los miembros de la Asamblea de los Estados Partes.",
+   "Por los magistrados, por mayoría absoluta.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 1,
+  "lila": "Art. 9 · Estatuto de Roma de la Corte Penal Internacional",
+  "rojo": "1. Los Elementos de los Crímenes ayudarán a la Corte a interpretar y aplicar los artículos 6, 7, 8 y 8 bis del presente Estatuto, serán aprobados por una mayoría de dos tercios de los miembros de la Asamblea de los Estados Partes.",
+  "exp": "Los Elementos de los Crímenes se aprueban por mayoría de dos tercios de los miembros de la Asamblea de los Estados Partes.",
+  "apartado": "Estatuto de Roma de la Corte Penal Internacional",
+  "refs": [
+   {
+    "t": 1,
+    "art": "9",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1c.js",
+  "i": 1598,
+  "v": "v60",
+  "t": 1,
+  "pregunta": "Ley Orgánica de Cooperación con la Corte Penal Internacional. Cuando se celebre una vista en la Sala de Apelaciones acerca de una posible reducción de la pena de quien estuviere cumpliendo condena en España, ¿a quién corresponderá determinar la conveniencia de la intervención procesal y los términos en que deba producirse:",
+  "opciones": [
+   "Al Ministerio del Interior.",
+   "Al Ministerio de Justicia.",
+   "Al Ministerio de Asuntos Exteriores.",
+   "Al Ministerio del Interior y al Ministerio de Justicia conjuntamente."
+  ],
+  "correcta": 1,
+  "lila": "Art. 22 · Ley Orgánica 18/2003, de 10 de diciembre, de Cooperación con la Corte Penal Internacional",
+  "rojo": "5. Cuando se celebre una vista en la Sala de Apelaciones acerca de una posible reducción de la pena de quien estuviere cumpliendo condena en España, corresponderá al Ministerio de Justicia determinar la conveniencia de la intervención procesal y los términos en que deba producirse.",
+  "exp": "Corresponde al Ministerio de Justicia determinar la conveniencia de la intervención procesal y sus términos.",
+  "apartado": "Ley Orgánica 18/2003, de 10 de diciembre, de Cooperación con la Corte Penal Internacional",
+  "refs": [
+   {
+    "t": 1,
+    "art": "22",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1c.js",
+  "i": 1599,
+  "v": "v60",
+  "t": 1,
+  "pregunta": "Carta de los Derechos Fundamentales de la Unión Europea. Con respecto a la protección de datos de carácter personal, señale la opción INCORRECTA:",
+  "opciones": [
+   "Toda persona tiene derecho a la protección de los datos personales que le conciernan.",
+   "Estos datos se tratarán de modo leal, para cualquier fin y sobre la base del consentimiento de la persona afectada o en virtud de otro fundamento legítimo previsto por la ley.",
+   "El respeto de estas normas estará sujeto al control de una autoridad independiente.",
+   "Toda persona tiene derecho a acceder a los datos recogidos que le conciernan y a obtener su rectificación."
+  ],
+  "correcta": 1,
+  "lila": "Art. 8 · Carta de los Derechos Fundamentales de la Unión Europea",
+  "rojo": "2. Estos datos se tratarán de modo leal, para fines concretos y sobre la base del consentimiento de la persona afectada o en virtud de otro fundamento legítimo previsto por la ley. Toda persona tiene derecho a acceder a los datos recogidos que le conciernan y a obtener su rectificación.",
+  "exp": "Los datos se tratan de modo leal y para fines concretos, no «para cualquier fin».",
+  "apartado": "Carta de los Derechos Fundamentales de la Unión Europea",
+  "refs": [
+   {
+    "t": 1,
+    "art": "8",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1c.js",
+  "i": 1600,
+  "v": "v60",
+  "t": 1,
+  "pregunta": "Estatuto del Consejo de Europa. ¿Qué mayoría requieren las resoluciones del Comité de Ministros para que un estado europeo pueda ser invitado por el citado Comité a convertirse en Miembro del Consejo de Europa?:",
+  "opciones": [
+   "Una mayoría de los dos tercios de los representantes con derecho a participar en las sesiones del Comité.",
+   "IJna mayoría de un tercio de los representantes con derecho a participar en las sesiones del Comité.",
+   "Una mayoría de los representantes con derecho a participar en las sesiones del Comité.",
+   "Se adoptarán por unanimidad."
+  ],
+  "correcta": 0,
+  "lila": "Art. 20 · Estatuto del Consejo de Europa",
+  "rojo": "ARTÍCULO 20 a) Se adoptarán por unanimidad de los votos emitidos, y por mayoría de los representantes con derecho a participar en las sesiones del Comité de Ministros, las resoluciones relativas a las siguientes cuestiones importantes: i) Las recomendaciones a que se refiere el artículo 15 b); ii) Las cuestiones a que se refiere el artículo 19; iii) Las cuestiones a que se refiere el artículo 21, a) y b); iv) Las cuestiones a que se refiere el artículo 33; v) Las recomendaciones relativas a las enmiendas de los artículos 1 d), 7, 15, 20 y 22; vi) Cualquier otro asunto que el Comité, mediante resolución adoptada en las condiciones previstas en el siguiente apartado d), decidiese someter, por su importancia, a la regla de la unidad. b) Las cuestiones que se planteen como consecuencia del reglamento interno o de los regímenes financiero y administrativo podrán resolverse por mayoría simple de los representantes con derecho a formar parte del Comité. c) Las resoluciones del Comité, adoptadas en cumplimiento de los artículos 4 y 5, requerirán una mayoría de los dos tercios de los representantes con derecho a participar en las sesiones del Comité. d) Todas las demás resoluciones del Comité se adoptarán por mayoría de dos tercios de los votos emitidos y por la mayoría de los representantes con derecho a formar parte de aquél, incluso y especialmente las concernientes a la adopción del presupuesto, al reglamento interno, a los reglamentos financiero y administrativo y a las recomendaciones relativas a la enmienda de los artículos del presente Estatuto no mencionados en el precitado apartado a) (v), así como a la determinación, en caso de duda, del apartado del presente artículo que convenga aplicar.",
+  "exp": "Las resoluciones para invitar a un Estado a ser Miembro requieren una mayoría de dos tercios de los representantes con derecho a participar.",
+  "apartado": "Estatuto del Consejo de Europa",
+  "refs": [
+   {
+    "t": 1,
+    "art": "20",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1c.js",
+  "i": 1602,
+  "v": "v60",
+  "t": 1,
+  "pregunta": "Estatuto de Roma de la Corte Penal Internacional. A los efectos del presente Estatuto, que se entenderá por \"embarazo forzado\"?:",
+  "opciones": [
+   "El confinamiento de una mujer a la que se ha dejado embarazada por la fuerza, con la intención de modificar la composición étnica de una población o de cometer otras violaciones graves del derecho internacional. En modo alguno se entenderá que esta definición afecta a las normas de derecho interno relativas al embarazo.",
+   "El confinamiento de una mujer a la que se ha dejado embarazada por la fuerza, con la intención de modificar la composición genética de una población o de cometer otras violaciones graves del derecho internacional. En modo alguno se entende que esta definición afecta a las normas de derecho interno relativas al embarazo.",
+   "El confinamiento ilícito de una mujer a la que se ha dejado embarazada por la fuerza, con la intención de modificar la composición étnica de una población o de cometer otras violaciones graves del derecho internacional. En modo alguno se entenderá que esta definición afecta a las normas de derecho interno relativas al embarazo.",
+   "El confinamiento ilícito de una mujer a la que se ha dejado embarazada por la fuerza, con la intención de modificar la composición genética de una población o de cometer otras violaciones graves del derecho internacional. En modo alguno se entenderá que esta definición afecta o los normas de derecho interno relativas al embarazo."
+  ],
+  "correcta": 2,
+  "lila": "Art. 7 · Estatuto de Roma de la Corte Penal Internacional",
+  "rojo": "2. Alos efectos del párrafo 1: a) Por «ataque contra una población civil» se entenderá una línea de conducta que implique la comisión múltiple de actos mencionados en el párrafo 1 contra una población civil, de conformidad con la política de un Estado o de una organización de cometer ese ataque o para promover esa política; b) El «exterminio» comprenderá la imposición intencional de condiciones de vida, entre otras, la privación del acceso a alimentos o medicinas encaminadas a causar la destrucción de parte de una población; c) Por «esclavitud» se entenderá el ejercicio de los atributos del derecho de propiedad sobre una persona, o de algunos de ellos, incluido el ejercicio de esos atributos en el tráfico de personas, en particular mujeres y niños; d) Por «deportación o traslado forzoso de población» se entenderá el desplazamiento forzoso de las personas afectadas, por expulsión u otros actos coactivos, de la zona en que estén legítimamente presentes, sin motivos autorizados por el derecho internacional; e) Por «tortura» se entenderá causar intencionalmente dolor o sufrimientos graves, ya sean físicos o mentales, a una persona que el acusado tenga bajo su custodia o control; sin embargo, no se entenderá por tortura el dolor o los sufrimientos que se deriven únicamente de sanciones lícitas o que sean consecuencia normal o fortuita de ellas; f) Por «embarazo forzado» se entenderá el confinamiento ilícito de una mujer a la que se ha dejado embarazada por la fuerza, con la intención de modificar la composición étnica de una población o de cometer otras violaciones graves del derecho internacional. En modo alguno se entenderá que esta definición afecta a las normas de derecho interno relativas al embarazo;",
+  "exp": "El embarazo forzado es el confinamiento ilícito con la intención de modificar la composición étnica de una población; no «genética», y sin omitir «ilícito».",
+  "apartado": "Estatuto de Roma de la Corte Penal Internacional",
+  "refs": [
+   {
+    "t": 1,
+    "art": "7",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1c.js",
+  "i": 1699,
+  "v": "v61",
+  "t": 1,
+  "pregunta": "Carta de los Derechos Fundamentales de la Unión Europea. Respecto a los derechos recogidos en el Título IV (Solidaridad), señale la opción INCORRECTA:",
+  "opciones": [
+   "Deberá garantizarse a los trabajadores o a sus representantes, en los niveles adecuados, la información y consulta con la suficiente antelación, en los casos y condiciones previstos en el Derecho de la Unión y en las prácticas nacionales.",
+   "Toda persona tiene derecho a acceder a un servicio gratuito de colocación.",
+   "Todo trabajador tiene derecho a trabajar en condiciones que respeten su salud, seguridad y dignidad.",
+   "Toda persona tiene derecho a acceder a la atención sanitaria y a beneficiarse de la prevención sanitaria en las condiciones establecidas por las legislaciones y prácticas nacionales."
+  ],
+  "correcta": 3,
+  "lila": "Art. 35 · Carta de los Derechos Fundamentales de la Unión Europea",
+  "rojo": "Toda persona tiene derecho a acceder a la prevención sanitaria y a beneficiarse de la atención sanitaria en las condiciones establecidas por las legislaciones y prácticas nacionales. Al definirse y ejecutarse todas las políticas y acciones de la Unión se garantizará un nivel elevado de protección de la salud humana.",
+  "exp": "El texto dice acceder a la prevención sanitaria y beneficiarse de la atención sanitaria; la opción intercambia ambos términos.",
+  "apartado": "Carta de los Derechos Fundamentales de la Unión Europea",
+  "refs": [
+   {
+    "t": 1,
+    "art": "35",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1c.js",
+  "i": 1700,
+  "v": "v61",
+  "t": 1,
+  "pregunta": "Estatuto del Consejo de Europa. El Comité de Ministros adoptará su reglamento interno. ¿Qué NO determinará especialmente el mismo?:",
+  "opciones": [
+   "El quórum.",
+   "La forma de designación del Presidente y del Secretario y la duración de sus funciones.",
+   "El procedimiento que ha de seguirse para incluir temas en el orden del día, así como para presentar propuestos de resoluciones.",
+   "Las condiciones en que se notificará la designación de los suplentes."
+  ],
+  "correcta": 1,
+  "lila": "Art. 18 · Estatuto del Consejo de Europa",
+  "rojo": "El Comité de Ministros adoptará su Reglamento interno, que determinará especialmente: i) El quórum; ii) La forma de designación del Presidente y la duración de sus funciones; iii) El procedimiento que ha de seguirse para incluir temas en el orden del día, así como para presentar propuestas de resoluciones; iv) Las condiciones en que se notificará la designación de los suplentes, afectados con arreglo al artículo 14.",
+  "exp": "El reglamento determina la forma de designación del Presidente y la duración de sus funciones; no la del Secretario.",
+  "apartado": "Estatuto del Consejo de Europa",
+  "refs": [
+   {
+    "t": 1,
+    "art": "18",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1c.js",
+  "i": 1701,
+  "v": "v61",
+  "t": 1,
+  "pregunta": "Convenio para la Protección de los Derechos Humanos y de las Libertades Fundamentales. Tribunal Europeo de Derechos Humanos. Señale la opción INCORRECTA. El Tribunal reunido en Pleno:",
+  "opciones": [
+   "Elegirá, por un período de tres años, a su Presidente y a uno o dos Vicepresidentes que serán reelegibles.",
+   "Elegirá a los Presidentes de Sala, que serán reelegibles.",
+   "Constituirá Salas por un período indefinido.",
+   "Elegirá al Secretario y a uno o varios Secretarios adjuntos."
+  ],
+  "correcta": 2,
+  "lila": "Art. 25 · Convenio Europeo de Derechos Humanos",
+  "rojo": "El Tribunal, reunido en pleno: a) Elegirá, por un período de tres años, a su Presidente y a uno o dos Vicepresidentes, que serán reelegibles; b) constituirá Salas por un período determinado; c) e legirá a los Presidentes de las Salas del Tribunal, que serán reelegibles; d) a probará su reglamento; e) elegirá al Secretario y a uno o varios Secretarios adjuntos; f) formulará cualquier solicitud con arreglo al párrafo 2 del artículo 26.12",
+  "exp": "El Pleno constituye Salas por un período determinado, no indefinido.",
+  "apartado": "Convenio Europeo de Derechos Humanos",
+  "refs": [
+   {
+    "t": 1,
+    "art": "25",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1c.js",
+  "i": 1702,
+  "v": "v61",
+  "t": 1,
+  "pregunta": "Estatuto de Roma de la Corte Penal Internacional. A los efectos del presente Estatuto, se entiende por \"la privación intencional y grave de derechos fundamentales cn contravención del derecho internacional en razón de la identidad del grupo o la colectividad\":",
+  "opciones": [
+   "Persecución.",
+   "Desaparición forzada de personas.",
+   "Deportación o traslado forzoso de población.",
+   "Crimen de apartheid."
+  ],
+  "correcta": 0,
+  "lila": "Art. 7 · Estatuto de Roma de la Corte Penal Internacional",
+  "rojo": "=====PAG 73===== TEMARIO TOMO 1 DE ASCENSO A OFICIAL T1 DERECHOS HUMANOS g) Por «persecución» se entenderá la privación intencional y grave de derechos fundamentales en contravención del derecho internacional en razón de la identidad del grupo o de la colectividad. h) Por el crimen de «apartheid» se entenderán los actos inhumanos de carácter similar a los mencionados en el párrafo 1 cometidos en el contexto de un régimen institucionalizado de opresión y dominación sistemáticas de un grupo racial sobre uno o más grupos raciales y con la intención de mantener ese régimen;",
+  "exp": "Esa definición corresponde a la persecución.",
+  "apartado": "Estatuto de Roma de la Corte Penal Internacional",
+  "refs": [
+   {
+    "t": 1,
+    "art": "7",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1c.js",
+  "i": 1703,
+  "v": "v61",
+  "t": 1,
+  "pregunta": "Estatuto de Roma de la Corte Penal Internacional. A los efectos del presente Estatuto, se entiende por \"la privación intencional y grave de derechos fundamentales en contravención del derecho en razón de la identidad del grupo o la colectividad\":",
+  "opciones": [
+   "Persecución.",
+   "Desaparición forzada de personas.",
+   "Deportación o traslado forzoso de población.",
+   "Crimen de apartheid."
+  ],
+  "correcta": 0,
+  "lila": "Art. 7 · Estatuto de Roma de la Corte Penal Internacional",
+  "rojo": "=====PAG 73===== TEMARIO TOMO 1 DE ASCENSO A OFICIAL T1 DERECHOS HUMANOS g) Por «persecución» se entenderá la privación intencional y grave de derechos fundamentales en contravención del derecho internacional en razón de la identidad del grupo o de la colectividad. h) Por el crimen de «apartheid» se entenderán los actos inhumanos de carácter similar a los mencionados en el párrafo 1 cometidos en el contexto de un régimen institucionalizado de opresión y dominación sistemáticas de un grupo racial sobre uno o más grupos raciales y con la intención de mantener ese régimen;",
+  "exp": "Esa definición corresponde a la persecución.",
+  "apartado": "Estatuto de Roma de la Corte Penal Internacional",
+  "refs": [
+   {
+    "t": 1,
+    "art": "7",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1c.js",
+  "i": 1789,
+  "v": "v61",
+  "t": 1,
+  "pregunta": "Ley Orgánica de Cooperación con la Corte Penal Internacional. ¿Cuál de las siguientes NO es considerada una autoridad competente para la aplicación de la presente Ley?:",
+  "opciones": [
+   "El Ministerio Fiscal.",
+   "El Ministerio de Justicia y el Ministerio del Interior, cuando intervengan factores de política exterior.",
+   "El Tribunal Militar Central.",
+   "El Gobierno."
+  ],
+  "correcta": 1,
+  "lila": "Art. 4 · Ley Orgánica 18/2003, de 10 de diciembre, de Cooperación con la Corte Penal Internacional",
+  "rojo": "Son autoridades competentes para la aplicación de esta ley: a) El Gobierno. b) El Ministerio de Justicia. c) E l Ministerio de Asuntos Exteriores, en los casos previstos en esta ley, y, en todo caso, cuando intervinieran factores de política exterior. d) E l Ministerio de Defensa y el Ministerio del Interior, cuando el acto de cooperación afecte a sus competencias. e) Los órganos judiciales de la jurisdicción ordinaria y, en particular, la Audiencia Nacional. f) Los órganos judiciales militares y, en particular, el Tribunal Militar Central. g) E l Ministerio Fiscal.",
+  "exp": "Interviene el Ministerio de Asuntos Exteriores cuando hay factores de política exterior, no Justicia e Interior; el resto son autoridades competentes.",
+  "apartado": "Ley Orgánica 18/2003, de 10 de diciembre, de Cooperación con la Corte Penal Internacional",
+  "refs": [
+   {
+    "t": 1,
+    "art": "4",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1c.js",
+  "i": 1790,
+  "v": "v61",
+  "t": 1,
+  "pregunta": "Estatuto del Consejo de Europa. Señale la opción CORRECTA:",
+  "opciones": [
+   "España tiene derecho a 18 representantes en la Asamblea Consultiva.",
+   "Los representantes en la Asamblea Consultiva son los Ministros de Asuntos Exteriores.",
+   "La sede del Consejo de Europa es Bruselas.",
+   "Los órganos del Consejo de Europa son el Comité de Ministros y la Asamblea Consultiva."
+  ],
+  "correcta": 3,
+  "lila": "Art. 10 · Estatuto del Consejo de Europa",
+  "rojo": "Los órganos del Consejo de Europa son: i) El Comité de Ministros. ii) La Asamblea Consultiva.",
+  "exp": "Los órganos del Consejo de Europa son el Comité de Ministros y la Asamblea Consultiva.",
+  "apartado": "Estatuto del Consejo de Europa",
+  "refs": [
+   {
+    "t": 1,
+    "art": "10",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1c.js",
+  "i": 1792,
+  "v": "v61",
+  "t": 1,
+  "pregunta": "Estatuto de Roma de la Corte Penal Internacional. A los efectos del crimen de lesa humanidad, ¿cómo se denomina la imposición intencional de condiciones de vida, entre otras, la privación del acceso a alimentos o medicinas encaminadas a causar la destrucción de parte de una población?:",
+  "opciones": [
+   "Exterminio.",
+   "Crímenes de agresión.",
+   "Crimen de apartheid.",
+   "Persecución."
+  ],
+  "correcta": 0,
+  "lila": "Art. 7 · Estatuto de Roma de la Corte Penal Internacional",
+  "rojo": "2. Alos efectos del párrafo 1: a) Por «ataque contra una población civil» se entenderá una línea de conducta que implique la comisión múltiple de actos mencionados en el párrafo 1 contra una población civil, de conformidad con la política de un Estado o de una organización de cometer ese ataque o para promover esa política; b) El «exterminio» comprenderá la imposición intencional de condiciones de vida, entre otras, la privación del acceso a alimentos o medicinas encaminadas a causar la destrucción de parte de una población; c) Por «esclavitud» se entenderá el ejercicio de los atributos del derecho de propiedad sobre una persona, o de algunos de ellos, incluido el ejercicio de esos atributos en el tráfico de personas, en particular mujeres y niños; d) Por «deportación o traslado forzoso de población» se entenderá el desplazamiento forzoso de las personas afectadas, por expulsión u otros actos coactivos, de la zona en que estén legítimamente presentes, sin motivos autorizados por el derecho internacional; e) Por «tortura» se entenderá causar intencionalmente dolor o sufrimientos graves, ya sean físicos o mentales, a una persona que el acusado tenga bajo su custodia o control; sin embargo, no se entenderá por tortura el dolor o los sufrimientos que se deriven únicamente de sanciones lícitas o que sean consecuencia normal o fortuita de ellas; f) Por «embarazo forzado» se entenderá el confinamiento ilícito de una mujer a la que se ha dejado embarazada por la fuerza, con la intención de modificar la composición étnica de una población o de cometer otras violaciones graves del derecho internacional. En modo alguno se entenderá que esta definición afecta a las normas de derecho interno relativas al embarazo;",
+  "exp": "Esa definición corresponde al exterminio.",
+  "apartado": "Estatuto de Roma de la Corte Penal Internacional",
+  "refs": [
+   {
+    "t": 1,
+    "art": "7",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ }
+]

@@ -1,0 +1,627 @@
+[
+ {
+  "lote": "s10b.js",
+  "i": 954,
+  "v": "v57",
+  "t": 10,
+  "pregunta": "Código Civil. El extranjero que adquiera la nacionalidad española deberá optar, al inscribir la adquisición de la nacionalidad, por una serie de vecindades. A los efectos citados, señale la vecindad INCORRECTA:",
+  "opciones": [
+   "La del lugar del nacimiento.",
+   "La última vecindad de cualquiera de sus progenitores o adoptantes.",
+   "La del cónyuge.",
+   "La correspondiente al lugar de entrada en España."
+  ],
+  "correcta": 3,
+  "lila": "Art. 15 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "1. El extranjero que adquiera la nacionalidad española deberá optar, al inscribir la adquisición de la nacionalidad, por cualquiera de las vecindades siguientes: a) La correspondiente al lugar de residencia. b) La del lugar del nacimiento. c) La última vecindad de cualquiera de sus progenitores o adoptantes. d) La del cónyuge. Esta declaración de opción se formulará, según los casos, por el propio optante, solo o con los apoyos que la persona con discapacidad, en su caso, precise, o por su representante legal. Cuando la adquisición de la nacionalidad se haga por declaración o a petición del representante legal, la autorización necesaria deberá determinar la vecindad civil por la que se ha de optar.",
+  "exp": "Puede optar por la vecindad del lugar de residencia, del nacimiento, del último domicilio de sus progenitores o adoptantes o la del cónyuge; no por la «del lugar de entrada en España».",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "15",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1232,
+  "v": "v58",
+  "t": 10,
+  "pregunta": "Código Civil. El extranjero que adquiera la nacionalidad española deberá optar, al inscribir la adquisición de la nacionalidad, por una serie de vecindades civiles. En referencia a lo anteriormente citado, señale la vecindad civil INCORRECTA:",
+  "opciones": [
+   "La correspondiente al lugar de residencia.",
+   "La del lugar de entrada a España.",
+   "La última vecindad de cualquiera de sus progenitores o adoptantes.",
+   "La del cónyuge."
+  ],
+  "correcta": 1,
+  "lila": "Art. 15 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "1. El extranjero que adquiera la nacionalidad española deberá optar, al inscribir la adquisición de la nacionalidad, por cualquiera de las vecindades siguientes: a) La correspondiente al lugar de residencia. b) La del lugar del nacimiento. c) La última vecindad de cualquiera de sus progenitores o adoptantes. d) La del cónyuge. Esta declaración de opción se formulará, según los casos, por el propio optante, solo o con los apoyos que la persona con discapacidad, en su caso, precise, o por su representante legal. Cuando la adquisición de la nacionalidad se haga por declaración o a petición del representante legal, la autorización necesaria deberá determinar la vecindad civil por la que se ha de optar.",
+  "exp": "Puede optar por la vecindad del lugar de residencia, del nacimiento, de los progenitores o adoptantes o del cónyuge; «el lugar de entrada a España» no figura.",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "15",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 956,
+  "v": "v57",
+  "t": 10,
+  "pregunta": "Código Civil. La reclamación de alimentos cuando proceda y sean dos o más los obligados a prestarlos se hará por un orden. En relación al orden anteriormente citado, señale quién ostenta mayor prioridad:",
+  "opciones": [
+   "El ascendiente en grado más próximo.",
+   "El descendiente en grado más próximo.",
+   "El cónyuge.",
+   "Quien se haya dispuesto en documento notarial."
+  ],
+  "correcta": 2,
+  "lila": "Art. 144 · De las Personas",
+  "rojo": "La reclamación de alimentos cuando proceda y sean dos o más los obligados a prestarlos se hará por el orden siguiente: 1.º Al cónyuge. 2.º A los descendientes de grado más próximo. 3.º A los ascendientes, también de grado más próximo. 4.º A los hermanos, pero estando obligados en último lugar los que sólo sean uterinos o consanguíneos. Entre los descendientes y ascendientes se regulará la gradación por el orden en que sean llamados a la sucesión legítima de la persona que tenga derecho a los alimentos.",
+  "exp": "En la reclamación de alimentos, el primer obligado es el cónyuge; después los descendientes de grado más próximo, los ascendientes y los hermanos.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "144",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 957,
+  "v": "v57",
+  "t": 10,
+  "pregunta": "Código Civil. ¿Qué bienes se exceptúan de la administración paterna?:",
+  "opciones": [
+   "Los bienes adquiridos por título gratuito cuando el disponente lo hubiere ordenado de manera expresa.",
+   "Los bienes adquiridos por sucesión en que uno o ambos de los que ejerzan la patria potestad hubieran sido justamente desheredados o no hubieran podido heredar por causa de incr nidad, que serán administrados por la persona designada po causante y, en su defecto y sucesivamente, por el otro progenitor o por un administrador judicial especialmente nombrado.",
+   "Los bienes que el hijo mayor de dieciséis años hubiera adquirido con su trabajo o industria. Los actos de administración ordinaria serán realizados por el hijo, que necesitará el consentimiento de los padres para los que excedan de ella.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 164 · De las Personas",
+  "rojo": "2. Los adquiridos por sucesión en que uno o ambos de los que ejerzan la patria potestad hubieran sido justamente desheredados o no hubieran podido heredar por causa de indignidad, que serán administrados por la persona designada por el causante y, en su defecto y sucesivamente, por el otro progenitor o por un administrador judicial especialmente nombrado.",
+  "exp": "Se exceptúan de la administración paterna los bienes adquiridos por título gratuito con esa orden expresa, los adquiridos por sucesión en que el progenitor fue desheredado o indigno y los que el hijo mayor de dieciséis años adquiera con su trabajo; son correctas todas.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "164",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1063,
+  "v": "v57",
+  "t": 10,
+  "pregunta": "Código Civil. ¿Cuándo cesará el acogimiento familiar del menor?:",
+  "opciones": [
+   "Por resolución judicial.",
+   "Por resolución de la Entidad Pública, cuando se considere necesario para salvaguardar el interés del menor.",
+   "Por la muerte o declaración de fallecimiento del acogedor o acogedores del menor.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 173 · De las Personas",
+  "rojo": "4. El acogimiento familiar del menor cesará: a) Por resolución judicial. b) Por resolución de la Entidad Pública, de oficio o a propuesta del Ministerio Fiscal, de los progenitores, tutores, acogedores o del propio menor si tuviera suficiente madurez, cuando se considere necesario para salvaguardar el interés del mismo, oídos los acogedores, el menor, sus progenitores o tutor. c) Por la muerte o declaración de fallecimiento del acogedor o acogedores del menor. d) Por la mayoría de edad del menor.",
+  "exp": "El acogimiento cesa por resolución judicial, por resolución de la Entidad Pública y por muerte o declaración de fallecimiento de los acogedores; son correctas todas.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "173",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1065,
+  "v": "v57",
+  "t": 10,
+  "pregunta": "Código Civil. En referencia a la reconciliación posterior al divorcio, señale la opción CORRECTA:",
+  "opciones": [
+   "Produce efectos legales, no pudiendo los divorciados contraer entre sí nuevo matrimonio.",
+   "Produce efectos legales, si bien los divorciados podrán contraer entre sí nuevo matrimonio.",
+   "No produce efectos legales, no pudiendo los divorciados contraer entre sí nuevo matrimonio.",
+   "NO produce efectos legales, si bien los divorciados podrán contraer entre sí nuevo matrimonio."
+  ],
+  "correcta": 3,
+  "lila": "Art. 88 · De las Personas",
+  "rojo": "La acción de divorcio se extingue por la muerte de cualquiera de los cónyuges y por su reconciliación, que deberá ser expresa cuando se produzca después de interpuesta la demanda. La reconciliación posterior al divorcio no produce efectos legales, si bien los divorciados podrán contraer entre sí nuevo matrimonio.",
+  "exp": "La reconciliación posterior al divorcio no produce efectos legales, pero los divorciados pueden volver a contraer matrimonio entre sí.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "88",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1120,
+  "v": "v58",
+  "t": 10,
+  "pregunta": "Código Civil. Señale la opción INCORRECTA. El tutor está obligado a velar por el tutelado y, en particular:",
+  "opciones": [
+   "A procurarle alimentos.",
+   "A educar al menor y procurarle una formación integral.",
+   "A informar al Ministerio Fiscal periódicamente sobre la situación del menor o incapacitado y rendirle cuenta anual de su administración.",
+   "A oír al menor antes de adoptar decisiones que le afecten."
+  ],
+  "correcta": 2,
+  "lila": "Art. 228 · De las Personas",
+  "rojo": "El tutor está obligado a velar por el tutelado y, en particular: 1.º A velar por él y a procurarle alimentos. 2.º A educar al menor y procurarle una formación integral. 3.º A promover su mejor inserción en la sociedad. 4.º A administrar el patrimonio del menor con la diligencia debida. 5.º A informar a la autoridad judicial anualmente sobre la situación del menor y a rendirle cuenta anual de su administración. 6.º A oír al menor antes de adoptar decisiones que le afecten.",
+  "exp": "El tutor informa a la autoridad judicial, no al Ministerio Fiscal, y rinde cuenta anual de su administración.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "228",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1121,
+  "v": "v58",
+  "t": 10,
+  "pregunta": "Código Civil. Con respecto al matrimonio que se halle en peligro de muerte, señale la opción INCORRECTA:",
+  "opciones": [
+   "El matrimonio en peligro de muerte requerirá para su autorización la previo tramitación del acta o expediente matrimonial además de la presencia, en su celebración, de dos testigos mayores de edad, salvo imposibilidad acreditado.",
+   "Podrá celebrarlo el funcionario diplomático o consular Encargado del Registro Civil en el extranjero.",
+   "Podrá celebrarlo el Oficial o Jefe superior inmediato respecto de los militares en campaña.",
+   "Podrá celebrarlo el Capitán o Comandante respecto de los matrimonios que se celebren a bordo de nave o aeronave."
+  ],
+  "correcta": 0,
+  "lila": "Art. 52 · De las Personas",
+  "rojo": "Podrán celebrar el matrimonio del que se halle en peligro de muerte: 1.º El Alcalde o Concejal en quien delegue, letrado o letrada de la Administración de Justicia, notario o notaria, o personal funcionario a que se refiere el artículo 51. 2.º El Oficial o Jefe superior inmediato respecto de los militares en campaña. 3.º El Capitán o Comandante respecto de los matrimonios que se celebren a bordo de nave o aeronave. El matrimonio en peligro de muerte no requerirá para su celebración la previa tramitación del acta o expediente matrimonial, pero sí la presencia, en su celebración, de dos testigos mayores de edad y, cuando el peligro de muerte derive de enfermedad o estado físico de alguno de los contrayentes, dictamen médico sobre su capacidad para la prestación del consentimiento y la gravedad de la situación, salvo imposibilidad acreditada, sin perjuicio de lo establecido en el artículo 65.",
+  "exp": "El matrimonio en peligro de muerte no requiere la previa tramitación del acta o expediente matrimonial; la opción afirma lo contrario.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "52",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1122,
+  "v": "v58",
+  "t": 10,
+  "pregunta": "Código Civil. Cuando ni la ley que las haya Creado o reconocido ni los estatutos o las reglas de fundación fijaren el domicilio de las personas jurídicas, ¿en qué lugar Se entenderá que lo tienen?:",
+  "opciones": [
+   "En el lugar de residencia de su representante.",
+   "En el lugar en que se halle establecida su representación legal.",
+   "En el lugar donde se halle su sede principal de actividad.",
+   "En el lugar donde se creara o reconociese tal persona jurídica."
+  ],
+  "correcta": 1,
+  "lila": "Art. 41 · De las Personas",
+  "rojo": "Cuando ni la ley que las haya creado o reconocido ni los estatutos o las reglas de fundación fijaren el domicilio de las personas jurídicas, se entenderá que lo tienen en el lugar en que se halle establecida su representación legal, o donde ejerzan las principales funciones de su instituto.",
+  "exp": "El domicilio de las personas jurídicas, a falta de ley o estatutos, se entiende en el lugar en que se halle establecida su representación legal o donde ejerzan sus principales funciones.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "41",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1318,
+  "v": "v59",
+  "t": 10,
+  "pregunta": "Código Civil. Al término de la patria potestad, ¿podrán los hijos exigir a los padres la rendición de cuentas de la administración que ejercieron sobre sus bienes hasta entonces?:",
+  "opciones": [
+   "Sí, solo cuando se hubiere demostrado ineptitud manifiesta o perjuicio grave.",
+   "Sí, la acción para exigir el cumplimiento de la citada obligación prescribirá a los tres años.",
+   "NO, salvo que la autoridad judicial acuerde lo contrario mediante expediente de jurisdicción voluntaria.",
+   "Sí, la acción para exigir el cumplimiento de la citada obligación prescribirá a los cinco años."
+  ],
+  "correcta": 1,
+  "lila": "Art. 168 · De las Personas",
+  "rojo": "Al término de la patria potestad podrán los hijos exigir a los padres la rendición de cuentas de la administración que ejercieron sobre sus bienes hasta entonces. La acción para exigir el cumplimiento de esta obligación prescribirá a los tres años. En caso de pérdida o deterioro de los bienes por dolo o culpa grave, responderán los padres de los daños y perjuicios sufridos.",
+  "exp": "Los hijos pueden exigir cuentas al término de la patria potestad y la acción prescribe a los tres años.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "168",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1319,
+  "v": "v59",
+  "t": 10,
+  "pregunta": "Código Civil. Por la adopción, el adoptado no emancipado, ¿qué vecindad civil adquiere?:",
+  "opciones": [
+   "La del lugar de adopción.",
+   "La de los adoptantes.",
+   "La que determine la autoridad judicial que otorgue la adopción.",
+   "La correspondiente al lugar de residencia."
+  ],
+  "correcta": 1,
+  "lila": "Art. 14 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "2. Tienen vecindad civil en territorio de derecho común, o en uno de los de derecho especial o foral, los nacidos de padres que tengan tal vecindad. Por la adopción, el adoptado no emancipado adquiere la vecindad civil de los adoptantes.",
+  "exp": "Por la adopción, el adoptado no emancipado adquiere la vecindad civil de los adoptantes.",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "14",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1377,
+  "v": "v59",
+  "t": 10,
+  "pregunta": "Código Civil. Con respecto a la eficacia general de las normas jurídicas, señale la opción CORRECTA:",
+  "opciones": [
+   "La ignorancia de las leyes no excusa de su cumplimiento.",
+   "Los actos contrarios a las normas imperativas y a las prohibitivas son anulables de pleno derecho, salvo que en ellas se establezca un efecto distinto para el caso de reconvención.",
+   "La exclusión voluntaria de la ley aplicable y la renuncia a los derechos en ella reconocidos serán válidas en todo caso.",
+   "El error de derecho impedirá su apreciación."
+  ],
+  "correcta": 0,
+  "lila": "Art. 6 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "1. La ignorancia de las leyes no excusa de su cumplimiento. El error de derecho producirá únicamente aquellos efectos que las leyes determinen.",
+  "exp": "La ignorancia de las leyes no excusa de su cumplimiento; las otras opciones cambian «nulos» por «anulables», hacen válida en todo caso la renuncia o dicen que el error de derecho impide su apreciación.",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "6",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1378,
+  "v": "v59",
+  "t": 10,
+  "pregunta": "Código Civil. Con respecto a la reconciliación tras el proceso de separación, señale la opción INCORRECTA:",
+  "opciones": [
+   "NO es necesaria, para su eficacia frente a terceros, su inscripción en el Registro Civil correspondiente.",
+   "Cuando la separación hubiere tenido lugar sin intervención judicial, la reconciliación deberá formalizase en escritura pública o acta de manifestaciones.",
+   "La reconciliación pone término al procedimiento de separación y deja sin efecto ulterior lo resuelto en él.",
+   "Para la reconciliación ambos cónyuges separadamente deberán ponerlo en conocimiento del Juez que entienda o haya entendido en el litigio."
+  ],
+  "correcta": 0,
+  "lila": "Art. 84 · De las Personas",
+  "rojo": "La reconciliación pone término al procedimiento de separación y deja sin efecto ulterior lo resuelto en él, pero ambos cónyuges separadamente deberán ponerlo en conocimiento del Juez que entienda o haya entendido en el litigio. Ello no obstante, mediante resolución judicial, serán mantenidas o modificadas las medidas adoptadas en relación a los hijos, cuando exista causa que lo justifique. Cuando la separación hubiere tenido lugar sin intervención judicial, en la forma prevista en el artículo 82, la reconciliación deberá formalizase en escritura pública o acta de manifestaciones. La reconciliación deberá inscribirse, para su eficacia frente a terceros, en el Registro Civil correspondiente.",
+  "exp": "Para su eficacia frente a terceros la reconciliación sí debe inscribirse en el Registro Civil; la opción dice lo contrario.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "84",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1487,
+  "v": "v60",
+  "t": 10,
+  "pregunta": "Código Civil. Disposiciones generales de la curatela. ¿Con qué periodicidad serán revisadas las medidas de apoyo adoptadas judicialmente?:",
+  "opciones": [
+   "Semestralmente.",
+   "Mínimo, anualmente.",
+   "En un plazo máximo de tres años.",
+   "En un plazo máximo de cinco años."
+  ],
+  "correcta": 2,
+  "lila": "Art. 268 · De las Personas",
+  "rojo": "Las medidas tomadas por la autoridad judicial en el procedimiento de provisión de apoyos serán proporcionadas a las necesidades de la persona que las precise, respetarán siempre la máxima autonomía de esta en el ejercicio de su capacidad jurídica y atenderán en todo caso a su voluntad, deseos y preferencias. Las medidas de apoyo adoptadas judicialmente serán revisadas periódicamente en un plazo máximo de tres años. No obstante, la autoridad judicial podrá, de manera excepcional y motivada, en el procedimiento de provisión o, en su caso, de modificación de apoyos, establecer un plazo de revisión superior que no podrá exceder de seis años. Sin perjuicio de lo anterior, las medidas de apoyo adoptadas judicialmente se revisarán, en todo caso, ante cualquier cambio en la situación de la persona que pueda requerir una modificación de dichas medidas.",
+  "exp": "Las medidas judiciales de apoyo se revisan periódicamente en un plazo máximo de tres años.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "268",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1488,
+  "v": "v60",
+  "t": 10,
+  "pregunta": "Código Civil. De la adopción y otras formas de protección de menores. De la guarda y acogimiento de menores. ¿A quién incumbe la superior vigilancia de la tutela?:",
+  "opciones": [
+   "Al Juez de menores.",
+   "Al tutor.",
+   "Al Ministerio Fiscal.",
+   "A la entidad pública de protección de menores."
+  ],
+  "correcta": 2,
+  "lila": "Art. 174 · De las Personas",
+  "rojo": "1. Incumbe al Ministerio Fiscal la superior vigilancia de la tutela, acogimiento o guarda de los menores a que se refiere esta sección.",
+  "exp": "La superior vigilancia de la tutela, el acogimiento o la guarda incumbe al Ministerio Fiscal.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "174",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1489,
+  "v": "v60",
+  "t": 10,
+  "pregunta": "Código Civil. El cónyuge al que la separación o el divorcio produzca un desequilibrio económico en relación con la posición del otro, que implique un empeoramiento en su situación anterior en el matrimonio, tendrá derecho a una compensación podrá consistir en una pensión temporal o por tiempo indefinido. ¿Por cuál de los siguientes motivos se extingue el derecho a la pensión?:",
+  "opciones": [
+   "Por el hecho de la muerte del deudor.",
+   "Por contraer el deudor nuevo matrimonio.",
+   "Por el cese de la causa que lo motivó.",
+   "Por vivir el acreedor con otra persona."
+  ],
+  "correcta": 2,
+  "lila": "Art. 101 · De las Personas",
+  "rojo": "El derecho a la pensión se extingue por el cese de la causa que lo motivó, por contraer el acreedor nuevo matrimonio o por vivir maritalmente con otra persona. El derecho a la pensión no se extingue por el solo hecho de la muerte del deudor. No obstante, los herederos de éste podrán solicitar del Juez la reducción o supresión de aquélla, si el caudal hereditario no pudiera satisfacer las necesidades de la deuda o afectara a sus derechos en la legítima.",
+  "exp": "El derecho a la pensión se extingue por el cese de la causa que lo motivó; contraer matrimonio o vivir maritalmente es del acreedor, no del deudor.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "101",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1569,
+  "v": "v60",
+  "t": 10,
+  "pregunta": "Código Civil. El curador con facultades representativas estará obligado a hacer inventario del patrimonio de la persona en cuyo favor se ha establecido el apoyo, ¿dentro de qué plazo?:",
+  "opciones": [
+   "Dentro del plazo de treinta días, a contar desde que aquel fuere requerido para ello.",
+   "Dentro del plazo de treinta días, a contar desde aquel en que hubiese tomado posesión de su cargo.",
+   "Dentro del plazo de sesenta días, a contar desde que aquel fuere requerido para ello.",
+   "Dentro del plazo de sesenta días, a contar desde aquel en que hubiese tomado posesión de su cargo."
+  ],
+  "correcta": 3,
+  "lila": "Art. 285 · De las Personas",
+  "rojo": "El curador con facultades representativas estará obligado a hacer inventario del patrimonio de la persona en cuyo favor se ha establecido el apoyo dentro del plazo de sesenta días, a contar desde aquel en que hubiese tomado posesión de su cargo. El inventario se formará ante el letrado de la Administración de Justicia, con citación de las personas que estime conveniente. El letrado de la Administración de Justicia podrá prorrogar el plazo previsto en el párrafo primero si concurriere causa para ello. El dinero, alhajas, objetos preciosos y valores mobiliarios o documentos que, a juicio del letrado de la Administración de Justicia, no deban quedar en poder del curador serán depositados en un establecimiento destinado a este efecto. Los gastos que las anteriores medidas ocasionen correrán a cargo de los bienes de la persona en cuyo apoyo se haya establecido la curatela.",
+  "exp": "El curador con facultades representativas hace inventario en sesenta días desde que tome posesión de su cargo.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "285",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1570,
+  "v": "v60",
+  "t": 10,
+  "pregunta": "Código Civil. De la guarda de hecho de las personas con discapacidad. ¿Tiene el guardador derecho al reembolso de los gastos justificados y a la indemnización por los daños derivados de la guarda?:",
+  "opciones": [
+   "Sí, a cargo de los bienes de la persona a la que presta apoyo.",
+   "Sí, a cargo del Estado como protector subsidiario.",
+   "No, salvo que de su ejercicio se deriven perjuicios importantes para el mismo.",
+   "No, en ningún caso."
+  ],
+  "correcta": 0,
+  "lila": "Art. 266 · De las Personas",
+  "rojo": "El guardador tiene derecho al reembolso de los gastos justificados y a la indemnización por los daños derivados de la guarda, a cargo de los bienes de la persona a la que presta apoyo.",
+  "exp": "El guardador tiene derecho al reembolso de los gastos justificados y a la indemnización por daños, a cargo de los bienes de la persona a la que presta apoyo.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "266",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1571,
+  "v": "v60",
+  "t": 10,
+  "pregunta": "Código Civil. Respecto del matrimonio, señale la opción CORRECTA:",
+  "opciones": [
+   "El incumplimiento sin causa de la promesa cierta de matrimonio hecha por persona mayor de edad no produce la obligación de resarcir a la Otra parte de los gastos hechos y las obligaciones contraídas en consideración al matrimonio prometido.",
+   "No pueden contraer matrimonio los menores de edad.",
+   "Cualquier español podrá contraer matrimonio dentro o fuera de España en la forma regulada en el presen Código o en la forma religiosa legalmente prevista.",
+   "Cuando concurra causa grave suficientemente probada, el juez ante quien se celebre podrá autorizar el matrimonio secreto."
+  ],
+  "correcta": 2,
+  "lila": "Art. 49 · De las Personas",
+  "rojo": "Cualquier español podrá contraer matrimonio dentro o fuera de España: 1.º En la forma regulada en este Código. 2.º En la forma religiosa legalmente prevista. También podrá contraer matrimonio fuera de España con arreglo a la forma establecida por la ley del lugar de celebración.",
+  "exp": "Un español puede casarse dentro o fuera de España en la forma civil del Código o en la religiosa legalmente prevista.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "49",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1632,
+  "v": "v60",
+  "t": 10,
+  "pregunta": "Código Civil. Las Entidades Públicas asegurarán la conservación de la información de que dispongan relativa a los orígenes del menor, en particular la información respecto a la identidad de sus progenitores, así como la historia médica del mer y de su familia. ¿Durante qué plazo se conservará esa información?:",
+  "opciones": [
+   "Al menos 50 años con posterioridad al momento en que la adopción se haya hecho definitiva.",
+   "Al menos 60 años con posterioridad al momento en que la adopción se haya hecho definitiva.",
+   "Al menos 80 años con posterioridad al momento en que la adopción se haya hecho definitiva.",
+   "Al menos 70 años con posterioridad al momento en que la adopción se haya hecho definitiva."
+  ],
+  "correcta": 0,
+  "lila": "Art. 180 · De las Personas",
+  "rojo": "5. Las Entidades Públicas asegurarán la conservación de la información de que dispongan relativa a los orígenes del menor, en particular la información respecto a la identidad de sus progenitores, así como la historia médica del menor y de su familia, y se conservarán durante al menos cincuenta años con posterioridad al momento en que la adopción se haya hecho definitiva. La conservación se llevará a cabo a los solos efectos de que la persona adoptada pueda ejercitar el derecho al que se refiere el apartado siguiente.",
+  "exp": "La información sobre los orígenes del menor se conserva al menos cincuenta años desde que la adopción sea definitiva.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "180",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1733,
+  "v": "v61",
+  "t": 10,
+  "pregunta": "Código Civil. NO es fuente del ordenamiento jurídico español:",
+  "opciones": [
+   "La ley.",
+   "La jurisprudencia.",
+   "La costumbre.",
+   "Los principios generales del derecho."
+  ],
+  "correcta": 1,
+  "lila": "Art. 1 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "1. Las fuentes del ordenamiento jurídico español son la ley, la costumbre y los principios generales del derecho.",
+  "exp": "Son fuentes la ley, la costumbre y los principios generales del derecho; la jurisprudencia solo complementa el ordenamiento.",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "1",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1735,
+  "v": "v61",
+  "t": 10,
+  "pregunta": "Código Civil. La posesión y utilización continuada de la nacionalidad española durante_, con buena fe y basada en un titulo inscrito en el Registro Civil, es causa de consolidación de la nacionalidad:",
+  "opciones": [
+   "10 años, aunque se anule el título que la originó.",
+   "10 años, siempre que no se anule el título que la originó.",
+   "5 años, aunque se anule el título que la originó.",
+   "5 años, siempre que no se anule el título que la originó."
+  ],
+  "correcta": 0,
+  "lila": "Art. 18 · De las Personas",
+  "rojo": "La posesión y utilización continuada de la nacionalidad española durante diez años, con buena fe y basada en un título inscrito en el Registro Civil, es causa de consolidación de la nacionalidad, aunque se anule el título que la originó.",
+  "exp": "La posesión y utilización continuada de la nacionalidad durante diez años, con buena fe y título inscrito, consolida la nacionalidad aunque se anule el título.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "18",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1812,
+  "v": "v61",
+  "t": 10,
+  "pregunta": "Código Civil. Fuentes del derecho. Señale la opción CORRECTA:",
+  "opciones": [
+   "Las fuentes del ordenamiento jurídico español son la ley, la costumbre y la jurisprudencia.",
+   "Los principios generales del derecho se aplicarán en defecto de ley o costumbre, sin perjuicio de su carácter informador del ordenamiento jurídico.",
+   "Las normas jurídicas contenidas cn los tratados internacionales no serán de aplicación directa en España en tanto no hayan sido convalidadas por las Cortes Generales.",
+   "La jurisprudencia complementará el ordenamiento jurídico con la doctrina que, de modo reiterado, establezcan los Tribunales al interpretar y aplicar la ley."
+  ],
+  "correcta": 1,
+  "lila": "Art. 1 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "4. Los principios generales del derecho se aplicarán en defecto de ley o costumbre, sin perjuicio de su carácter informador del ordenamiento jurídico.",
+  "exp": "Los principios generales del derecho se aplican en defecto de ley o costumbre; las otras opciones cambian las fuentes, los tratados o el órgano que crea jurisprudencia.",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "1",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1814,
+  "v": "v61",
+  "t": 10,
+  "pregunta": "Código Civil. ¿Por qué se regirán las asociaciones civiles de interés particular a las que la ley conceda personalidad propia independiente de la de cada uno de los asociados?:",
+  "opciones": [
+   "Por sus estatutos.",
+   "Por las reglas de su institución.",
+   "Por las leyes que las hayan creado o reconocido.",
+   "Por las disposiciones relativas al contrato de sociedad."
+  ],
+  "correcta": 3,
+  "lila": "Art. 36 · De las Personas",
+  "rojo": "Las asociaciones a que se refiere el número 2.º del artículo anterior se regirán por las disposiciones relativas al contrato de sociedad, según la naturaleza de éste.",
+  "exp": "Las asociaciones de interés particular con personalidad propia se rigen por las disposiciones del contrato de sociedad.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "36",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10b.js",
+  "i": 1815,
+  "v": "v61",
+  "t": 10,
+  "pregunta": "Código Civil. De la adopción. Señale la opción CORRECTA:",
+  "opciones": [
+   "Para iniciar el expediente de adopción será necesaria la propuesta previa de la Entidad Pública a favor del adoptante o adoptantes que la autoridad judicial haya declarado idóneos para el ejercicio de la patria potestad.",
+   "Nadie podrá ser adoptado por más de una persona, salvo que la adopción se realice conjunta o sucesivamente por ambos cónyuges o por una pareja unida por análoga relación de afectividad a la conyugal.",
+   "Habrán de consentir la adopción, en presencia del Juez, el adoptante o adoptantes y el adoptando menor de edad.",
+   "La adopción es irrevocable. Si el adoptado fuere mayor de doce años, la extinción de la adopción requerirá su consentimiento expreso."
+  ],
+  "correcta": 1,
+  "lila": "Art. 175 · De las Personas",
+  "rojo": "4. Nadie podrá ser adoptado por más de una persona, salvo que la adopción se realice conjunta o sucesivamente por ambos cónyuges o por una pareja unida por análoga relación de afectividad a la conyugal. El matrimonio celebrado con posterioridad a la adopción permitirá al cónyuge la adopción de los hijos de su consorte. Esta previsión será también de aplicación a las parejas que se constituyan con posterioridad. En caso de muerte del adoptante, o cuando el adoptante sufra la exclusión prevista en el artículo 179, será posible una nueva adopción del adoptado.",
+  "exp": "Nadie puede ser adoptado por más de una persona, salvo adopción conjunta o sucesiva por ambos cónyuges o por una pareja equivalente.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "175",
+    "f": "cc.txt"
+   }
+  ]
+ }
+]

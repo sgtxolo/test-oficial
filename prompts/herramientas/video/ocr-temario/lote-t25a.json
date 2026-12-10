@@ -1,0 +1,277 @@
+[
+ {
+  "lote": "s25a.js",
+  "i": 73,
+  "v": "v50",
+  "t": 25,
+  "pregunta": "Real Decreto por el que se aprueba el Reglamento que regula las Juntas Locales de Seguridad. ¿Con qué periodicidad se reunirán en sesión ordinaria las Juntas Locales de Seguridad?:",
+  "opciones": [
+   "Al menos una vez al trimestre.",
+   "Al menos una vez al semestre.",
+   "Al menos una vez al año.",
+   "Al menos dos veces al año."
+  ],
+  "correcta": 1,
+  "lila": "Art. 9 · Real Decreto 1087/2010, por el que se aprueba el Reglamento que regula las Juntas Locales de Seguridad",
+  "rojo": "1. Las Juntas Locales de Seguridad se reunirán en sesión ordinaria al menos una vez al semestre.",
+  "exp": "Las Juntas Locales de Seguridad se reúnen en sesión ordinaria al menos una vez al semestre.",
+  "apartado": "Real Decreto 1087/2010, por el que se aprueba el Reglamento que regula las Juntas Locales de Seguridad",
+  "refs": [
+   {
+    "t": 25,
+    "art": "9",
+    "f": "oficial-sin-pag.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s25a.js",
+  "i": 346,
+  "v": "v54",
+  "t": 25,
+  "pregunta": "Ley Orgánica de Fuerzas y Cuerpos de Seguridad. ¿Cuál será el órgano competente para resolver las incidencias que pudieran Surgir en la colaboración entre los miembros de las Fuerzas y Cuerpos de Seguridad del Estado y de los Cuerpos de Policía de la Comunidad Autónoma?:",
+  "opciones": [
+   "La Junta de Seguridad.",
+   "La Junta de Política de Seguridad.",
+   "El Consejo de Política de Seguridad.",
+   "El Consejo de Seguridad."
+  ],
+  "correcta": 0,
+  "lila": "Art. 50 · Ley Orgánica 2/1986, de Fuerzas y Cuerpos de Seguridad",
+  "rojo": "2. La Junta de Seguridad será el órgano competente para resolver las incidencias que pudieran surgir en la colaboración entre los miembros de las Fuerzas y Cuerpos de Seguridad del Estado y de los Cuerpos de Policía de la Comunidad Autónoma a tal efecto, las Autoridades competentes de las Comunidades Autónomas y los Gobernadores civiles deberán informar periódicamente a dicha Junta acerca de las deficiencias que se observen en la coordinación, mutuo auxilio e información recíproca entre aquéllos, indicando las medidas oportunas para corregir los problemas suscitados.",
+  "exp": "La Junta de Seguridad resuelve las incidencias en la colaboración entre las Fuerzas y Cuerpos de Seguridad del Estado y los Cuerpos de Policía autonómicos.",
+  "apartado": "Ley Orgánica 2/1986, de Fuerzas y Cuerpos de Seguridad",
+  "refs": [
+   {
+    "t": 25,
+    "art": "50",
+    "f": "oficial-sin-pag.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s25a.js",
+  "i": 488,
+  "v": "v54",
+  "t": 25,
+  "pregunta": "Ley Orgánica de Fuerzas y Cuerpos de Seguridad. ¿Por quién se ejercerá el mantenimiento de la seguridad pública?:",
+  "opciones": [
+   "Por el Estado.",
+   "Por el Ministerio del Interior.",
+   "Por las distintas Administraciones Públicas.",
+   "Por las Juntas Locales de Seguridad."
+  ],
+  "correcta": 2,
+  "lila": "Art. 1 · Ley Orgánica 2/1986, de Fuerzas y Cuerpos de Seguridad",
+  "rojo": "4. El mantenimiento de la Seguridad Pública se ejercerá por las distintas Administraciones Públicas a través de las Fuerzas y Cuerpos de Seguridad.",
+  "exp": "El mantenimiento de la seguridad pública se ejerce por las distintas Administraciones Públicas a través de las Fuerzas y Cuerpos de Seguridad.",
+  "apartado": "Ley Orgánica 2/1986, de Fuerzas y Cuerpos de Seguridad",
+  "refs": [
+   {
+    "t": 25,
+    "art": "1",
+    "f": "oficial-sin-pag.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s25a.js",
+  "i": 490,
+  "v": "v54",
+  "t": 25,
+  "pregunta": "Estatuto de la Organización Internacional de Policía Criminal (INTERPOL). ¿Por cuántos miembros estará integrado con carácter general el Comité Ejecutivo de INTERPOL?:",
+  "opciones": [
+   "Por nueve miembros.",
+   "Por once miembros.",
+   "Por doce miembros.",
+   "Por trece miembros."
+  ],
+  "correcta": 3,
+  "lila": "Art. 15 · Estatuto de la Organización Internacional de Policía Criminal (INTERPOL)",
+  "rojo": "- El Comité Ejecutivo estará integrado por el Presidente de la Organización, tres Vicepresidentes, y nueve Vocales. Los trece miembros del Comité Ejecutivo deberán ser nacionales de países diferentes, teniendo presente la conveniencia de una distribución geográfica equitativa.",
+  "exp": "El Comité Ejecutivo lo forman el Presidente, tres Vicepresidentes y nueve Vocales: trece miembros.",
+  "apartado": "Estatuto de la Organización Internacional de Policía Criminal (INTERPOL)",
+  "refs": [
+   {
+    "t": 25,
+    "art": "15",
+    "f": "oficial-sin-pag.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s25a.js",
+  "i": 514,
+  "v": "v55",
+  "t": 25,
+  "pregunta": "Ley Orgánica de Fuerzas y Cuerpos de Seguridad. ¿Quién dispondrá lo concerniente al régimen de ascensos de la Guardia Civil?:",
+  "opciones": [
+   "El Gobierno.",
+   "El Ministerio del Interior.",
+   "Conjuntamente, los Ministros de Defensa y del Interior.",
+   "El Ministro de Defensa."
+  ],
+  "correcta": 3,
+  "lila": "Art. 14 · Ley Orgánica 2/1986, de Fuerzas y Cuerpos de Seguridad",
+  "rojo": "3. El Ministro de Defensa dispondrá lo concerniente al régimen de ascensos y situaciones del personal, así como a las misiones de carácter militar que se encomienden a la Guardia Civil, ejerciendo, respecto al voluntariado especial para la prestación del servicio militar en la misma las competencias que normativamente le correspondan.",
+  "exp": "El Ministro de Defensa dispone lo concerniente al régimen de ascensos de la Guardia Civil.",
+  "apartado": "Ley Orgánica 2/1986, de Fuerzas y Cuerpos de Seguridad",
+  "refs": [
+   {
+    "t": 25,
+    "art": "14",
+    "f": "oficial-sin-pag.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s25a.js",
+  "i": 833,
+  "v": "v56",
+  "t": 25,
+  "pregunta": "Ley Orgánica de Fuerzas y Cuerpos de Seguridad. Guardia Civil. ¿A quién la corresponde disponer todo lo concerniente a la formación?:",
+  "opciones": [
+   "Al Gobierno.",
+   "Al Ministro del Interior.",
+   "Conjuntamente, a los Ministros de Defensa y de Interior.",
+   "Al Ministro de Defensa."
+  ],
+  "correcta": 2,
+  "lila": "Art. 14 · Ley Orgánica 2/1986, de Fuerzas y Cuerpos de Seguridad",
+  "rojo": "2. Conjuntamente, los Ministros de Defensa e Interior dispondrán todo lo referente a la selección, formación, perfeccionamiento, armamento y despliegue territorial, y propondrán al Gobierno el nombramiento del titular de la Dirección General de la Guardia Civil, así como la normativa reguladora del voluntariado especial para la prestación del servicio militar en la misma.",
+  "exp": "Los Ministros de Defensa e Interior disponen conjuntamente lo concerniente a la formación, entre otras materias de la Guardia Civil.",
+  "apartado": "Ley Orgánica 2/1986, de Fuerzas y Cuerpos de Seguridad",
+  "refs": [
+   {
+    "t": 25,
+    "art": "14",
+    "f": "oficial-sin-pag.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s25a.js",
+  "i": 657,
+  "v": "v55",
+  "t": 25,
+  "pregunta": "Ley Orgánica de Fuerzas y Cuerpos de Seguridad. Cuando entre el Cuerpo Nacional de Policía y la Guardia Civil exista un conflicto de competencias, ya sea positivo o negativo, y sin perjuicio de lo dispuesto para la Policía Judicial, ¿quién se hará cargo del servicio hasta que se resuelva lo procedente?:",
+  "opciones": [
+   "El Cuerpo que tenga ese cometido como propio.",
+   "El Cuerpo que primero demandase la realización de las actuaciones.",
+   "El Cuerpo que haya realizado las primeras actuaciones.",
+   "El Cuerpo competente territorialmente."
+  ],
+  "correcta": 2,
+  "lila": "Art. 11 · Ley Orgánica 2/1986, de Fuerzas y Cuerpos de Seguridad",
+  "rojo": "5. En caso de conflicto de competencias, ya sea positivo o negativo, se hará cargo del servicio el Cuerpo que haya realizado las primeras actuaciones, hasta que se resuelva lo procedente por el Gobernador civil o las instancias superiores del Ministerio del Interior, sin perjuicio de lo dispuesto para la Policía Judicial.",
+  "exp": "En caso de conflicto de competencias se hace cargo del servicio el Cuerpo que haya realizado las primeras actuaciones.",
+  "apartado": "Ley Orgánica 2/1986, de Fuerzas y Cuerpos de Seguridad",
+  "refs": [
+   {
+    "t": 25,
+    "art": "11",
+    "f": "oficial-sin-pag.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s25a.js",
+  "i": 659,
+  "v": "v55",
+  "t": 25,
+  "pregunta": "Real Decreto por el que se aprueba el Reglamento que regula las Juntas Locales de Seguridad. ¿Qué órgano tendrá la función de asegurar la coordinación y la ejecución operativa de las acciones conjuntas previstas en los Planes de Seguridad o los programas operativos adoptados o acordados por la Junta Local de Seguridad?:",
+  "opciones": [
+   "La Junta de Seguridad de Distrito.",
+   "La Comisión de Coordinación Policial.",
+   "La Junta Local de Seguridad.",
+   "El Consejo Local de Seguridad."
+  ],
+  "correcta": 1,
+  "lila": "Art. 14 · Real Decreto 1087/2010, por el que se aprueba el Reglamento que regula las Juntas Locales de Seguridad",
+  "rojo": "2. La Comisión de Coordinación Policial tendrá la función de asegurar la coordinación y la ejecución operativa de las acciones conjuntas previstas en los Planes de Seguridad o en los programas operativos adoptados o acordados por la Junta Local de Seguridad, a quien corresponde supervisar su desarrollo y evaluar sus resultados.",
+  "exp": "La Comisión de Coordinación Policial asegura la coordinación y ejecución de lo acordado en la Junta Local de Seguridad.",
+  "apartado": "Real Decreto 1087/2010, por el que se aprueba el Reglamento que regula las Juntas Locales de Seguridad",
+  "refs": [
+   {
+    "t": 25,
+    "art": "14",
+    "f": "oficial-sin-pag.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s25a.js",
+  "i": 680,
+  "v": "v56",
+  "t": 25,
+  "pregunta": "Reglamento relativo a la Agencia de la Unión Europea para la Cooperación Policial (Europol). ¿Quién se encargará de la gestión de Europol?:",
+  "opciones": [
+   "La Comisión Europea.",
+   "El Presidente del Consejo de Administración.",
+   "El Director Ejecutivo.",
+   "El Pleno del Consejo de Administración."
+  ],
+  "correcta": 2,
+  "lila": "Art. 16 · Reglamento (UE) 2016/794, relativo a la Agencia de la Unión Europea para la Cooperación Policial (EUROPOL)",
+  "rojo": "1. El director ejecutivo se encargará de la gestión de Europol. Deberá rendir cuentas ante el Consejo de Administración.",
+  "exp": "El director ejecutivo se encarga de la gestión de Europol.",
+  "apartado": "Reglamento (UE) 2016/794, relativo a la Agencia de la Unión Europea para la Cooperación Policial (EUROPOL)",
+  "refs": [
+   {
+    "t": 25,
+    "art": "16",
+    "f": "oficial-sin-pag.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s25a.js",
+  "i": 832,
+  "v": "v56",
+  "t": 25,
+  "pregunta": "Ley Orgánica de Fuerzas y Cuerpos de Seguridad. Disposiciones estatutarias comunes. Señale la opción CORRECTA:",
+  "opciones": [
+   "Los puestos de servicio en las respectivas categorías se proveerán conforme a los principios de mérito, capacidad y antigüedad, a tenor de lo dispuesto en la Ley objeto de la pregunta.",
+   "La pertenencia a las fuerzas y Cuerpos de Seguridad es causa de incompatibilidad para el desempeño de cualquier otra actividad pública o privada.",
+   "Los miembros de las Fuerzas y Cuerpos de Seguridad no podrán ejercer en ningún caso el derecho de huelga, ni acciones sustitutivas del mismo o concertadas.",
+   "El régimen disciplinario, sin perjuicio de la observancia de las debidas garantías, estará inspirado en unos principios acordes con la misión fundamental que la Constitución les atribuye y con la estructura y organización jerarquizada y disciplinad(propias de los mismos."
+  ],
+  "correcta": 3,
+  "lila": "Art. 6 · Ley Orgánica 2/1986, de Fuerzas y Cuerpos de Seguridad",
+  "rojo": "9. El régimen disciplinario, sin perjuicio de la observancia de las debidas garantías, estará inspirado en unos principios acordes con la misión fundamental que la Constitución les atribuye y con la estructura y organización jerarquizada y disciplinada propias de los mismos.",
+  "exp": "El régimen disciplinario se inspira en principios acordes con la misión constitucional de los Cuerpos y su estructura jerarquizada y disciplinada; las otras opciones alteran la provisión de puestos, las incompatibilidades o el derecho de huelga.",
+  "apartado": "Ley Orgánica 2/1986, de Fuerzas y Cuerpos de Seguridad",
+  "refs": [
+   {
+    "t": 25,
+    "art": "6",
+    "f": "oficial-sin-pag.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s25a.js",
+  "i": 320,
+  "v": "v54",
+  "t": 25,
+  "pregunta": "Estatuto de la Organización Internacional de Policía Criminal (INTERPOL). ¿Dónde se halla la sede de INTERPOL?:",
+  "opciones": [
+   "En Francia.",
+   "En los Estados Unidos de Américo.",
+   "En Holanda.",
+   "En Bélgica."
+  ],
+  "correcta": 0,
+  "lila": "Art. 1 · Estatuto de la Organización Internacional de Policía Criminal (INTERPOL)",
+  "rojo": "- La Organización denominada \"COMISION INTERNACIONAL DE POLICIA CRIMINAL\", se titulará en adelante \"ORGANIZACION INTERNACIONAL DE POLICIA CRIMINAL (INTERPOL)\". Su sede se halla en Francia.",
+  "exp": "La sede de INTERPOL está en Francia.",
+  "apartado": "Estatuto de la Organización Internacional de Policía Criminal (INTERPOL)",
+  "refs": [
+   {
+    "t": 25,
+    "art": "1",
+    "f": "oficial-sin-pag.txt"
+   }
+  ]
+ }
+]

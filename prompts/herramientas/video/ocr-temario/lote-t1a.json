@@ -1,0 +1,477 @@
+[
+ {
+  "lote": "s1a.js",
+  "i": 8,
+  "v": "v50",
+  "t": 1,
+  "pregunta": "Ley Orgánica de Cooperación con la Corte Penal Internacional. ¿A quién le corresponde la presentación de la denuncia de una situación ante el Fiscal de la Corte?:",
+  "opciones": [
+   "Exclusivamente al Ministerio de Justicia, mediante Acuerdo del Ministro de Asuntos Exteriores, a propuesta del Ministerio del Interior.",
+   "Exclusivamente al Ministerio de Justicia, mediante Acuerdo del Ministro de Asuntos Exteriores, a propuesta conjunta del Ministerio del Interior y del de Defensa.",
+   "Exclusivamente al Gobierno, mediante Acuerdo del Consejo de Ministros, a propuesta conjunta del Ministro de Asuntos Exteriores y del Ministro de Justicia.",
+   "Exclusivamente al Gobierno, mediante Acuerdo del Consejo de Ministros, a propuesta del Ministerio de Justicia."
+  ],
+  "correcta": 2,
+  "lila": "Art. 7 · Ley Orgánica 18/2003, de 10 de diciembre, de Cooperación con la Corte Penal Internacional",
+  "rojo": "1. Corresponde exclusivamente al Gobierno, mediante Acuerdo del Consejo de Ministros, a propuesta conjunta del Ministro de Asuntos Exteriores y del Ministro de Justicia, decidir la presentación de la denuncia de una situación ante el Fiscal de la Corte, de conformidad con lo prevenido en los artículos 13, párrafo a), y 14 del Estatuto, y en su caso, para instar de la Sala de Cuestiones Preliminares que el Fiscal reconsidere su decisión de no iniciar actuaciones, conforme al artículo 53.3.a) del Estatuto.",
+  "exp": "La denuncia ante el Fiscal de la Corte la decide exclusivamente el Gobierno, mediante Acuerdo del Consejo de Ministros, a propuesta conjunta de los Ministros de Asuntos Exteriores y de Justicia.",
+  "apartado": "Ley Orgánica 18/2003, de 10 de diciembre, de Cooperación con la Corte Penal Internacional",
+  "refs": [
+   {
+    "t": 1,
+    "art": "7",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1a.js",
+  "i": 10,
+  "v": "v50",
+  "t": 1,
+  "pregunta": "Convenio para la Protección de los Derechos Humanos y de las Libertades Fundamentales y sus protocolos. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Los jueces deberán gozar de la más alta consideración moral y reunir las condiciones requeridas para el ejercicio de altas funciones judiciales o ser jurisconsultos de reconocida competencia.",
+   "Durante su mandato, los jueces no podrán ejercer ninguna actividad que sea incompatible con las exigencias de independencia, imparcialidad o disponibilidad necesaria para una actividad ejercida a tiempo completo: cualquier cuestión que se suscite en torno a la aplicación de este párrafo será dirimida por el Tribunal.",
+   "Los Jueces serán elegidos por la Asamblea Parlamentaria a título de cada Alta Parte Contratante, por mayoría de votos emitidos, de una lista de tres candidatos presentada por esa Alta Parte Contratante.",
+   "Los jueces son elegidos por un período de seis años, pudiendo ser reelegidos por una vez más."
+  ],
+  "correcta": 3,
+  "lila": "Art. 23 · Convenio Europeo de Derechos Humanos",
+  "rojo": "1. Los jueces serán elegidos por un periodo de nueve años. No serán reelegibles.",
+  "exp": "Los jueces del Tribunal son elegidos por nueve años y no son reelegibles; las otras tres opciones reproducen el Convenio.",
+  "apartado": "Convenio Europeo de Derechos Humanos",
+  "refs": [
+   {
+    "t": 1,
+    "art": "23",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1a.js",
+  "i": 164,
+  "v": "v52",
+  "t": 1,
+  "pregunta": "Estatuto de Roma de la Corte Penal Internacional. ¿Quiénes podrán proponer enmiendas a los Elementos de los crímenes?:",
+  "opciones": [
+   "Exclusivamente el Estado Parte interesado.",
+   "Los magistrados, por unanimidad.",
+   "El fiscal.",
+   "Las personas interesadas."
+  ],
+  "correcta": 2,
+  "lila": "Art. 9 · Estatuto de Roma de la Corte Penal Internacional",
+  "rojo": "2. Podrán proponer enmiendas a los Elementos de los crímenes: a) Cualquier Estado Parte; b) Los magistrados, por mayoría absoluta; c) El fiscal.",
+  "exp": "Pueden proponer enmiendas a los Elementos de los crímenes los Estados Partes, los magistrados por mayoría absoluta y el Fiscal.",
+  "apartado": "Estatuto de Roma de la Corte Penal Internacional",
+  "refs": [
+   {
+    "t": 1,
+    "art": "9",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1a.js",
+  "i": 250,
+  "v": "v53",
+  "t": 1,
+  "pregunta": "Estatuto del Consejo de Europa. Respecto al Comité de Ministros, señale la opción INCORRECTA:",
+  "opciones": [
+   "Salvo acuerdo en contrario del Comité de Ministros, sus reuniones se celebrarán a puerta abierta y en la sede del Consejo.",
+   "El Comité de Ministros resolverá en cuanto a la información que haya de publicarse acerca de las deliberaciones a puerta cerrada y sus conclusiones.",
+   "El Comité de Ministros se reunirá obligatoriamente antes de la apertura de las reuniones de la Asamblea Consultiva.",
+   "El Comité de Ministros se reunirá al comienzo de las reuniones de la Asamblea Consultiva, cuantos veces lo estime conveniente."
+  ],
+  "correcta": 0,
+  "lila": "Art. 21 · Estatuto del Consejo de Europa",
+  "rojo": "ARTÍCULO 21 a) Salvo acuerdo en contrario del Comité de Ministros, sus reuniones se celebrarán: i) Apuerta cerrada4; ii) En la sede del Consejo. b) El Comité resolverá en cuanto a la información que haya de publicarse acerca de las deliberaciones a puerta cerrada y sus conclusiones. c) E l Comité se reunirá obligatoriamente antes de la apertura de las reuniones de la Asamblea Consultiva y al comienzo de estas reuniones; se reunirá, además, cuantas veces lo estime conveniente.",
+  "exp": "Las reuniones del Comité de Ministros se celebran a puerta cerrada y en la sede del Consejo, no a puerta abierta.",
+  "apartado": "Estatuto del Consejo de Europa",
+  "refs": [
+   {
+    "t": 1,
+    "art": "21",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1a.js",
+  "i": 251,
+  "v": "v53",
+  "t": 1,
+  "pregunta": "Ley Orgánica de Cooperación con la Corte Penal Internacional. Concluida la vista, ¿en qué plazo resolverá el Juzgado Central de Instrucción, mediante auto, sobre la petición de entrega?:",
+  "opciones": [
+   "En el plazo de veinticuatro horas.",
+   "En el plazo de dos días.",
+   "En el plazo de tres días.",
+   "En el plazo de cinco días."
+  ],
+  "correcta": 2,
+  "lila": "Art. 15 · Ley Orgánica 18/2003, de 10 de diciembre, de Cooperación con la Corte Penal Internacional",
+  "rojo": "3. Concluida la vista, el Juzgado Central de Instrucción resolverá sobre la petición de entrega, por medio de auto, en el plazo de tres días.",
+  "exp": "Concluida la vista, el Juzgado Central de Instrucción resuelve mediante auto en el plazo de tres días.",
+  "apartado": "Ley Orgánica 18/2003, de 10 de diciembre, de Cooperación con la Corte Penal Internacional",
+  "refs": [
+   {
+    "t": 1,
+    "art": "15",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1a.js",
+  "i": 252,
+  "v": "v54",
+  "t": 1,
+  "pregunta": "Carta de los Derechos Fundamentales de la Unión Europea. Señale la opción CORRECTA:",
+  "opciones": [
+   "Todo ciudadano de la Unión tiene derecho de sufragio activo y pasivo en las elecciones municipales o nacionales del Estado miembro en que resida, en las mismas condiciones que los nacionales de dicho Estado.",
+   "Todo ciudadano de la Unión tiene derecho a acceder a los documentos de las instituciones, órganos y organismos de la Unión, cualquiera que sea su soporte.",
+   "Todo ciudadano de la Unión tiene derecho a someter al Parlamento Europeo los casos de mala administración en la actuación de las instituciones, órganos u organismos de la Unión, incluido el Tribunal de Justicia de la Unión Europea en el ejercic de sus funciones jurisdiccionales.",
+   "Todo ciudadano de la Unión tiene el derecho de petición ante el Defensor del Pueblo."
+  ],
+  "correcta": 1,
+  "lila": "Art. 42 · Carta de los Derechos Fundamentales de la Unión Europea",
+  "rojo": "Todo ciudadano de la Unión y toda persona física o jurídica que resida o tenga su domicilio social en un Estado miembro tiene derecho a acceder a los documentos de las instituciones, órganos y organismos de la Unión, cualquiera que sea su soporte.",
+  "exp": "El ciudadano de la Unión puede acceder a los documentos de las instituciones, órganos y organismos, sea cual sea su soporte. Las otras opciones cambian el tipo de elecciones, el órgano ante el que se acude o el derecho.",
+  "apartado": "Carta de los Derechos Fundamentales de la Unión Europea",
+  "refs": [
+   {
+    "t": 1,
+    "art": "42",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1a.js",
+  "i": 416,
+  "v": "v54",
+  "t": 1,
+  "pregunta": "Carta de los Derechos Fundamentales de la Unión Europea. ¿Sobre qué valores indivisibles y universales está fundada la Unión?:",
+  "opciones": [
+   "Los de la dignidad humana, la justicia, la igualdad y la democracia.",
+   "Los de la dignidad humana, la libertad, la igualdad y la solidaridad.",
+   "Los de no discriminación, el Estado de derecho, la igualdad y la solidaridad.",
+   "Los de legalidad, la justicia, la igualdad y la solidaridad."
+  ],
+  "correcta": 1,
+  "lila": "Carta de los Derechos Fundamentales de la Unión Europea",
+  "rojo": "Los pueblos de Europa, al crear entre sí una unión cada vez más estrecha, han decidido compartir un porvenir pacífico basado en valores comunes. Consciente de su patrimonio espiritual y moral, la Unión está fundada sobre los valores indivisibles y universales de la dignidad humana, la libertad, la igualdad y la solidaridad, y se basa en los principios de la democracia y el Estado de Derecho. Al instituir la ciudadanía de la Unión y crear un espacio de libertad, seguridad y justicia, sitúa a la persona en el centro de su actuación. La Unión contribuye a defender y fomentar estos valores comunes dentro del respeto de la diversidad de culturas y tradiciones de los pueblos de Europa, así como de la identidad nacional de los Estados miembros y de la organización de sus poderes públicos a escala nacional, regional y local; trata de fomentar un desarrollo equilibrado y sostenible y garantiza la libre circulación de personas, servicios, mercancías y capitales, así como la libertad de establecimiento. Para ello es necesario, dándoles mayor proyección mediante una Carta, reforzar la protección de los derechos fundamentales a tenor de la evolución de la sociedad, del progreso social y de los avances científicos y tecnológicos. La presente Carta reafirma, dentro del respeto de las competencias y misiones de la Unión, así como del principio de subsidiariedad, los derechos que emanan, en particular, de las tradiciones constitucionales y las obligaciones internacionales comunes a los Estados miembros, del Convenio Europeo para la Protección de los Derechos Humanos y de las Libertades Fundamentales, las Cartas Sociales adoptadas por la Unión y por el Consejo de Europa, así como de la jurisprudencia del Tribunal de Justicia de la Unión Europea y del Tribunal Europeo de Derechos Humanos. En este contexto, los órganos jurisdiccionales de la Unión y de los Estados miembros interpretarán la Carta atendiendo debidamente a las explicaciones elaboradas bajo la autoridad del Praesidium de la Conv ención que redactó la Carta y actualizadas bajo la responsabilidad del Praesidium de la Convención Europea. El disfrute de tales derechos conlleva responsabilidades y deberes tanto respecto de los demás como de la comunidad humana y de las generaciones futuras. En consecuencia, la Unión reconoce los derechos, libertades y principios enunciados a continuación.",
+  "exp": "La Unión se funda en los valores indivisibles y universales de la dignidad humana, la libertad, la igualdad y la solidaridad.",
+  "apartado": "Carta de los Derechos Fundamentales de la Unión Europea",
+  "refs": [
+   {
+    "t": 1,
+    "art": null,
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1a.js",
+  "i": 417,
+  "v": "v54",
+  "t": 1,
+  "pregunta": "Ley Orgánica de Cooperación con la Corte Penal Internacional. Cuando fuere detenida una persona, en cumplimiento de una orden de la Corte de detención provisional o de detención y entrega, la autoridad que practicare la detención lo comunicará inmediatamente al Ministerio de Justicia y al Juez Central de Instrucción de la Audiencia Nacional, debiendo ser puesta dicha persona a disposición del Juez Central de Instrucción sin demora y, en todo caso, ¿dentro de qué plazo?:",
+  "opciones": [
+   "Dentro del plazo de veinticuatro horas siguientes a la detención.",
+   "Dentro del plazo de cuarenta y ocho horas siguientes a la detención.",
+   "Dentro del plazo de setenta y dos horas siguientes a la detención.",
+   "Dentro del plazo de noventa y seis horas siguientes a la detención."
+  ],
+  "correcta": 2,
+  "lila": "Art. 11 · Ley Orgánica 18/2003, de 10 de diciembre, de Cooperación con la Corte Penal Internacional",
+  "rojo": "1. Cuando fuere detenida una persona, en cumplimiento de una orden de la Corte de detención provisional o de detención y entrega, la autoridad que practicare la detención lo comunicará inmediatamente al Ministerio de Justicia y al Juez Central de Instrucción de la Audiencia Nacional, debiendo ser puesta dicha persona a disposición del Juez Central de Instrucción sin demora y, en todo caso, dentro del plazo de setenta y dos horas siguientes a la detención.",
+  "exp": "La persona detenida debe ponerse a disposición del Juez Central de Instrucción sin demora y, en todo caso, en setenta y dos horas.",
+  "apartado": "Ley Orgánica 18/2003, de 10 de diciembre, de Cooperación con la Corte Penal Internacional",
+  "refs": [
+   {
+    "t": 1,
+    "art": "11",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1a.js",
+  "i": 418,
+  "v": "v54",
+  "t": 1,
+  "pregunta": "Carta de los Derechos Fundamentales de la Unión Europea. Respecto a los derechos del niño, señale la opción INCORRECTA:",
+  "opciones": [
+   "En todos los actos relativos a los niños llevados a cabo por autoridades públicas, el interés superior del acto constituirá una consideración primordial.",
+   "Los niños tienen derecho a la protección y a los cuidados necesarios para su bienestar.",
+   "Los niños podrán expresar su opinión libremente. Ésta será tenido en cuenta para los asuntos que les afecten, en función de su edad y madurez.",
+   "Todo niño tiene derecho a mantener de forma periódica relaciones personales y contactos directos con su padre y con su madre, salvo si ello es contrario a sus intereses."
+  ],
+  "correcta": 0,
+  "lila": "Art. 24 · Carta de los Derechos Fundamentales de la Unión Europea",
+  "rojo": "2. E n todos los actos relativos a los niños llevados a cabo por autoridades públicas o instituciones privadas, el interés superior del niño constituirá una consideración primordial.",
+  "exp": "El texto habla del interés superior del niño, no «del acto». Las demás opciones reproducen el artículo.",
+  "apartado": "Carta de los Derechos Fundamentales de la Unión Europea",
+  "refs": [
+   {
+    "t": 1,
+    "art": "24",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1a.js",
+  "i": 419,
+  "v": "v54",
+  "t": 1,
+  "pregunta": "Estatuto del Consejo de Europa. Los órganos del Consejo de Europa son el Comité de Ministros y la Asamblea Consultiva. Respecto a la citada Asamblea Consultiva, señale la opción INCORRECTA:",
+  "opciones": [
+   "La duración de las reuniones ordinarias no excederá de un mes, a no ser que la Asamblea y el Comité de Ministros resuelvan en contrario de común acuerdo.",
+   "Las sesiones ordinarias de la Asamblea Consultiva se celebrarán en la sede del Consejo, salvo decisión en contrario adoptada de común acuerdo por la Asamblea y el Comité de Ministros.",
+   "Las deliberaciones de la Asamblea Consultiva serán privadas, salvo que el Presidente de la Asamblea determine lo contrario.",
+   "La Asamblea Consultiva podrá convocarse para una sesión extraordinaria por iniciativa del Comité de Ministros o del Presidente de la Asamblea, previo acuerdo entre ellos, que se extenderá asimismo o la fecha y lugar de la sesión."
+  ],
+  "correcta": 2,
+  "lila": "Art. 35 · Estatuto del Consejo de Europa",
+  "rojo": "Las deliberaciones de la Asamblea Consultiva serán públicas, a menos que ella misma acuerde lo contrario.8",
+  "exp": "Las deliberaciones de la Asamblea Consultiva son públicas, a menos que ella misma acuerde lo contrario; no «privadas».",
+  "apartado": "Estatuto del Consejo de Europa",
+  "refs": [
+   {
+    "t": 1,
+    "art": "35",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1a.js",
+  "i": 420,
+  "v": "v54",
+  "t": 1,
+  "pregunta": "Convenio para la Protección de los Derechos Humanos y de las Libertades Fundamentales. Tribunal Europeo de Derecho Humanos. Señale la opción CORRECTA:",
+  "opciones": [
+   "Para el examen de los asuntos que se le sometan, el Tribunal actuará en Secciones compuestas por tres jueces.",
+   "Para el examen de los asuntos que se le sometan, el Tribunal actuará en Comités compuestos por cinco jueces.",
+   "Para el examen de los asuntos que se le sometan, el Tribunal actuará en Salas compuestas por siete jueces.",
+   "Para el examen de los asuntos que se le sometan, el Tribunal actuará en una Gran Sala compuesta por diecinueve jueces."
+  ],
+  "correcta": 2,
+  "lila": "Art. 26 · Convenio Europeo de Derechos Humanos",
+  "rojo": "1. Para el examen de los asuntos que se le sometan, el Tribunal actuará en formación de: • juez único, • en Comités compuestos por tres jueces, • en Salas de siete jueces y • en una Gran Sala de diecisiete jueces.",
+  "exp": "El Tribunal actúa en juez único, Comités de tres jueces, Salas de siete jueces y Gran Sala de diecisiete.",
+  "apartado": "Convenio Europeo de Derechos Humanos",
+  "refs": [
+   {
+    "t": 1,
+    "art": "26",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1a.js",
+  "i": 585,
+  "v": "v55",
+  "t": 1,
+  "pregunta": "Convenio para la Protección de los Derechos Humanos y de las Libertades Fundamentales. Tribunal Europeo de Derechos Humanos. Remisión ante la Gran Sala. ¿Quién aceptará la demanda si el asunto plantea una cuestión grave relativa a la interpretación o a la aplicación del Convenio o de sus Protocolos o una cuestión grave de carácter general?:",
+  "opciones": [
+   "Un colegio de tres Jueces de la Gran Sala.",
+   "Un colegio de cinco Jueces de la Gran Sala.",
+   "Un colegio de siete Jueces de la Gran Sala.",
+   "El Pleno de la Gran Sala."
+  ],
+  "correcta": 1,
+  "lila": "Art. 43 · Convenio Europeo de Derechos Humanos",
+  "rojo": "2. Un colegio de cinco Jueces de la Gran Sala aceptará la demanda si el asunto plantea una cuestión grave relativa a la interpretación o a la aplicación del Convenio o de sus Protocolos o una cuestión grave de carácter general.",
+  "exp": "Un colegio de cinco jueces de la Gran Sala acepta la demanda si plantea una cuestión grave de interpretación, aplicación o de carácter general.",
+  "apartado": "Convenio Europeo de Derechos Humanos",
+  "refs": [
+   {
+    "t": 1,
+    "art": "43",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1a.js",
+  "i": 582,
+  "v": "v55",
+  "t": 1,
+  "pregunta": "Convenio para la Protección de los Derechos Humanos y de las Libertades Fundamentales. ¿Quién velará por la ejecución de las sentencias definitivas del Tribunal Europeo de Derechos Humanos?:",
+  "opciones": [
+   "La Asamblea Parlamentaria.",
+   "La Gran Sala del Tribunal Europeo de Derechos Humanos.",
+   "El Comité de Ministros.",
+   "El Presidente del Tribunal Europeo de Derechos Humanos."
+  ],
+  "correcta": 2,
+  "lila": "Art. 46 · Convenio Europeo de Derechos Humanos",
+  "rojo": "2. La sentencia definitiva del Tribunal será transmitida al Comité de Ministros, que velará por su ejecución.",
+  "exp": "El Comité de Ministros vela por la ejecución de las sentencias definitivas del Tribunal.",
+  "apartado": "Convenio Europeo de Derechos Humanos",
+  "refs": [
+   {
+    "t": 1,
+    "art": "46",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1a.js",
+  "i": 584,
+  "v": "v55",
+  "t": 1,
+  "pregunta": "Ley Orgánica de Cooperación con la Corte Penal Internacional. Cuando hubieren de comparecer ante la Corte Penal Internacional agentes o funcionarios españoles en calidad de perito o testigo, ¿quién solicitará de la Corte su protección?:",
+  "opciones": [
+   "El Ministerio de Asuntos Exteriores.",
+   "El Gobierno.",
+   "El Ministerio de Justicia.",
+   "El Ministerio del Interior."
+  ],
+  "correcta": 2,
+  "lila": "Art. 21 · Ley Orgánica 18/2003, de 10 de diciembre, de Cooperación con la Corte Penal Internacional",
+  "rojo": "4. Cuando hubieren de comparecer ante la Corte agentes o funcionarios españoles en calidad de perito o testigo, el Ministerio de Justicia, en coordinación, en su caso, con otros Ministerios o Administraciones de que dependan, solicitará de la Corte su protección.",
+  "exp": "Cuando agentes o funcionarios españoles comparecen como peritos o testigos, el Ministerio de Justicia solicita la protección de la Corte.",
+  "apartado": "Ley Orgánica 18/2003, de 10 de diciembre, de Cooperación con la Corte Penal Internacional",
+  "refs": [
+   {
+    "t": 1,
+    "art": "21",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1a.js",
+  "i": 755,
+  "v": "v56",
+  "t": 1,
+  "pregunta": "Convenio para la Protección de los Derechos Humanos y de las Libertades Fundamentales. ¿A requerimiento de quién, toda Alta Parte Contratante suministrará las explicaciones pertinentes sobre la manera en que su derecho interno asegura la aplicación efectiva de cualesquiera disposiciones del presente Convenio?:",
+  "opciones": [
+   "A requerimiento del Secretario General de Naciones Unidas.",
+   "A requerimiento del Presidente del Consejo Ejecutivo del Consejo de Europa.",
+   "A requerimiento del Secretario General del Consejo de Europa.",
+   "A requerimiento de la mayoría de las Altas Partes Contratantes."
+  ],
+  "correcta": 2,
+  "lila": "Art. 52 · Convenio Europeo de Derechos Humanos",
+  "rojo": "Arequerimiento del Secretario general del Consejo de Europa, toda Alta Parte Contratante suministrará las explicaciones pertinentes sobre la manera en que su derecho interno asegura la aplicación efectiva de cualesquiera disposiciones de este Convenio.",
+  "exp": "Las explicaciones se dan a requerimiento del Secretario General del Consejo de Europa.",
+  "apartado": "Convenio Europeo de Derechos Humanos",
+  "refs": [
+   {
+    "t": 1,
+    "art": "52",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1a.js",
+  "i": 756,
+  "v": "v56",
+  "t": 1,
+  "pregunta": "Estatuto del Consejo de Europa. Cualquier miembro del Consejo de Europa podrá retirarse del mismo notificando su decisión al Secretario General. ¿Cuándo surtirá efecto la notificación si la misma tuvo lugar en los últimos tres meses del año?:",
+  "opciones": [
+   "Al finalizar el año financiero en curso.",
+   "Al comenzar el año financiero siguiente.",
+   "Al finalizar el año financiero siguiente.",
+   "Al comenzar el año financiero en curso."
+  ],
+  "correcta": 2,
+  "lila": "Art. 7 · Estatuto del Consejo de Europa",
+  "rojo": "Cualquier Miembro del Consejo de Europa podrá retirarse del mismo notificando su decisión al Secretario General. La notificación surtirá efecto al concluir el año financiero en curso, si tuvo lugar en los primeros nueve meses de este año, y al finalizar el año financiero siguiente, si se realizó en los tres últimos meses.",
+  "exp": "Si la notificación se hace en los últimos tres meses del año, el retiro surte efecto al concluir el año financiero siguiente.",
+  "apartado": "Estatuto del Consejo de Europa",
+  "refs": [
+   {
+    "t": 1,
+    "art": "7",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1a.js",
+  "i": 757,
+  "v": "v56",
+  "t": 1,
+  "pregunta": "Carta de los Derechos Fundamentales de la Unión Europea. Todo ciudadano de la Unión tiene derecho a circular y residir libremente en el territorio de los Estados miembros. ¿A qué título de la presente ley pertenece el derecho anteriormente citado?:",
+  "opciones": [
+   "Título II. Libertades.",
+   "Título III. Igualdad.",
+   "Título IV. Solidaridad.",
+   "Título V. Ciudadanía."
+  ],
+  "correcta": 3,
+  "lila": "Art. 45 · Carta de los Derechos Fundamentales de la Unión Europea",
+  "rojo": "1. Todo ciudadano de la Unión tiene derecho a circular y residir libremente en el territorio de los Estados miembros.",
+  "exp": "La libertad de circulación y residencia es el artículo 45, dentro del Título V «Ciudadanía».",
+  "apartado": "Carta de los Derechos Fundamentales de la Unión Europea",
+  "refs": [
+   {
+    "t": 1,
+    "art": "45",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1a.js",
+  "i": 758,
+  "v": "v56",
+  "t": 1,
+  "pregunta": "Ley Orgánica de Cooperación con la Corte Penal Internacional. En el momento posterior al inicio del juicio en la Corte Penal Internacional. ¿por qué único motivo podrá fundarse la impugnación de la competencia de la Corte?:",
+  "opciones": [
+   "Por haberse producido ya cosa juzgada en España.",
+   "Por no haberse producido ya cosa juzgada en España.",
+   "Por haberse seguido ya proceso judicial en España.",
+   "Por no haberse seguido ya proceso judicial en España."
+  ],
+  "correcta": 0,
+  "lila": "Art. 9 · Ley Orgánica 18/2003, de 10 de diciembre, de Cooperación con la Corte Penal Internacional",
+  "rojo": "2. Tal impugnación se formalizará a la mayor brevedad posible, antes del inicio del juicio en la Corte y, excepcionalmente, en el momento de su iniciación o en un momento posterior, fundándose en este último caso en el solo motivo de haberse producido ya cosa juzgada en España.",
+  "exp": "Tras el inicio del juicio, la impugnación de la competencia solo puede fundarse en haberse producido ya cosa juzgada en España.",
+  "apartado": "Ley Orgánica 18/2003, de 10 de diciembre, de Cooperación con la Corte Penal Internacional",
+  "refs": [
+   {
+    "t": 1,
+    "art": "9",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1a.js",
+  "i": 759,
+  "v": "v56",
+  "t": 1,
+  "pregunta": "Carta de los Derechos Fundamentales de la Unión Europea. Preámbulo. ¿En qué principio se basa la Unión?:",
+  "opciones": [
+   "Igualdad.",
+   "Solidaridad.",
+   "Democracia.",
+   "Libertad."
+  ],
+  "correcta": 2,
+  "lila": "Carta de los Derechos Fundamentales de la Unión Europea",
+  "rojo": "Los pueblos de Europa, al crear entre sí una unión cada vez más estrecha, han decidido compartir un porvenir pacífico basado en valores comunes. Consciente de su patrimonio espiritual y moral, la Unión está fundada sobre los valores indivisibles y universales de la dignidad humana, la libertad, la igualdad y la solidaridad, y se basa en los principios de la democracia y el Estado de Derecho. Al instituir la ciudadanía de la Unión y crear un espacio de libertad, seguridad y justicia, sitúa a la persona en el centro de su actuación. La Unión contribuye a defender y fomentar estos valores comunes dentro del respeto de la diversidad de culturas y tradiciones de los pueblos de Europa, así como de la identidad nacional de los Estados miembros y de la organización de sus poderes públicos a escala nacional, regional y local; trata de fomentar un desarrollo equilibrado y sostenible y garantiza la libre circulación de personas, servicios, mercancías y capitales, así como la libertad de establecimiento. Para ello es necesario, dándoles mayor proyección mediante una Carta, reforzar la protección de los derechos fundamentales a tenor de la evolución de la sociedad, del progreso social y de los avances científicos y tecnológicos. La presente Carta reafirma, dentro del respeto de las competencias y misiones de la Unión, así como del principio de subsidiariedad, los derechos que emanan, en particular, de las tradiciones constitucionales y las obligaciones internacionales comunes a los Estados miembros, del Convenio Europeo para la Protección de los Derechos Humanos y de las Libertades Fundamentales, las Cartas Sociales adoptadas por la Unión y por el Consejo de Europa, así como de la jurisprudencia del Tribunal de Justicia de la Unión Europea y del Tribunal Europeo de Derechos Humanos. En este contexto, los órganos jurisdiccionales de la Unión y de los Estados miembros interpretarán la Carta atendiendo debidamente a las explicaciones elaboradas bajo la autoridad del Praesidium de la Conv ención que redactó la Carta y actualizadas bajo la responsabilidad del Praesidium de la Convención Europea. El disfrute de tales derechos conlleva responsabilidades y deberes tanto respecto de los demás como de la comunidad humana y de las generaciones futuras. En consecuencia, la Unión reconoce los derechos, libertades y principios enunciados a continuación.",
+  "exp": "La Unión se basa en los principios de la democracia y del Estado de Derecho; dignidad, libertad, igualdad y solidaridad son sus valores.",
+  "apartado": "Carta de los Derechos Fundamentales de la Unión Europea",
+  "refs": [
+   {
+    "t": 1,
+    "art": null,
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ }
+]

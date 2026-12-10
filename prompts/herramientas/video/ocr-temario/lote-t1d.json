@@ -1,0 +1,292 @@
+[
+ {
+  "lote": "s1d.js",
+  "i": 8,
+  "v": "v50",
+  "t": 1,
+  "pregunta": "Ley Orgánica de Cooperación con la Corte Penal Internacional. ¿A quién le corresponde la presentación de la denuncia de una situación ante el Fiscal de la Corte?:",
+  "opciones": [
+   "Exclusivamente al Ministerio de Justicia, mediante Acuerdo del Ministro de Asuntos Exteriores, a propuesta del Ministerio del Interior.",
+   "Exclusivamente al Ministerio de Justicia, mediante Acuerdo del Ministro de Asuntos Exteriores, a propuesta conjunta del Ministerio del Interior y del de Defensa.",
+   "Exclusivamente al Gobierno, mediante Acuerdo del Consejo de Ministros, a propuesta conjunta del Ministro de Asuntos Exteriores y del Ministro de Justicia.",
+   "Exclusivamente al Gobierno, mediante Acuerdo del Consejo de Ministros, a propuesta del Ministerio de Justicia."
+  ],
+  "correcta": 2,
+  "lila": "Art. 7 · Ley Orgánica 18/2003, de 10 de diciembre, de Cooperación con la Corte Penal Internacional",
+  "rojo": "1. Corresponde exclusivamente al Gobierno, mediante Acuerdo del Consejo de Ministros, a propuesta conjunta del Ministro de Asuntos Exteriores y del Ministro de Justicia, decidir la presentación de la denuncia de una situación ante el Fiscal de la Corte, de conformidad con lo prevenido en los artículos 13, párrafo a), y 14 del Estatuto, y en su caso, para instar de la Sala de Cuestiones Preliminares que el Fiscal reconsidere su decisión de no iniciar actuaciones, conforme al artículo 53.3.a) del Estatuto.",
+  "exp": "La denuncia de una situación ante el Fiscal de la Corte la decide el Gobierno, por Acuerdo del Consejo de Ministros, a propuesta conjunta de Asuntos Exteriores y Justicia.",
+  "apartado": "Ley Orgánica 18/2003, de 10 de diciembre, de Cooperación con la Corte Penal Internacional",
+  "refs": [
+   {
+    "t": 1,
+    "art": "7",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1d.js",
+  "i": 9,
+  "v": "v50",
+  "t": 1,
+  "pregunta": "Estatuto del Consejo de Europa. ¿A cuántos representantes en la Asamblea Consultiva tiene derecho España?:",
+  "opciones": [
+   "A 16 miembros.",
+   "A 47 miembros.",
+   "A 12 miembros.",
+   "A 18 miembros."
+  ],
+  "correcta": 2,
+  "lila": "Art. 26 · Estatuto del Consejo de Europa",
+  "rojo": "ARTÍCULO 26 Los Miembros tienen derecho, al número de representantes que se indica a continuación:",
+  "exp": "España tiene derecho a 12 representantes en la Asamblea Consultiva.",
+  "apartado": "Estatuto del Consejo de Europa",
+  "refs": [
+   {
+    "t": 1,
+    "art": "26",
+    "f": "temario.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1d.js",
+  "i": 10,
+  "v": "v50",
+  "t": 1,
+  "pregunta": "Convenio para la Protección de los Derechos Humanos y de las Libertades Fundamentales y sus protocolos. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Los jueces deberán gozar de la más alta consideración moral y reunir las condiciones requeridas para el ejercicio de altas funciones judiciales o ser jurisconsultos de reconocida competencia.",
+   "Durante su mandato, los jueces no podrán ejercer ninguna actividad que sea incompatible con las exigencias de independencia, imparcialidad o disponibilidad necesaria para una actividad ejercida a tiempo completo: cualquier cuestión que se suscite en torno a la aplicación de este párrafo será dirimida por el Tribunal.",
+   "Los Jueces serán elegidos por la Asamblea Parlamentaria a título de cada Alta Parte Contratante, por mayoría de votos emitidos, de una lista de tres candidatos presentada por esa Alta Parte Contratante.",
+   "Los jueces son elegidos por un período de seis años, pudiendo ser reelegidos por una vez más."
+  ],
+  "correcta": 3,
+  "lila": "Art. 23 · Convenio Europeo de Derechos Humanos",
+  "rojo": "1. Los jueces serán elegidos por un periodo de nueve años. No serán reelegibles.",
+  "exp": "Los jueces son elegidos por nueve años y no son reelegibles; por eso es incorrecta la opción de seis años con reelección.",
+  "apartado": "Convenio Europeo de Derechos Humanos",
+  "refs": [
+   {
+    "t": 1,
+    "art": "23",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1d.js",
+  "i": 164,
+  "v": "v52",
+  "t": 1,
+  "pregunta": "Estatuto de Roma de la Corte Penal Internacional. ¿Quiénes podrán proponer enmiendas a los Elementos de los crímenes?:",
+  "opciones": [
+   "Exclusivamente el Estado Parte interesado.",
+   "Los magistrados, por unanimidad.",
+   "El fiscal.",
+   "Las personas interesadas."
+  ],
+  "correcta": 2,
+  "lila": "Art. 9 · Estatuto de Roma de la Corte Penal Internacional",
+  "rojo": "Art. 9. 2. Podrán proponer enmiendas a los Elementos de los crímenes: a) Cualquier Estado Parte; b) Los magistrados, por mayoría absoluta; c) El fiscal. 2. Podrán proponer enmiendas a los Elementos de los crímenes: a) Cualquier Estado Parte; b) Los magistrados, por mayoría absoluta; c) El fiscal.",
+  "exp": "Pueden proponer enmiendas cualquier Estado Parte, los magistrados por mayoría absoluta y el Fiscal; por eso la única opción correcta es el Fiscal.",
+  "apartado": "Estatuto de Roma de la Corte Penal Internacional",
+  "refs": [
+   {
+    "t": 1,
+    "art": "9",
+    "f": "oficial-paginas.txt"
+   },
+   {
+    "t": 1,
+    "art": "9",
+    "f": "oficial-paginas.txt"
+   },
+   {
+    "t": 1,
+    "art": "9",
+    "f": "oficial-paginas.txt"
+   },
+   {
+    "t": 1,
+    "art": "9",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1d.js",
+  "i": 165,
+  "v": "v52",
+  "t": 1,
+  "pregunta": "Carta de los derechos fundamentales de la Unión Europea. Derecho a una buena administración. Toda persona tiene derecho a que las instituciones, órganos y organismos de la Unión traten sus asuntos imparcial y equitativamente y dentro de un plazo razonable. ¿Qué incluye en particular este derecho?:",
+  "opciones": [
+   "El derecho de toda persona a ser oída antes de que se tome en contra suya cualquier medida.",
+   "El derecho de toda persona a acceder a los expedientes, dentro del respeto de los intereses legítimos de la publicidad y del secreto profesional y comercial.",
+   "La obligación que incumbe a la administración de publicar sus decisiones.",
+   "Todas las opciones son incorrectas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 41 · Carta de los Derechos Fundamentales de la Unión Europea",
+  "rojo": "1. Toda persona tiene derecho a que las instituciones, órganos y organismos de la Unión traten sus asuntos imparcial y equitativamente y dentro de un plazo razonable.",
+  "exp": "El derecho incluye ser oída antes de una medida individual desfavorable, acceder al expediente y la obligación de motivar; las tres opciones alteran el texto.",
+  "apartado": "Carta de los Derechos Fundamentales de la Unión Europea",
+  "refs": [
+   {
+    "t": 1,
+    "art": "41",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1d.js",
+  "i": 249,
+  "v": "v53",
+  "t": 1,
+  "pregunta": "Estatuto de Roma de la Corte Penal Internacional. A los efectos del presente Estatuto, se entenderá por «genocidio» una serie de actos, perpetrados con la intención de destruir total o parcialmente a un grupo nacional, étnico, racial o religioso como tal. Señale cuál corresponde con uno de los actos referidos anteriormente:",
+  "opciones": [
+   "Matanza de miembros del grupo.",
+   "Lesión a la integridad física o mental de los miembros del grupo.",
+   "Sometimiento del grupo a condiciones de existencia que hayan de acarrear su destrucción física, total o parcial.",
+   "Traslado de niños del grupo a otro grupo."
+  ],
+  "correcta": 0,
+  "lila": "Art. 5 · Estatuto de Roma de la Corte Penal Internacional",
+  "rojo": "GUERRA A los efectos del presente Estatuto, se entenderá por «genocidio» cualquiera de los actos mencionados a – CRIMEN DE continuación, perpetrados con la intención de destruir total o parcialmente a un grupo nacional, étnico, racial o religioso como tal: AGRESIÓN",
+  "exp": "La matanza de miembros del grupo es uno de los actos de genocidio del artículo 6.",
+  "apartado": "Estatuto de Roma de la Corte Penal Internacional",
+  "refs": [
+   {
+    "t": 1,
+    "art": "5",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1d.js",
+  "i": 250,
+  "v": "v53",
+  "t": 1,
+  "pregunta": "Estatuto del Consejo de Europa. Respecto al Comité de Ministros, señale la opción INCORRECTA:",
+  "opciones": [
+   "Salvo acuerdo en contrario del Comité de Ministros, sus reuniones se celebrarán a puerta abierta y en la sede del Consejo.",
+   "El Comité de Ministros resolverá en cuanto a la información que haya de publicarse acerca de las deliberaciones a puerta cerrada y sus conclusiones.",
+   "El Comité de Ministros se reunirá obligatoriamente antes de la apertura de las reuniones de la Asamblea Consultiva.",
+   "El Comité de Ministros se reunirá al comienzo de las reuniones de la Asamblea Consultiva, cuantos veces lo estime conveniente."
+  ],
+  "correcta": 0,
+  "lila": "Art. 21 · Estatuto del Consejo de Europa",
+  "rojo": "ARTÍCULO 21 a) Salvo acuerdo en contrario del Comité de Ministros, sus reuniones se celebrarán: i) Apuerta cerrada4; ii) En la sede del Consejo. b) El Comité resolverá en cuanto a la información que haya de publicarse acerca de las deliberaciones a puerta cerrada y sus conclusiones. c) E l Comité se reunirá obligatoriamente antes de la apertura de las reuniones de la Asamblea Consultiva y al comienzo de estas reuniones; se reunirá, además, cuantas veces lo estime conveniente.",
+  "exp": "Las reuniones del Comité de Ministros son a puerta cerrada y en la sede del Consejo, no a puerta abierta.",
+  "apartado": "Estatuto del Consejo de Europa",
+  "refs": [
+   {
+    "t": 1,
+    "art": "21",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1d.js",
+  "i": 251,
+  "v": "v53",
+  "t": 1,
+  "pregunta": "Ley Orgánica de Cooperación con la Corte Penal Internacional. Concluida la vista, ¿en qué plazo resolverá el Juzgado Central de Instrucción, mediante auto, sobre la petición de entrega?:",
+  "opciones": [
+   "En el plazo de veinticuatro horas.",
+   "En el plazo de dos días.",
+   "En el plazo de tres días.",
+   "En el plazo de cinco días."
+  ],
+  "correcta": 2,
+  "lila": "Art. 15 · Ley Orgánica 18/2003, de 10 de diciembre, de Cooperación con la Corte Penal Internacional",
+  "rojo": "3. Concluida la vista, el Juzgado Central de Instrucción resolverá sobre la petición de entrega, por medio de auto, en el plazo de tres días.",
+  "exp": "El Juzgado Central de Instrucción resuelve sobre la entrega por auto en el plazo de tres días.",
+  "apartado": "Ley Orgánica 18/2003, de 10 de diciembre, de Cooperación con la Corte Penal Internacional",
+  "refs": [
+   {
+    "t": 1,
+    "art": "15",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1d.js",
+  "i": 252,
+  "v": "v54",
+  "t": 1,
+  "pregunta": "Carta de los Derechos Fundamentales de la Unión Europea. Señale la opción CORRECTA:",
+  "opciones": [
+   "Todo ciudadano de la Unión tiene derecho de sufragio activo y pasivo en las elecciones municipales o nacionales del Estado miembro en que resida, en las mismas condiciones que los nacionales de dicho Estado.",
+   "Todo ciudadano de la Unión tiene derecho a acceder a los documentos de las instituciones, órganos y organismos de la Unión, cualquiera que sea su soporte.",
+   "Todo ciudadano de la Unión tiene derecho a someter al Parlamento Europeo los casos de mala administración en la actuación de las instituciones, órganos u organismos de la Unión, incluido el Tribunal de Justicia de la Unión Europea en el ejercicio de sus funciones jurisdiccionales.",
+   "Todo ciudadano de la Unión tiene el derecho de petición ante el Defensor del Pueblo."
+  ],
+  "correcta": 1,
+  "lila": "Art. 42 · Carta de los Derechos Fundamentales de la Unión Europea",
+  "rojo": "Todo ciudadano de la Unión y toda persona física o jurídica que resida o tenga su domicilio social en un Estado miembro tiene derecho a acceder a los documentos de las instituciones, órganos y organismos de la Unión, cualquiera que sea su soporte.",
+  "exp": "Los ciudadanos de la Unión tienen derecho a acceder a los documentos de las instituciones, órganos y organismos, cualquiera que sea su soporte.",
+  "apartado": "Carta de los Derechos Fundamentales de la Unión Europea",
+  "refs": [
+   {
+    "t": 1,
+    "art": "42",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1d.js",
+  "i": 253,
+  "v": "v54",
+  "t": 1,
+  "pregunta": "Convenio para la Protección de los Derechos Humanos y de las Libertades Fundamentales. Nadie podrá ser constreñido a realizar un trabajo forzado u obligatorio. No se considera como «trabajo forzado u obligatorio», en el sentido del presente enunciado, una serie de trabajos o servicios. En referencia a lo anteriormente citado, señale el trabajo o servicio INCORRECTO:",
+  "opciones": [
+   "Todo trabajo exigido normalmente a una persona privada de libertad en las condiciones previstas por el Convenio, objeto de la pregunta, o sometida a una medida de seguridad.",
+   "Todo servicio de carácter militar o, en el caso de objetores de conciencia en los países en que la objeción de conciencia sea reconocido como legítima, cualquier otro servicio sustitutivo del servicio militar obligatorio.",
+   "Todo servicio exigido cuando alguna emergencia o calamidad amenacen la vida o el bienestar de la comunidad.",
+   "Todo trabajo o servicio que forme parte de las obligaciones cívicas normales."
+  ],
+  "correcta": 0,
+  "lila": "Art. 4 · Convenio Europeo de Derechos Humanos",
+  "rojo": "3. No se considera como «trabajo forzado u obligatorio» en el sentido del presente artículo: a) Todo trabajo exigido normalmente a una persona privada de libertad en las condiciones previstas por el artículo 5 del presente Convenio, o durante su libertad condicional. b) Todo servicio de carácter militar o, en el caso de objetores de conciencia en los países en que la objeción de conciencia sea reconocida como legítima, cualquier otro servicio sustitutivo del servicio militar obligatorio. c) Todo servicio exigido cuando alguna emergencia o calamidad amenacen la vida o el bienestar de la comunidad. d) Todo trabajo o servicio que forme parte de las obligaciones cívicas normales.",
+  "exp": "El trabajo exigido a una persona privada de libertad se refiere a las condiciones del artículo 5 o a la libertad condicional, no a una medida de seguridad.",
+  "apartado": "Convenio Europeo de Derechos Humanos",
+  "refs": [
+   {
+    "t": 1,
+    "art": "4",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s1d.js",
+  "i": 254,
+  "v": "v54",
+  "t": 1,
+  "pregunta": "Acuerdo sobre Privilegios e Inmunidades de la Corte Penal Internacional. Inmunidad de la Corte Penal Internacional y de sus bienes, haberes y fondos. Señale la opción CORRECTA:",
+  "opciones": [
+   "La Corte y sus bienes, haberes y fondos, dondequiera y en poder de quienquiera que se hallen, gozarán de inmunidad de jurisdicción en todas sus formas, salvo en la medida en que la Corte renuncie expresamente a ella en un caso determinado.",
+   "Los bienes, haberes y fondos de la Corte, dondequiera y en poder de quienquiera que se hallen, gozarán de inmunidad de allanamiento, incautación, requisa, decomiso y expropiación y cualquier otra forma de interferencia, ya sea de carácter ejecutivo, administrativo, judicial o legislativo.",
+   "En la medida en que sea necesario para el desempeño de las funciones de la Corte, los bienes, haberes y fondos de la Corte, dondequiera y en poder de quienquiera que se hallen, estarán exentos de restricciones, reglamentaciones, controles o moratorias de toda índole.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 6 · Acuerdo sobre Privilegios e Inmunidades de la Corte Penal Internacional",
+  "rojo": "1. La Corte y sus bienes, haberes y fondos, dondequiera y en poder de quienquiera que se hallen, gozarán de inmunidad de jurisdicción en todas sus formas, salvo en la medida en que la Corte renuncie expresamente a ella en un caso determinado. Se entenderá, sin embargo, que la renuncia no será extensible a ninguna medida de ejecución.",
+  "exp": "La Corte, sus bienes, haberes y fondos gozan de inmunidad de jurisdicción, de allanamiento y de exención de restricciones; son correctas todas.",
+  "apartado": "Acuerdo sobre Privilegios e Inmunidades de la Corte Penal Internacional",
+  "refs": [
+   {
+    "t": 1,
+    "art": "6",
+    "f": "oficial-paginas.txt"
+   }
+  ]
+ }
+]

@@ -1,0 +1,367 @@
+[
+ {
+  "lote": "s26a.js",
+  "i": 0,
+  "v": "v50",
+  "t": 26,
+  "pregunta": "Ley de Régimen del Personal de la Guardia Civil. Reglas de comportamiento del Guardia Civil. Ejercerá un estilo de mando basado en:",
+  "opciones": [
+   "La capacidad y mérito.",
+   "La iniciativa e instrucción.",
+   "El ejemplo y el liderazgo personal.",
+   "El alto grado de prestigio y dedicación profesional."
+  ],
+  "correcta": 2,
+  "lila": "Art. 7 · Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "rojo": "11. Ejercerá un estilo de mando basado en el ejemplo y el liderazgo personal, procurando conseguir el apoyo y cooperación de los subordinados mediante un alto grado de prestigio y dedicación profesional, preparación, iniciativa y capacidad de decisión.",
+  "exp": "El estilo de mando se basa en el ejemplo y el liderazgo personal.",
+  "apartado": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "7",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s26a.js",
+  "i": 2,
+  "v": "v50",
+  "t": 26,
+  "pregunta": "Orden por la que se declaran de aplicación a la Guardia Civil diversas normas del ordenamiento militar sobre mando disciplina y régimen interior. La disciplina se manifiesta externamente a través de:",
+  "opciones": [
+   "Las muestras de respeto y subordinación entre militares.",
+   "La ejecución del saludo y la perfecta uniformidad.",
+   "La cortesía en sus relaciones personales.",
+   "El tratamiento y presentación a superiores y compañeros."
+  ],
+  "correcta": 0,
+  "lila": "Art. 2 · Orden PRE/1983/2012, de 14 de septiembre, por la que se declaran de aplicación a la Guardia Civil diversas",
+  "rojo": "1. La disciplina se manifiesta externamente a través de las muestras de respeto y subordinación entre militares, de la corrección en el saludo y en la uniformidad, de la cortesía en sus relaciones profesionales y del tratamiento debido a superiores y subordinados.",
+  "exp": "La disciplina se manifiesta externamente a través de las muestras de respeto y subordinación entre militares, la corrección en el saludo y la uniformidad, la cortesía y el tratamiento debido.",
+  "apartado": "Orden PRE/1983/2012, de 14 de septiembre, por la que se declaran de aplicación a la Guardia Civil diversas",
+  "refs": [
+   {
+    "t": 26,
+    "art": "2",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s26a.js",
+  "i": 76,
+  "v": "v50",
+  "t": 26,
+  "pregunta": "Ley Orgánica reguladora de los Derechos y Deberes de los miembros de la Guardia Civil. ¿Qué está excluido del ámbito de actuación de las asociaciones profesionales?:",
+  "opciones": [
+   "El ejercicio del derecho de huelga y las acciones sustitutivas de las mismas.",
+   "La negociación colectiva.",
+   "La adopción de medidas de conflicto colectivo.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 41 · Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "rojo": "Están excluidos del ámbito de actuación de las asociaciones profesionales el ejercicio del derecho de huelga, las acciones sustitutivas de las mismas, la negociación colectiva y la adopción de medidas de conflicto colectivo, así como la realización de acciones que excedan el ejercicio de los derechos reconocidos en la presente Ley Orgánica a los miembros de la Guardia Civil, especialmente los regulados en los artículos 7 y 8.",
+  "exp": "Quedan excluidos el derecho de huelga y sus acciones sustitutivas, la negociación colectiva y las medidas de conflicto colectivo; son correctas todas.",
+  "apartado": "Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "refs": [
+   {
+    "t": 26,
+    "art": "41",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s26a.js",
+  "i": 78,
+  "v": "v50",
+  "t": 26,
+  "pregunta": "Ley Orgánica del Régimen Disciplinario de la Guardia Civil. ¿Cuándo prescribirán las faltas muy graves?:",
+  "opciones": [
+   "A los dos años.",
+   "A los tres años.",
+   "A los cuatro años.",
+   "A los cinco años."
+  ],
+  "correcta": 1,
+  "lila": "Art. 21 · Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "rojo": "1. Las faltas muy graves prescribirán a los tres años, las graves a los dos años y las leves a los seis meses.",
+  "exp": "Las faltas muy graves prescriben a los tres años, las graves a los dos y las leves a los seis meses.",
+  "apartado": "Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "21",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s26a.js",
+  "i": 84,
+  "v": "v52",
+  "t": 26,
+  "pregunta": "Orden por la que se declaran de aplicación a la Guardia Civil diversas normas del ordenamiento militar sobre mando disciplina y régimen interior. ¿Qué razones justifican que se determine que el régimen estatutario de la Guardia Civil sea el establecido en la Ley Orgánica de Fuerzas y Cuerpos de Seguridad, en las normas que la desarrollan y en el ordenamiento militar?:",
+  "opciones": [
+   "La naturaleza militar de la Guardia Civil.",
+   "La condición militar de los miembros de la Guardia Civil.",
+   "La sujeción, compartida con las Fuerzas Armadas, al mismo principio de disciplina militar.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Orden PRE/1983/2012, de 14 de septiembre, por la que se declaran de aplicación a la Guardia Civil diversas",
+  "rojo": "La naturaleza militar de la Guardia Civil, la condición militar de sus miembros y, sobre todo, la sujeción, compartida con las Fuerzas Armadas, al mismo principio de disciplina militar, son razones que justifican que en el artículo 13.2 de la Ley Orgánica 2/1986, de 13 de marzo, de Fuerzas y Cuerpos de Seguridad, se determine que el régimen estatutario de la Guardia Civil será el establecido en dicha Ley, en las normas que la desarrollan y en el ordenamiento militar.",
+  "exp": "La naturaleza militar del Cuerpo, la condición militar de sus miembros y la sujeción compartida a la disciplina militar justifican esa aplicación; son correctas todas.",
+  "apartado": "Orden PRE/1983/2012, de 14 de septiembre, por la que se declaran de aplicación a la Guardia Civil diversas",
+  "refs": [
+   {
+    "t": 26,
+    "art": null,
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s26a.js",
+  "i": 85,
+  "v": "v52",
+  "t": 26,
+  "pregunta": "Ley de Régimen del Personal de la Guardia Civil. ¿En cuál de los siguientes casos se perderá la condición de Guardia Civil?:",
+  "opciones": [
+   "Por sanción disciplinaria grave o muy grave.",
+   "En virtud de renuncia.",
+   "Por pena principal o accesoria de inhabilitación especial para el porte y uso de armas de fuego.",
+   "Por pérdida de cualquiera de las nacionalidades que ostente."
+  ],
+  "correcta": 1,
+  "lila": "Art. 95 · Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "rojo": "1. La condición de guardia civil se perderá por alguna de las causas siguientes: a) En virtud de renuncia, con los requisitos que se establecen en el artículo siguiente. b) Pérdida de la nacionalidad española. c) Pena principal o accesoria de pérdida de empleo, de inhabilitación absoluta o de inhabilitación especial para empleo o cargo público cuando hubiere adquirido firmeza.",
+  "exp": "La condición de guardia civil se pierde, entre otras causas, por renuncia.",
+  "apartado": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "95",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s26a.js",
+  "i": 171,
+  "v": "v53",
+  "t": 26,
+  "pregunta": "Orden por la que se declaran de aplicación a la Guardia Civil diversas normas del ordenamiento militar sobre mando disciplina y régimen interior. Como organización características en las que basa su eficacia, la acción de mando cn la Guardia Civil se refiere al ejercicio de la autoridad, con la consiguiente responsabilidad, que corresponde a todo guardia civil en razón de su cargo, destino o servicio:",
+  "opciones": [
+   "Jerarquizada, disciplinada y responsable.",
+   "Disciplinada, jerarquizada y subordinada.",
+   "Jerarquizada, disciplinada y cohesionada.",
+   "Disciplinada, responsable y subordinada."
+  ],
+  "correcta": 2,
+  "lila": "Art. 1 · Orden PRE/1983/2012, de 14 de septiembre, por la que se declaran de aplicación a la Guardia Civil diversas",
+  "rojo": "1. Como organización jerarquizada, disciplinada y cohesionada, características en las que basa su eficacia, la acción de mando en la Guardia Civil se refiere al ejercicio de la autoridad, con la consiguiente responsabilidad, que corresponde a todo guardia civil en razón de su cargo, destino o servicio.",
+  "exp": "La Guardia Civil es una organización jerarquizada, disciplinada y cohesionada.",
+  "apartado": "Orden PRE/1983/2012, de 14 de septiembre, por la que se declaran de aplicación a la Guardia Civil diversas",
+  "refs": [
+   {
+    "t": 26,
+    "art": "1",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s26a.js",
+  "i": 172,
+  "v": "v53",
+  "t": 26,
+  "pregunta": "Ley de Régimen del Personal de la Guardia Civil. ¿Por qué quedará definida la carrera profesional en el Cuerpo de la Guardia Civil?:",
+  "opciones": [
+   "Por el ascenso a las sucesivas escalas.",
+   "Por el curso de las diferentes especialidades.",
+   "Por la progresiva capacitación para asumir puestos de mayor responsabilidad.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 2,
+  "lila": "Art. 52 · Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "rojo": "La carrera profesional en el Cuerpo de la Guardia Civil queda definida por el ascenso a los sucesivos empleos, la ocupación de diferentes destinos y la progresiva capacitación para asumir puestos de mayor responsabilidad, combinando formación y experiencia profesional en el desempeño de los cometidos del Cuerpo y en el ejercicio de las facultades de su escala.",
+  "exp": "La carrera profesional queda definida por el ascenso a los sucesivos empleos, los diferentes destinos y la progresiva capacitación para asumir puestos de mayor responsabilidad.",
+  "apartado": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "52",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s26a.js",
+  "i": 175,
+  "v": "v53",
+  "t": 26,
+  "pregunta": "Ley Orgánica del Régimen Disciplinario de la Guardia Civil. ¿Qué falta comete el que desobedezca gravemente las órdenes o instrucciones de un superior, salvo que éstas constituyan infracción manifiesta al ordenamiento juridico?:",
+  "opciones": [
+   "Falta muy grave.",
+   "Falta grave.",
+   "Falta menos grave.",
+   "No comete falta."
+  ],
+  "correcta": 0,
+  "lila": "Art. 7 · Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "rojo": "Art. 7. Son faltas muy graves, siempre que no constituyan delito: 15. La desobediencia grave o la indisciplina frente a las órdenes o instrucciones de un superior, salvo que éstas constituyan infracción manifiesta del ordenamiento jurídico.",
+  "exp": "La desobediencia grave a las órdenes de un superior, salvo infracción manifiesta del ordenamiento, es falta muy grave.",
+  "apartado": "Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "7",
+    "f": "oficial.txt"
+   },
+   {
+    "t": 26,
+    "art": "7",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s26a.js",
+  "i": 322,
+  "v": "v54",
+  "t": 26,
+  "pregunta": "Ley Orgánica reguladora de los Derechos y Deberes de los miembros de la Guardia Civil. ¿De qué serán informados por sus jefes inmediatos los Guardias Civiles al incorporarse a su destino?:",
+  "opciones": [
+   "De los fines, organización y funcionamiento de la unidad.",
+   "De los riesgos específicos del destino o servicio.",
+   "De las funciones, deberes y responsabilidades que les incumben, especialmente, y, en su caso, de las que les correspondan temporalmente en los supuestos de sucesión de mando o sustitución.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 34 · Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "rojo": "Al incorporarse a su destino, los Guardias Civiles serán informados por sus jefes inmediatos de los fines, organización y funcionamiento de la unidad, riesgos específicos del destino o servicio, así como de las funciones, deberes y responsabilidades que les incumben, especialmente, y, en su caso, de las que les correspondan temporalmente en los supuestos de sucesión de mando o sustitución.",
+  "exp": "Al incorporarse se informa de los fines y organización de la unidad, los riesgos específicos del destino y las funciones, deberes y responsabilidades; son correctas todas.",
+  "apartado": "Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "refs": [
+   {
+    "t": 26,
+    "art": "34",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s26a.js",
+  "i": 508,
+  "v": "v55",
+  "t": 26,
+  "pregunta": "Ley Orgánica del Régimen Disciplinario de la Guardia Civil. De las siguientes conductas, ¿cuál viene tipificada en el régimen disciplinario como falta muy grave?:",
+  "opciones": [
+   "La violación del secreto profesional.",
+   "Reproducir las imágenes y sonidos Obtenidos con videocámaras para fines distintos de los previstos legalmente.",
+   "La negativa a tramitar una denuncia formulada en una lengua oficial.",
+   "La falta de subordinación."
+  ],
+  "correcta": 1,
+  "lila": "Art. 7 · Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "rojo": "Art. 7. Son faltas muy graves, siempre que no constituyan delito: 21. Reproducir las imágenes y sonidos obtenidos con videocámaras para fines distintos de los previstos legalmente.",
+  "exp": "Reproducir las imágenes y sonidos de videocámaras para fines distintos de los previstos legalmente es falta muy grave.",
+  "apartado": "Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "7",
+    "f": "oficial.txt"
+   },
+   {
+    "t": 26,
+    "art": "7",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s26a.js",
+  "i": 510,
+  "v": "v55",
+  "t": 26,
+  "pregunta": "Ley Orgánica reguladora de los Derechos y Deberes de los miembros de la Guardia Civil. ¿Están sujetos a la presente ley los alumnos de los Centros Docentes de la Guardia Civil?:",
+  "opciones": [
+   "Están sujetos a la presente ley solo los que ostenten un empleo en la Guardia Civil.",
+   "Sí, los alumnos de los centros docentes de la Guardia Civil están sujetos o la presente ley.",
+   "Sí, cuando así lo prevea expresamente la presente ley.",
+   "Sí, excepto cuando lo prevea expresamente la presente ley."
+  ],
+  "correcta": 1,
+  "lila": "Art. 1 · Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "rojo": "2. Los alumnos de los Centros Docentes de la Guardia Civil están igualmente sujetos a lo previsto en esta Ley Orgánica.",
+  "exp": "Los alumnos de los Centros Docentes de la Guardia Civil están igualmente sujetos a la ley.",
+  "apartado": "Ley Orgánica 11/2007, de 22 de octubre, reguladora de los derechos y deberes de los miembros de la Guardia",
+  "refs": [
+   {
+    "t": 26,
+    "art": "1",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s26a.js",
+  "i": 672,
+  "v": "v56",
+  "t": 26,
+  "pregunta": "Orden por la que se declaran de aplicación a la Guardia Civil diversas normas del ordenamiento militar. ¿Cuándo se celebrará en la Guardia Civil el Día de los Caídos por la Patria?:",
+  "opciones": [
+   "El dos de mayo.",
+   "El sábado más próximo al treinta de mayo.",
+   "El dos de noviembre.",
+   "El ocho de diciembre."
+  ],
+  "correcta": 1,
+  "lila": "Art. 5 · Orden PRE/1983/2012, de 14 de septiembre, por la que se declaran de aplicación a la Guardia Civil diversas",
+  "rojo": "1. En concordancia con la Orden ministerial 240/2001, de 20 de noviembre, por la que se determina el Calendario de Festividades de las Fuerzas Armadas, modificada por la Orden ministerial 29/2015, de 23 de abril, en la Guardia Civil se celebrarán las siguientes festividades: a) El seis de enero, fiesta de la Epifanía del Señor, se celebrará la festividad de la Pascua Militar. b) El dos de mayo, fiesta de la Independencia, tendrá el carácter de conmemoración oficial, hábil a todos los efectos. c) El sábado más próximo al treinta de mayo se celebrará el Día de las Fuerzas Armadas. d) El diecinueve de junio, aniversario de la proclamación de Su Majestad don Felipe VI como Rey de España, tendrá el carácter de conmemoración oficial, hábil a todos los efectos. e) El doce de octubre, se celebrará la Fiesta Nacional de España y Día de la Hispanidad. f) El dos de noviembre, con el carácter de conmemoración militar, hábil a todos los efectos, se celebrará el Día de los Caídos por la Patria, que se realizarán en el marco propio de las distintas Unidades, Centros y Organismos de la Guardia Civil.",
+  "exp": "El Día de los Caídos se celebra el sábado más próximo al 30 de mayo.",
+  "apartado": "Orden PRE/1983/2012, de 14 de septiembre, por la que se declaran de aplicación a la Guardia Civil diversas",
+  "refs": [
+   {
+    "t": 26,
+    "art": "5",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s26a.js",
+  "i": 323,
+  "v": "v54",
+  "t": 26,
+  "pregunta": "Ley Orgánica del Régimen Disciplinario de la Guardia Civil. Señale cuál de las siguientes NO corresponde con una falta muy grave:",
+  "opciones": [
+   "La obstaculización grave del ejercicio de los derechos fundamentales o de las libertades públicas.",
+   "El abuso de atribuciones que cause grave daño a los ciudadanos, a entidades con personalidad jurídica, a los subordinados o a la Administración.",
+   "La falta de colaboración manifiesta con los demás miembros de las Fuerzas y Cuerpos de Seguridad, cuando resulte perjudicado gravemente el servicio o se deriven consecuencias graves para la seguridad ciudadana.",
+   "La grave desconsideración con los superiores, compañeros, subordinados o ciudadanos en el ejercicio de sus funciones, con ocasión de ellas o vistiendo de uniforme."
+  ],
+  "correcta": 3,
+  "lila": "Art. 8 · Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "rojo": "Art. 8. Son faltas graves, siempre que no constituyan delito o falta muy grave: 6. La grave desconsideración con los superiores, compañeros, subordinados o ciudadanos en el ejercicio de sus funciones, con ocasión de ellas o vistiendo de uniforme.",
+  "exp": "La grave desconsideración con superiores, compañeros, subordinados o ciudadanos es falta grave, no muy grave.",
+  "apartado": "Ley Orgánica 12/2007, de 22 de octubre, del régimen disciplinario de la Guardia Civil",
+  "refs": [
+   {
+    "t": 26,
+    "art": "8",
+    "f": "oficial.txt"
+   },
+   {
+    "t": 26,
+    "art": "8",
+    "f": "oficial.txt"
+   }
+  ]
+ }
+]

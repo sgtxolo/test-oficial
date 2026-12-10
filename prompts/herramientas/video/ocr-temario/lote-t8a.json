@@ -1,0 +1,402 @@
+[
+ {
+  "lote": "s8a.js",
+  "i": 144,
+  "v": "v52",
+  "t": 8,
+  "pregunta": "Ley Orgánica del Poder Judicial. ¿En qué basan su organización y funcionamiento los órganos de la jurisdicción militar?:",
+  "opciones": [
+   "En el principio de unidad jurisdiccional.",
+   "En el principio de unidad de mando.",
+   "En el principio de disciplina.",
+   "En eI principio de subsidiariedad."
+  ],
+  "correcta": 0,
+  "lila": "Art. 3 · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "2. Los órganos de la jurisdicción militar, integrante del Poder Judicial del Estado, basan su organización y funcionamiento en el principio de unidad jurisdiccional y administran Justicia en el ámbito estrictamente castrense y, en su caso, en las materias que establezca la declaración del estado de sitio, de acuerdo con la Constitución y lo dispuesto en las leyes penales, procesales y disciplinarias militares.",
+  "exp": "Los órganos de la jurisdicción militar basan su organización y funcionamiento en el principio de unidad jurisdiccional.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "refs": [
+   {
+    "t": 8,
+    "art": "3",
+    "f": "lopj.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s8a.js",
+  "i": 145,
+  "v": "v52",
+  "t": 8,
+  "pregunta": "Ley Orgánica del Poder Judicial. ¿A quién corresponde exclusivamente la representación de las partes en todo tipo de procesos salvo cuando la ley autorice otra cosa?:",
+  "opciones": [
+   "A los abogados.",
+   "Al Ministerio Fiscal.",
+   "A las Oficinas de Atención de las Víctimas.",
+   "A los procuradores."
+  ],
+  "correcta": 3,
+  "lila": "Art. 543 · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "1. Corresponde exclusivamente a los procuradores la representación de las partes en todo tipo de procesos, salvo cuando la ley autorice otra cosa.",
+  "exp": "La representación procesal de las partes corresponde exclusivamente a los procuradores, salvo que la ley autorice otra cosa.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "refs": [
+   {
+    "t": 8,
+    "art": "543",
+    "f": "lopj.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s8a.js",
+  "i": 228,
+  "v": "v53",
+  "t": 8,
+  "pregunta": "Ley Orgánica del Poder Judicial. ¿Por quiénes serán nombrados los Jueces de Paz?:",
+  "opciones": [
+   "Por el Pleno del respectivo Ayuntamiento.",
+   "Por el Presidente del respectivo Ayuntamiento.",
+   "Por la Sala de Gobierno del Tribunal Superior de Justicia correspondiente.",
+   "Por el Juez de Primera Instancia e Instrucción correspondiente."
+  ],
+  "correcta": 2,
+  "lila": "Art. 101 · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "1. Los Jueces de Paz y sus sustitutos serán nombrados para un periodo de cuatro años por la Sala de Gobierno del Tribunal Superior de Justicia correspondiente. El nombramiento recaerá en las personas elegidas por el respectivo Ayuntamiento.",
+  "exp": "Los Jueces de Paz son nombrados por la Sala de Gobierno del Tribunal Superior de Justicia.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "refs": [
+   {
+    "t": 8,
+    "art": "101",
+    "f": "lopj.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s8a.js",
+  "i": 229,
+  "v": "v53",
+  "t": 8,
+  "pregunta": "Ley Orgánica del Poder Judicial. Respecto a los extranjeros, ¿de cuál de los siguientes asuntos conocerán las Secciones de Instrucción o las Secciones Únicas de los Tribunales de Instancia?:",
+  "opciones": [
+   "De la autorización del internamiento de extranjeros en los centros de internamiento.",
+   "Del control de la estancia de los extranjeros en los centros de internamiento, excepto en las salas de inadmisión de fronteras.",
+   "De las peticiones y quejas que planteen los internos en centros de internamiento de extranjeros en cuanto afecten a sus derechos.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 88 · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "2. Asimismo, las Secciones de Instrucción y las Secciones Únicas conocerán de la autorización del internamiento de extranjeros en los centros de internamiento, así como del control de la estancia de éstos en los mismos y en las salas de inadmisión de fronteras. También conocerán de las peticiones y quejas que planteen los internos en cuanto afecten a sus derechos fundamentales.",
+  "exp": "Conocen de la autorización del internamiento, del control de la estancia y de las peticiones y quejas de los internos; son correctas todas.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "refs": [
+   {
+    "t": 8,
+    "art": "88",
+    "f": "lopj.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s8a.js",
+  "i": 230,
+  "v": "v53",
+  "t": 8,
+  "pregunta": "Ley Orgánica del Poder Judicial. ¿Por qué Salas estará compuesta la Audiencia Nacional?:",
+  "opciones": [
+   "Por la Sala de 10 Civil, la de 10 Penal, la de 10 Contencioso-Administrativo y la de 10 Social.",
+   "Por la Sala de 10 Civil, la de 10 Penal, la de 10 Contencioso-Administrativo y la de 10 Militar.",
+   "Por la Sala de Apelación, la de 10 Penal, la de 10 Contencioso-Administrativo y la de 10 Militar.",
+   "Por la Sala de Apelación, la de 10 Penal, la de 10 Contencioso-Administrativo y la de 10 Social."
+  ],
+  "correcta": 3,
+  "lila": "Art. 64 · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "1. La Audiencia Nacional estará integrada por las siguientes Salas: De Apelación. De lo Penal. De lo Contencioso-Administrativo. De lo Social.",
+  "exp": "La Audiencia Nacional se compone de las Salas de Apelación, de lo Penal, de lo Contencioso-Administrativo y de lo Social.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "refs": [
+   {
+    "t": 8,
+    "art": "64",
+    "f": "lopj.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s8a.js",
+  "i": 268,
+  "v": "v54",
+  "t": 8,
+  "pregunta": "Ley Orgánica del Poder Judicial. La jurisdicción española conocerá de los hechos cometidos por españoles o extranjeros fuera del territorio nacional cuando sean susceptibles de tipificarse, según la ley penal española, Como:",
+  "opciones": [
+   "Rebelión, sedición y contra el orden público.",
+   "Falsificación de moneda española y de tarjetas de crédito.",
+   "Atentado contra autoridades o funcionarios públicos.",
+   "De traición y contra la paz o la independencia del Estado."
+  ],
+  "correcta": 3,
+  "lila": "Art. 23 · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "3. Conocerá la jurisdicción española de los hechos cometidos por españoles o extranjeros fuera del territorio nacional cuando sean susceptibles de tipificarse, según la ley penal española, como alguno de los siguientes delitos: a) De traición y contra la paz o la independencia del Estado. b) Contra el titular de la Corona, su Consorte, su Sucesor o el Regente. c) Rebelión y sedición. d) Falsificación de la firma o estampilla reales, del sello del Estado, de las firmas de los Ministros y de los sellos públicos u oficiales. e) Falsificación de moneda española y su expedición. f) Cualquier otra falsificación que perjudique directamente al crédito o intereses del Estado, e introducción o expedición de lo falsificado. g) Atentado contra autoridades o funcionarios públicos españoles. h) Los perpetrados en el ejercicio de sus funciones por funcionarios públicos españoles residentes en el extranjero y los delitos contra la Administración Pública española. i) Los relativos al control de cambios.",
+  "exp": "La jurisdicción española conoce de los hechos cometidos fuera de España que se tipifiquen como traición y contra la paz o la independencia del Estado, entre otros.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "refs": [
+   {
+    "t": 8,
+    "art": "23",
+    "f": "lopj.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s8a.js",
+  "i": 270,
+  "v": "v54",
+  "t": 8,
+  "pregunta": "Ley Orgánica del Poder Judicial. ¿Quién promueve la acción de la Justicia en defensa de los derechos de los ciudadanos?:",
+  "opciones": [
+   "La Policía Judicial.",
+   "El Ministerio Fiscal.",
+   "Los abogados.",
+   "Los procuradores."
+  ],
+  "correcta": 1,
+  "lila": "Art. 541 · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "1. Sin perjuicio de las funciones encomendadas a otros órganos, el Ministerio Fiscal tiene por misión promover la acción de la Justicia en defensa de la legalidad, de los derechos de los ciudadanos y del interés público tutelado por la ley, de oficio o a petición de los interesados, así como velar por la independencia de los tribunales y procurar ante éstos la satisfacción del interés social.",
+  "exp": "Promover la acción de la Justicia en defensa de los derechos de los ciudadanos y del interés público es misión del Ministerio Fiscal.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "refs": [
+   {
+    "t": 8,
+    "art": "541",
+    "f": "lopj.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s8a.js",
+  "i": 398,
+  "v": "v54",
+  "t": 8,
+  "pregunta": "Ley Orgánica del Poder Judicial. Tribunales de Instancia. En todo caso, ¿cuál de las siguientes Secciones será exclusiva y excluyente en materias que versen exclusivamente sobre guarda y custodia de hijos o hijas menores o sobre alimentos reclamados por un progenitor contra el otro en nombre de los hijos o hijas menores?:",
+  "opciones": [
+   "Las Secciones de Violencia sobre la Mujer.",
+   "Las Secciones de Violencia sobre la Infancia y la Adolescencia.",
+   "Las Secciones Civiles o la Secciones Únicas.",
+   "Las Secciones de Familia, Infancia y Capacidad."
+  ],
+  "correcta": 3,
+  "lila": "Art. 86 · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "5. Las Secciones de Familia, Infancia y Capacidad conocerán de cuantas cuestiones se susciten en materia de familia en los términos previstos en las leyes. En todo caso, la jurisdicción de estas Secciones será exclusiva y excluyente en las siguientes materias: a) Las relativas al matrimonio y a su régimen económico matrimonial y las que tengan por objeto la adopción o modificación de medidas de trascendencia familiar y otras acciones derivadas de la crisis matrimonial o de la unión de hecho. b) Las que versen exclusivamente sobre guarda y custodia de hijos o hijas menores o sobre alimentos reclamados por un progenitor contra el otro en nombre de los hijos o hijas menores. c) Las relativas a modificación de medidas adoptadas en los procesos que versen sobre las materias previstas en las letras anteriores. d) Las que versen sobre maternidad, paternidad, filiación y adopción. e) Las relativas a los alimentos entre parientes. f) Las relativas a las relaciones paternofiliales. g) Las que versen sobre adopción de medidas judiciales de apoyo a personas con discapacidad, incluyendo los internamientos no voluntarios por razón de trastorno psíquico. h) Las relativas a la protección del menor, incluidas las que sean objeto de los procedimientos regulados en los artículos 778 bis y 778 ter y los capítulos IV bis y V del título I del libro IV de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.",
+  "exp": "Las materias sobre guarda y custodia de hijos menores o alimentos reclamados por un progenitor en su nombre son competencia exclusiva de las Secciones de Familia, Infancia y Capacidad.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "refs": [
+   {
+    "t": 8,
+    "art": "86",
+    "f": "lopj.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s8a.js",
+  "i": 399,
+  "v": "v54",
+  "t": 8,
+  "pregunta": "Ley Orgánica del Poder Judicial. ¿Qué conocerá la Sala de Apelación de la Audiencia Nacional?:",
+  "opciones": [
+   "De los recursos de cualquier clase que establezca la ley contra los resoluciones de la Solo de 10 Penal de 10 Audiencia Nacional.",
+   "De los recursos de cualquier clase que establezca la ley contra las resoluciones de cualquiera de sus Salas.",
+   "De los recursos de apelación que establezca la ley contra las resoluciones de la Sala de 10 Penal de la Audiencia Nacional.",
+   "De los recursos de apelación que establezca la ley contra las resoluciones de cualquiera de sus Salas."
+  ],
+  "correcta": 2,
+  "lila": "Art. 64 bis · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "1. La Sala de Apelación de la Audiencia Nacional conocerá de los recursos de esta clase que establezca la ley contra las resoluciones de la Sala de lo Penal.",
+  "exp": "La Sala de Apelación conoce de los recursos de apelación que establezca la ley contra las resoluciones de la Sala de lo Penal.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "refs": [
+   {
+    "t": 8,
+    "art": "64 bis",
+    "f": "lopj.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s8a.js",
+  "i": 400,
+  "v": "v54",
+  "t": 8,
+  "pregunta": "Ley Orgánica del Poder Judicial. ¿Quién Conocerá del recurso de Casación para la unificación de doctrina cuando la contradicción Se produzca entre sentencias dictadas en única instancia por Secciones distintas de la Sala de 10 Contenciosoadministrativo del Tribunal Supremo?:",
+  "opciones": [
+   "Una Sala, formada por el Presidente del Tribunal Supremo, el de la Sala de 10 Contencioso-administrativo y cinco Magistrados de esta misma Sala, que serán los dos más antiguos y los tres más modernos.",
+   "Una Sala, formada por el Presidente del Tribunal Supremo, el de la Sala de 10 Contencioso-administrativo y cinco Magistrados de esta misma Sala, que serán los tres más los dos más modernos.",
+   "Una Sección, formada por el Presidente del Tribunal Supremo, el de la Sala de 10 Contencioso-administrativo y cinco Magistrados de esta misma Sala, que serán los dos más antiguos y los tres más modernos.",
+   "Una Sección, formada por el Presidente del Tribunal Supremo, el de la Sola de 10 Contencioso-administrativo y cinco Magistrados de esta mismo Sala, que serán los tres más antiguos y los dos más modernos."
+  ],
+  "correcta": 2,
+  "lila": "Art. 61 · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "3. Una Sección, formada por el Presidente del Tribunal Supremo, el de la Sala de lo Contencioso-administrativo y cinco Magistrados de esta misma Sala, que serán los dos más antiguos y los tres más modernos, conocerá del recurso de casación para la unificación de doctrina cuando la contradicción se produzca entre sentencias dictadas en única instancia por Secciones distintas de dicha Sala.",
+  "exp": "Conoce de ese recurso una Sección formada por el Presidente del Tribunal Supremo, el de la Sala de lo Contencioso-administrativo y cinco Magistrados: los dos más antiguos y los tres más modernos.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "refs": [
+   {
+    "t": 8,
+    "art": "61",
+    "f": "lopj.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s8a.js",
+  "i": 439,
+  "v": "v54",
+  "t": 8,
+  "pregunta": "Ley Orgánica del Poder Judicial. En todos los casos en que, según la ley, proceda recurso de casación, será suficiente para fundamentarlo la infracción de precepto constitucional. ¿A quién corresponderá la competencia para decidir el recurso en supuesto citado?:",
+  "opciones": [
+   "Siempre al Tribunal Constitucional.",
+   "Siempre al Tribunal Supremo.",
+   "Entre otros, al Juez o Tribunal que conociere el procedimiento judicial antecedente.",
+   "Entre otros, al Tribunal Constitucional."
+  ],
+  "correcta": 1,
+  "lila": "Art. 5 · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "4. En todos los casos en que, según la ley, proceda recurso de casación, será suficiente para fundamentarlo la infracción de precepto constitucional. En este supuesto, la competencia para decidir el recurso corresponderá siempre al Tribunal Supremo, cualesquiera que sean la materia, el derecho aplicable y el orden jurisdiccional.",
+  "exp": "Cuando basta la infracción de precepto constitucional, la competencia para decidir el recurso corresponde siempre al Tribunal Supremo.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "refs": [
+   {
+    "t": 8,
+    "art": "5",
+    "f": "lopj.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s8a.js",
+  "i": 440,
+  "v": "v54",
+  "t": 8,
+  "pregunta": "Ley Orgánica del Poder Judicial. ¿Quién nombrará al Director del Gabinete Técnico del Tribunal Supremo?:",
+  "opciones": [
+   "El Presidente del Tribunal Supremo.",
+   "El Pleno del Consejo General del Poder Judicial.",
+   "El Tribunal Supremo en Pleno.",
+   "La Comisión Permanente del Consejo General del Poder Judicial."
+  ],
+  "correcta": 1,
+  "lila": "Art. 61 · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "1. El Pleno del Consejo General del Poder Judicial nombrará al Director del Gabinete Técnico, a propuesta vinculante del Presidente del Tribunal Supremo, debiendo acreditar los requisitos legalmente exigidos para poder acceder a la categoría de Magistrado del Tribunal Supremo, teniendo dicha consideración, a efectos representativos, mientras desempeñe el cargo.",
+  "exp": "El Director del Gabinete Técnico del Tribunal Supremo lo nombra el Pleno del Consejo General del Poder Judicial.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "refs": [
+   {
+    "t": 8,
+    "art": "61",
+    "f": "lopj.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s8a.js",
+  "i": 441,
+  "v": "v54",
+  "t": 8,
+  "pregunta": "Ley Orgánica del Poder Judicial. ¿Mediante qué podrá incoarse el juicio de responsabilidad penal contra Jueces y Magistrados?:",
+  "opciones": [
+   "Por providencia del Tribunal competente.",
+   "En virtud de querella del Ministerio Fiscal.",
+   "Mediante el ejercicio de la acción popular.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 406 · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "Artículo 406. El juicio de responsabilidad penal contra Jueces y Magistrados podrá incoarse por providencia del Tribunal competente o en virtud de querella del Ministerio Fiscal, o del perjudicado u ofendido, o mediante el ejercicio de la acción popular.",
+  "exp": "Puede incoarse por providencia del Tribunal competente, por querella del Ministerio Fiscal o del perjudicado, o mediante acción popular; son correctas todas.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "refs": [
+   {
+    "t": 8,
+    "art": "406",
+    "f": "lopj.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s8a.js",
+  "i": 565,
+  "v": "v55",
+  "t": 8,
+  "pregunta": "Ley Orgánica del Poder Judicial. ¿Quién conocerá, en única instancia, de las demandas de responsabilidad civil dirigidas contra todos los Magistrados de una Audiencia Provincial por hecho! cometidos en el ejercicio de sus cargos?:",
+  "opciones": [
+   "La Sala de 10 Civil de la Audiencia Nacional.",
+   "Una Sala especial del Tribunal Supremo.",
+   "La Solo de 10 Civil y Penal del Tribunal Superior de Justicia.",
+   "La Sola de 10 Civil del Tribunal Supremo."
+  ],
+  "correcta": 2,
+  "lila": "Art. 73 · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "2. Esta Sala conocerá igualmente: a) En única instancia, de las demandas de responsabilidad civil, por hechos cometidos en el ejercicio de sus respectivos cargos, dirigidas contra el Presidente y miembros del Consejo de Gobierno de la comunidad autónoma y contra los miembros de la Asamblea legislativa, cuando tal atribución no corresponda, según los Estatutos de Autonomía, al Tribunal Supremo. b) En única instancia, de las demandas de responsabilidad civil, por hechos cometidos en el ejercicio de su cargo, contra todos o la mayor parte de los magistrados de una Audiencia Provincial o de cualesquiera de sus secciones. c) De las cuestiones de competencia entre órganos jurisdiccionales del orden civil con sede en la comunidad autónoma que no tenga otro superior común.",
+  "exp": "La Sala de lo Civil y Penal del Tribunal Superior de Justicia conoce en única instancia de esas demandas de responsabilidad civil.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "refs": [
+   {
+    "t": 8,
+    "art": "73",
+    "f": "lopj.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s8a.js",
+  "i": 566,
+  "v": "v55",
+  "t": 8,
+  "pregunta": "Ley Orgánica del Poder Judicial. ¿Quién conocerá de los recursos de revisión contra las sentencias dictadas en única instancia por la Sala de 10 Contencioso-Administrativo del Tribunal Supremo?:",
+  "opciones": [
+   "una Sala formada por el Presidente del Tribunal Supremo, los Presidentes de Sala y cinco Magistrados de la Sala de 10 Contencioso-administrativo, que serán los dos más antiguos y los tres más modernos.",
+   "Una Sala formada por el Presidente del Tribunal Supremo, el de la Sala de 10 Contencioso-administrativo y el Magistrado más antiguo de cada una de los Salas.",
+   "Una Sala formada por el Presidente del Tribunal Supremo, los Presidentes de Sala y el Magistrado más antiguo y el más moderno de cada una de ellas.",
+   "Una Sala formada por el Presidente del Tribunal Supremo, el de la Sala de 10 Contencioso-administrativo y cinco Magistrados de esta misma Sala, que serán los dos más antiguos y los tres más modernos."
+  ],
+  "correcta": 2,
+  "lila": "Art. 61 · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "1. Una Sala formada por el Presidente del Tribunal Supremo, los Presidentes de Sala y el Magistrado más antiguo y el más moderno de cada una de ellas conocerá: 1.º De los recursos de revisión contra las sentencias dictadas en única instancia por la Sala de lo Contencioso-Administrativo de dicho Tribunal. 2.º De los incidentes de recusación del Presidente del Tribunal Supremo, o de los Presidentes de Sala, o de más de dos Magistrados de una Sala. En este caso, los afectados directamente por la recusación serán sustituidos por quienes corresponda. 3.º De las demandas de responsabilidad civil que se dirijan contra los Presidentes de Sala o contra todos o la mayor parte de los Magistrados de una Sala de dicho Tribunal por hechos realizados en el ejercicio de su cargo. 4.º De la instrucción y enjuiciamiento de las causas contra los Presidentes de Sala o contra los Magistrados de una Sala, cuando sean Juzgados todos o la mayor parte de los que la constituyen. 5.º Del conocimiento de las pretensiones de declaración de error judicial cuando éste se impute a una Sala del Tribunal Supremo. 6.º De los procesos de declaración de ilegalidad y consecuente disolución de los partidos políticos, conforme a lo dispuesto en la Ley Orgánica 6/2002, de 27 de junio, de Partidos Políticos.",
+  "exp": "Los recursos de revisión contra sentencias de única instancia de la Sala Tercera los resuelve la Sala formada por el Presidente, los Presidentes de Sala y el Magistrado más antiguo y el más moderno de cada una.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "refs": [
+   {
+    "t": 8,
+    "art": "61",
+    "f": "lopj.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s8a.js",
+  "i": 783,
+  "v": "v56",
+  "t": 8,
+  "pregunta": "Ley Orgánica del Poder Judicial. ¿Quién podrá acordar que el conocimiento de determinadas clases de asuntos se atribuya en exclusiva a una sección de la Audiencia Provincial?:",
+  "opciones": [
+   "La Sala de Gobierno de la misma.",
+   "La Solo de Gobierno del Tribunal Superior de Justicia respectivo.",
+   "El Consejo General del Poder Judicial.",
+   "La Ley de planta judicial."
+  ],
+  "correcta": 2,
+  "lila": "Art. 80 · Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "rojo": "3. En todo caso, y previo informe de la correspondiente Sala de Gobierno, el Consejo General del Poder Judicial podrá acordar que el conocimiento de determinadas clases de asuntos se atribuya en exclusiva a una sección de la Audiencia Provincial, que extenderá siempre su competencia a todo su ámbito territorial aun cuando existieren secciones desplazadas. Este acuerdo se publicará en el \"Boletín Oficial del Estado\".",
+  "exp": "Es el Consejo General del Poder Judicial, previo informe de la Sala de Gobierno, quien puede atribuir esos asuntos en exclusiva a una sección.",
+  "apartado": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+  "refs": [
+   {
+    "t": 8,
+    "art": "80",
+    "f": "lopj.txt"
+   }
+  ]
+ }
+]

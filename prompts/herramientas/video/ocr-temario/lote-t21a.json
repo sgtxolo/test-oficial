@@ -1,0 +1,327 @@
+[
+ {
+  "lote": "s21a.js",
+  "i": 102,
+  "v": "v52",
+  "t": 21,
+  "pregunta": "Ley de reconocimiento mutuo de resoluciones penales en la Unión Europea. Orden Europea de Detención y Entrega. ¿Cuándo se celebrará la audiencia de la persona detenida en virtud de una Orden Europea de Detención y Entrega?:",
+  "opciones": [
+   "En el plazo máximo de veinticuatro horas desde la puesta a disposición.",
+   "En el plazo máximo de cuarenta y ocho horas desde la puesta a disposición.",
+   "En el plazo máximo de setenta y dos horas desde la puesta a disposición.",
+   "En el plazo máximo de cinco días desde la puesta a disposición."
+  ],
+  "correcta": 2,
+  "lila": "Art. 51 · Ley 23/2014, de 20 de noviembre, de reconocimiento mutuo de resoluciones penales en la Unión Europea",
+  "rojo": "1. La audiencia de la persona detenida se celebrará en el plazo máximo de setenta y dos horas desde la puesta a disposición, con asistencia del Ministerio Fiscal, del abogado de la persona detenida y, en su caso, de intérprete, debiendo realizarse conforme a lo previsto para la declaración del detenido por la Ley de Enjuiciamiento Criminal. Asimismo, se garantizará el derecho de defensa y, cuando legalmente proceda, la asistencia jurídica gratuita.",
+  "exp": "La audiencia del detenido se celebra en el plazo máximo de setenta y dos horas desde su puesta a disposición.",
+  "apartado": "Ley 23/2014, de 20 de noviembre, de reconocimiento mutuo de resoluciones penales en la Unión Europea",
+  "refs": [
+   {
+    "t": 21,
+    "art": "51",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s21a.js",
+  "i": 193,
+  "v": "v53",
+  "t": 21,
+  "pregunta": "Ley Orgánica de protección a testigos y peritos en causas criminales. ¿Qué medidas podrá tomar cl Juez Instructor para preservar la identidad de los testigos y peritos, su domicilio, profesión y lugar de trabajo?:",
+  "opciones": [
+   "Que no consten en las diligencias que se practiquen su nombre, apellidos, domicilio, lugar de trabajo y profesión, ni cualquier Otro dato que pudiera servir para la identificación de los mismos, pudiéndose utilizar para ésta un número o cualquier o clave.",
+   "Que comparezcan para la práctica de cualquier diligencia utilizando cualquier procedimiento que imposibilite su identificación.",
+   "Que se fije como domicilio, a todos los efectos, la sede del órgano judicial interviniente, el cual las hará llegar reservadamente a su destinatario.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 2 · Ley Orgánica 19/1994, de 23 de diciembre, de Protección a Testigos y Peritos en Causas Criminales",
+  "rojo": "Apreciada la circunstancia prevista en el artículo anterior, el Juez instructor acordará motivadamente, de oficio o a instancia de parte, cuando lo estime necesario en atención al grado de riesgo o peligro, las medidas necesarias para preservar la identidad de los testigos y peritos, su domicilio, profesión y lugar de trabajo, sin perjuicio de la acción de contradicción que asiste a la defensa del procesado, pudiendo adoptar las siguientes decisiones: a) Que no consten en las diligencias que se practiquen su nombre, apellidos, domicilio, lugar de trabajo y profesión, ni cualquier otro dato que pudiera servir para la identificación de los mismos, pudiéndose utilizar para ésta un número o cualquier otra clave. b) Que comparezcan para la práctica de cualquier diligencia utilizando cualquier procedimiento que imposibilite su identificación visual normal. c) Que se fije como domicilio, a efectos de citaciones y notificaciones, la sede del órgano judicial interviniente, el cual las hará llegar reservadamente a su destinatario.",
+  "exp": "El Juez puede ocultar los datos identificativos, hacer comparecer a los testigos sin posibilidad de identificarlos y fijar como domicilio la sede del órgano judicial; son correctas todas.",
+  "apartado": "Ley Orgánica 19/1994, de 23 de diciembre, de Protección a Testigos y Peritos en Causas Criminales",
+  "refs": [
+   {
+    "t": 21,
+    "art": "2",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s21a.js",
+  "i": 302,
+  "v": "v54",
+  "t": 21,
+  "pregunta": "Ley Orgánica reguladora del procedimiento de «Habeas Corpus». ¿En qué plazo los Jueces dictarán la resolución que proceda al procedimiento de Habeas Corpus?:",
+  "opciones": [
+   "En el plazo de veinticuatro horas, contadas desde que se solicitó la medida.",
+   "En el plazo de veinticuatro horas, contadas desde que se dictó el auto de incoación.",
+   "En el plazo de veinticuatro horas, contadas desde que el Juez recibiera la solicitud.",
+   "En el plazo de veinticuatro horas, contadas desde que se notifique el procedimiento al Ministerio Fiscal."
+  ],
+  "correcta": 1,
+  "lila": "Art. 7 · Ley Orgánica 6/1984, de 24 de mayo, reguladora del procedimiento de Habeas Corpus",
+  "rojo": "En el plazo de veinticuatro horas, contadas desde que sea dictado el auto de incoación, los Jueces practicarán todas las actuaciones a que se refiere este artículo y dictarán la resolución que proceda.",
+  "exp": "Los Jueces resuelven el habeas corpus en veinticuatro horas desde el auto de incoación.",
+  "apartado": "Ley Orgánica 6/1984, de 24 de mayo, reguladora del procedimiento de Habeas Corpus",
+  "refs": [
+   {
+    "t": 21,
+    "art": "7",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s21a.js",
+  "i": 304,
+  "v": "v54",
+  "t": 21,
+  "pregunta": "Ley de conservación de datos relativos a las comunicaciones electrónicas y a las redes públicas de comunicaciones. ¿Cuándo cesa ordinariamente la obligación de conservación de datos?:",
+  "opciones": [
+   "A los seis meses, computados desde la fecha en que se haya producido la comunicación.",
+   "A los doce meses, computados desde la fecha en que se haya producido la comunicación.",
+   "A los dos años, computados desde la fecha en que se haya producido la comunicación.",
+   "A los tres años, computados desde la fecha en que se haya producido la comunicación."
+  ],
+  "correcta": 1,
+  "lila": "Art. 5 · Ley 25/2007, de 18 de octubre, de conservación de datos relativos a las comunicaciones electrónicas y a las",
+  "rojo": "1. La obligación de conservación de datos impuesta cesa a los doce meses computados desde la fecha en que se haya producido la comunicación. Reglamentariamente, previa consulta a los operadores, se podrá ampliar o reducir el plazo de conservación para determinados datos o una categoría de datos hasta un máximo de dos años o un mínimo de seis meses, tomando en consideración el coste del almacenamiento y conservación de los datos, así como el interés de los mismos para los fines de investigación, detección y enjuiciamiento de un delito grave, previa consulta a los operadores.",
+  "exp": "La obligación de conservar los datos cesa a los doce meses desde la comunicación, ampliable o reducible reglamentariamente.",
+  "apartado": "Ley 25/2007, de 18 de octubre, de conservación de datos relativos a las comunicaciones electrónicas y a las",
+  "refs": [
+   {
+    "t": 21,
+    "art": "5",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s21a.js",
+  "i": 358,
+  "v": "v54",
+  "t": 21,
+  "pregunta": "Ley de reconocimiento mutuo de resoluciones penales en la Unión Europea. ¿Qué recurso cabrá contra la decisión de transmisión de un instrumento de reconocimiento mutuo acordada por el Ministerio Fiscal en sus diligencias de investigación?:",
+  "opciones": [
+   "Recurso de apelación.",
+   "Recurso de alzada.",
+   "Recurso de súplica.",
+   "NO cabe recurso."
+  ],
+  "correcta": 3,
+  "lila": "Art. 13 · Ley 23/2014, de 20 de noviembre, de reconocimiento mutuo de resoluciones penales en la Unión Europea",
+  "rojo": "4. No cabrá recurso alguno contra la decisión de transmisión de un instrumento de reconocimiento mutuo acordada por el Ministerio Fiscal en sus diligencias de investigación, sin perjuicio de su valoración posteriormente en el correspondiente procedimiento penal, de conformidad con lo previsto en la Ley de Enjuiciamiento Criminal.",
+  "exp": "Contra la decisión de transmisión de un instrumento de reconocimiento mutuo no cabe recurso alguno.",
+  "apartado": "Ley 23/2014, de 20 de noviembre, de reconocimiento mutuo de resoluciones penales en la Unión Europea",
+  "refs": [
+   {
+    "t": 21,
+    "art": "13",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s21a.js",
+  "i": 359,
+  "v": "v54",
+  "t": 21,
+  "pregunta": "Ley de extradición pasiva. ¿En qué plazo el Tribunal resolverá, por auto motivado, sobre la procedencia de extradición?:",
+  "opciones": [
+   "En el plazo improrrogable de los tres días siguientes a la vista.",
+   "En el plazo improrrogable de los cinco días naturales siguientes a la vista.",
+   "En el plazo improrrogable de los ocho días naturales siguientes a la vista.",
+   "En el plazo improrrogable de los diez siguientes a la vista."
+  ],
+  "correcta": 0,
+  "lila": "Art. 15 · Ley 4/1985, de 21 de marzo, de Extradición Pasiva",
+  "rojo": "1. El Tribunal, resolverá, por auto motivado, en el plazo improrrogable de los tres días",
+  "exp": "El Tribunal resuelve por auto motivado en el plazo improrrogable de tres días desde la vista.",
+  "apartado": "Ley 4/1985, de 21 de marzo, de Extradición Pasiva",
+  "refs": [
+   {
+    "t": 21,
+    "art": "15",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s21a.js",
+  "i": 361,
+  "v": "v54",
+  "t": 21,
+  "pregunta": "Ley Orgánica reguladora del procedimiento de «Habeas Corpus». ¿Quién será competente en el ámbito de la Jurisdicción Militar para conocer de la solicitud de «Habeas Corpus»?:",
+  "opciones": [
+   "El Juez Togado Militar de Instrucción constituido en la cabecera de la circunscripción jurisdiccional en la que se produjo el hecho.",
+   "El Juez Togado Militar de Instrucción constituido en la cabecera de la circunscripción jurisdiccional en la que se efectuó la detención.",
+   "El Juez Togado Militar de Instrucción constituido en la cabecera de la circunscripción jurisdiccional en la que se encuentra el detenido.",
+   "El Juez Togado Militar de Instrucción constituido en la cabecera de la circunscripción jurisdiccional en la que se obtuvieran pruebas materiales del hecho."
+  ],
+  "correcta": 1,
+  "lila": "Art. 2 · Ley Orgánica 6/1984, de 24 de mayo, reguladora del procedimiento de Habeas Corpus",
+  "rojo": "En el ámbito de la Jurisdicción Militar será competente para conocer de la solicitud de «Habeas Corpus» el Juez Togado Militar de Instrucción constituido en la cabecera de la circunscripción jurisdiccional en la que se efectuó la detención.",
+  "exp": "En la jurisdicción militar es competente el Juez Togado Militar de Instrucción de la circunscripción en que se efectuó la detención.",
+  "apartado": "Ley Orgánica 6/1984, de 24 de mayo, reguladora del procedimiento de Habeas Corpus",
+  "refs": [
+   {
+    "t": 21,
+    "art": "2",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s21a.js",
+  "i": 472,
+  "v": "v54",
+  "t": 21,
+  "pregunta": "Ley Orgánica reguladora de la Base de datos policial sobre identificadores obtenidos a partir del ADN. ¿Por quién se efectuará la remisión de los datos identificadores obtenidos a partir del ADN para su inscripción cn la base de datos policial ea los supuestos establecidos en la presente Ley?:",
+  "opciones": [
+   "Por la autoridad judicial.",
+   "Por el Ministerio Fiscal.",
+   "Por la Policía Judicial.",
+   "Por la autoridad judicial o el Ministerio Fiscal."
+  ],
+  "correcta": 2,
+  "lila": "Art. 6 · Ley Orgánica 10/2007, de 8 de octubre, reguladora de la base de datos policial sobre identificadores",
+  "rojo": "La remisión de los datos identificativos obtenidos a partir del ADN, para su inscripción en la base de datos policial en los supuestos establecidos en el artículo 3 de esta Ley, se efectuará por la Policía Judicial, adoptándose para ello todas las garantías legales que aseguren su traslado, conservación y custodia.",
+  "exp": "La remisión de los datos para su inscripción la efectúa la Policía Judicial.",
+  "apartado": "Ley Orgánica 10/2007, de 8 de octubre, reguladora de la base de datos policial sobre identificadores",
+  "refs": [
+   {
+    "t": 21,
+    "art": "6",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s21a.js",
+  "i": 473,
+  "v": "v54",
+  "t": 21,
+  "pregunta": "Ley de extradición pasiva. ¿Atendiendo a qué principio sólo se concederá la extradición?:",
+  "opciones": [
+   "Al principio de legalidad.",
+   "Al principio de doble tipicidad.",
+   "El principio de reciprocidad.",
+   "Al principio de proporcionalidad."
+  ],
+  "correcta": 2,
+  "lila": "Art. 1 · Ley 4/1985, de 21 de marzo, de Extradición Pasiva",
+  "rojo": "En todo caso, la extradición sólo se concederá atendiendo al principio de reciprocidad. El Gobierno podrá exigir una garantía de reciprocidad al Estado requirente.",
+  "exp": "La extradición solo se concede atendiendo al principio de reciprocidad.",
+  "apartado": "Ley 4/1985, de 21 de marzo, de Extradición Pasiva",
+  "refs": [
+   {
+    "t": 21,
+    "art": "1",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s21a.js",
+  "i": 474,
+  "v": "v54",
+  "t": 21,
+  "pregunta": "Ley de reconocimiento mutuo de resoluciones penales cn la Unión Europea. ¿Quién es la autoridad competente en España para recibir las órdenes europeas de investigación emitidas por las autoridades competentes de otros Estados",
+  "opciones": [
+   "El Ministerio del Interior.",
+   "El Ministerio Fiscal.",
+   "La Secretaría de Estado de Seguridad.",
+   "La autoridad judicial que conociere del caso en España."
+  ],
+  "correcta": 1,
+  "lila": "Art. 187 · Ley 23/2014, de 20 de noviembre, de reconocimiento mutuo de resoluciones penales en la Unión Europea",
+  "rojo": "2. El Ministerio Fiscal es la autoridad competente en España para recibir las órdenes europeas de investigación emitidas por las autoridades competentes de otros Estados miembros.",
+  "exp": "El Ministerio Fiscal es la autoridad competente en España para recibir las órdenes europeas de investigación.",
+  "apartado": "Ley 23/2014, de 20 de noviembre, de reconocimiento mutuo de resoluciones penales en la Unión Europea",
+  "refs": [
+   {
+    "t": 21,
+    "art": "187",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s21a.js",
+  "i": 525,
+  "v": "v55",
+  "t": 21,
+  "pregunta": "Ley del Estatuto de la víctima del delito. En relación con los servicios de apoyo a las víctimas, señale la opción CORRECTA:",
+  "opciones": [
+   "El acceso a los servicios de apoyo a las víctimas se condicionará a que la víctima no fuera condenada por denuncia falsa o simulación de delito.",
+   "Únicamente podrán acceder a los servicios de apoyo las víctimas directas del delito.",
+   "Los familiares de la víctima podrán acceder a los servicios de apoyo para cualquier tipo de delito.",
+   "El acceso a los servicios de apoyo a las víctimas no se condicionará a la presentación previa de la denuncia."
+  ],
+  "correcta": 3,
+  "lila": "Art. 28 · Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito",
+  "rojo": "3. El acceso a los servicios de apoyo a las víctimas no se condicionará a la presentación previa de una denuncia.",
+  "exp": "El acceso a los servicios de apoyo no se condiciona a la denuncia previa.",
+  "apartado": "Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito",
+  "refs": [
+   {
+    "t": 21,
+    "art": "28",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s21a.js",
+  "i": 526,
+  "v": "v55",
+  "t": 21,
+  "pregunta": "Ley de reconocimiento mutuo de resoluciones penales en la Unión Europea. ¿En qué plazo, tras su detención, la persona detenida afectada por una orden europea de detención y entrega será puesta a disposición del Juez Central de Instrucción la Audiencia Nacional?:",
+  "opciones": [
+   "En el plazo máximo de 72 horas.",
+   "En el plazo máximo de 24 horas.",
+   "En el plazo máximo de 48 horas.",
+   "En el plazo máximo de 8 horas."
+  ],
+  "correcta": 0,
+  "lila": "Art. 50 · Ley 23/2014, de 20 de noviembre, de reconocimiento mutuo de resoluciones penales en la Unión Europea",
+  "rojo": "2. En el plazo máximo de setenta y dos horas tras su detención, la persona detenida será puesta a disposición del Juez Central de Instrucción de la Audiencia Nacional. En el caso de menores de edad, a partir de los catorce años, el plazo se reducirá a veinticuatro horas, en el que el menor detenido será puesto a disposición del Juzgado Central de Menores de la Audiencia Nacional, conforme a la legislación en materia de responsabilidad penal de menores.",
+  "exp": "El plazo máximo es de setenta y dos horas tras la detención.",
+  "apartado": "Ley 23/2014, de 20 de noviembre, de reconocimiento mutuo de resoluciones penales en la Unión Europea",
+  "refs": [
+   {
+    "t": 21,
+    "art": "50",
+    "f": "oficial.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s21a.js",
+  "i": 643,
+  "v": "v55",
+  "t": 21,
+  "pregunta": "Ley del Estatuto de la víctima del delito. ¿Qué víctimas podrán presentar ante las autoridades españolas denuncias por hechos delictivos que hubieran sido cometidos en el territorio de otros países de la Unión Europea?:",
+  "opciones": [
+   "Todas.",
+   "Las residentes en España.",
+   "Las que tengan domicilio en España.",
+   "Las que tengan domicilio habitual en España."
+  ],
+  "correcta": 1,
+  "lila": "Art. 17 · Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito",
+  "rojo": "Las víctimas residentes en España podrán presentar ante las autoridades españolas denuncias correspondientes a hechos delictivos que hubieran sido cometidos en el territorio de otros países de la Unión Europea.",
+  "exp": "Las víctimas residentes en España pueden presentar denuncia en España por hechos cometidos fuera del territorio.",
+  "apartado": "Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito",
+  "refs": [
+   {
+    "t": 21,
+    "art": "17",
+    "f": "oficial.txt"
+   }
+  ]
+ }
+]

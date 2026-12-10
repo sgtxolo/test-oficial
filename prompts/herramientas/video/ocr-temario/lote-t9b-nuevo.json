@@ -1,0 +1,627 @@
+[
+ {
+  "lote": "d9b.js",
+  "i": 785,
+  "v": "v56",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿A quién le corresponde de forma específica dirigir la actuación de las Fuerzas Armadas?:",
+  "opciones": [
+   "A las Cortes Generales.",
+   "Al Ministro de Defensa.",
+   "Al Jefe de Estado Mayor del Ejército.",
+   "Al Consejo de Defensa Nacional."
+  ],
+  "correcta": 1,
+  "lila": "Art. 7 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "2. Asimismo y de forma específica le corresponde: a) Asistir al Presidente del Gobierno en la dirección estratégica de las operaciones militares. b) Dirigir la actuación de las Fuerzas Armadas bajo la autoridad del Presidente del Gobierno. c) Determinar y ejecutar la política militar. d) Dirigir, como miembro del Gobierno, la Administración militar y desarrollar las directrices y disposiciones reglamentarias que adopte el Consejo de Ministros.",
+  "exp": "Dirigir la actuación de las Fuerzas Armadas bajo la autoridad del Presidente es una competencia específica del Ministro de Defensa.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "7",
+    "f": "lo5.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1066,
+  "v": "v57",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. Mediante ley, de acuerdo con la Constitución, se establecerán las reglas esenciales que definen el comportamiento de los militares, en especial la disciplina, la jerarquía, los límites de la obediencia, así como ejercicio del mando militar. ¿Quién procederá mediante Real Decreto a desarrollar estas reglas cn las Reales Ordenanzas para las Fuerzas Armadas?:",
+  "opciones": [
+   "El Consejo de Ministros.",
+   "El Ministro de Defensa.",
+   "El Gobierno.",
+   "El Congreso."
+  ],
+  "correcta": 2,
+  "lila": "Art. 20 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "2. El Gobierno, mediante Real Decreto, procederá asimismo a desarrollar estas reglas en las Reales Ordenanzas para las Fuerzas Armadas.",
+  "exp": "Es el Gobierno, mediante Real Decreto, quien desarrolla esas reglas en las Reales Ordenanzas.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "20",
+    "f": "lo5.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1067,
+  "v": "v57",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿Cómo se denomina al órgano colegiado, coordinador, asesor y consultivo del Presidente del Gobierno en materia de defensa?:",
+  "opciones": [
+   "Comisión de Defensa Nacional.",
+   "Comisión Interministerial de Defensa.",
+   "Consejo de Defensa Nacional.",
+   "Consejo Interministerial de Defensa Nacional."
+  ],
+  "correcta": 2,
+  "lila": "Art. 8 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "1. El Consejo de Defensa Nacional es el órgano colegiado, coordinador, asesor y consultivo del Presidente del Gobierno en materia de defensa. A iniciativa del Presidente del Gobierno, podrá funcionar en pleno y como consejo ejecutivo.",
+  "exp": "Ese órgano colegiado, coordinador, asesor y consultivo del Presidente del Gobierno es el Consejo de Defensa Nacional.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "8",
+    "f": "lo5.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1117,
+  "v": "v58",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. NO corresponde al Presidente del Gobierno:",
+  "opciones": [
+   "La dirección de la política de defensa y la determinación de sus objetivos.",
+   "Determinar la política de defensa y asegurar su ejecución.",
+   "Formular la Directiva de Defensa Nacional, en la que se establecerán los líneas generales de la político de defensa y las directrices para su desarrollo.",
+   "Ordenar las misiones de las Fuerzas Armadas."
+  ],
+  "correcta": 1,
+  "lila": "Art. 5 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "Artículo 5. El Gobierno. Corresponde al Gobierno determinar la política de defensa y asegurar su ejecución, así como dirigir la Administración militar y acordar la participación de las Fuerzas Armadas en misiones fuera del territorio nacional.",
+  "exp": "Determinar la política de defensa y asegurar su ejecución corresponde al Gobierno, no al Presidente; las otras tres son competencias del Presidente.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "5",
+    "f": "lo5.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1118,
+  "v": "v58",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. La estructura orgánica posibilitará la generación de la estructura operativa. Se establecerá mediante criterios de basados en los medios y formas propias de acción del Ejército de Tierra, de la Armada y del Ejército del Aire, y en una organización homogénea de éstos:",
+  "opciones": [
+   "Eficiencia.",
+   "Operatividad.",
+   "Funcionalidad.",
+   "Efectividad."
+  ],
+  "correcta": 2,
+  "lila": "Art. 11 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "2. La estructura orgánica posibilitará la generación de la estructura operativa. Se establecerá mediante criterios de funcionalidad basados en los medios y formas propias de acción del Ejército de Tierra, de la Armada y del Ejército del Aire, y en una organización homogénea de éstos.",
+  "exp": "La estructura orgánica se establece mediante criterios de funcionalidad.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "11",
+    "f": "lo5.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1233,
+  "v": "v58",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. El Ejército de Tierra, la Armada y el Ejército del Aire componen la estructura orgánica de las Fuerzas Armadas y aportan las capacidades básicas para su estructura operativa. Cada uno de ellos está compuesto por, señale la opción INCORRECTA:",
+  "opciones": [
+   "El Apoyo a la Fuerza.",
+   "El Cuartel General.",
+   "El Mando de Operaciones.",
+   "La Fuerza."
+  ],
+  "correcta": 2,
+  "lila": "Art. 13 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "1. El Ejército de Tierra, la Armada y el Ejército del Aire componen la estructura orgánica de las Fuerzas Armadas y aportan las capacidades básicas para su estructura operativa. Cada uno de ellos está compuesto por: a) El Cuartel General, constituido por el conjunto de órganos que encuadran los medios humanos y materiales necesarios para asistir al Jefe de Estado Mayor en el ejercicio del mando sobre su respectivo Ejército. b) La Fuerza, establecida como el conjunto de medios humanos y materiales que se agrupan y organizan con el cometido principal de prepararse para la realización de operaciones militares. En su ámbito, se llevará a cabo el adiestramiento, la preparación y la evaluación de sus unidades y se realizarán, en tiempo de paz, las misiones específicas permanentes que se le asignen. c) El Apoyo a la Fuerza, entendido como el conjunto de órganos responsables de la dirección, gestión, administración y control de los recursos humanos, materiales y financieros, asignados a cada uno de los Ejércitos. En su ámbito se dirigirá y se controlará el mantenimiento de la Fuerza y se llevarán a cabo las actividades del apoyo logístico que posibilitan la vida y funcionamiento de las unidades, centros y organismos.",
+  "exp": "Cada Ejército se compone de Cuartel General, Fuerza y Apoyo a la Fuerza; el Mando de Operaciones pertenece al Estado Mayor de la Defensa.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "13",
+    "f": "lo5.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1234,
+  "v": "v58",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. Respecto a la organización de las Fuerzas Armadas, señale la opción CORRECTA:",
+  "opciones": [
+   "Las Fuerzas Armadas son el elemento esencial de la defensa y constituyen una entidad única que se concibe como un conjunto integrador de las formas de acción específicas de cada uno de sus componentes: el Ejército de Tierra, la Marina y el Ejército del Aire.",
+   "La organización de las Fuerzas Armadas deberá posibilitar el cumplimiento de las misiones que se le encomienden en el marco específico. conjunto y combinado, de forma que se asegure la eficacia en la ejecución de las operaciones militares.",
+   "Los miembros de las Fuerzas Armadas se integrarán o adscribirán a distintos cuerpos. de acuerdo con los cometidos que deban desempeñar. Estos cuerpos podrán ser comunes de los Ejércitos o específicos de las Fuerzas Armadas.",
+   "Las Fuerzas Armadas se organizan en dos estructuras: una orgánico, para la preparación de lo fuerza. y Otra funcional. para su empleo en las misiones que se le asignen."
+  ],
+  "correcta": 1,
+  "lila": "Art. 10 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "2. La organización de las Fuerzas Armadas deberá posibilitar el cumplimiento de las misiones que se le encomienden en el marco específico, conjunto y combinado, de forma que se asegure la eficacia en la ejecución de las operaciones militares.",
+  "exp": "Es literal el apartado sobre la organización de las Fuerzas Armadas; las demás opciones cambian «la Armada» por «la Marina», los cuerpos o la estructura «funcional».",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "10",
+    "f": "lo5.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1320,
+  "v": "v59",
+  "t": 9,
+  "pregunta": "Directiva Defensa Nacional 2020. Directrices de actuación. Para poder asumir el nivel de responsabilidad descrito, tanto en el plano nacional como internacional, las Fuerzas Armadas deberán ser capaces de sostener cl despliegue permanente número de efectivos que, con aprobación del Gobierno, establezca la Directiva de Política de Defensa, y de realizar, cuando la situación lo requiera, un esfuerzo suplementario al menos un por un periodo máximo de",
+  "opciones": [
+   "50% superior / un año.",
+   "25% superior un año.",
+   "50% superior / dos años.",
+   "25% superior / dos años."
+  ],
+  "correcta": 0,
+  "lila": "De la Política de Defensa",
+  "rojo": "15. Para poder asumir el nivel de responsabilidad descrito, tanto en el plano nacional como internacional, las Fuerzas Armadas deberán ser capaces de sostener el despliegue permanente del número de efectivos que, con aprobación del Gobierno, establezca la Directiva de Política de Defensa, y de realizar, cuando la situación lo requiera, un esfuerzo suplementario al menos un 50% superior por un periodo máximo de un año. Además de las fuerzas terrestres, navales y aéreas, estos despliegues deben incluir todas aquellas capacidades adicionales adecuadas, especialmente ciberdefensa, inteligencia, operaciones especiales, uso militar del espacio ultraterrestre y cooperación cívico-militar (CIMIC).",
+  "exp": "La Directiva exige un esfuerzo suplementario de al menos un 50 % superior por un periodo máximo de un año.",
+  "apartado": "De la Política de Defensa",
+  "refs": [
+   {
+    "t": 9,
+    "art": null,
+    "f": "ddn2020.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1321,
+  "v": "v59",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. En tiempo de conflicto bélico y durante la vigencia del estado de sitio, ¿por quién serán coordinadas las actuaciones de la Guardia Civil?:",
+  "opciones": [
+   "Por el Consejo de Defensa Nacional.",
+   "Por el Ministro de Defensa.",
+   "Por el Presidente del Gobierno.",
+   "Por la Comisión Interministerial de Defensa."
+  ],
+  "correcta": 0,
+  "lila": "Art. 25 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "Artículo 25. Coordinación de actuaciones. En tiempo de conflicto bélico y durante la vigencia del estado de sitio, las actuaciones de la Guardia Civil serán coordinadas por el Consejo de Defensa Nacional, dependiendo en tales supuestos directamente del Ministro de Defensa, en los términos que determine el Presidente del Gobierno.",
+  "exp": "En tiempo de conflicto bélico y durante el estado de sitio, el Consejo de Defensa Nacional coordina las actuaciones de la Guardia Civil.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "25",
+    "f": "lo5.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1322,
+  "v": "v59",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿Quién define la estrategia militar?:",
+  "opciones": [
+   "El Consejo de Defensa Nacional.",
+   "El Presidente del Gobierno.",
+   "El Ministro de Defensa.",
+   "El Jefe de Estado Mayor de la Defensa."
+  ],
+  "correcta": 3,
+  "lila": "Art. 12 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "3. En particular, le corresponde al Jefe de Estado Mayor de la Defensa: a) La función de asesoramiento militar al Presidente del Gobierno y al Ministro de Defensa, a los que auxiliará en la dirección estratégica de las operaciones militares. b) Ejercer, bajo la dependencia del Ministro de Defensa, el mando de la estructura operativa de las Fuerzas Armadas y la conducción estratégica de las operaciones militares. c) Asegurar la eficacia operativa de las Fuerzas Armadas. A tal fin, podrá supervisar la preparación de las unidades de la fuerza y evaluar su disponibilidad operativa. d) Proponer al Ministro de Defensa las capacidades militares adecuadas para ejecutar la política militar. e) Elaborar y definir la estrategia militar. f) Establecer las normas de acción conjunta de las Fuerzas Armadas y contribuir a la definición de las normas de acción combinada de fuerzas multinacionales. g) Por delegación del Ministro de Defensa, podrá ejercer la representación militar nacional ante las organizaciones internacionales de Seguridad y Defensa.",
+  "exp": "Elaborar y definir la estrategia militar corresponde al Jefe de Estado Mayor de la Defensa.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "12",
+    "f": "lo5.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1375,
+  "v": "v59",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. El Consejo Ejecutivo NO estará integrado por:",
+  "opciones": [
+   "El Presidente del Gobierno, que lo presidirá.",
+   "Los Ministros de Defensa. del Interior y de Asuntos Exteriores y Cooperación.",
+   "El Director del Gabinete del Centro Nacional de Inteligencia.",
+   "El Jefe del Estado Mayor de la Defensa."
+  ],
+  "correcta": 2,
+  "lila": "Art. 8 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "a) El Presidente del Gobierno, que lo presidirá. b) Los Ministros de Defensa, del Interior y de Asuntos Exteriores y de Cooperación. c) El Jefe de Estado Mayor de la Defensa. d) El Secretario de Estado Director del Centro Nacional de Inteligencia. e) El Director del Gabinete de la Presidencia del Gobierno.",
+  "exp": "El Consejo Ejecutivo incluye al Secretario de Estado Director del Centro Nacional de Inteligencia y al Director del Gabinete de la Presidencia, pero no existe un «Director del Gabinete del Centro Nacional de Inteligencia».",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "8",
+    "f": "temario.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1376,
+  "v": "v59",
+  "t": 9,
+  "pregunta": "Directiva de Defensa Nacional 2020. Con respecto a las líneas generales y objetivos de la política de defensa, señale la opción INCORRECTA:",
+  "opciones": [
+   "Se impulsará una mejor calidad de vida y mejores oportunidades de formación exclusivamente para mujeres de las Fuerzas Armadas, y se potenciará el apoyo a sus familias.",
+   "Acercar la Defensa al ciudadano es parte esencial de la cultura de Seguridad Nacional, como instrumento para lograr una sociedad comprometida y parte activa de su seguridad.",
+   "Nuestras Fuerzas Armadas deben mantener un nivel tecnológico avanzado que permita una capacidad operativa acorde a la evolución de las nuevas tecnologías.",
+   "En operaciones de paz se fomentarán nuevas fórmulas que traten de evitar el estancamiento del conflicto y potencien el concierto entre las partes."
+  ],
+  "correcta": 0,
+  "lila": "Directiva de Defensa Nacional 2020",
+  "rojo": "i) Frente a la gestión de las consecuencias del cambio climático se perseguirá la integración de capacidades y esfuerzos, militares, como los de la Unidad Militar de Emergencias, y civiles, de forma creciente y en plena sintonía con los objetivos y principios de la Agenda 2030. j) Cuando esas actuaciones sean en el exterior, el respeto a las culturas locales, la empatía de nuestros soldados con la población civil, y una asistencia honesta que no pueda ser tachada de interesada, serán factores esenciales para el éxito en la lucha de España por la promoción e integración en los valores de paz, libertad, diversidad, equidad y justicia. k) En operaciones de paz se fomentarán nuevas fórmulas que traten de evitar el estancamiento del conflicto y potencien el concierto entre las partes. La aportación de las mujeres, tanto de la población local como de las que sirven en las Fuerzas Armadas, puede constituir un factor facilitador, disruptivo del conflicto, que dinamice su resolución aportando un punto de vista innovador. España seguirá aplicando un modelo de estabilización en el que, evitando la imposición, se promoverán soluciones consensuadas y respetuosas con la población local. l) Nuestras Fuerzas Armadas deben mantener un nivel tecnológico avanzado que permita una capacidad operativa acorde a la evolución de las nuevas tecnologías. Para ello se necesita fomentar y proteger una industria de Defensa innovadora, capaz de integrarse en proyectos y grupos empresariales multinacionales, especialmente en el ámbito europeo. La excelencia tecnológica requiere de una adecuada inversión económica, que permita potenciar tres actividades clave: la investigación, desarrollo e innovación; la captación de talento; y la formación. m) El fomento de la conciencia y cultura de Defensa constituye un objetivo prioritario pues no puede existir una Defensa eficaz sin el interés y la concurrencia de los ciudadanos. Acercar la Defensa al ciudadano es parte esencial de la cultura de Seguridad Nacional, como instrumento para lograr una sociedad comprometida y parte activa de su seguridad. n) Se impulsará una mejor calidad de vida y mejores oportunidades de formación para los hombres y mujeres de las Fuerzas Armadas, y se potenciará el apoyo a sus familias. La excelencia del elemento humano de nuestras Fuerzas Armadas debe afianzarse sobre unas condiciones de vida y trabajo dignas, unas perspectivas profesionales atractivas, un entorno de integración e igualdad de hombres y mujeres, y la certeza de que los ciudadanos valoran sus esfuerzos. Apartado 4. Directrices de actuación.",
+  "exp": "La Directiva habla de mejores oportunidades de formación para los hombres y mujeres de las Fuerzas Armadas, no «exclusivamente para mujeres».",
+  "apartado": "Directiva de Defensa Nacional 2020",
+  "refs": [
+   {
+    "t": 9,
+    "art": null,
+    "f": "ddn2020.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1490,
+  "v": "v60",
+  "t": 9,
+  "pregunta": "Directiva Defensa Nacional 2020. Líneas generales y objetivos de la política de defensa. Frente a la gestión dc las consecuencias del cambio climático se perseguirá la integración de capacidades y esfuerzos, militares, como los dc la Unidad Mili de Emergencias, y civiles, de forma creciente y en plena Sintonía, Con:",
+  "opciones": [
+   "Los objetivos determinados por la Unión Europea.",
+   "Los objetivos y principios de la Agenda 2030.",
+   "Los objetivos fijados como prioritarios por el Consejo de Europa.",
+   "Los principios y objetivos marcados por la Agencia Europea de Medio Ambiente (AEMA)."
+  ],
+  "correcta": 1,
+  "lila": "De la Política de Defensa",
+  "rojo": "i) Frente a la gestión de las consecuencias del cambio climático se perseguirá la integración de capacidades y esfuerzos, militares, como los de la Unidad Militar de Emergencias, y civiles, de forma creciente y en plena sintonía con los objetivos y principios de la Agenda 2030. j) Cuando esas actuaciones sean en el exterior, el respeto a las culturas locales, la empatía de nuestros soldados con la población civil, y una asistencia honesta que no pueda ser tachada de interesada, serán factores esenciales para el éxito en la lucha de España por la promoción e integración en los valores de paz, libertad, diversidad, equidad y justicia. k) En operaciones de paz se fomentarán nuevas fórmulas que traten de evitar el estancamiento del conflicto y potencien el concierto entre las partes. La aportación de las mujeres, tanto de la población local como de las que sirven en las Fuerzas Armadas, puede constituir un factor facilitador, disruptivo del conflicto, que dinamice su resolución aportando un punto de vista innovador. España seguirá aplicando un modelo de estabilización en el que, evitando la imposición, se promoverán soluciones consensuadas y respetuosas con la población local. l) Nuestras Fuerzas Armadas deben mantener un nivel tecnológico avanzado que permita una capacidad operativa acorde a la evolución de las nuevas tecnologías. Para ello se necesita fomentar y proteger una industria de Defensa innovadora, capaz de integrarse en proyectos y grupos empresariales multinacionales, especialmente en el ámbito europeo. La excelencia tecnológica requiere de una adecuada inversión económica, que permita potenciar tres actividades clave: la investigación, desarrollo e innovación; la captación de talento; y la formación. m) El fomento de la conciencia y cultura de Defensa constituye un objetivo prioritario pues no puede existir una Defensa eficaz sin el interés y la concurrencia de los ciudadanos. Acercar la Defensa al ciudadano es parte esencial de la cultura de Seguridad Nacional, como instrumento para lograr una sociedad comprometida y parte activa de su seguridad. n) Se impulsará una mejor calidad de vida y mejores oportunidades de formación para los hombres y mujeres de las Fuerzas Armadas, y se potenciará el apoyo a sus familias. La excelencia del elemento humano de nuestras Fuerzas Armadas debe afianzarse sobre unas condiciones de vida y trabajo dignas, unas perspectivas profesionales atractivas, un entorno de integración e igualdad de hombres y mujeres, y la certeza de que los ciudadanos valoran sus esfuerzos. Apartado 4. Directrices de actuación.",
+  "exp": "La integración de capacidades militares y civiles frente al cambio climático se hace en plena sintonía con los objetivos y principios de la Agenda 2030.",
+  "apartado": "De la Política de Defensa",
+  "refs": [
+   {
+    "t": 9,
+    "art": null,
+    "f": "ddn2020.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1491,
+  "v": "v60",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. En tiempo de conflicto bélico y durante la vigencia del estado de sitio, ¿quién coordinará las actuaciones del sistema de cooperación en materia de Protección Civil?:",
+  "opciones": [
+   "El Ministerio de Defensa.",
+   "La Comisión Interministerial de Defensa.",
+   "El Consejo de Defensa Nacional.",
+   "El Ministerio del Interior."
+  ],
+  "correcta": 2,
+  "lila": "Art. 28 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "Artículo 28. Sistema de cooperación en materia de Protección Civil. En tiempo de conflicto bélico y durante la vigencia del estado de sitio, el Consejo de Defensa Nacional coordinará las actuaciones del sistema de cooperación en materia de Protección Civil. A estos efectos, la acción permanente de los poderes públicos tendrá en cuenta las directrices emanadas del Consejo.",
+  "exp": "En ese supuesto es el Consejo de Defensa Nacional quien coordina las actuaciones del sistema de cooperación en materia de Protección Civil.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "28",
+    "f": "lo5.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1492,
+  "v": "v60",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. Señale cuál de las siguientes autoridades NO compondrá el pleno del Consejo de Defensa Nacional:",
+  "opciones": [
+   "El Ministro de Economía y Hacienda.",
+   "El Subsecretario de Defensa.",
+   "El Director del Gabinete de la Presidencia del Gobierno.",
+   "El Jefe de Estado Mayor del Ejército de Tierra."
+  ],
+  "correcta": 1,
+  "lila": "Art. 8 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "gestión de las situaciones de crisis que afecten a la defensa y, de forma general, en las demás funciones previstas en el artículo 6 de esta Ley. a) El Presidente del Gobierno, que lo presidirá. b) Los Vicepresidentes del Gobierno. c) Los Ministros de Defensa, del Interior, de Asuntos Exteriores y de Cooperación y de Economía y Hacienda. d) El Jefe de Estado Mayor de la Defensa. e) Los Jefes de Estado Mayor del Ejército de Tierra, de la Armada y del Ejército del Aire. f) El Secretario de Estado Director del Centro Nacional de Inteligencia. g) El Director del Gabinete de la Presidencia del Gobierno.",
+  "exp": "El Subsecretario de Defensa no figura entre los miembros del pleno del Consejo de Defensa Nacional; los otros tres sí.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "8",
+    "f": "temario.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1573,
+  "v": "v60",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. Respecto de las misiones de las Fuerzas Armadas, señale la opción CORRECTA:",
+  "opciones": [
+   "Las Fuerzas Armadas tienen la competencia exclusiva de la defensa de España y de sus aliados, en el marco de las organizaciones internacionales de las que España forma parte, así como al mantenimiento de la paz, la estabilidad y la ayuda humanitaria.",
+   "Las Fuerzas Armadas pueden llevar a cabo misiones de evacuación de los residentes españoles en el extranjero. cuando circunstancias de inestabilidad en un país pongan en grave riesgo su vida o sus intereses.",
+   "Para ordenar operaciones en el exterior que no estén directamente relacionadas con la defensa de España o del interés nacional, el Gobierno realizará una consulta previa y recabará la autorización de las Cortes Generales.",
+   "El Ministerio de Defensa informará periódicamente. en un plazo en ningún caso superior a un año. al Congreso de los Diputados sobre el desarrollo de los operaciones de las Fuerzas Armadas en el exterior."
+  ],
+  "correcta": 1,
+  "lila": "Art. 15 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "4. Las Fuerzas Armadas pueden, asimismo, llevar a cabo misiones de evacuación de los residentes españoles en el extranjero, cuando circunstancias de inestabilidad en un país pongan en grave riesgo su vida o sus intereses.",
+  "exp": "Es literal el apartado sobre misiones de evacuación de españoles en el extranjero; las otras tres opciones alteran competencia, autorización o plazos.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "15",
+    "f": "lo5.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1629,
+  "v": "v60",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. Corresponde al Ministro de Defensa, entre otros:",
+  "opciones": [
+   "Dirigir la actuación de las Fuerzas Armadas bajo la autoridad del Presidente del Gobierno.",
+   "Determinar y ejecutar la político de defensa.",
+   "Ordenar las misiones de las Fuerzas Armados.",
+   "Formular la Directiva de Defensa Nacional, en la que se establecerán las líneas generales de la política de defensa y las directrices para su desarrollo."
+  ],
+  "correcta": 0,
+  "lila": "Art. 7 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "2. Asimismo y de forma específica le corresponde: a) Asistir al Presidente del Gobierno en la dirección estratégica de las operaciones militares. b) Dirigir la actuación de las Fuerzas Armadas bajo la autoridad del Presidente del Gobierno. c) Determinar y ejecutar la política militar. d) Dirigir, como miembro del Gobierno, la Administración militar y desarrollar las directrices y disposiciones reglamentarias que adopte el Consejo de Ministros.",
+  "exp": "Dirigir la actuación de las Fuerzas Armadas bajo la autoridad del Presidente es competencia del Ministro de Defensa; las otras corresponden al Presidente o están alteradas.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "7",
+    "f": "lo5.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1630,
+  "v": "v60",
+  "t": 9,
+  "pregunta": "Directiva de Defensa Nacional 2020. Señale la opción INCORRECTA. Fuera de nuestras fronteras, la actuación habitual será en marcos multinacionales concertados, preferentemente en los ámbitos de:",
+  "opciones": [
+   "La OTAN.",
+   "La OSCE.",
+   "Las Naciones Unidas.",
+   "La Política Común de Seguridad y Defensa de la Unión Europea."
+  ],
+  "correcta": 1,
+  "lila": "Directiva de Defensa Nacional 2020",
+  "rojo": "Apartado 1. Introducción. La Defensa es un servicio público que contribuye a mantener la seguridad y los derechos y libertades de los españoles en cualquier situación. Garantizar la Defensa Nacional constituye por ello una obligación de todo gobierno. En ese contexto, las Fuerzas Armadas son el instrumento especializado para garantizar una defensa eficaz frente a cualquier reto de seguridad de naturaleza militar. Bajo la dirección del Gobierno, apoyadas por los ciudadanos, y complementadas por otros instrumentos de seguridad del Estado, las Fuerzas Armadas deben ser capaces y estar en disposición de afrontar una adaptación y transformación constantes, que les permita hacer frente a amenazas y desafíos múltiples y cambiantes. Desde la aparición de la Directiva de Defensa Nacional 2012 la situación de seguridad mundial ha evolucionado significativamente. Además, la crisis del COVID-19 o documentos como la Estrategia Global de la Unión Europea han dado un giro a las percepciones sobre la Seguridad en Europa y la manera de gestionarla. El comienzo de una nueva legislatura parece el momento adecuado para revisar y modernizar las directrices de la política de Defensa, acometiendo una actualización profunda de la Directiva de Defensa Nacional e iniciando así un nuevo ciclo de planeamiento, enraizado en la Ley de Seguridad Nacional de 2015 y la Estrategia de Seguridad Nacional de 2017. La Defensa de España se fundamenta, por un lado, en las capacidades y fortalezas propias como aportación a una Seguridad Nacional que se concibe como un todo integrador y, por otro, en la práctica de un multilateralismo eficaz donde nuestros intereses y valores se vean mejor defendidos y promovidos. En este sentido cobra vital importancia la capacidad de apoyo y colaboración con autoridades civiles en la gestión de crisis y emergencias. Las amenazas y los desafíos a la seguridad que afrontamos tienen un carácter complejo y transnacional, y deben ser abordados globalmente. La pertenencia a las principales organizaciones internacionales con responsabilidades en Seguridad y Defensa, y la existencia de una densa red de relaciones bilaterales, permiten a nuestro país integrarse en un sistema muy sólido y flexible, que actúa como multiplicador de nuestras capacidades e influencia sobre situaciones de riesgo. España se ofrece al exterior como socio responsable y solidario, plenamente comprometido con la paz y la mejora de la estabilidad global. Hoy día, nuestro país es un proveedor de seguridad con un modelo propio y definido, que se asienta en el respeto a la soberanía e idiosincrasia de otros pueblos, en la empatía en el trato con otras poblaciones, en el interés por la Seguridad Humana como elemento de prevención de conflictos, y en la experiencia de más de treinta años de participación de nuestras Fuerzas Armadas en operaciones fuera del territorio nacional. Mantener este modelo y seguir contribuyendo con eficacia a la seguridad requiere recursos apropiados, tanto humanos y materiales como económicos. La plena integración de la mujer, así como la capacidad para atraer talento en un mundo dominado por la tecnología, son otros de los requisitos necesarios para que nuestras Fuerzas Armadas sigan siendo un ejemplo de modernidad y excelencia profesional, en permanente adaptación ante los nuevos retos de seguridad y atentas a contribuir al logro de los objetivos de desarrollo sostenible incluidos en la Agenda 2030. Apartado 2. El escenario estratégico. La última década ha presenciado cambios sustanciales en la arquitectura internacional de seguridad, que ha traducido en una erosión notable del orden internacional y en un protagonismo inusitado del recurso a la fuerza. También ha cambiado profundamente la relación de los gobiernos con los gobernados. Los medios de comunicación y las comunicaciones digitales han contribuido a que esos cambios tengan lugar. Los retos de seguridad proceden ahora tanto de actores estatales, entre los que existe una intensa competición estratégica, como no estatales (terrorismo y crimen organizado), con una gran capilaridad entre todos ellos, especialmente evidente en las acciones de desinformación y las agresiones en el ciberespacio. En ocasiones, como es el caso del cambio climático o incluso, las pandemias, los desafíos no son la consecuencia de un acto hostil ni deliberado, aunque supongan un reto de enorme envergadura. En cualquier caso, los ciudadanos exigen que se protejan sus valores, intereses y modo de vida teniendo en cuenta no solo el presente, sino también el futuro. Para hacer frente a esa combinación de desafíos, la Defensa ha pasado de ser un concepto orientado a gestionar amenazas concretas a contribuir, con su propia idiosincrasia, a un sistema de Seguridad Nacional integrador. La aportación de la Defensa proporciona capacidades, especialización y disponibilidad únicas para ampliar las posibilidades de acción en múltiples escenarios, incluido el de la demandante lucha contra el terrorismo internacional y los ataques en el ciberespacio. Ya no existen problemas exclusivos de la Defensa, pero la Defensa forma parte de la solución a cualquier problema de Seguridad. Gran parte de la erosión en la arquitectura internacional de seguridad tiene que ver con fenómenos socio-económicos. Las consecuencias de la crisis económica de 2008 han redefinido el papel de las organizaciones internacionales, las relaciones económicas entre estados y las de éstos con las grandes empresas. Asimismo, determinadas consecuencias indeseadas de la globalización, han provocado frustración en amplias capas de la población de muchos países. La frustración se traduce en manifestaciones, a veces violentas, de rechazo a los sistemas establecidos, en el auge de proteccionismos económicos y en un repliegue de muchos países sobre sí mismos, implicando un retroceso del multilateralismo que ha presidido las relaciones internacionales desde mediados del siglo XX. El cambio de una dinámica de negociación y acuerdo por otra de competición y confrontación, no se ha traducido todavía en conflictos armados de envergadura, pero acerca esa posibilidad. Paradójicamente, aparecen ahora desafíos que ningún país puede gestionar por sí solo. Es el caso citado de las consecuencias del cambio climático que, aparte de su impacto directo en forma de desastres naturales, afecta también a la subsistencia de la población en algunas regiones, fomentando la conflictividad y forzando migraciones masivas. También puede incluirse en este capítulo la seguridad de las redes digitales por las que se mueven los datos, el nuevo recurso crítico de la economía mundial. El acceso seguro a las redes y la protección de los datos privados, y en general el ciberespacio, es un elemento clave de la seguridad del siglo XXI; como lo es el acceso libre al resto de los espacios comunes que articulan otras formas de comunicación y comercio global, entre ellos el espacio aéreo internacional, el espacio ultraterrestre, las rutas marítimas o los fondos marinos. En unas circunstancias de repliegue del enfoque multilateral, la Unión Europea debe asumir mayores responsabilidades. Gran parte del futuro de nuestra seguridad en sentido amplio se encuentra en la Unión, donde contribuimos decisivamente a la construcción de una Política Común de Seguridad y Defensa coherente y efectiva. Queremos mantenernos en el grupo de cabeza de los Estados Miembros comprometidos con el desarrollo de los instrumentos del Tratado de la Unión relativos a Seguridad y Defensa, para dotar a esta Política Común de mayor visibilidad y eficacia, aumentar y modernizar las capacidades militares, y fortalecer la base industrial y tecnológica europea. La profundización en la Europa de la Defensa permitirá desarrollar plenamente nuestra vocación para contribuir a la paz y generar estabilidad en nuestro entorno. Este proceso servirá, además, para complementar y reforzar las capacidades de la Alianza Atlántica. Creemos en una OTAN sólida, con un componente europeo más cohesionado y capaz, una OTAN eficaz ante desafíos a la ciudadanía de cualquier dirección. La Alianza Atlántica es un vínculo fundamental para la colaboración en la defensa de los intereses de paz y seguridad compartidos a ambos lados del Atlántico. El espíritu que guía esos dos ejes del multilateralismo, Unión Europea y OTAN, se hace patente en nuestro respaldo a la Organización de las Naciones Unidas, cuyo liderazgo en la prevención y resolución de conflictos apoyamos decididamente y da legitimidad a las operaciones de las Fuerzas Armadas en el Exterior. Los escenarios de actuación para las Fuerzas Armadas han aumentado en complejidad desde la publicación de la última Directiva de Defensa Nacional 2012. El empleo de estrategias híbridas que combinan procedimientos convencionales con otros de tipo asimétrico, lleva a un marco de intensa confrontación en el ciberespacio y en el entorno de la información. El uso de la fuerza va acompañado de campañas psicológicas, orientadas a desacreditar las actuaciones propias y a sembrar el desconcierto en la opinión pública. En el ciberespacio y en el ámbito de la información es habitual que algunos adversarios enmascaren su acción y mantengan la aplicación de sus estrategias dentro de una zona gris, situada por debajo de lo que han identificado como nuestro umbral de respuesta. Finalmente, el entorno geopolítico está cada vez más influido por la carrera para situarse en las mejores posiciones en la nueva revolución tecnológica. Avances como el internet de las cosas, la inteligencia artificial, la computación cuántica, la ingeniería genética, la robotización o la utilización del espacio ultraterrestre van a transformar preocupantemente la realidad cotidiana de individuos y sociedades, y van a suponer también una revolución en los asuntos de la Seguridad y la Defensa. Apartado 3. Líneas generales y objetivos de la política de defensa. a) El primer objetivo de la Defensa es proteger al conjunto de la sociedad española, su Constitución, y los valores, principios e instituciones que ésta consagra para el pleno ejercicio de los derechos y libertades de toda la ciudadanía, así como garantizar la soberanía, independencia e integridad de España y el ordenamiento constitucional, de acuerdo con el artículo 8.1 de la Constitución. b) Es también objetivo prioritario de la Defensa contribuir a la preservación de la paz y seguridad internacionales en el marco de los compromisos contraídos por España. c) Para la consecución de ambos objetivos es necesario garantizar la credibilidad de la Defensa Nacional, base de la disuasión y condición indispensable para una contribución e integración multilateral eficaz. Una credibilidad que se fundamenta en la disponibilidad de capacidades que garanticen un nivel razonable de defensa autónoma y que permitan ejercer un grado de influencia fuera de nuestras fronteras proporcional al peso e intereses de España como país. d) En el escenario que incluye el territorio nacional y los espacios de soberanía e interés –marítimos, aéreos, y los del ciberespacio con una dimensión de defensa– se actuará habitualmente con capacidades propias. Las Fuerzas Armadas desarrollarán sus misiones permanentes, frecuentemente apoyando a las autoridades civiles para hacer frente a desafíos no siempre convencionales. Las labores de colaboración y apoyo a autoridades civiles alcanzan su máxima expresión en la gestión de las situaciones de crisis y emergencias. En este escenario se materializará el enfoque integral en la gestión de la Seguridad Nacional, aunando la acción del Ministerio de Defensa con la de otros Departamentos y los organismos de seguridad e inteligencia. e) Fuera de nuestras fronteras, la actuación habitual será en marcos multinacionales concertados, preferentemente en los ámbitos de las Naciones Unidas, de la Política Común de Seguridad y Defensa de la Unión Europea o de la OTAN. La finalidad será contribuir a la paz y, al tiempo, consolidar a España como un socio y aliado de referencia, incluido también en Coaliciones internacionales ad-hoc que operen en respaldo de la legalidad internacional y de las Resoluciones del Consejo de Seguridad de NN.UU. f) Además de las capacidades propias y su integración en organizaciones internacionales, la Defensa de España se asentará en una completa red de relaciones bilaterales con otros países. Nuestras actuaciones en ella se orientarán a establecer dinámicas de cooperación y generación de confianza, reforzando el conjunto de acción del Estado y la concertación de iniciativas ante las organizaciones internacionales. La Diplomacia de Defensa y los Acuerdos y Tratados bilaterales vigentes juegan un papel destacado en el establecimiento de ese clima de confianza, solidaridad y colaboración. g) Para hacer frente a las estrategias híbridas se perseguirá alcanzar una adecuada integración de los recursos disponibles en todos los ámbitos, sean civiles o militares, nacionales o multinacionales con la finalidad de preservar la seguridad, mejorar la comunicación estratégica, incrementar la confianza en las instituciones y fomentar la resiliencia de la sociedad. h) En el ámbito de la prevención y respuesta integral a las amenazas globales adquieren especial importancia, la inteligencia –reforzando las capacidades del Centro Nacional de Inteligencia y fomentando la coordinación de actividades de los órganos de inteligencia, la actuación en el ciberespacio, y la gestión responsable de la información pública.",
+  "exp": "La Directiva cita Naciones Unidas, la Política Común de Seguridad y Defensa de la UE y la OTAN; la OSCE no figura.",
+  "apartado": "Directiva de Defensa Nacional 2020",
+  "refs": [
+   {
+    "t": 9,
+    "art": null,
+    "f": "ddn2020.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1730,
+  "v": "v61",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿A quién le corresponde la dirección de la política de Defensa?:",
+  "opciones": [
+   "Al Presidente del Gobierno.",
+   "Al Gobierno.",
+   "Al Ministro de Defensa.",
+   "Al Jefe del Estado Mayor de la Defensa."
+  ],
+  "correcta": 0,
+  "lila": "Art. 6 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "1. Corresponde al Presidente del Gobierno la dirección de la política de defensa y la determinación de sus objetivos, la gestión de las situaciones de crisis que afecten a la defensa y la dirección estratégica de las operaciones militares en caso de uso de la fuerza.",
+  "exp": "La dirección de la política de defensa y la determinación de sus objetivos corresponde al Presidente del Gobierno.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "6",
+    "f": "lo5.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1731,
+  "v": "v61",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. El Consejo Ejecutivo del Consejo de Defensa Nacional NO estará formado por:",
+  "opciones": [
+   "El Presidente del Gobierno. que lo presidirá.",
+   "Los Ministros de Defensa, del Interior y de Asuntos Exteriores y de Cooperación.",
+   "LOS Vicepresidentes del Gobierno.",
+   "El Director del Gabinete de la Presidencia del Gobierno."
+  ],
+  "correcta": 2,
+  "lila": "Art. 8 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "a) El Presidente del Gobierno, que lo presidirá. b) Los Ministros de Defensa, del Interior y de Asuntos Exteriores y de Cooperación. c) El Jefe de Estado Mayor de la Defensa. d) El Secretario de Estado Director del Centro Nacional de Inteligencia. e) El Director del Gabinete de la Presidencia del Gobierno.",
+  "exp": "Los Vicepresidentes del Gobierno están en el pleno del Consejo de Defensa Nacional, no en su Consejo Ejecutivo.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "8",
+    "f": "temario.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1732,
+  "v": "v61",
+  "t": 9,
+  "pregunta": "Directiva de Defensa Nacional 2020. Señale la opción INCORRECTA. Se tratará de encontrar un equilibrio apropiado en la contribución de las Fuerzas Armadas a las misiones y operaciones de las principales organizaciones internacionales (UE. OTAN, ONU) apostando por la concentración de esfuerzo en nuestros despliegues y atendiendo al valor añadido de las distintas misiones, con especial atención:",
+  "opciones": [
+   "Al entorno europeo cercano.",
+   "Al Mediterráneo.",
+   "Al Sahel Occidental.",
+   "Al Océano Pacífico."
+  ],
+  "correcta": 3,
+  "lila": "Directiva de Defensa Nacional 2020",
+  "rojo": "9. Se tratará de encontrar un equilibrio apropiado en la contribución de las Fuerzas Armadas a las misiones y operaciones de las principales organizaciones internacionales (UE, OTAN, ONU) apostando por la concentración de esfuerzo en nuestros despliegues y atendiendo al valor añadido de las distintas misiones, con especial atención al entorno europeo cercano, al Mediterráneo, al Sahel Occidental y al Océano Atlántico.",
+  "exp": "La atención especial se dirige al entorno europeo cercano, el Mediterráneo, el Sahel Occidental y el Océano Atlántico; no al Pacífico.",
+  "apartado": "Directiva de Defensa Nacional 2020",
+  "refs": [
+   {
+    "t": 9,
+    "art": null,
+    "f": "ddn2020.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1810,
+  "v": "v61",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. Organización. Señale la opción CORRECTA:",
+  "opciones": [
+   "Las Fuerzas Armadas se organizan en dos estructuras: una orgánica, para la preparación de la fuerza, y otra operativa, para su empleo en las misiones que se le asignen.",
+   "El Ministerio de Defensa elaborará y definirá la estrategia militar.",
+   "El Ejército de Tierra está compuesto por el Cuartel General. la Fuerza y un Mando de Apoyo Subordinado.",
+   "Los órganos de la jurisdicción militar. integrante del Poder Judicial del Estado. basan su organización y funcionamiento en el principio de unidad de Mando."
+  ],
+  "correcta": 0,
+  "lila": "Art. 11 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "1. Las Fuerzas Armadas se organizan en dos estructuras: una orgánica, para la preparación de la fuerza, y otra operativa, para su empleo en las misiones que se le asignen.",
+  "exp": "Las Fuerzas Armadas se organizan en una estructura orgánica y otra operativa; las demás opciones alteran el órgano, la composición o el principio.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "11",
+    "f": "lo5.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1811,
+  "v": "v61",
+  "t": 9,
+  "pregunta": "Directiva Defensa Nacional 2020. Líneas generales y objetivos de la política de defensa. La excelencia tecnológica requiere de una adecuada inversión económica, que permita potenciar. señale la opción INCORRECTA:",
+  "opciones": [
+   "La formación.",
+   "La captación de talento.",
+   "El intercambio de equipos.",
+   "La investigación, desarrollo e innovación."
+  ],
+  "correcta": 2,
+  "lila": "De la Política de Defensa",
+  "rojo": "i) Frente a la gestión de las consecuencias del cambio climático se perseguirá la integración de capacidades y esfuerzos, militares, como los de la Unidad Militar de Emergencias, y civiles, de forma creciente y en plena sintonía con los objetivos y principios de la Agenda 2030. j) Cuando esas actuaciones sean en el exterior, el respeto a las culturas locales, la empatía de nuestros soldados con la población civil, y una asistencia honesta que no pueda ser tachada de interesada, serán factores esenciales para el éxito en la lucha de España por la promoción e integración en los valores de paz, libertad, diversidad, equidad y justicia. k) En operaciones de paz se fomentarán nuevas fórmulas que traten de evitar el estancamiento del conflicto y potencien el concierto entre las partes. La aportación de las mujeres, tanto de la población local como de las que sirven en las Fuerzas Armadas, puede constituir un factor facilitador, disruptivo del conflicto, que dinamice su resolución aportando un punto de vista innovador. España seguirá aplicando un modelo de estabilización en el que, evitando la imposición, se promoverán soluciones consensuadas y respetuosas con la población local. l) Nuestras Fuerzas Armadas deben mantener un nivel tecnológico avanzado que permita una capacidad operativa acorde a la evolución de las nuevas tecnologías. Para ello se necesita fomentar y proteger una industria de Defensa innovadora, capaz de integrarse en proyectos y grupos empresariales multinacionales, especialmente en el ámbito europeo. La excelencia tecnológica requiere de una adecuada inversión económica, que permita potenciar tres actividades clave: la investigación, desarrollo e innovación; la captación de talento; y la formación. m) El fomento de la conciencia y cultura de Defensa constituye un objetivo prioritario pues no puede existir una Defensa eficaz sin el interés y la concurrencia de los ciudadanos. Acercar la Defensa al ciudadano es parte esencial de la cultura de Seguridad Nacional, como instrumento para lograr una sociedad comprometida y parte activa de su seguridad. n) Se impulsará una mejor calidad de vida y mejores oportunidades de formación para los hombres y mujeres de las Fuerzas Armadas, y se potenciará el apoyo a sus familias. La excelencia del elemento humano de nuestras Fuerzas Armadas debe afianzarse sobre unas condiciones de vida y trabajo dignas, unas perspectivas profesionales atractivas, un entorno de integración e igualdad de hombres y mujeres, y la certeza de que los ciudadanos valoran sus esfuerzos. Apartado 4. Directrices de actuación.",
+  "exp": "Las tres actividades clave son la investigación, desarrollo e innovación, la captación de talento y la formación; el intercambio de equipos no figura.",
+  "apartado": "De la Política de Defensa",
+  "refs": [
+   {
+    "t": 9,
+    "art": null,
+    "f": "ddn2020.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1865,
+  "v": "v62",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿Cuál de las siguientes autoridades forma parte del Pleno del Consejo de Defensa Nacional y de su Consejo Ejecutivo?:",
+  "opciones": [
+   "Los Jefes de Estado Mayor del Ejército de Tierra, de la Armada y del Ejército del Aire.",
+   "El Jefe de Estado Mayor de la Defensa.",
+   "LOS Vicepresidentes del Gobierno.",
+   "Los Ministros del Gobierno."
+  ],
+  "correcta": 1,
+  "lila": "Art. 8 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "gestión de las situaciones de crisis que afecten a la defensa y, de forma general, en las demás funciones previstas en el artículo 6 de esta Ley. a) El Presidente del Gobierno, que lo presidirá. b) Los Vicepresidentes del Gobierno. c) Los Ministros de Defensa, del Interior, de Asuntos Exteriores y de Cooperación y de Economía y Hacienda. d) El Jefe de Estado Mayor de la Defensa. e) Los Jefes de Estado Mayor del Ejército de Tierra, de la Armada y del Ejército del Aire. f) El Secretario de Estado Director del Centro Nacional de Inteligencia. g) El Director del Gabinete de la Presidencia del Gobierno.",
+  "exp": "El Jefe de Estado Mayor de la Defensa figura tanto en el pleno como en el Consejo Ejecutivo; Jefes de los Ejércitos y Vicepresidentes solo en el pleno.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "8",
+    "f": "temario.txt"
+   }
+  ]
+ },
+ {
+  "lote": "d9b.js",
+  "i": 1883,
+  "v": "v62",
+  "t": 9,
+  "pregunta": "Ley Orgánica de la Defensa Nacional. ¿A quién le corresponde acordar la participación de las Fuerzas Armadas en misiones fuera del territorio nacional?:",
+  "opciones": [
+   "A Las Cortes Generales.",
+   "Al Gobierno.",
+   "Al Presidente del Gobierno.",
+   "Al Ministro de Defensa."
+  ],
+  "correcta": 1,
+  "lila": "Art. 5 · Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "rojo": "Artículo 5. El Gobierno. Corresponde al Gobierno determinar la política de defensa y asegurar su ejecución, así como dirigir la Administración militar y acordar la participación de las Fuerzas Armadas en misiones fuera del territorio nacional.",
+  "exp": "Corresponde al Gobierno acordar la participación de las Fuerzas Armadas en misiones fuera del territorio nacional.",
+  "apartado": "Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional",
+  "refs": [
+   {
+    "t": 9,
+    "art": "5",
+    "f": "lo5.txt"
+   }
+  ]
+ }
+]

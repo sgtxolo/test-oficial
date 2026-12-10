@@ -1,0 +1,482 @@
+[
+ {
+  "lote": "s6a.js",
+  "i": 19,
+  "v": "v50",
+  "t": 6,
+  "pregunta": "Ley Orgánica sobre derechos y libertades de los extranjeros en España y su integración social. Autorización de residencia y trabajo por cuenta propia. ¿A quién corresponderá la concesión de la autorización inicial de trabajo?:",
+  "opciones": [
+   "Al Estado.",
+   "Al Ministerio de Trabajo e Inmigración.",
+   "A las Comunidades Autónomas.",
+   "A la Comisión Nacional Tripartita de Inmigración."
+  ],
+  "correcta": 2,
+  "lila": "Art. 37 · Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "rojo": "3. La concesión de la autorización inicial de trabajo, en necesaria coordinación con la que corresponde al Estado en materia de residencia, corresponderá a las Comunidades Autónomas de acuerdo con las competencias asumidas en los correspondientes Estatutos.",
+  "exp": "La autorización inicial de trabajo, en coordinación con la residencia que corresponde al Estado, la conceden las Comunidades Autónomas según sus Estatutos.",
+  "apartado": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "refs": [
+   {
+    "t": 6,
+    "art": "37",
+    "f": "lo4.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s6a.js",
+  "i": 20,
+  "v": "v50",
+  "t": 6,
+  "pregunta": "Ley Orgánica sobre derechos y libertades de los extranjeros en España y su integración social. ¿Qué infracción constituye el encontrase trabajando en España sin haber solicitado autorización administrativa para trabajar por cuenta propia, cuando se cuente con permiso de residencia temporal?:",
+  "opciones": [
+   "La conducta descrita no constituye infracción.",
+   "Una infracción menos grave.",
+   "Una infracción grave.",
+   "Una infracción leve."
+  ],
+  "correcta": 3,
+  "lila": "Art. 52 · Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "rojo": "Artículo 52. Infracciones leves. Son infracciones leves: a) La omisión o el retraso en la comunicación a las autoridades españolas de los cambios de nacionalidad, de estado civil o de domicilio, así como de otras circunstancias determinantes de su situación laboral cuando les sean exigibles por la normativa aplicable. b) El retraso, hasta tres meses, en la solicitud de renovación de las autorizaciones una vez hayan caducado. c) Encontrarse trabajando en España sin haber solicitado autorización administrativa para trabajar por cuenta propia, cuando se cuente con autorización de residencia temporal. d) Encontrarse trabajando en una ocupación, sector de actividad, o ámbito geográfico no contemplado por la autorización de residencia y trabajo de la que se es titular. e) La contratación de trabajadores cuya autorización no les habilita para trabajar en esa ocupación o ámbito geográfico, incurriéndose en una infracción por cada uno de los trabajadores extranjeros ocupados. f) La ausencia de comunicación a la autoridad pública por parte de las entidades cuyo objeto se refiera total o parcialmente a la atención de personas menores de edad extranjeras no acompañadas, así como de las personas que actúen en su representación o encuadradas en su actividad de manera habitual, de la localización de personas menores de edad extranjeras no acompañadas a fin de que pueda procederse en consecuencia.",
+  "exp": "Es una infracción leve trabajar por cuenta propia sin haber solicitado autorización cuando se cuenta con residencia temporal.",
+  "apartado": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "refs": [
+   {
+    "t": 6,
+    "art": "52",
+    "f": "lo4.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s6a.js",
+  "i": 21,
+  "v": "v50",
+  "t": 6,
+  "pregunta": "Ley reguladora del derecho de asilo y de la protección subsidiaria. ¿Qué actos constituyen los daños graves que dan lugar a la protección subsidiaria?:",
+  "opciones": [
+   "La condena a pena de muerte o eI riesgo de su ejecución material.",
+   "La tortura y los tratos inhumanos o degradantes en eI país de origen del solicitante.",
+   "Las amenazas graves contra la vida o la integridad de los civiles motivadas por una violencia indiscriminada en situaciones de conflicto internacional o interno.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 10 · Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria",
+  "rojo": "Artículo 10. Daños graves. Constituyen los daños graves que dan lugar a la protección subsidiaria prevista en el artículo 4 de esta Ley: a) la condena a pena de muerte o el riesgo de su ejecución material; b) la tortura y los tratos inhumanos o degradantes en el país de origen del solicitante; c) las amenazas graves contra la vida o la integridad de los civiles motivadas por una violencia indiscriminada en situaciones de conflicto internacional o interno.",
+  "exp": "Los daños graves incluyen la condena a pena de muerte, la tortura o tratos inhumanos o degradantes y las amenazas graves por violencia indiscriminada; son correctas todas.",
+  "apartado": "Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria",
+  "refs": [
+   {
+    "t": 6,
+    "art": "10",
+    "f": "l12.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s6a.js",
+  "i": 149,
+  "v": "v52",
+  "t": 6,
+  "pregunta": "Ley reguladora del derecho de asilo y de la protección subsidiaria. ¿Con qué fin los Embajadores de España podrán promover el traslado del o de los solicitantes de asilo a España para hacer posible la presentación de la solicitud conforme al procedimiento previsto en la Ley objeto de la pregunta?:",
+  "opciones": [
+   "Con el fin de atender casos que se presenten en territorio nacional, siempre y cuando el solicitante sea nacional del país en que se encuentre la Representación diplomática y corra peligro su integridad física.",
+   "Con el fin de atender casos que se presenten en territorio nacional, siempre y cuando el solicitante no sea nacional del país en que se encuentre la Representación diplomática y corra peligro su integridad física.",
+   "Con el fin de atender casos que se presenten fuera del territorio nacional, siempre y cuando el solicitante sea nacional del país en que se encuentre la Representación diplomática y corra peligro su integridad física.",
+   "Con el fin de atender casos que se presenten fuera del territorio nacional, siempre y cuando el solicitante no sea nacional del país en que se encuentre la Representación diplomática y corra peligro su integridad física."
+  ],
+  "correcta": 3,
+  "lila": "Art. 38 · Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria",
+  "rojo": "Artículo 38. Solicitudes de protección internacional en Embajadas y Consulados. Con el fin de atender casos que se presenten fuera del territorio nacional, siempre y cuando el solicitante no sea nacional del país en que se encuentre la Representación diplomática y corra peligro su integridad física, los Embajadores de España podrán promover el traslado del o de los solicitantes de asilo a España para hacer posible la presentación de la solicitud conforme al procedimiento previsto en esta Ley. El Reglamento de desarrollo de esta Ley determinará expresamente las condiciones de acceso a las Embajadas y Consulados de los solicitantes, así como el procedimiento para evaluar las necesidades de traslado a España de los mismos.",
+  "exp": "Los Embajadores pueden promover el traslado a España de solicitantes que se encuentren fuera del territorio nacional, no nacionales del país donde está la Representación y con peligro para su integridad física.",
+  "apartado": "Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria",
+  "refs": [
+   {
+    "t": 6,
+    "art": "38",
+    "f": "l12.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s6a.js",
+  "i": 234,
+  "v": "v53",
+  "t": 6,
+  "pregunta": "Ley reguladora del derecho de asilo y de la protección subsidiaria. ¿Quién es el órgano competente para la tramitación de las solicitudes de protección internacional?:",
+  "opciones": [
+   "El Ministerio del Interior.",
+   "La Oficina de Asilo y Refugio.",
+   "La Comisión Interministerial de Asilo y Refugio.",
+   "El Cuerpo Nacional de Polic(a."
+  ],
+  "correcta": 1,
+  "lila": "Art. 23 · Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria",
+  "rojo": "1. La Oficina de Asilo y Refugio, dependiente del Ministerio del Interior, es el órgano competente para la tramitación de las solicitudes de protección internacional, sin perjuicio de las demás funciones que reglamentariamente se le atribuyan.",
+  "exp": "La Oficina de Asilo y Refugio, dependiente del Ministerio del Interior, tramita las solicitudes de protección internacional.",
+  "apartado": "Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria",
+  "refs": [
+   {
+    "t": 6,
+    "art": "23",
+    "f": "l12.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s6a.js",
+  "i": 235,
+  "v": "v53",
+  "t": 6,
+  "pregunta": "Ley Orgánica Sobre derechos y libertades de los extranjeros en España y Su integración social. ¿Por qué período autoriza a permanecer en España la residencia temporal?:",
+  "opciones": [
+   "Por un período igual o superior a 90 días e inferior a cinco años.",
+   "Por un período superior a 90 días e inferior a cinco años.",
+   "Por un período igual o superior a 90 días y no superior a cinco años.",
+   "Por un período superior a 90 días y no superior a cinco años."
+  ],
+  "correcta": 1,
+  "lila": "Art. 31 · Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "rojo": "1. La residencia temporal es la situación que autoriza a permanecer en España por un período superior a 90 días e inferior a cinco años. Las autorizaciones de duración inferior a cinco años podrán renovarse, a petición del interesado, atendiendo a las circunstancias que motivaron su concesión. La duración de las autorizaciones iniciales de residencia temporal y de las renovaciones se establecerá reglamentariamente.",
+  "exp": "La residencia temporal autoriza a permanecer por un período superior a 90 días e inferior a cinco años.",
+  "apartado": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "refs": [
+   {
+    "t": 6,
+    "art": "31",
+    "f": "lo4.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s6a.js",
+  "i": 264,
+  "v": "v54",
+  "t": 6,
+  "pregunta": "Ley reguladora del derecho de asilo y de la protección subsidiaria. De las condiciones para el derecho de asilo. ¿Qué formas podrán revestir los actos de persecución?:",
+  "opciones": [
+   "Actos de violencia física o psíquica, excluidos los actos de violencia sexual.",
+   "Cualquier medida que sea discriminatorio en sí mismo o que se aplique de manera discriminatoria.",
+   "La denegación de tutela judicial.",
+   "Actos de naturaleza sexual que afecten a adultos o a niños."
+  ],
+  "correcta": 3,
+  "lila": "Art. 6 · Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria",
+  "rojo": "2. Los actos de persecución definidos en el apartado primero podrán revestir, entre otras, las siguientes formas: a) actos de violencia física o psíquica, incluidos los actos de violencia sexual; b) medidas legislativas, administrativas, policiales o judiciales que sean discriminatorias en sí mismas o que se apliquen de manera discriminatoria; c) procesamientos o penas que sean desproporcionados o discriminatorios; d) denegación de tutela judicial de la que se deriven penas desproporcionadas o discriminatorias; e) procesamientos o penas por la negativa a prestar servicio militar en un conflicto en el que el cumplimiento de dicho servicio conllevaría delitos o actos comprendidos en las cláusulas de exclusión establecidas en el apartado segundo del artículo 8 de esta Ley; f) actos de naturaleza sexual que afecten a adultos o a niños.",
+  "exp": "Los actos de persecución pueden consistir en actos de naturaleza sexual que afecten a adultos o niños; la opción de violencia «excluidos los actos sexuales» y las demás alteran la lista.",
+  "apartado": "Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria",
+  "refs": [
+   {
+    "t": 6,
+    "art": "6",
+    "f": "l12.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s6a.js",
+  "i": 405,
+  "v": "v54",
+  "t": 6,
+  "pregunta": "Ley reguladora del derecho de asilo y de la protección subsidiaria. De las condiciones para el derecho de asilo. ¿A qué Ministerio estará adscrita la Comisión Interministerial de Asilo y Refugio?:",
+  "opciones": [
+   "Al Ministerio de Extranjería.",
+   "Al Ministerio del Interior.",
+   "Al Ministerio de la Presidencia.",
+   "No está adscrito a ningún Ministerio."
+  ],
+  "correcta": 1,
+  "lila": "Art. 23 · Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria",
+  "rojo": "2. La Comisión Interministerial de Asilo y Refugio es un órgano colegiado adscrito al Ministerio del Interior, que está compuesto por un representante de cada uno de los departamentos con competencia en política exterior e interior, justicia, inmigración, acogida de los solicitantes de asilo e igualdad.",
+  "exp": "La Comisión Interministerial de Asilo y Refugio está adscrita al Ministerio del Interior.",
+  "apartado": "Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria",
+  "refs": [
+   {
+    "t": 6,
+    "art": "23",
+    "f": "l12.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s6a.js",
+  "i": 406,
+  "v": "v54",
+  "t": 6,
+  "pregunta": "Ley Orgánica sobre derechos y libertades de los extranjeros en España y su integración social. ¿Cuál es la duración máxima del internamiento de un extranjero en un centro de internamiento para extranjeros, motivado por un mismo",
+  "opciones": [
+   "30 días.",
+   "40 días.",
+   "60 días.",
+   "90 días."
+  ],
+  "correcta": 2,
+  "lila": "Art. 62 · Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "rojo": "2. El internamiento se mantendrá por el tiempo imprescindible para los fines del expediente, siendo su duración máxima de 60 días, y sin que pueda acordarse un nuevo internamiento por cualquiera de las causas previstas en un mismo expediente.",
+  "exp": "El internamiento dura el tiempo imprescindible y como máximo 60 días.",
+  "apartado": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "refs": [
+   {
+    "t": 6,
+    "art": "62",
+    "f": "lo4.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s6a.js",
+  "i": 775,
+  "v": "v56",
+  "t": 6,
+  "pregunta": "Ley Orgánica Sobre derechos y libertades de los extranjeros en España y Su integración social. Ingreso en Centros de internamiento de extranjeros. ¿Por qué tiempo máximo Se mantendrá el internamiento de un extranjero?:",
+  "opciones": [
+   "Por 40 días, y sin que pueda acordarse un nuevo internamiento por cualquier causa.",
+   "Por 40 días, y sin que pueda acordarse un nuevo internamiento por cualquiera de las causas previstas en un mismo expediente.",
+   "Por 60 días, y sin que pueda acordarse un nuevo internamiento por cualquier causa.",
+   "Por 60 días, y sin que pueda acordarse un nuevo internamiento por cualquiera de las causas previstas en un mismo expediente."
+  ],
+  "correcta": 3,
+  "lila": "Art. 62 · Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "rojo": "2. El internamiento se mantendrá por el tiempo imprescindible para los fines del expediente, siendo su duración máxima de 60 días, y sin que pueda acordarse un nuevo internamiento por cualquiera de las causas previstas en un mismo expediente.",
+  "exp": "El internamiento dura como máximo 60 días y no cabe nuevo internamiento por cualquiera de las causas previstas en un mismo expediente.",
+  "apartado": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "refs": [
+   {
+    "t": 6,
+    "art": "62",
+    "f": "lo4.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s6a.js",
+  "i": 407,
+  "v": "v54",
+  "t": 6,
+  "pregunta": "Ley Orgánica sobre derechos y libertades de los extranjeros en España y su integración social. ¿Cuándo prescribirán las sanciones impuestas por faltas muy graves?:",
+  "opciones": [
+   "A los cinco años.",
+   "A los cuatro años.",
+   "A los tres años.",
+   "A los dos años."
+  ],
+  "correcta": 0,
+  "lila": "Art. 56 · Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "rojo": "2. Las sanciones impuestas por infracciones muy graves prescribirán a los cinco años, las graves a los dos años y las impuestas por infracciones leves al año.",
+  "exp": "Las sanciones por infracciones muy graves prescriben a los cinco años; las graves, a los dos; las leves, al año.",
+  "apartado": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "refs": [
+   {
+    "t": 6,
+    "art": "56",
+    "f": "lo4.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s6a.js",
+  "i": 433,
+  "v": "v54",
+  "t": 6,
+  "pregunta": "Ley Orgánica sobre derechos y libertades de los extranjeros en España y su integración social. ¿A qué vendrán obligados a poner en conocimiento de las autoridades competentes los extranjeros con autorización de residencia temporal?:",
+  "opciones": [
+   "Los cambios de nacionalidad.",
+   "Los cambios de actividad laboral.",
+   "Los cambios de vehículo.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 0,
+  "lila": "Art. 31 · Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "rojo": "6. Los extranjeros con autorización de residencia temporal vendrán obligados a poner en conocimiento de las autoridades competentes los cambios de nacionalidad, estado civil y domicilio.",
+  "exp": "Deben comunicar los cambios de nacionalidad, estado civil y domicilio; no los de actividad laboral ni de vehículo.",
+  "apartado": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "refs": [
+   {
+    "t": 6,
+    "art": "31",
+    "f": "lo4.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s6a.js",
+  "i": 434,
+  "v": "v54",
+  "t": 6,
+  "pregunta": "Ley Orgánica sobre derechos y libertades de los extranjeros en España y su integración social. De las infracciones en materia de extranjería y su régimen sancionador. La resolución en que se adopte la expulsión, tramitada mediante el procedimiento ordinario, incluirá un plazo de cumplimiento voluntario para que el interesado abandone el territorio nacional. ¿Entre cuánto oscilará la duración del plazo de cumplimiento voluntario citado anteriormente?:",
+  "opciones": [
+   "Entre diez y treinta días.",
+   "Entre cinco y veinte días.",
+   "Entre siete y treinta días.",
+   "Entre diez y veinte días."
+  ],
+  "correcta": 2,
+  "lila": "Art. 63 bis · Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "rojo": "2. La resolución en que se adopte la expulsión tramitada mediante el procedimiento ordinario incluirá un plazo de cumplimiento voluntario para que el interesado abandone el territorio nacional. La duración de dicho plazo oscilará entre siete y treinta días y comenzará a contar desde el momento de la notificación de la citada resolución. El plazo de cumplimiento voluntario de la orden de expulsión podrá prorrogarse durante un tiempo prudencial en atención a las circunstancias que concurran en cada caso concreto, como pueden ser, la duración de la estancia, estar a cargo de niños escolarizados o la existencia de otros vínculos familiares y sociales.",
+  "exp": "El plazo de cumplimiento voluntario oscila entre siete y treinta días desde la notificación.",
+  "apartado": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "refs": [
+   {
+    "t": 6,
+    "art": "63 bis",
+    "f": "lo4.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s6a.js",
+  "i": 572,
+  "v": "v55",
+  "t": 6,
+  "pregunta": "Ley Orgánica sobre derechos y libertades de los extranjeros en España y su integración social. ¿Quién promoverá la plena integración de los extranjeros en la sociedad española?:",
+  "opciones": [
+   "El Estado.",
+   "Los poderes públicos.",
+   "Las Comunidades Autónomas.",
+   "El Gobierno de la Nación."
+  ],
+  "correcta": 1,
+  "lila": "Art. 2 ter · Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "rojo": "1. Los poderes públicos promoverán la plena integración de los extranjeros en la sociedad española, en un marco de convivencia de identidades y culturas diversas sin más límite que el respeto a la Constitución y la ley.",
+  "exp": "Los poderes públicos promueven la plena integración de los extranjeros en la sociedad española.",
+  "apartado": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "refs": [
+   {
+    "t": 6,
+    "art": "2 ter",
+    "f": "lo4.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s6a.js",
+  "i": 596,
+  "v": "v55",
+  "t": 6,
+  "pregunta": "Ley Orgánica sobre derechos y libertades de los extranjeros en España y su integración social. ¿Qué infracción comete el que contratare a trabajadores extranjeros sin haber obtenido con carácter previo la correspondiente autorización de residencia y trabajo?:",
+  "opciones": [
+   "Infracción muy grave.",
+   "Infracción grave.",
+   "Infracción leve.",
+   "No comete infracción."
+  ],
+  "correcta": 0,
+  "lila": "Art. 54 · Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "rojo": "1. Son infracciones muy graves: a) Participar en actividades contrarias a la seguridad nacional o que pueden perjudicar las relaciones de España con otros países, o estar implicados en actividades contrarias al orden público previstas como muy graves en la Ley Orgánica 1/1992, de 21 de febrero, sobre Protección de la Seguridad Ciudadana. b) Inducir, promover, favorecer o facilitar con ánimo de lucro, individualmente o formando parte de una organización, la inmigración clandestina de personas en tránsito o con destino al territorio español o su permanencia en el mismo, siempre que el hecho no constituya delito. c) La realización de conductas de discriminación por motivos raciales, étnicos, nacionales o religiosos, en los términos previstos en el artículo 23 de la presente Ley, siempre que el hecho no constituya delito. d) La contratación de trabajadores extranjeros sin haber obtenido con carácter previo la correspondiente autorización de residencia y trabajo, incurriéndose en una infracción por cada uno de los trabajadores extranjeros ocupados, siempre que el hecho no constituya delito. e) Realizar, con ánimo de lucro, la infracción prevista en la letra d) del apartado 2 del artículo anterior. f) Simular la relación laboral con un extranjero, cuando dicha conducta se realice con ánimo de lucro o con el propósito de obtener indebidamente derechos reconocidos en esta Ley, siempre que tales hechos no constituyan delito. g) La comisión de una tercera infracción grave siempre que en un plazo de un año anterior hubiera sido sancionado por dos faltas graves de la misma naturaleza.",
+  "exp": "Contratar trabajadores extranjeros sin autorización previa de residencia y trabajo es infracción muy grave.",
+  "apartado": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "refs": [
+   {
+    "t": 6,
+    "art": "54",
+    "f": "lo4.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s6a.js",
+  "i": 597,
+  "v": "v55",
+  "t": 6,
+  "pregunta": "Ley reguladora del derecho de asilo y de la protección subsidiaria. ¿Qué concesión implicará la resolución por la que se acuerde la reagrupación familiar?:",
+  "opciones": [
+   "La autorización de residencia y trabajo, de análoga validez a la de la persona reagrupante.",
+   "La autorización de residencia y trabajo de larga duración.",
+   "La autorización de residencia y, en su caso, de trabajo, de análoga validez a la de la persona reagrupante.",
+   "La autorización de residencia y trabajo por cuenta ajena, de análoga validez a la de la persona reagrupante."
+  ],
+  "correcta": 2,
+  "lila": "Art. 41 · Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria",
+  "rojo": "3. La resolución por la que se acuerde la reagrupación familiar implicará la concesión de autorización de residencia y, en su caso, de trabajo, de análoga validez a la de la persona reagrupante.",
+  "exp": "La reagrupación implica la autorización de residencia y, en su caso, de trabajo, de análoga validez a la del reagrupante.",
+  "apartado": "Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria",
+  "refs": [
+   {
+    "t": 6,
+    "art": "41",
+    "f": "l12.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s6a.js",
+  "i": 739,
+  "v": "v56",
+  "t": 6,
+  "pregunta": "Ley reguladora del derecho de asilo y de la protección subsidiaria. En todo caso, ¿a quién se denegará el derecho de asilo?:",
+  "opciones": [
+   "A las personas que constituyan, por razones fundadas, un peligro para la seguridad internacional.",
+   "A las personas que constituyan, por razones fundadas, un peligro para la seguridad de España.",
+   "A las personas que, habiendo sido Objeto de una condena por delito grave constituyan una amenaza para la comunidad.",
+   "A las personas que, habiendo sido objeto de una condena firme por delito constituyan una amenaza para la comunidad."
+  ],
+  "correcta": 1,
+  "lila": "Art. 9 · Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria",
+  "rojo": "Artículo 9. Causas de denegación. En todo caso, el derecho de asilo se denegará a: a) las personas que constituyan, por razones fundadas, un peligro para la seguridad de España; b) las personas que, habiendo sido objeto de una condena firme por delito grave constituyan una amenaza para la comunidad.",
+  "exp": "Se deniega el asilo a quienes constituyan, por razones fundadas, un peligro para la seguridad de España; las otras opciones cambian «seguridad internacional» o la condena firme por delito grave.",
+  "apartado": "Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria",
+  "refs": [
+   {
+    "t": 6,
+    "art": "9",
+    "f": "l12.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s6a.js",
+  "i": 740,
+  "v": "v56",
+  "t": 6,
+  "pregunta": "Ley Orgánica sobre derechos y libertades de los extranjeros en España y su integración social. ¿Cuándo prescribirá la infracción tipificada como \"el retraso, hasta cn tres meses en la solicitud de renovación de las autorizaciones una vez hayan caducado\"?:",
+  "opciones": [
+   "A los seis meses.",
+   "Al año.",
+   "A los dos años.",
+   "A los tres años."
+  ],
+  "correcta": 0,
+  "lila": "Art. 56 y Art. 52 · Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "rojo": "Art. 56. 1. Las infracciones muy graves prescribirán a los tres años, las graves a los dos años y las leves a los seis meses.<br>Art. 52. Artículo 52. Infracciones leves. Son infracciones leves: a) La omisión o el retraso en la comunicación a las autoridades españolas de los cambios de nacionalidad, de estado civil o de domicilio, así como de otras circunstancias determinantes de su situación laboral cuando les sean exigibles por la normativa aplicable. b) El retraso, hasta tres meses, en la solicitud de renovación de las autorizaciones una vez hayan caducado. c) Encontrarse trabajando en España sin haber solicitado autorización administrativa para trabajar por cuenta propia, cuando se cuente con autorización de residencia temporal. d) Encontrarse trabajando en una ocupación, sector de actividad, o ámbito geográfico no contemplado por la autorización de residencia y trabajo de la que se es titular. e) La contratación de trabajadores cuya autorización no les habilita para trabajar en esa ocupación o ámbito geográfico, incurriéndose en una infracción por cada uno de los trabajadores extranjeros ocupados. f) La ausencia de comunicación a la autoridad pública por parte de las entidades cuyo objeto se refiera total o parcialmente a la atención de personas menores de edad extranjeras no acompañadas, así como de las personas que actúen en su representación o encuadradas en su actividad de manera habitual, de la localización de personas menores de edad extranjeras no acompañadas a fin de que pueda procederse en consecuencia.",
+  "exp": "El retraso de hasta tres meses en solicitar la renovación es infracción leve, y las leves prescriben a los seis meses.",
+  "apartado": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "refs": [
+   {
+    "t": 6,
+    "art": "56",
+    "f": "lo4.txt"
+   },
+   {
+    "t": 6,
+    "art": "52",
+    "f": "lo4.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s6a.js",
+  "i": 944,
+  "v": "v57",
+  "t": 6,
+  "pregunta": "Ley Orgánica sobre derechos y libertades de los extranjeros en España y su integración social. ¿Qué extranjeros tienen el derecho de asociación en las mismas condiciones que los españoles?:",
+  "opciones": [
+   "Todos.",
+   "Los extranjeros residentes.",
+   "Los extranjeros residentes de larga duración.",
+   "Los extranjeros que se hallen en situación de estancia."
+  ],
+  "correcta": 0,
+  "lila": "Art. 8 · Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "rojo": "Artículo 8. Libertad de asociación. Todos los extranjeros tienen el derecho de asociación en las mismas condiciones que los españoles.",
+  "exp": "Todos los extranjeros tienen derecho de asociación en las mismas condiciones que los españoles.",
+  "apartado": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+  "refs": [
+   {
+    "t": 6,
+    "art": "8",
+    "f": "lo4.txt"
+   }
+  ]
+ }
+]

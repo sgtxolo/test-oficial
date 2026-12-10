@@ -1,6 +1,6 @@
 // node rojo-corto.js N [--muestra] [--apply]  -> recorta rojo >MAX y subraya en amarillo la frase de la respuesta
 const fs=require('fs');const {norm,preguntas,src,R}=require('./lib.js');
-const T=+process.argv[2];const A=a=>process.argv.includes(a);const MAX=650,OBJ=420;
+const T=+process.argv[2];const A=a=>process.argv.includes(a);const SOLO=A("--solo-amarillo");const MAX=SOLO?1e9:650,OBJ=420;
 const sw=new Set('de la el en los las un una y a que se por con del al es su para o lo como no sera seran este esta'.split(' '));
 const words=x=>[...new Set(norm(x).split(' ').filter(w=>w.length>3&&!sw.has(w)))];
 function marcar(txt,opt){const ws=[...txt.matchAll(/\S+/g)].map(m=>({s:m.index,e:m.index+m[0].length,n:norm(m[0])}));
@@ -19,13 +19,13 @@ function recortar(txt,q){const ws=words(q.opciones[q.correcta]+' '+q.pregunta.sl
  if(pick[pick.length-1].i<fr.length-1)out+=' (…)';return out}
 let s=src,n=0,cut=0,mk=0;const cambios=[];
 for(const o of preguntas(T)){const q=o.q;const m=q.explicacion.match(/<span class="ref-concepto">([\s\S]*?)<\/span>/);if(!m)continue;
- let r=m[1].replace(/<[^>]+>/g,'');if(!/^«/.test(r))continue;
- let body=r.replace(/^«|»$/g,'').replace(/\\"/g,'"');let nuevo=body;
+ let r=m[1].replace(/<[^>]+>/g,'');const ab=r[0];if(ab!=='«'&&ab!=='"')continue;const cb=ab==='«'?'»':'"';
+ let body=r.replace(/^[«"]|[»"]$/g,'').replace(/\\"/g,'"');let nuevo=body;
  if(body.length>MAX){nuevo=recortar(body,q);cut++}
  const neg=/incorrect|falsa|excepto|salvo/i.test(q.pregunta);const gen=/^(todas|todos|ambas|ninguna)/i.test(norm(q.opciones[q.correcta]));
  let h=nuevo;if(!neg&&!gen){h=marcar(nuevo,q.opciones[q.correcta]);if(h!==nuevo)mk++}
  if(h===body)continue;
- const html='<span class="ref-concepto">«'+h.replace(/"/g,'\\"')+'»</span>';
+ const html='<span class="ref-concepto">'+ab+h.replace(/"/g,'\\"')+cb+'</span>';
  const ex=q.explicacion.replace(m[0],()=>html);cambios.push([o,ex]);n++;
  if(A('--muestra')&&n%40===1)console.log(q.id,body.length,'->',nuevo.length,'|',q.opciones[q.correcta].slice(0,50),'\n  ',h.slice(0,420))}
 console.log({cambios:n,recortadas:cut,subrayadas:mk});

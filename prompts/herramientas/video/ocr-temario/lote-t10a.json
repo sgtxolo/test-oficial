@@ -1,0 +1,867 @@
+[
+ {
+  "lote": "s10a.js",
+  "i": 31,
+  "v": "v50",
+  "t": 10,
+  "pregunta": "Código Civil. Señale la opción CORRECTA:",
+  "opciones": [
+   "La capacidad civil de las fundaciones se regulará por los reglamentos que las hayan creado o reconocido.",
+   "La capacidad civil de las asociaciones se regulará por sus estatutos.",
+   "La capacidad civil de las corporaciones se regulará por las reglas de su institución, siempre que hayan sido debidamente aprobadas por disposición administrativa.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 1,
+  "lila": "Art. 37 · De las Personas",
+  "rojo": "La capacidad civil de las corporaciones se regulará por las leyes que las hayan creado o reconocido; la de las asociaciones por sus estatutos, y las de las fundaciones por las reglas de su institución, debidamente aprobadas por disposición administrativa, cuando este requisito fuere necesario.",
+  "exp": "La capacidad de las asociaciones se regula por sus estatutos; la de las fundaciones, por las reglas de su institución aprobadas administrativamente, y la de las corporaciones, por las leyes que las crearon.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "37",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 393,
+  "v": "v54",
+  "t": 10,
+  "pregunta": "Código Civil. ¿De qué persona jurídica se regulará la capacidad civil por las leyes que las hayan creado o reconocido?:",
+  "opciones": [
+   "De las asociaciones.",
+   "De los corporaciones.",
+   "De los fundaciones.",
+   "De las instituciones."
+  ],
+  "correcta": 1,
+  "lila": "Art. 37 · De las Personas",
+  "rojo": "La capacidad civil de las corporaciones se regulará por las leyes que las hayan creado o reconocido; la de las asociaciones por sus estatutos, y las de las fundaciones por las reglas de su institución, debidamente aprobadas por disposición administrativa, cuando este requisito fuere necesario.",
+  "exp": "La capacidad civil de las corporaciones se regula por las leyes que las hayan creado o reconocido.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "37",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 559,
+  "v": "v55",
+  "t": 10,
+  "pregunta": "Código Civil. ¿Por qué se regirá una asociación civil de interés particular a la que la ley le conceda personalidad propia independiente de la de cada uno de los asociados?:",
+  "opciones": [
+   "Por la ley que la haya creado o reconocido.",
+   "Por sus estatutos.",
+   "Por las disposiciones relativas al contrato de sociedad.",
+   "Por las reglas de su institución."
+  ],
+  "correcta": 2,
+  "lila": "Art. 36 · De las Personas",
+  "rojo": "Las asociaciones a que se refiere el número 2.º del artículo anterior se regirán por las disposiciones relativas al contrato de sociedad, según la naturaleza de éste.",
+  "exp": "Las asociaciones de interés particular con personalidad propia se rigen por las disposiciones relativas al contrato de sociedad, según su naturaleza.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "36",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 34,
+  "v": "v50",
+  "t": 10,
+  "pregunta": "Código Civil. De la mayor edad y de la emancipación. La autoridad judicial podrá conceder la emancipación de los hijos mayores de dieciséis años si éstos la pidieren y previa audiencia de los progenitores:",
+  "opciones": [
+   "Cuando quien ejerce la patria potestad contrajere nupcias o conviviere maritalmente con persona distinta del Otro progenitor.",
+   "Cuando los progenitores vivieren separados.",
+   "Cuando concurra cualquier causa que entorpezca gravemente eI ejercicio de la patria potestad.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 244 · De las Personas",
+  "rojo": "La autoridad judicial podrá conceder la emancipación de los hijos mayores de dieciséis años si estos la pidieren y previa audiencia de los progenitores: 1.º Cuando quien ejerce la patria potestad contrajere nupcias o conviviere maritalmente con persona distinta del otro progenitor. 2.º Cuando los progenitores vivieren separados. 3.º Cuando concurra cualquier causa que entorpezca gravemente el ejercicio de la patria potestad.",
+  "exp": "Las tres circunstancias —convivencia o nupcias del progenitor con otra persona, progenitores separados y cualquier causa que entorpezca gravemente la patria potestad— están en el artículo.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "244",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 137,
+  "v": "v52",
+  "t": 10,
+  "pregunta": "Código Civil. ¿Por qué motivo NO se extinguirá la guarda de hecho?:",
+  "opciones": [
+   "Cuando la persona a quien se preste apoyo solicite que este se organice de otro modo.",
+   "Cuando desaparezcan las causas que la motivaron.",
+   "Cuando el guardador desista de su actuación.",
+   "Cuando, a solicitud de cualquier interesado, la Entidad pública lo considere conveniente."
+  ],
+  "correcta": 3,
+  "lila": "Art. 267 · De las Personas",
+  "rojo": "La guarda de hecho se extingue: 1.º Cuando la persona a quien se preste apoyo solicite que este se organice de otro modo. 2.º Cuando desaparezcan las causas que la motivaron. 3.º Cuando el guardador desista de su actuación, en cuyo caso deberá ponerlo previamente en conocimiento de la entidad pública que en el respectivo territorio tenga encomendada las funciones de promoción de la autonomía y asistencia a las personas con discapacidad. 4.º Cuando, a solicitud del Ministerio Fiscal o de quien se interese por ejercer el apoyo de la persona bajo guarda, la autoridad judicial lo considere conveniente.",
+  "exp": "La guarda de hecho se extingue por las causas que enumera el artículo; que la Entidad pública lo considere conveniente a solicitud de cualquier interesado no es una de ellas.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "267",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 139,
+  "v": "v52",
+  "t": 10,
+  "pregunta": "Código Civil. Ámbito de aplicación de los regímenes jurídicos civiles coexistentes en el territorio nacional. En todo caso el hijo desde que cumpla y hasta que después de su emancipación podrá optar bien por la vecindad civil del lugar de su nacimiento, bien por la última vecindad de cualquiera de sus padres:",
+  "opciones": [
+   "Catorce años / transcurra un año.",
+   "La mayoría de edad / transcurran dos años.",
+   "Doce años / transcurran dos años.",
+   "Doce años / transcurra un año."
+  ],
+  "correcta": 0,
+  "lila": "Art. 14 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "3. Si al nacer el hijo, o al ser adoptado, los padres tuvieren distinta vecindad civil, el hijo tendrá la que corresponda a aquél de los dos respecto del cual la filiación haya sido determinada antes; en su defecto, tendrá la del lugar del nacimiento y, en último término, la vecindad de derecho común. Sin embargo, los padres, o el que de ellos ejerza o le haya sido atribuida la patria potestad, podrán atribuir al hijo la vecindad civil de cualquiera de ellos en tanto no transcurran los seis meses siguientes al nacimiento o a la adopción. La privación o suspensión en el ejercicio de la patria potestad, o el cambio de vecindad de los padres, no afectarán a la vecindad civil de los hijos. En todo caso el hijo desde que cumpla catorce años y hasta que transcurra un año después de su emancipación podrá optar bien por la vecindad civil del lugar de su nacimiento, bien por la última vecindad de cualquiera de sus padres. Si no estuviera emancipado, habrá de ser asistido en la opción por el representante legal.",
+  "exp": "El hijo puede optar desde que cumpla catorce años y hasta que transcurra un año después de su emancipación.",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "14",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 140,
+  "v": "v52",
+  "t": 10,
+  "pregunta": "Código Civil. ¿Cuáles son las fuentes del ordenamiento jurídico español?:",
+  "opciones": [
+   "La jurisprudencia, la costumbre y la ley.",
+   "La costumbre, los principios generales del derecho y la ley.",
+   "La jurisprudencia, la costumbre y los principios generales del derecho.",
+   "Los reglamentos generales del derecho y la ley."
+  ],
+  "correcta": 1,
+  "lila": "Art. 1 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "1. Las fuentes del ordenamiento jurídico español son la ley, la costumbre y los principios generales del derecho.",
+  "exp": "Las fuentes son la ley, la costumbre y los principios generales del derecho; la jurisprudencia solo complementa el ordenamiento.",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "1",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 221,
+  "v": "v53",
+  "t": 10,
+  "pregunta": "Código Civil. Respecto a las funciones tutelares, señale la opción CORRECTA:",
+  "opciones": [
+   "Constituyen un deber.",
+   "Se ejercen en beneficio del tutor.",
+   "Están bajo la salvaguarda del Ministerio Fiscal.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 0,
+  "lila": "Art. 200 · De las Personas",
+  "rojo": "Las funciones tutelares constituyen un deber, se ejercerán en beneficio del tutelado y estarán bajo la salvaguarda de la autoridad judicial. Las medidas y disposiciones previstas en el artículo 158 podrán ser acordadas también por la autoridad judicial en todos los supuestos de tutela de menores, en cuanto lo requiera el interés de estos. Si se tratara de menores que estén bajo la tutela de una entidad pública, estas medidas solo podrán ser acordadas por la autoridad judicial de oficio o a instancia de dicha entidad, del Ministerio Fiscal o del propio menor. La entidad pública será parte en el procedimiento y las medidas acordadas serán comunicadas a esta, que dará traslado de dicha comunicación al director del centro residencial o a la familia acogedora.",
+  "exp": "Las funciones tutelares constituyen un deber y se ejercen en beneficio del tutelado y bajo la salvaguarda de la autoridad judicial; no del tutor ni del Ministerio Fiscal.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "200",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 222,
+  "v": "v53",
+  "t": 10,
+  "pregunta": "Código Civil. Por cuál de los siguientes motivos se extingue el derecho a pensión:",
+  "opciones": [
+   "Por el cese de la causa que lo motivó.",
+   "Por contraer el deudor nuevo matrimonio.",
+   "Por vivir con otra persona el acreedor.",
+   "Por el solo hecho de la muerte del deudor."
+  ],
+  "correcta": 0,
+  "lila": "Art. 101 · De las Personas",
+  "rojo": "El derecho a la pensión se extingue por el cese de la causa que lo motivó, por contraer el acreedor nuevo matrimonio o por vivir maritalmente con otra persona. El derecho a la pensión no se extingue por el solo hecho de la muerte del deudor. No obstante, los herederos de éste podrán solicitar del Juez la reducción o supresión de aquélla, si el caudal hereditario no pudiera satisfacer las necesidades de la deuda o afectara a sus derechos en la legítima.",
+  "exp": "El derecho a la pensión se extingue por el cese de la causa que lo motivó; contraer matrimonio o vivir maritalmente con otra persona se refiere al acreedor, no al deudor.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "101",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 223,
+  "v": "v53",
+  "t": 10,
+  "pregunta": "Código Civil. De la celebración del matrimonio. ¿Quién NO será competente para celebrar el matrimonio?:",
+  "opciones": [
+   "El Alcalde del municipio donde se celebre el matrimonio o concejal en quien éste delegue.",
+   "El Secretario judicial o Notario libremente elegido por ambos contrayentes que sea competente en el lugar de celebración.",
+   "El funcionario diplomático o consular Encargado del Registro Civil en el extranjero.",
+   "El Encargado del Registro Civil del lugar del domicilio de uno de los contrayentes."
+  ],
+  "correcta": 3,
+  "lila": "Art. 51 · De las Personas",
+  "rojo": "2. Será competente para celebrar el matrimonio: 1.º El Alcalde del municipio donde se celebre el matrimonio o concejal en quien éste delegue. 2.º El Secretario judicial o Notario libremente elegido por ambos contrayentes que sea competente en el lugar de celebración. 3.º El funcionario diplomático o consular Encargado del Registro Civil en el extranjero.",
+  "exp": "Son competentes el Alcalde o concejal delegado, el Letrado de la Administración de Justicia o Notario y el funcionario diplomático o consular; no el Encargado del Registro Civil del domicilio de un contrayente.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "51",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 224,
+  "v": "v53",
+  "t": 10,
+  "pregunta": "Código Civil. ¿Cuándo entrarán las leyes en vigor?:",
+  "opciones": [
+   "A los diez días de su completa publicación en el «Boletín Oficial del Estado». si en ellas no se dispone otra cosa.",
+   "A los quince días de su completa publicación en el «Boletín Oficial del Estado», si en ellas no se dispone otra cosa.",
+   "A los veinte días de su completa publicación en el «Boletín Oficial del Estado». si en ellas no se dispone otra cosa.",
+   "A los treinta días de su completa publicación en el «Boletín Oficial del Estado», si en ellas no se dispone otra cosa."
+  ],
+  "correcta": 2,
+  "lila": "Art. 2 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "1. Las leyes entrarán en vigor a los veinte días de su completa publicación en el «Boletín Oficial del Estado», si en ellas no se dispone otra cosa.",
+  "exp": "Las leyes entran en vigor a los veinte días de su completa publicación en el BOE, si no se dispone otra cosa.",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "2",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 274,
+  "v": "v54",
+  "t": 10,
+  "pregunta": "Código Civil. Fuentes del derecho. ¿Cuándo se aplicarán los principios generales del derecho?:",
+  "opciones": [
+   "En defecto de ley.",
+   "En defecto de jurisprudencia.",
+   "En defecto de costumbre o ley.",
+   "En defecto de ley o jurisprudencia."
+  ],
+  "correcta": 2,
+  "lila": "Art. 1 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "4. Los principios generales del derecho se aplicarán en defecto de ley o costumbre, sin perjuicio de su carácter informador del ordenamiento jurídico.",
+  "exp": "Los principios generales del derecho se aplican en defecto de ley o costumbre.",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "1",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 275,
+  "v": "v54",
+  "t": 10,
+  "pregunta": "Código Civil. De las medidas provisionales por demanda de nulidad, separación y divorcio. ¿Qué medidas podrán adoptarse en particular cuando exista riesgo de sustracción del menor por alguno de los cónyuges o por terceras personas?:",
+  "opciones": [
+   "Prohibición de salida del territorio nacional, salvo autorización judicial previa.",
+   "Prohibición de expedición del pasaporte al menor o retirada del mismo si ya se hubiere expedido.",
+   "Sometimiento a autorización judicial previa de cualquier cambio de domicilio del menor.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 103 · De las Personas",
+  "rojo": "Admitida la demanda, el Juez, a falta de acuerdo de ambos cónyuges aprobado judicialmente, adoptará, con audiencia de éstos, las medidas siguientes: 1.ª Determinar, en interés de los hijos, con cuál de los cónyuges han de quedar los sujetos a la patria potestad de ambos y tomar las disposiciones apropiadas de acuerdo con lo establecido en este Código y, en particular, la forma en que el cónyuge que no ejerza la guarda y custodia de los hijos podrá cumplir el deber de velar por éstos y el tiempo, modo y lugar en que podrá comunicar con ellos y tenerlos en su compañía. Excepcionalmente, los hijos podrán ser encomendados a los abuelos, parientes u otras personas que así lo consintieren y, de no haberlos, a una institución idónea, confiriéndoseles las funciones tutelares que ejercerán bajo la autoridad del juez. Cuando exista riesgo de sustracción del menor por alguno de los cónyuges o por terceras personas podrán adoptarse las medidas necesarias y, en particular, las siguientes: a) Prohibición de salida del territorio nacional, salvo autorización judicial previa. b) Prohibición de expedición del pasaporte al menor o retirada del mismo si ya se hubiere expedido. c) Sometimiento a autorización judicial previa de cualquier cambio de domicilio del menor. 1.ª bis Determinar, atendiendo al interés de los miembros de la familia y al bienestar del animal, si los animales de compañía se confían a uno o a ambos cónyuges, la forma en que el cónyuge al que no se hayan confiado podrá tenerlos en su compañía, así como también las medidas cautelares convenientes para conservar el derecho de cada uno. 2.ª Determinar, teniendo en cuenta el interés familiar más necesitado de protección, cuál de los cónyuges ha de continuar en el uso de la vivienda familiar y asimismo, previo inventario, los bienes y objetos del ajuar que continúan en ésta y los que se ha de llevar el otro cónyuge, así como también las medidas cautelares convenientes para conservar el derecho de cada uno. 3.ª Fijar, la contribución de cada cónyuge a las cargas del matrimonio, incluidas si procede las «litis expensas», establecer las bases para la actualización de cantidades y disponer las garantías, depósitos, retenciones u otras medidas cautelares convenientes, a fin de asegurar la efectividad de lo que por estos conceptos un cónyuge haya de abonar al otro. Se considerará contribución a dichas cargas el trabajo que uno de los cónyuges dedicará a la atención de los hijos comunes sujetos a patria potestad. 4.ª Señalar, atendidas las circunstancias, los bienes gananciales o comunes que, previo inventario, se hayan de entregar a uno u otro cónyuge y las reglas que deban observar en la administración y disposición, así como en la obligatoria rendición de cuentas sobre los bienes comunes o parte de ellos que reciban y los que adquieran en lo sucesivo. 5.ª Determinar, en su caso, el régimen de administración y disposición de aquellos bienes privativos que por capitulaciones o escritura pública estuvieran especialmente afectados a las cargas del matrimonio.",
+  "exp": "Las tres medidas se pueden adoptar cuando hay riesgo de sustracción del menor; son correctas todas.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "103",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 276,
+  "v": "v54",
+  "t": 10,
+  "pregunta": "Código Civil. ¿Cuándo NO se extingue la tutela?:",
+  "opciones": [
+   "Por la mayoría de edad, emancipación o concesión del beneficio de la mayoría de edad al menor.",
+   "Por la adopción de la autocuratela.",
+   "Por muerte o declaración de fallecimiento del menor.",
+   "Cuando, habiéndose originado por privación o suspensión de la patria potestad, el titular de esta la recupere, o cuando desaparezca la causa que impedía al titular de la patria potestad ejercitarla de hecho."
+  ],
+  "correcta": 1,
+  "lila": "Art. 231 · De las Personas",
+  "rojo": "La tutela se extingue: 1.º Por la mayoría de edad, emancipación o concesión del beneficio de la mayoría de edad al menor. 2.º Por la adopción del menor. 3.º Por muerte o declaración de fallecimiento del menor. 4.º Cuando, habiéndose originado por privación o suspensión de la patria potestad, el titular de esta la recupere, o cuando desaparezca la causa que impedía al titular de la patria potestad ejercitarla de hecho.",
+  "exp": "La tutela se extingue por las causas del artículo; la «adopción de la autocuratela» no figura.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "231",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 392,
+  "v": "v54",
+  "t": 10,
+  "pregunta": "Código Civil. ¿En qué caso NO se disuelve el matrimonio?:",
+  "opciones": [
+   "Por la muerte de uno de los cónyuges.",
+   "Por la declaración de fallecimiento de uno de los cónyuges.",
+   "Por la separación.",
+   "Por el divorcio."
+  ],
+  "correcta": 2,
+  "lila": "Art. 85 · De las Personas",
+  "rojo": "El matrimonio se disuelve, sea cual fuere la forma y el tiempo de su celebración, por la muerte o la declaración de fallecimiento de uno de los cónyuges y por el divorcio.",
+  "exp": "El matrimonio se disuelve por muerte, declaración de fallecimiento y divorcio; la separación no lo disuelve.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "85",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 394,
+  "v": "v54",
+  "t": 10,
+  "pregunta": "Código Civil. Señale la opción CORRECTA:",
+  "opciones": [
+   "La ignorancia de las leyes no excusa de su cumplimiento. El error de derecho impide su apreciación.",
+   "La exclusión voluntaria de la ley aplicable y la renuncia a los derechos en ella reconocidos sólo serán válidas cuando no contraríen el interés o el orden público.",
+   "Los actos contrarios a las normas imperativas y a las prohibitivas son nulos de pleno derecho.",
+   "Los actos realizados al amparo del texto de una norma que persigan un resultado prohibido por el ordenamiento jurídico, o contrario a él, se considerarán ejecutados en fraude de ley y no impedirán la debida aplicación de la norma que se hubier tratado de eludir."
+  ],
+  "correcta": 3,
+  "lila": "Art. 6 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "4. Los actos realizados al amparo del texto de una norma que persigan un resultado prohibido por el ordenamiento jurídico, o contrario a él, se considerarán ejecutados en fraude de ley y no impedirán la debida aplicación de la norma que se hubiere tratado de eludir.",
+  "exp": "Es literal el apartado sobre el fraude de ley; las otras opciones omiten parte de lo que dice el artículo 6 (efectos del error de derecho, perjuicio a terceros, efecto distinto de la nulidad).",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "6",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 445,
+  "v": "v54",
+  "t": 10,
+  "pregunta": "Código Civil. ¿Qué leyes NO se aplicarán a supuestos ni en momentos distintos de los comprendidos expresamente cn ellas?:",
+  "opciones": [
+   "Las leyes penales.",
+   "Las leyes excepcionales.",
+   "Las leyes de ámbito temporal.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 4 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "2. Las leyes penales, las excepcionales y las de ámbito temporal no se aplicarán a supuestos ni en momentos distintos de los comprendidos expresamente en ellas.",
+  "exp": "Las leyes penales, las excepcionales y las de ámbito temporal no se aplican a supuestos ni momentos distintos de los comprendidos en ellas; son correctas todas.",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "4",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 446,
+  "v": "v54",
+  "t": 10,
+  "pregunta": "Código Civil. ¿Cuándo se adquiere la vecindad civil?:",
+  "opciones": [
+   "Por residencia continuada de diez años, siempre que el interesado manifieste ser esa su voluntad.",
+   "Por residencia continuada de diez años, sin declaración en contrario durante este plazo.",
+   "Por residencia continuada de un año, siempre que el interesado manifieste ser esa su voluntad.",
+   "Por residencia continuada de un año, sin declaración en contrario durante este plazo."
+  ],
+  "correcta": 1,
+  "lila": "Art. 14 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "5. La vecindad civil se adquiere: 1.º Por residencia continuada durante dos años, siempre que el interesado manifieste ser esa su voluntad. 2.º Por residencia continuada de diez años, sin declaración en contrario durante este plazo. Ambas declaraciones se harán constar en el Registro Civil y no necesitan ser reiteradas.",
+  "exp": "La vecindad civil se adquiere por residencia continuada de diez años sin declaración en contrario, o de dos años si el interesado manifiesta su voluntad.",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "14",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 448,
+  "v": "v54",
+  "t": 10,
+  "pregunta": "Código Civil. De los alimentos entre parientes. La reclamación de alimentos cuando proceda y sean dos o más los obligados a prestarlos se hará por un orden fijado en la presente Ley. En relación a lo anteriormente citado, ¿quién ostenta mayor prioridad?:",
+  "opciones": [
+   "Los descendientes en el grado más próximo.",
+   "Los ascendientes en el grado más próximo.",
+   "El cónyuge.",
+   "Los hermanos."
+  ],
+  "correcta": 2,
+  "lila": "Art. 144 · De las Personas",
+  "rojo": "La reclamación de alimentos cuando proceda y sean dos o más los obligados a prestarlos se hará por el orden siguiente: 1.º Al cónyuge. 2.º A los descendientes de grado más próximo. 3.º A los ascendientes, también de grado más próximo. 4.º A los hermanos, pero estando obligados en último lugar los que sólo sean uterinos o consanguíneos. Entre los descendientes y ascendientes se regulará la gradación por el orden en que sean llamados a la sucesión legítima de la persona que tenga derecho a los alimentos.",
+  "exp": "El orden de reclamación de alimentos empieza por el cónyuge, luego los descendientes del grado más próximo, los ascendientes y los hermanos.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "144",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 558,
+  "v": "v55",
+  "t": 10,
+  "pregunta": "Código Civil. De los requisitos del matrimonio. Señale la opción INCORRECTA:",
+  "opciones": [
+   "No pueden contraer matrimonio los que estén ligados con vincula matrimonial.",
+   "Los parientes en línea recta por consanguinidad o adopción no pueden contraer matrimonio entre sí.",
+   "Los colaterales por consanguinidad hasta el tercer grado no pueden contraer matrimonio entre sí.",
+   "Los procesados por haber tenido participación en lo muerte dolosa del cónyuge no pueden contraer matrimonio entre sí."
+  ],
+  "correcta": 3,
+  "lila": "Art. 47 · De las Personas",
+  "rojo": "Art. 47. Tampoco pueden contraer matrimonio entre sí: 1. Los parientes en línea recta por consanguinidad o adopción. 2. Los colaterales por consanguinidad hasta el tercer grado. 3. Los condenados por haber tenido participación en la muerte dolosa del cónyuge o persona con la que hubiera estado unida por análoga relación de afectividad a la conyugal.",
+  "exp": "El impedimento es para los condenados por haber participado en la muerte dolosa del cónyuge, no para los meros «procesados».",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "47",
+    "f": "cc.txt"
+   },
+   {
+    "t": 10,
+    "art": "47",
+    "f": "cc.txt"
+   },
+   {
+    "t": 10,
+    "art": "47",
+    "f": "cc.txt"
+   },
+   {
+    "t": 10,
+    "art": "47",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 607,
+  "v": "v55",
+  "t": 10,
+  "pregunta": "Código Civil. ¿Cuándo se procederá a la aplicación analógica de las normas?:",
+  "opciones": [
+   "Cuando las normas contemplen un supuesto específico y regulen otro semejante entre los que se aprecie identidad de razón.",
+   "Cuando las normas no contemplen un supuesto específico, pero regulen otro semejante entre los que se aprecie identidad de razón.",
+   "Cuando las normas contemplen un supuesto específico y regulen otro semejante entre los que no se aprecie identidad de razón.",
+   "Cuando las normas no contemplen un supuesto específico, pero regulen otro semejante entre los que no se aprecie identidad de razón."
+  ],
+  "correcta": 1,
+  "lila": "Art. 4 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "1. Procederá la aplicación analógica de las normas cuando éstas no contemplen un supuesto específico, pero regulen otro semejante entre los que se aprecie identidad de razón.",
+  "exp": "Procede la analogía cuando las normas no contemplan un supuesto específico pero regulan otro semejante con identidad de razón.",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "4",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 608,
+  "v": "v55",
+  "t": 10,
+  "pregunta": "Código Civil. ¿Cómo se aplicarán las disposiciones del Código Civil respecto de las materias regidas por otras leyes?:",
+  "opciones": [
+   "Supletoriamente.",
+   "Complementariamente.",
+   "Subordinadamente.",
+   "Independientemente."
+  ],
+  "correcta": 0,
+  "lila": "Art. 4 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "3. Las disposiciones de este Código se aplicarán como supletorias en las materias regidas por otras leyes.",
+  "exp": "El Código Civil se aplica como supletorio en las materias regidas por otras leyes.",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "4",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 609,
+  "v": "v55",
+  "t": 10,
+  "pregunta": "Código Civil. El extranjero que adquiera la nacionalidad española deberá optar, al inscribir la adquisición de la nacionalidad, por una vecindad determinada. En relación a lo anteriormente citado, señale la vecindad INCORRECTA:",
+  "opciones": [
+   "La correspondiente al lugar de residencia.",
+   "La del lugar del nacimiento.",
+   "La vecindad de nacimiento de sus progenitores o adoptantes.",
+   "La del cónyuge."
+  ],
+  "correcta": 2,
+  "lila": "Art. 15 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "1. El extranjero que adquiera la nacionalidad española deberá optar, al inscribir la adquisición de la nacionalidad, por cualquiera de las vecindades siguientes: a) La correspondiente al lugar de residencia. b) La del lugar del nacimiento. c) La última vecindad de cualquiera de sus progenitores o adoptantes. d) La del cónyuge. Esta declaración de opción se formulará, según los casos, por el propio optante, solo o con los apoyos que la persona con discapacidad, en su caso, precise, o por su representante legal. Cuando la adquisición de la nacionalidad se haga por declaración o a petición del representante legal, la autorización necesaria deberá determinar la vecindad civil por la que se ha de optar.",
+  "exp": "Puede optar por la vecindad del lugar de residencia, del nacimiento, del último domicilio de sus progenitores o adoptantes, o la del cónyuge; no por la «de nacimiento de sus progenitores».",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "15",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 610,
+  "v": "v55",
+  "t": 10,
+  "pregunta": "Código Civil. ¿A qué NO estará obligado el tutor respecto del tutelado?:",
+  "opciones": [
+   "A procurarle alimentos.",
+   "A educarlo y procurarle una formación integral.",
+   "A su mejor inserción en la sociedad.",
+   "A informar al Ministerio Fiscal anualmente sobre su situación y rendirte cuenta anual de su administración."
+  ],
+  "correcta": 3,
+  "lila": "Art. 228 · De las Personas",
+  "rojo": "El tutor está obligado a velar por el tutelado y, en particular: 1.º A velar por él y a procurarle alimentos. 2.º A educar al menor y procurarle una formación integral. 3.º A promover su mejor inserción en la sociedad. 4.º A administrar el patrimonio del menor con la diligencia debida. 5.º A informar a la autoridad judicial anualmente sobre la situación del menor y a rendirle cuenta anual de su administración. 6.º A oír al menor antes de adoptar decisiones que le afecten.",
+  "exp": "El tutor informa a la autoridad judicial, no al Ministerio Fiscal, sobre la situación del tutelado y rinde cuenta anual de su administración.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "228",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 725,
+  "v": "v56",
+  "t": 10,
+  "pregunta": "Código Civil. ¿Qué causa NO será aplicable al defensor judicial respecto del curador?:",
+  "opciones": [
+   "La de nombramiento..",
+   "La de inhabilidad.",
+   "La de excusa.",
+   "La de remoción."
+  ],
+  "correcta": 0,
+  "lila": "Art. 297 · De las Personas",
+  "rojo": "Serán aplicables al defensor judicial las causas de inhabilidad, excusa y remoción del curador, así como las obligaciones que a este se atribuyen de conocer y respetar la voluntad, deseos y preferencias de la persona a la que se preste apoyo.",
+  "exp": "Al defensor judicial se aplican las causas de inhabilidad, excusa y remoción; no una causa «de nombramiento».",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "297",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 726,
+  "v": "v56",
+  "t": 10,
+  "pregunta": "Código Civil. Del matrimonio. ¿Por qué normas se regirán la separación y el divorcio legal?:",
+  "opciones": [
+   "Por las aplicables a su celebración.",
+   "Por las españolas de derecho internacional público.",
+   "Por las de la Unión Europea.",
+   "Por las internacionales que rijan el derecho privado."
+  ],
+  "correcta": 2,
+  "lila": "Art. 107 · De las Personas",
+  "rojo": "2. La separación y el divorcio legal se regirán por las normas de la Unión Europea o españolas de Derecho internacional privado.",
+  "exp": "La separación y el divorcio se rigen por las normas de la Unión Europea o por las españolas de Derecho internacional privado.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "107",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 727,
+  "v": "v56",
+  "t": 10,
+  "pregunta": "Código Civil. ¿Qué vecindad civil tendrá el extranjero que adquiera la nacionalidad por carta de naturaleza?:",
+  "opciones": [
+   "La que el Juez competente determine.",
+   "La que el Real Decreto de concesión determine.",
+   "La correspondiente al lugar de residencia.",
+   "La correspondiente o la del cónyuge, en el caso de que el cónyuge la tuviere."
+  ],
+  "correcta": 1,
+  "lila": "Art. 15 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "2. El extranjero que adquiera la nacionalidad por carta de naturaleza tendrá la vecindad civil que el Real Decreto de concesión determine, teniendo en cuenta la opción de aquél, de acuerdo con lo que dispone el apartado anterior u otras circunstancias que concurran en el peticionario.",
+  "exp": "El extranjero que adquiere la nacionalidad por carta de naturaleza tiene la vecindad civil que determine el Real Decreto de concesión.",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "15",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 871,
+  "v": "v57",
+  "t": 10,
+  "pregunta": "Código Civil. Respecto al ámbito de aplicación de los regímenes jurídicos civiles coexistentes en el territorio nacional, señale la opción CORRECTA:",
+  "opciones": [
+   "La sujeción al derecho civil común o al especial o foral se determina por el nacimiento.",
+   "En caso de duda prevalecerá la vecindad civil que corresponda a los progenitores.",
+   "La recuperación de la nacionalidad española lleva consigo la de aquella vecindad civil que ostentara el interesado al tiempo de su nacimiento.",
+   "El extranjero que adquiera la nacionalidad por carta de naturaleza tendrá la vecindad civil que el Real Decreto de concesión determine."
+  ],
+  "correcta": 3,
+  "lila": "Art. 15 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "2. El extranjero que adquiera la nacionalidad por carta de naturaleza tendrá la vecindad civil que el Real Decreto de concesión determine, teniendo en cuenta la opción de aquél, de acuerdo con lo que dispone el apartado anterior u otras circunstancias que concurran en el peticionario.",
+  "exp": "El extranjero que adquiere la nacionalidad por carta de naturaleza tiene la vecindad civil que determine el Real Decreto de concesión.",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "15",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 728,
+  "v": "v56",
+  "t": 10,
+  "pregunta": "Código Civil. Señale cuál es una fuente del ordenamiento jurídico:",
+  "opciones": [
+   "Los doctrina.",
+   "La jurisprudencia.",
+   "Los principios generales del derecho.",
+   "Los principios informadores del ordenamiento jurídico."
+  ],
+  "correcta": 2,
+  "lila": "Art. 1 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "1. Las fuentes del ordenamiento jurídico español son la ley, la costumbre y los principios generales del derecho.",
+  "exp": "Son fuentes la ley, la costumbre y los principios generales del derecho; la jurisprudencia complementa el ordenamiento.",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "1",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 787,
+  "v": "v56",
+  "t": 10,
+  "pregunta": "Código Civil. ¿Qué órgano judicial puede establecer jurisprudencia?:",
+  "opciones": [
+   "Cualquiera.",
+   "Únicamente el Tribunal Supremo.",
+   "El Tribunal Constitucional o el Tribunal Supremo.",
+   "Únicamente el Tribunal Constitucional."
+  ],
+  "correcta": 1,
+  "lila": "Art. 1 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "6. La jurisprudencia complementará el ordenamiento jurídico con la doctrina que, de modo reiterado, establezca el Tribunal Supremo al interpretar y aplicar la ley, la costumbre y los principios generales del derecho.",
+  "exp": "La jurisprudencia es la doctrina que de modo reiterado establezca el Tribunal Supremo.",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "1",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 788,
+  "v": "v56",
+  "t": 10,
+  "pregunta": "Código Civil. ¿Cuál es la vecindad civil que prevalece en caso de duda?:",
+  "opciones": [
+   "La correspondiente al lugar de nacimiento.",
+   "La correspondiente a lo de los progenitores o adoptantes.",
+   "La correspondiente al lugar de residencia.",
+   "La correspondiente al cónyuge, en su caso."
+  ],
+  "correcta": 0,
+  "lila": "Art. 14 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "6. En caso de duda prevalecerá la vecindad civil que corresponda al lugar de nacimiento.",
+  "exp": "En caso de duda prevalece la vecindad del lugar de nacimiento.",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "14",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 790,
+  "v": "v56",
+  "t": 10,
+  "pregunta": "Código Civil. Los padres que ostenten la patria potestad tienen la representación legal de sus hijos menores no emancipados. En relación con lo citado anteriormente, ¿qué actos se exceptúan?:",
+  "opciones": [
+   "Los relativos a los derechos de la personalidad que el hijo, de acuerdo con su madurez, pueda ejercitar por sí mismo.",
+   "En los que exista conflicto de intereses entre los padres y el hijo.",
+   "Los relativos a bienes que estén excluidos de la administración de los padres.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 162 · De las Personas",
+  "rojo": "Los padres que ostenten la patria potestad tienen la representación legal de sus hijos menores no emancipados. Se exceptúan: 1.º Los actos relativos a los derechos de la personalidad que el hijo, de acuerdo con su madurez, pueda ejercitar por sí mismo. No obstante, los responsables parentales intervendrán en estos casos en virtud de sus deberes de cuidado y asistencia. 2.º Aquellos en que exista conflicto de intereses entre los padres y el hijo. 3.º Los relativos a bienes que estén excluidos de la administración de los padres. Para celebrar contratos que obliguen al hijo a realizar prestaciones personales se requiere el previo consentimiento de éste si tuviere suficiente juicio, sin perjuicio de lo establecido en el artículo 158.",
+  "exp": "Se exceptúan los actos de derechos de la personalidad, los de conflicto de intereses y los de bienes excluidos de la administración de los padres; son correctas todas.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "162",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 872,
+  "v": "v57",
+  "t": 10,
+  "pregunta": "Código Civil. Los padres que ostenten la patria potestad tienen la representación legal de sus hijos menores no emancipados. ¿Qué actos se exceptúan?:",
+  "opciones": [
+   "Los actos relativos a los derechos de la personalidad que el hijo, de acuerdo con su madurez, pueda ejercitar por sí mismo.",
+   "Los actos en que exista conflicto de intereses entre los padres y el hijo.",
+   "Los actos relativos a bienes que estén excluidos de la administración de los padres.",
+   "Todas las opciones son correctas."
+  ],
+  "correcta": 3,
+  "lila": "Art. 162 · De las Personas",
+  "rojo": "Los padres que ostenten la patria potestad tienen la representación legal de sus hijos menores no emancipados. Se exceptúan: 1.º Los actos relativos a los derechos de la personalidad que el hijo, de acuerdo con su madurez, pueda ejercitar por sí mismo. No obstante, los responsables parentales intervendrán en estos casos en virtud de sus deberes de cuidado y asistencia. 2.º Aquellos en que exista conflicto de intereses entre los padres y el hijo. 3.º Los relativos a bienes que estén excluidos de la administración de los padres. Para celebrar contratos que obliguen al hijo a realizar prestaciones personales se requiere el previo consentimiento de éste si tuviere suficiente juicio, sin perjuicio de lo establecido en el artículo 158.",
+  "exp": "Se exceptúan los actos de derechos de la personalidad, los de conflicto de intereses y los de bienes excluidos de la administración de los padres; son correctas todas.",
+  "apartado": "De las Personas",
+  "refs": [
+   {
+    "t": 10,
+    "art": "162",
+    "f": "cc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s10a.js",
+  "i": 870,
+  "v": "v57",
+  "t": 10,
+  "pregunta": "Código Civil. Respecto a la aplicación de las normas jurídicas, señale la opción CORRECTA:",
+  "opciones": [
+   "Procederá la aplicación analógica de las normas cuando éstas contemplen un supuesto específico y regulen otro semejante entre los que se aprecie identidad de razón.",
+   "Ninguna ley podrá ser aplicada a supuestos ni en momentos distintos de los comprendidos expresamente en ella.",
+   "Las normas atenderán fundamentalmente a la realidad social del tiempo en el que han sido creadas.",
+   "Siempre que no se establezca otra caso, en los plazos señalados por días, o contar de uno determinado, quedará éste excluido del cómputo, el cual deberá empezar en el día siguiente."
+  ],
+  "correcta": 3,
+  "lila": "Art. 5 · Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "rojo": "1. Siempre que no se establezca otra cosa, en los plazos señalados por días, a contar de uno determinado, quedará éste excluido del cómputo, el cual deberá empezar en el día siguiente; y si los plazos estuviesen fijados por meses o años, se computarán de fecha a fecha. Cuando en el mes del vencimiento no hubiera día equivalente al inicial del cómputo, se entenderá que el plazo expira el último del mes.",
+  "exp": "En los plazos por días, el día inicial se excluye y el cómputo empieza al día siguiente; las otras opciones alteran la analogía, la irretroactividad o la interpretación.",
+  "apartado": "Título Preliminar: Normas Jurídicas, su Aplicación y Eficacia",
+  "refs": [
+   {
+    "t": 10,
+    "art": "5",
+    "f": "cc.txt"
+   }
+  ]
+ }
+]

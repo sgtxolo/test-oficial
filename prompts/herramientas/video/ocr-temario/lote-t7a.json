@@ -1,0 +1,602 @@
+[
+ {
+  "lote": "s7a.js",
+  "i": 23,
+  "v": "v50",
+  "t": 7,
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. Las decisiones o actos sin valor de Ley, emanados de las Cortes o de cualquiera de sus órganos, o de las Asambleas legislativas de las Comunidades Autónomas, o de sus órganos, que violen los derechos y libertades susceptibles de amparo constitucional, podrán ser recurridos dentro del plazo de desde que, con arreglo a las normas internas de las Cámaras o Asambleas, sean firmes:",
+  "opciones": [
+   "Seis meses.",
+   "Quince días.",
+   "DOS.",
+   "Tres meses."
+  ],
+  "correcta": 3,
+  "lila": "Art. 42 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "Las decisiones o actos sin valor de Ley, emanados de las Cortes o de cualquiera de sus órganos, o de las Asambleas legislativas de las Comunidades Autónomas, o de sus órganos, que violen los derechos y libertades susceptibles de amparo constitucional, podrán ser recurridos dentro del plazo de tres meses desde que, con arreglo a las normas internas de las Cámaras o Asambleas, sean firmes.",
+  "exp": "El plazo para recurrir en amparo las decisiones o actos sin valor de ley de las Cortes es de tres meses desde que sean firmes.",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "refs": [
+   {
+    "t": 7,
+    "art": "42",
+    "f": "lotc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 862,
+  "v": "v57",
+  "t": 7,
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. Las decisiones o actos sin valor de Ley emanados de las Cortes, que violen los derechos y libertades susceptibles de amparo constitucional, podrán ser recurridos dentro del plazo de tres meses desde qt sean firmes. En el caso referido anteriormente, ¿quién NO está legitimado para interponer el recurso de amparo constitucional?:",
+  "opciones": [
+   "La persona directamente afectada.",
+   "El Defensor del Pueblo.",
+   "Quienes hayan sido parte en el proceso judicial correspondiente.",
+   "El Ministerio Fiscal."
+  ],
+  "correcta": 2,
+  "lila": "Art. 46 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "Uno. Están legitimados para interponer el recurso de amparo constitucional: a) En los casos de los artículos cuarenta y dos y cuarenta y cinco, la persona directamente afectada, el Defensor del Pueblo y el Ministerio Fiscal. b) En los casos de los artículos cuarenta y tres y cuarenta y cuatro, quienes hayan sido parte en el proceso judicial correspondiente, el Defensor del Pueblo y el Ministerio Fiscal. Dos. Si el recurso se promueve por el Defensor del Pueblo o el Ministerio Fiscal, la Sala competente para conocer del amparo constitucional lo comunicara a los posibles agraviados que fueran conocidos y ordenará anunciar la interposición del recurso en el «Boletín Oficial del Estado» a efectos de comparecencia de otros posibles interesados. Dicha publicación tendrá carácter preferente.",
+  "exp": "Están legitimados la persona directamente afectada, el Defensor del Pueblo y el Ministerio Fiscal; haber sido parte en el proceso judicial es requisito de los amparos frente a actos de órganos judiciales.",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "refs": [
+   {
+    "t": 7,
+    "art": "46",
+    "f": "lotc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 437,
+  "v": "v54",
+  "t": 7,
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. Podrán ser recurridos en amparo, ante el Tribunal Constitucional, las decisiones o actos sin valor de Ley emanados de las Cortes Generales, que violen los derechos y libertades susceptibles de amparo constitucional. En el caso anteriormente citado. ¿quién está legitimado para interponer el recurso de amparo constitucional?:",
+  "opciones": [
+   "La persona directa o indirectamente afectada.",
+   "El Defensor del Pueblo.",
+   "La mayoría absoluta del Congreso o del Senado.",
+   "Quienes hayan sido parte en el proceso judicial correspondiente."
+  ],
+  "correcta": 1,
+  "lila": "Art. 46 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "Uno. Están legitimados para interponer el recurso de amparo constitucional: a) En los casos de los artículos cuarenta y dos y cuarenta y cinco, la persona directamente afectada, el Defensor del Pueblo y el Ministerio Fiscal. b) En los casos de los artículos cuarenta y tres y cuarenta y cuatro, quienes hayan sido parte en el proceso judicial correspondiente, el Defensor del Pueblo y el Ministerio Fiscal. Dos. Si el recurso se promueve por el Defensor del Pueblo o el Ministerio Fiscal, la Sala competente para conocer del amparo constitucional lo comunicara a los posibles agraviados que fueran conocidos y ordenará anunciar la interposición del recurso en el «Boletín Oficial del Estado» a efectos de comparecencia de otros posibles interesados. Dicha publicación tendrá carácter preferente.",
+  "exp": "Puede recurrir el Defensor del Pueblo; la opción A altera «directamente» por «directa o indirectamente».",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "refs": [
+   {
+    "t": 7,
+    "art": "46",
+    "f": "lotc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 147,
+  "v": "v52",
+  "t": 7,
+  "pregunta": "Ley Orgánica de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen. ¿Cómo NO es el derecho al honor, a la intimidad personal y familiar y a la propia imagen?:",
+  "opciones": [
+   "Intransigente.",
+   "Inalienable.",
+   "Imprescriptible.",
+   "Irrenunciable."
+  ],
+  "correcta": 0,
+  "lila": "Art. 1 · Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "rojo": "3. El derecho al honor, a la intimidad personal y familiar y a la propia imagen es irrenunciable, inalienable e imprescriptible. La renuncia a la protección prevista en esta ley será nula, sin perjuicio de los supuestos de autorización o consentimiento a que se refiere el artículo segundo de esta ley.",
+  "exp": "El derecho es irrenunciable, inalienable e imprescriptible; no «intransigente».",
+  "apartado": "Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "refs": [
+   {
+    "t": 7,
+    "art": "1",
+    "f": "lo1982.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 148,
+  "v": "v52",
+  "t": 7,
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. ¿A quién corresponde el conocimiento de los recursos de amparo constitucional?:",
+  "opciones": [
+   "Corresponde a las Secciones del Tribunal Constitucional, en todo caso.",
+   "Corresponde a las Salas del Tribunal Constitucional y, en su caso, a las Secciones.",
+   "Corresponde al Pleno del Tribunal Constitucional y, en su caso, a las Salas.",
+   "Corresponde en todo caso al Pleno del Tribunal Constitucional."
+  ],
+  "correcta": 1,
+  "lila": "Art. 48 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "El conocimiento de los recursos de amparo constitucional corresponde a las Salas del Tribunal Constitucional y, en su caso, a las Secciones.",
+  "exp": "Los recursos de amparo los conocen las Salas del Tribunal Constitucional y, en su caso, las Secciones.",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "refs": [
+   {
+    "t": 7,
+    "art": "48",
+    "f": "lotc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 232,
+  "v": "v53",
+  "t": 7,
+  "pregunta": "Ley Orgánica de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen. ¿Qué NO tendrá la consideración de intromisión ilegítima en el ámbito de protección delimitado por la ley objeto de la pregunta?:",
+  "opciones": [
+   "El emplazamiento en cualquier lugar de aparatos de escucha, de filmación, de dispositivos ópticos o de cualquier otro medio apto para grabar o reproducir la vida íntima de las personas.",
+   "La divulgación de hechos relativos a la vida privada de una persona o familia que afecten a su reputación y buen nombre, así como la revelación o publicación del contenido de cartas, memorias u otros escritos personales de carácter íntimo.",
+   "La revelación de cualquier dato de una persona o familia conocidos a través de lo actividad profesional u oficial de quien los revela.",
+   "La imputación de hechos o la manifestación de juicios de valor a través de acciones o expresiones que de cualquier modo lesionen la dignidad de otra persona, menoscabando su fama o atentando contra su propia estimación."
+  ],
+  "correcta": 2,
+  "lila": "Art. 7 · Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "rojo": "4. La revelación de datos privados de una persona o familia conocidos a través de la actividad profesional u oficial de quien los revela.",
+  "exp": "El texto habla de «datos privados» conocidos por la actividad profesional u oficial; la opción dice «cualquier dato».",
+  "apartado": "Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "refs": [
+   {
+    "t": 7,
+    "art": "7",
+    "f": "lo1982.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 233,
+  "v": "v53",
+  "t": 7,
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. Señale la opción INCORRECTA:",
+  "opciones": [
+   "El Tribunal Constitucional está integrado por doce miembros más el Presidente, con el título de Magistrados del Tribunal Constitucional.",
+   "El Tribunal Constitucional actúa en Pleno, en Sala o en Sección.",
+   "El Tribunal Constitucional consta de dos Salas. Cada Sala está compuesta por seis Magistrados nombrados por el Tribunal en Pleno. El Presidente del Tribunal lo es también de la Sala Primera, que presidirá en su defecto, el Magistrado más antig y, en caso de igual antigüedad, el de mayor edad.",
+   "Para el despacho ordinario y la decisión o propuesta, según proceda, sobre la admisibilidad o inadmisibilidad de procesos constitucionales, el Pleno y las Salas constituirán Secciones compuestas por el respectivo Presidente o quien le sustituya y dos Magistrados."
+  ],
+  "correcta": 0,
+  "lila": "Art. 5 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "El Tribunal Constitucional está integrado por doce miembros, con el título de Magistrados del Tribunal Constitucional.",
+  "exp": "El Tribunal está integrado por doce miembros, con el título de Magistrados; no «doce más el Presidente».",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "refs": [
+   {
+    "t": 7,
+    "art": "5",
+    "f": "lotc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 265,
+  "v": "v54",
+  "t": 7,
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. El Tribunal Constitucional conocerá, en los casos y en la forma que la presente Ley determine, señale la opción INCORRECTA:",
+  "opciones": [
+   "Del recurso y de la cuestión de inconstitucionalidad contra Leyes, disposiciones normativas o actos con fuerza de Ley.",
+   "Del recurso contra actuaciones administrativas y judiciales con fuerza de ley.",
+   "De los conflictos entre los órganos constitucionales del Estado.",
+   "De la verificación de los nombramientos de los Magistrados del Tribunal Constitucional, para juzgar si los mismos reúnen los requisitos requeridos por la Constitución y la Ley objeto de la pregunta."
+  ],
+  "correcta": 1,
+  "lila": "Art. 2 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "Uno. El Tribunal Constitucional conocerá en los casos y en la forma que esta Ley determina: a) Del recurso y de la cuestión de inconstitucionalidad contra Leyes, disposiciones normativas o actos con fuerza de Ley. b) Del recurso de amparo por violación de los derechos y libertades públicos relacionados en el artículo cincuenta y tres, dos, de la Constitución. c) De los conflictos constitucionales de competencia entre el Estado y las Comunidades Autónomas o de los de éstas entre sí. d) De los conflictos entre los órganos constitucionales del Estado. d) bis. De los conflictos en defensa de la autonomía local. e) De la declaración sobre la constitucionalidad de los tratados internacionales. e) bis. Del control previo de inconstitucionalidad en el supuesto previsto en el artículo setenta y nueve de la presente Ley. f) De las impugnaciones previstas en el número dos del artículo ciento sesenta y uno de la Constitución. g) De la verificación de los nombramientos de los Magistrados del Tribunal Constitucional, para juzgar si los mismos reúnen los requisitos requeridos por la Constitución y la presente Ley. h) De las demás materias que le atribuyen la Constitución y las Leyes orgánicas. Dos. El Tribunal Constitucional podrá dictar reglamentos sobre su propio funcionamiento y organización, así como sobre el régimen de su personal y servicios, dentro del ámbito de la presente Ley. Estos reglamentos, que deberán ser aprobados por el Tribunal en Pleno, se publicarán en el «Boletín Oficial del Estado», autorizados por su Presidente.",
+  "exp": "El Tribunal conoce del recurso de amparo por violación de derechos y libertades, no de un «recurso contra actuaciones administrativas y judiciales con fuerza de ley».",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "refs": [
+   {
+    "t": 7,
+    "art": "2",
+    "f": "lotc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 266,
+  "v": "v54",
+  "t": 7,
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. De la procedencia e interposición del recurso de amparo Constitucional. Las violaciones de los derechos y libertades susceptibles de amparo Constitucional originadas por disposiciones, actos jurídicos, omisiones o simple vía de hecho del Gobierno o de sus autoridades o funcionarios, o de los órganos ejecutivos colegiados de las comunidades autónomas o de sus autoridades o funcionarios o agentes, podrán dar lugar al recurso de amparo un vez que se haya agotado la vía judicial procedente. En referencia a lo enunciado. ¿cuál será el plazo para interponer el recurso de amparo constitucional?:",
+  "opciones": [
+   "Será el de los veinte días siguientes a la notificación de la resolución recaída en el previo proceso judicial.",
+   "Será el de los treinta días siguientes a la notificación de la resolución recaída en el previo proceso judicial.",
+   "Será el de los dos meses siguientes a la notificación de la resolución recaída en el previo proceso judicial.",
+   "Será el de los tres meses siguientes a la notificación de la resolución recaída en el previo proceso judicial."
+  ],
+  "correcta": 0,
+  "lila": "Art. 43 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "Uno. Las violaciones de los derechos y libertades antes referidos originadas por disposiciones, actos jurídicos, omisiones o simple vía de hecho del Gobierno o de sus autoridades o funcionarios, o de los órganos ejecutivos colegiados de las comunidades autónomas o de sus autoridades o funcionarios o agentes, podrán dar lugar al recurso de amparo una vez que se haya agotado la vía judicial procedente. Dos. El plazo para interponer el recurso de amparo constitucional será el de los veinte días siguientes a la notificación de la resolución recaída en el previo proceso judicial. Tres. El recurso sólo podrá fundarse en la infracción por una resolución firme de los preceptos constitucionales que reconocen los derechos o libertades susceptibles de amparo.",
+  "exp": "Para las violaciones originadas por el Gobierno o sus autoridades, el plazo es de veinte días desde la notificación de la resolución del previo proceso judicial.",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "refs": [
+   {
+    "t": 7,
+    "art": "43",
+    "f": "lotc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 267,
+  "v": "v54",
+  "t": 7,
+  "pregunta": "Ley Orgánica de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen. ¿Qué artículo de la Constitución española garantiza el derecho fundamental al honor, a la intimidad personal y familiar y a la propia imagen?:",
+  "opciones": [
+   "El artículo 12.",
+   "El artículo 14.",
+   "El artículo 16.",
+   "El artículo 18."
+  ],
+  "correcta": 3,
+  "lila": "Art. 1 · Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "rojo": "1. El derecho fundamental al honor, a la intimidad personal y familiar y a la propia imagen, garantizado en el artículo dieciocho de la Constitución, será protegido civilmente frente a todo género de intromisiones ilegítimas, de acuerdo con lo establecido en la presente Ley Orgánica.",
+  "exp": "El honor, la intimidad personal y familiar y la propia imagen los garantiza el artículo 18 de la Constitución.",
+  "apartado": "Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "refs": [
+   {
+    "t": 7,
+    "art": "1",
+    "f": "lo1982.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 401,
+  "v": "v54",
+  "t": 7,
+  "pregunta": "Ley Orgánica de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen. ¿Por qué quedará delimitada la protección civil del honor, de la y de la propia imagen?:",
+  "opciones": [
+   "Por los usos sociales y por las leyes.",
+   "Por las leyes y por la jurisprudencia.",
+   "Por la costumbre y por los usos sociales.",
+   "Por los usos sociales y la jurisprudencia."
+  ],
+  "correcta": 0,
+  "lila": "Art. 2 · Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "rojo": "Uno. La protección civil del honor, de la intimidad y de la propia imagen quedará delimitada por las leyes y por los usos sociales atendiendo al ámbito que, por sus propios actos, mantenga cada persona reservado para sí misma o su familia. Dos. No se apreciará la existencia de intromisión ilegítima en el ámbito protegido cuando estuviere expresamente autorizada por Ley o cuando el titular del derecho hubiere otorgado Página 3 À al efecto su consentimiento expreso o, por imperativo del artículo 71 de la Constitución, cuando se trate de opiniones manifestadas por Diputados o Senadores en el ejercicio de sus funciones. Iniciado un proceso civil en aplicación de la presente Ley, no podrá seguirse contra un Diputado o Senador sin la previa autorización del Congreso de los Diputados o del Senado. La previa autorización será tramitada por el procedimiento previsto para los suplicatorios. Declarada la inconstitucionalidad y nulidad del inciso destacado del apartado 2 por Sentencia del TC 9/1990 de 18 de enero. Ref. BOE-T-1990-3964. Tres. El consentimiento a que se refiere el párrafo anterior será revocable en cualquier momento, pero habrán de indemnizarse en su caso, los daños y perjuicios causados, incluyendo en ellos las expectativas justificadas.",
+  "exp": "La protección queda delimitada por las leyes y por los usos sociales.",
+  "apartado": "Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "refs": [
+   {
+    "t": 7,
+    "art": "2",
+    "f": "lo1982.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 402,
+  "v": "v54",
+  "t": 7,
+  "pregunta": "Ley Orgánica de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen. ¿Por qué quedará delimitada la protección civil del honor, de la intimidad y de la propia imagen?:",
+  "opciones": [
+   "Por los usos sociales y por las leyes.",
+   "Por las leyes y por la jurisprudencia.",
+   "Por lo costumbre y por los usos sociales.",
+   "Por los usos sociales y la jurisprudencia."
+  ],
+  "correcta": 0,
+  "lila": "Art. 2 · Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "rojo": "Uno. La protección civil del honor, de la intimidad y de la propia imagen quedará delimitada por las leyes y por los usos sociales atendiendo al ámbito que, por sus propios actos, mantenga cada persona reservado para sí misma o su familia. Dos. No se apreciará la existencia de intromisión ilegítima en el ámbito protegido cuando estuviere expresamente autorizada por Ley o cuando el titular del derecho hubiere otorgado Página 3 À al efecto su consentimiento expreso o, por imperativo del artículo 71 de la Constitución, cuando se trate de opiniones manifestadas por Diputados o Senadores en el ejercicio de sus funciones. Iniciado un proceso civil en aplicación de la presente Ley, no podrá seguirse contra un Diputado o Senador sin la previa autorización del Congreso de los Diputados o del Senado. La previa autorización será tramitada por el procedimiento previsto para los suplicatorios. Declarada la inconstitucionalidad y nulidad del inciso destacado del apartado 2 por Sentencia del TC 9/1990 de 18 de enero. Ref. BOE-T-1990-3964. Tres. El consentimiento a que se refiere el párrafo anterior será revocable en cualquier momento, pero habrán de indemnizarse en su caso, los daños y perjuicios causados, incluyendo en ellos las expectativas justificadas.",
+  "exp": "La protección queda delimitada por las leyes y por los usos sociales.",
+  "apartado": "Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "refs": [
+   {
+    "t": 7,
+    "art": "2",
+    "f": "lo1982.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 404,
+  "v": "v54",
+  "t": 7,
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. ¿Cómo actúa el Tribunal Constitucional?:",
+  "opciones": [
+   "En unanimidad.",
+   "En Gran Sala.",
+   "En Comisión.",
+   "En Sección."
+  ],
+  "correcta": 3,
+  "lila": "Art. 6 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "Uno. El Tribunal Constitucional actúa en Pleno, en Sala o en Sección. Dos. El Pleno está integrado por todos los Magistrados del Tribunal. Lo preside el Presidente del Tribunal y, en su defecto, el Vicepresidente y, a falta de ambos, el Magistrado más antiguo en el cargo y, en caso de igual antigüedad, el de mayor edad.",
+  "exp": "El Tribunal actúa en Pleno, en Sala o en Sección.",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "refs": [
+   {
+    "t": 7,
+    "art": "6",
+    "f": "lotc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 436,
+  "v": "v54",
+  "t": 7,
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. Señale la opción INCORRECTA:",
+  "opciones": [
+   "Las resoluciones del Tribunal Constitucional no podrán ser enjuiciadas por ningún órgano jurisdiccional del Estado.",
+   "El Tribunal Constitucional podrá apreciar de oficio o a instancia de parte su competencia o incompetencia.",
+   "En ningún caso se podrá promover cuestión de jurisdicción o competencia al Tribunal Constitucional.",
+   "El Tribunal Constitucional delimitará el ámbito de su jurisdicción y adoptará cuantas medidas sean necesarias para preservarla, salvo la declaración de nulidad de actos o resoluciones."
+  ],
+  "correcta": 3,
+  "lila": "Art. 4 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "1. En ningún caso se podrá promover cuestión de jurisdicción o competencia al Tribunal Constitucional. El Tribunal Constitucional delimitará el ámbito de su jurisdicción y adoptará cuantas medidas sean necesarias para preservarla, incluyendo la declaración de nulidad de aquellos actos o resoluciones que la menoscaben; asimismo podrá apreciar de oficio o a instancia de parte su competencia o incompetencia.",
+  "exp": "El Tribunal delimita su jurisdicción y adopta las medidas necesarias para preservarla; la opción añade una excepción («salvo la declaración de nulidad») que no existe.",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "refs": [
+   {
+    "t": 7,
+    "art": "4",
+    "f": "lotc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 567,
+  "v": "v55",
+  "t": 7,
+  "pregunta": "Ley Orgánica de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen. El ejercicio de las acciones de protección civil del honor, la intimidad o la imagen de una persona fallecida podrá corresponder a una persona jurídica designada en el testamento, siempre que NO hubiera transcurrido como máximo:",
+  "opciones": [
+   "Quince años desde el fallecimiento del afectado.",
+   "Treinta años desde el fallecimiento del afectado.",
+   "Cincuenta años desde el fallecimiento del afectado.",
+   "Ochenta años desde el fallecimiento del afectado."
+  ],
+  "correcta": 3,
+  "lila": "Art. 4 · Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "rojo": "Uno. El ejercicio de las acciones de protección civil del honor, la intimidad o la imagen de una persona fallecida corresponde a quien ésta haya designado a tal efecto en su testamento. La designación puede recaer en una persona jurídica. Dos. No existiendo designación o habiendo fallecido la persona designada, estarán legitimados para recabar la protección el cónyuge, los descendientes, ascendientes y hermanos de la persona afectada que viviesen al tiempo de su fallecimiento. Tres. Afalta de todos ellos, el ejercicio de las acciones de protección corresponderá al Ministerio Fiscal, que podrá actuar de oficio a instancia de persona interesada, siempre que no hubieren transcurrido más de ochenta años desde el fallecimiento del afectado. El mismo plazo se observará cuando el ejercicio de las acciones mencionadas corresponda a una persona jurídica designada en testamento. Cuatro. En los supuestos de intromisión ilegítima en los derechos de las víctimas de un delito a que se refiere el apartado ocho del artículo séptimo, estará legitimado para ejercer las acciones de protección el ofendido o perjudicado por el delito cometido, haya o no ejercido la acción penal o civil en el proceso penal precedente. También estará legitimado en todo caso el Ministerio Fiscal. En los supuestos de fallecimiento, se estará a lo dispuesto en los apartados anteriores.",
+  "exp": "La legitimación del Ministerio Fiscal o de la persona jurídica designada en testamento dura ochenta años desde el fallecimiento.",
+  "apartado": "Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "refs": [
+   {
+    "t": 7,
+    "art": "4",
+    "f": "lo1982.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 568,
+  "v": "v55",
+  "t": 7,
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. De la resolución de los recursos de amparo constitucional y sus efectos. Serán competentes para resolver sobre las peticiones de indemnización de los daños causados como consecuencia de la concesió denegación de la suspensión los Jueces o Tribunales, a cuya disposición se pondrán las fianzas constituidas. Las peticiones de indemnización, que se sustanciarán por el trámite de los incidentes, ¿dentro de qué plazo deberán presentarse:",
+  "opciones": [
+   "Dentro del plazo de tres meses a partir de la publicación de la sentencia del Tribunal Constitucional.",
+   "Dentro del plazo de seis meses a partir de la publicación de la sentencia del Tribunal Constitucional.",
+   "Dentro del plazo de un año a partir de la publicación de la sentencia del Tribunal Constitucional.",
+   "Dentro del plazo de dos años a partir de lo publicación de la sentencia del Tribunal Constitucional."
+  ],
+  "correcta": 2,
+  "lila": "Art. 58 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "Uno. Serán competentes para resolver sobre las peticiones de indemnización de los daños causados como consecuencia de la concesión o denegación de la suspensión los Jueces o Tribunales, a cuya disposición se pondrán las fianzas constituidas. Dos. Las peticiones de indemnización, que se sustanciarán por el trámite de los incidentes, deberán presentarse dentro del plazo de un año a partir de la publicación de la sentencia del Tribunal Constitucional.",
+  "exp": "Las peticiones de indemnización se presentan dentro del plazo de un año desde la publicación de la sentencia.",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "refs": [
+   {
+    "t": 7,
+    "art": "58",
+    "f": "lotc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 598,
+  "v": "v55",
+  "t": 7,
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. Respecto a la competencia del Tribunal Constitucional, señale la opción CORRECTA:",
+  "opciones": [
+   "La competencia del Tribunal Constitucional no se extiende al conocimiento y decisión de las cuestiones prejudiciales e incidentales no pertenecientes al orden constitucional, directamente relacionadas con la materia de que conoce, a los solos efectos del enjuiciamiento de ésta.",
+   "La competencia del Tribunal Constitucional no se extiende al conocimiento y decisión de las cuestiones prejudiciales e incidentales no pertenecientes el orden constitucional, directamente relacionadas con la materia de que conoce, a los solos efectos del enjuiciamiento constitucional de ésta.",
+   "La competencia del Tribunal Constitucional se extiende al conocimiento y decisión de las cuestiones prejudiciales e incidentales no pertenecientes al orden constitucional, directamente relacionadas con la materia de que conoce, a los solos efecto del enjuiciamiento de ésta.",
+   "La competencia del Tribunal Constitucional se extiende al conocimiento y decisión de las cuestiones prejudiciales e incidentales no pertenecientes al orden constitucional, directamente relacionadas con la materia de que conoce, a los solos efecto del enjuiciamiento constitucional de ésta."
+  ],
+  "correcta": 2,
+  "lila": "Art. 3 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "La competencia del Tribunal Constitucional se extiende al conocimiento y decisión de las cuestiones prejudiciales e incidentales no pertenecientes al orden constitucional, directamente relacionadas con la materia de que conoce, a los solos efectos del enjuiciamiento constitucional de ésta. Página 7 À",
+  "exp": "La competencia se extiende a las cuestiones prejudiciales e incidentales no constitucionales, solo a efectos del enjuiciamiento de la materia que conoce.",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "refs": [
+   {
+    "t": 7,
+    "art": "3",
+    "f": "lotc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 599,
+  "v": "v55",
+  "t": 7,
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. De la tramitación de los recursos de amparo constitucional. Las providencias de inadmisión, adoptadas por las Secciones o las Salas, especificarán el requisito incumplido y Se notificarán al demandante al Ministerio Fiscal. ¿Cómo podrán ser recurridas dichas providencias?:",
+  "opciones": [
+   "Entre otros en súplica por el Ministerio Fiscal.",
+   "Solamente en apelación por el Ministerio Fiscal.",
+   "Entre otros en apelación por el Ministerio Fiscal.",
+   "Solamente en súplica por el Ministerio Fiscal."
+  ],
+  "correcta": 3,
+  "lila": "Art. 50 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "3. Las providencias de inadmisión, adoptadas por las Secciones o las Salas, especificarán el requisito incumplido y se notificarán al demandante y al Ministerio Fiscal. Dichas providencias solamente podrán ser recurridas en súplica por el Ministerio Fiscal en el plazo de tres días. Este recurso se resolverá mediante auto, que no será susceptible de impugnación alguna.",
+  "exp": "Contra las providencias de inadmisión solo cabe recurso de súplica del Ministerio Fiscal.",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "refs": [
+   {
+    "t": 7,
+    "art": "50",
+    "f": "lotc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 600,
+  "v": "v55",
+  "t": 7,
+  "pregunta": "Ley Orgánica de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen. En general no se reputarán intromisiones ilegítimas una serie de actuaciones. En referencia a lo anteriormente citado, señale la actuac INCORRECTA:",
+  "opciones": [
+   "Las actuaciones autorizadas por la Autoridad competente de acuerdo con la ley.",
+   "Las actuaciones cuando predomine un interés histórico relevante.",
+   "Las actuaciones acordadas por la Autoridad competente de acuerdo con la ley.",
+   "Las actuaciones cuando predomine un interés deportiva relevante."
+  ],
+  "correcta": 3,
+  "lila": "Art. 8 · Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "rojo": "Uno. No se reputará, con carácter general, intromisiones ilegítimas las actuaciones autorizadas o acordadas por la Autoridad competente de acuerdo con la ley, ni cuando predomine un interés histórico, científico o cultural relevante. Dos. En particular, el derecho a la propia imagen no impedirá: a) Su captación, reproducción o publicación por cualquier medio cuando se trate de personas que ejerzan un cargo público o una profesión de notoriedad o proyección pública y la imagen se capte durante un acto público o en lugares abiertos al público. b) La utilización de la caricatura de dichas personas, de acuerdo con el uso social. c) La información gráfica sobre un suceso o acaecimiento público cuando la imagen de una persona determinada aparezca como meramente accesoria. Las excepciones contempladas en los párrafos a) y b) no serán de aplicación respecto de las autoridades o personas que desempeñen funciones que por su naturaleza necesiten el anonimato de la persona que las ejerza.",
+  "exp": "No son intromisiones las actuaciones autorizadas o acordadas por la Autoridad cuando predomine un interés histórico, científico o cultural relevante; no «deportivo».",
+  "apartado": "Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "refs": [
+   {
+    "t": 7,
+    "art": "8",
+    "f": "lo1982.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 737,
+  "v": "v56",
+  "t": 7,
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. Del recurso de amparo constitucional. La Sala, o en su caso, la Sección, pronunciará la sentencia que proceda en el plazo de:",
+  "opciones": [
+   "3 días a partir del día señalado para la vista o deliberación.",
+   "5 días a partir del día señalado para la vista o deliberación.",
+   "7 días a partir del día señalado para la vista o deliberación.",
+   "lo días a partir del día señalado para la vista o deliberación."
+  ],
+  "correcta": 3,
+  "lila": "Art. 52 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "Uno. Recibidas las actuaciones y transcurrido el tiempo de emplazamiento, la Sala dará vista de las mismas a quien promovió el amparo, a los personados en el proceso, al Abogado del Estado, si estuviera interesada la Administración Pública, y al Ministerio Fiscal. La vista será por plazo común que no podrá exceder de veinte días, y durante él podrán presentarse las alegaciones procedentes. Dos. Presentadas las alegaciones o transcurrido el plazo otorgado para efectuarlas, la Sala podrá deferir la resolución del recurso, cuando para su resolución sea aplicable doctrina consolidada del Tribunal Constitucional, a una de sus Secciones o señalar día para la vista, en su caso, o deliberación y votación. Tres. La Sala, o en su caso la Sección, pronunciará la sentencia que proceda en el plazo de 10 días a partir del día señalado para la vista o deliberación. Página 18 À",
+  "exp": "La Sala o Sección pronuncia la sentencia en el plazo de diez días desde el señalado para la vista o deliberación.",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "refs": [
+   {
+    "t": 7,
+    "art": "52",
+    "f": "lotc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 738,
+  "v": "v56",
+  "t": 7,
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. ¿Con qué carácter podrán comparecer en el proceso de amparo constitucional las personas favorecidas por la decisión, acto o hecho en razón del cual se formule el recurso o que ostenten un interés legítimo en el mismo?:",
+  "opciones": [
+   "Con el de demandado o con el de coadyuvante.",
+   "Con el de demandante o con el de coadyuvante.",
+   "Con el de demandante o con el de perjudicado.",
+   "Con el de demandado o con el de víctima."
+  ],
+  "correcta": 0,
+  "lila": "Art. 47 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "Uno. Podrán comparecer en el proceso de amparo constitucional, con el carácter de demandado o con el de coadyuvante, las personas favorecidas por la decisión, acto o hecho en razón del cual se formule el recurso o que ostenten un interés legítimo en el mismo. Dos. El Ministerio Fiscal intervendrá en todos los procesos de amparo, en defensa de la legalidad, de los derechos de los ciudadanos y del interés público tutelado por la Ley.",
+  "exp": "Pueden comparecer como demandado o coadyuvante las personas favorecidas por la decisión o con interés legítimo.",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "refs": [
+   {
+    "t": 7,
+    "art": "47",
+    "f": "lotc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 778,
+  "v": "v56",
+  "t": 7,
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. De la resolución de los recursos de amparo constitucional y sus efectos. ¿Qué pronunciará en su sentencia la Sala o, en su caso, la Sección, al conocer del fondo del asunto?:",
+  "opciones": [
+   "La incoación o el desistimiento del amparo.",
+   "El otorgamiento o el desistimiento del amparo.",
+   "La concesión o la inadmisión del amparo.",
+   "El otorgamiento o la denegación del amparo."
+  ],
+  "correcta": 3,
+  "lila": "Art. 53 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "La Sala o, en su caso, la Sección, al conocer del fondo del asunto, pronunciará en su sentencia alguno de estos fallos: a) Otorgamiento de amparo. b) Denegación de amparo.",
+  "exp": "La sentencia pronuncia el otorgamiento o la denegación del amparo.",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "refs": [
+   {
+    "t": 7,
+    "art": "53",
+    "f": "lotc.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 779,
+  "v": "v56",
+  "t": 7,
+  "pregunta": "Ley Orgánica de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen. ¿Cuándo NO se apreciará la existencia de intromisión ilegítima en el ámbito protegido?:",
+  "opciones": [
+   "Cuando estuviere expresa o tácitamente autorizado por la ley.",
+   "Cuando lo determine el Ministerio Fiscal.",
+   "Cuando el titular del derecho hubiere otorgado al efecto su consentimiento expreso.",
+   "Por imperativo legal o reglamentario."
+  ],
+  "correcta": 1,
+  "lila": "Art. 2 · Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "rojo": "Uno. La protección civil del honor, de la intimidad y de la propia imagen quedará delimitada por las leyes y por los usos sociales atendiendo al ámbito que, por sus propios actos, mantenga cada persona reservado para sí misma o su familia. Dos. No se apreciará la existencia de intromisión ilegítima en el ámbito protegido cuando estuviere expresamente autorizada por Ley o cuando el titular del derecho hubiere otorgado Página 3 À al efecto su consentimiento expreso o, por imperativo del artículo 71 de la Constitución, cuando se trate de opiniones manifestadas por Diputados o Senadores en el ejercicio de sus funciones. Iniciado un proceso civil en aplicación de la presente Ley, no podrá seguirse contra un Diputado o Senador sin la previa autorización del Congreso de los Diputados o del Senado. La previa autorización será tramitada por el procedimiento previsto para los suplicatorios. Declarada la inconstitucionalidad y nulidad del inciso destacado del apartado 2 por Sentencia del TC 9/1990 de 18 de enero. Ref. BOE-T-1990-3964. Tres. El consentimiento a que se refiere el párrafo anterior será revocable en cualquier momento, pero habrán de indemnizarse en su caso, los daños y perjuicios causados, incluyendo en ellos las expectativas justificadas.",
+  "exp": "No hay intromisión cuando lo autorice la ley o el titular consienta expresamente; «lo determine el Ministerio Fiscal» no figura.",
+  "apartado": "Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y a la",
+  "refs": [
+   {
+    "t": 7,
+    "art": "2",
+    "f": "lo1982.txt"
+   }
+  ]
+ },
+ {
+  "lote": "s7a.js",
+  "i": 861,
+  "v": "v57",
+  "t": 7,
+  "pregunta": "Ley Orgánica del Tribunal Constitucional. ¿Por cuántos miembros estará compuesto el Tribunal Constitucional?:",
+  "opciones": [
+   "Por diez miembros.",
+   "Por doce miembros.",
+   "Por trece miembros.",
+   "Por quince miembros."
+  ],
+  "correcta": 1,
+  "lila": "Art. 5 · Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "rojo": "El Tribunal Constitucional está integrado por doce miembros, con el título de Magistrados del Tribunal Constitucional.",
+  "exp": "El Tribunal está integrado por doce miembros.",
+  "apartado": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+  "refs": [
+   {
+    "t": 7,
+    "art": "5",
+    "f": "lotc.txt"
+   }
+  ]
+ }
+]
