@@ -27,7 +27,7 @@ const inserta45 = html => !T45 ? html : html.replace("<h2>4.6", '<h2>4.5 — REG
 const plano = x => x.replace(/<[^>]+>/g, " ").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 const raices = x => new Set((plano(x).match(/[a-z0-9]{4,}/g) || []).map(w => w.length > 5 ? w.slice(0, w.length - 2) : w));
 let h = fs.readFileSync(TEMA === "4" ? "repaso-t4-muestra-completa.html" : "repaso-t" + TEMA + "-base.html", "utf8");
-const partes = h.split(/(?=<h3>|<h2[ >]|<div class="qa" id="pyr")/);
+const partes = h.split(/(?=<h3>|<h2[ >]|<div class="qa" id="pyr")/).filter(p => !(p.startsWith("<h3>") && /marcado en tu temario<\/span><\/h3>/.test(p.slice(0, 600))));   /* los apartados nuevos de una pasada anterior se rehacen */
 let cambiadas = 0, filas = 0, filasTot = 0, sinFrases = [];
 const insignias = b => (b.e.size ? " " + [...b.e].map(x => '<span class="e">' + x + "</span>").join(" ") : "") + (b.as ? ' <span class="as">✱</span>' : "") + (b.ids.size ? ' <span class="q" data-q="' + [...b.ids].join(",") + '">×' + b.ids.size + "</span>" : "");
 const usada = {};   /* clave de artículo -> índice de la parte donde ya está */

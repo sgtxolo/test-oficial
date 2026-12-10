@@ -25,8 +25,8 @@ const conv = x => naranjaCorto(x
 function frases(txt) {
   const out = []; out.marks = [];   /* out.marks[i]: marca del temario en el párrafo de la frase i ("*", "EX", "EXOF"…) */
   for (const p of txt.matchAll(/<p([^>]*)>([\s\S]*?)<\/p>/g)) {
-    const t = conv(p[2]), mk = (p[1].match(/data-ex="([^"]*)"/) || [])[1] || ""; if (!/<b class=/.test(t) && !mk) continue;
-    for (const f of t.split(/(?<=[.;:])\s+(?=(?:<b[^>]*>)?[A-ZÁÉÍÓÚ0-9])/)) if (/<b class=/.test(f) || mk) { out.push(f.trim()); out.marks.push(mk); }
+    const t = conv(p[2]), mk = (p[1].match(/data-ex="([^"]*)"/) || [])[1] || ""; if (!/<b class=/.test(t)) continue;   /* sin subrayado en el temario no entra, aunque el párrafo lleve marca */
+    for (const f of t.split(/(?<=[.;:])\s+(?=(?:<b[^>]*>)?[A-ZÁÉÍÓÚ0-9])/)) if (/<b class=/.test(f)) { out.push(f.trim()); out.marks.push(mk); }
   }
   return out;
 }
