@@ -78,7 +78,7 @@ const out = partes.map((t, idx) => {
     return "<tr>" + c1 + "<td" + a2 + ">" + F[best] + insignias(b) + m0 + "</td></tr>";
   });
   /* criterio del esquema clave: solo lo marcado (EXOF, EX, ✱) o con pregunta del banco; los artículos con R se resumen aparte desde el temario subrayado (CON_R=1 los deja enteros) */
-  const conR = /\bR\d+\b/.test(titulo.replace(/<[^>]+>/g, " ")), marcada = b => b.e.size || b.as || b.ids.size;
+  const conR = /(?:^|\s)R\d+\b|·\s*R\s*$/.test(titulo.replace(/<[^>]+>/g, " ").trim()), marcada = b => b.e.size || b.as || b.ids.size;
   const li = F.map((f, i) => usadas.has(i) || !(process.env.TODAS || (process.env.CON_R && conR) || marcada(B[i])) ? "" : "<li>" + f + insignias(B[i]) + "</li>").filter(Boolean);
   const ul = li.length ? "<ul>\n" + li.join("\n") + "\n</ul>" : "";
   cambiadas++;
