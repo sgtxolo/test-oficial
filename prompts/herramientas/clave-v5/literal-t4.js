@@ -7,7 +7,7 @@ const norm = t => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "
 const MAPA = { "m-personalizado": "y", "m-destacable": "o", "m-autoridad": "v", "m-plazo": "n", "m-accion": "p", "m-resp": "o", "m-clave": "o" };
 const ART = {}, HEAD = {};   /* HEAD: título original del artículo en el esquema del temario */
 for (const a of esq.split('<div class="articulo">').slice(1)) {
-  const h = (a.match(/articulo-head">([^<]*)/) || [])[1]; if (!h) continue;
+  const h = ((a.match(/articulo-head">([\s\S]*?)<\/div>/) || [])[1] || "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim(); if (!h) continue;   /* título completo (algunos llevan etiquetas dentro) */
   const txt = (a.match(/<div class="txt">([\s\S]*?)<\/div>\s*(?:<div class="sello-examen">[\s\S]*?<\/div>\s*)?<\/div>\s*<\/div>/) || [])[1]; if (!txt) continue;
   const k = norm(h); if (!ART[k]) { ART[k] = txt; HEAD[k] = ((a.match(/articulo-head">([\s\S]*?)<\/div>/) || [])[1] || h).replace(/<[^>]+>/g, "").replace(/\s+/g, " ").replace(/\s*·\s*R\d+\s*$/, "").trim(); }
 }

@@ -31,10 +31,17 @@ const partes = h.split(/(?=<h3>|<h2[ >]|<div class="qa" id="pyr")/).filter(p => 
 let cambiadas = 0, filas = 0, filasTot = 0, sinFrases = [];
 const insignias = b => (b.e.size ? " " + [...b.e].map(x => '<span class="e">' + x + "</span>").join(" ") : "") + (b.as ? ' <span class="as">✱</span>' : "") + (b.ids.size ? ' <span class="q" data-q="' + [...b.ids].join(",") + '">×' + b.ids.size + "</span>" : "");
 const usada = {};   /* clave de artículo -> índice de la parte donde ya está */
+const numsDe0 = t => [...((t.match(/^articulos?((?: \d+(?: bis| ter| quater| quinquies)?(?: y| a)?)+)/) || [])[1] || "").matchAll(/\d+/g)].map(x => x[0]);
+const clavesAll = Object.keys(ART), exactas = new Set(partes.filter(p => p.startsWith("<h3>")).map(p => norm((p.match(/^<h3>([\s\S]*?)(?:<a class="bt"|<\/h3>)/) || [])[1] || "")).filter(k => ART[k]));
 const out = partes.map((t, idx) => {
   if (!t.startsWith("<h3>")) return t;
   const titulo = (t.match(/^<h3>([\s\S]*?)(?:<a class="bt"|<\/h3>)/) || [])[1]; if (!titulo) return t;
-  const kk = norm(titulo); if (!ART[kk]) return t; usada[kk] = idx;
+  let kk = norm(titulo);
+  if (!ART[kk]) {   /* título distinto al del esquema: si su número de artículo es único en el esquema (y ese artículo no tiene ya apartado propio), es el mismo artículo */
+    const nn = numsDe0(kk)[0], c = nn ? clavesAll.filter(k => numsDe0(k)[0] === nn && !exactas.has(k)) : [];
+    if (c.length === 1 && usada[c[0]] === undefined) kk = c[0]; else return t;
+  }
+  usada[kk] = idx;
   const F = FR[kk]; if (!F.length) { sinFrases.push(titulo.trim()); return t; }
   const quitadas = []; let primero = -1;
   const sinUl = t.replace(/<ul(?! class="comp")[^>]*>[\s\S]*?<\/ul>(?:\s*<\/li>\s*<\/ul>)*/g, (m, off) => { if (primero < 0) primero = off; quitadas.push(m); return primero === off ? "@@UL@@" : ""; });
@@ -84,6 +91,10 @@ const out = partes.map((t, idx) => {
   const claves = Object.keys(ART), titulosApp = partes.filter(p => p.startsWith("<h3>")).map(p => norm((p.match(/^<h3>([\s\S]*?)(?:<a class="bt"|<\/h3>)/) || [])[1] || ""));
   /* un apartado de la app llamado solo "Artículo 25" cubre al artículo del esquema "Artículo 25 — título" si es el único */
   const cubierta = new Set(); for (const tt of titulosApp) { if (ART[tt]) continue; const c = claves.filter(k => k.startsWith(tt + " ")); if (c.length === 1) cubierta.add(c[0]); }
+  /* un apartado de la app que no casó pero lleva el mismo número de artículo ya cubre ese artículo: no se duplica (si hay normas con numeración repetida, se prefiere no crear a duplicar) */
+  const numsDe = t => [...((t.match(/^articulos?((?: \d+(?: bis| ter| quater| quinquies)?(?: y| a)?)+)/) || [])[1] || "").matchAll(/\d+/g)].map(x => x[0]);
+  const numsApp = new Set(titulosApp.filter(t => !ART[t]).flatMap(numsDe));
+  for (const k of claves) if (usada[k] === undefined && numsDe(k).some(n => numsApp.has(n))) cubierta.add(k);
   const nuevas = {}; let creadas = 0, frasesNuevas = 0;
   claves.forEach((k, pos) => {
     if (usada[k] !== undefined || cubierta.has(k)) return;
