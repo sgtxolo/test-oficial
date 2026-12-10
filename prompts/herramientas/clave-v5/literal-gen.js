@@ -98,7 +98,7 @@ const out = partes.map((t, idx) => {
   console.log("apartados nuevos por párrafos marcados:", creadas, "| frases:", frasesNuevas);
 }
 const sal = process.env.COLORES ? "repaso-t" + TEMA + "-prueba-colores.html" : MODO === "escaneado" ? "repaso-t4-muestra-literal-escaneado.html" : "repaso-t4-muestra-literal.html";
-fs.writeFileSync(sal, inserta45(out.join("")).replace("</head>", "<style>.cua{border:1.5px solid #c1121f;border-radius:4px;padding:0 3px;font-weight:700}.ray{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:2px}b.k{background:none}</style></head>").replace("MUESTRA en frases completas", "MUESTRA con las frases de tu temario subrayado"));
+fs.writeFileSync(sal, inserta45(out.join("")).replace("</head>", "<style>.cua{border:1.5px solid #c1121f;border-radius:4px;padding:0 3px;font-weight:700}.ray{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:2px}b.k{background:none}</style></head>").replace("MUESTRA en frases completas", ""));
 if (TEMA === "4") { /* muestra solo del 4.1: cabecera + 4.1 + cierre de la página (sin 4.2 en adelante ni el bloque de preguntas oficiales) */
   const todo = fs.readFileSync(sal, "utf8"), b = todo.indexOf("<h2>4.2"), a = todo.indexOf('<div id="aud">');
   if (b > 0 && a > b) { let corte = b, n = 0; for (const m of todo.slice(0, b).matchAll(/<h3>/g)) if (++n === 16) { corte = m.index; break; }
