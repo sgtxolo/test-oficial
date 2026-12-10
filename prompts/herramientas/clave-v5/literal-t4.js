@@ -9,7 +9,7 @@ const ART = {}, HEAD = {};   /* HEAD: título original del artículo en el esque
 for (const a of esq.split('<div class="articulo">').slice(1)) {
   const h = (a.match(/articulo-head">([^<]*)/) || [])[1]; if (!h) continue;
   const txt = (a.match(/<div class="txt">([\s\S]*?)<\/div>\s*(?:<div class="sello-examen">[\s\S]*?<\/div>\s*)?<\/div>\s*<\/div>/) || [])[1]; if (!txt) continue;
-  const k = norm(h); if (!ART[k]) { ART[k] = txt; HEAD[k] = h.replace(/\s*·\s*R\d+\s*$/, ""); }
+  const k = norm(h); if (!ART[k]) { ART[k] = txt; HEAD[k] = ((a.match(/articulo-head">([\s\S]*?)<\/div>/) || [])[1] || h).replace(/<[^>]+>/g, "").replace(/\s+/g, " ").replace(/\s*·\s*R\d+\s*$/, "").trim(); }
 }
 /* naranja = palabras sueltas o 2-4 juntas: se juntan los tramos naranjas seguidos y los que pasan de 4 palabras se vuelven amarillos */
 function naranjaCorto(h) {
