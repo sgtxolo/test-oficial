@@ -71,10 +71,9 @@ Herramientas ya hechas, en `prompts/herramientas/citas-completas/`. Para el tema
 
 ---
 
-## ACTUALIZACIÓN 10/12/2026 (tarde) — REGLAS NUEVAS, LÉELAS ANTES QUE TODO LO DE ARRIBA
+## ACTUALIZACIÓN 10/12/2026 (noche) — CORRIGE LA DE LA TARDE; MANDA ESTA
 
-1. **El rojo NO puede ser un artículo entero.** Para temas nuevos: rojo = solo el apartado (o las frases) donde está la respuesta, máximo ~650 caracteres; si el apartado es más largo, recorta a las frases que contienen la respuesta con «(…)» en lo omitido (con la letra/apartado delante). Nada de pegar 8 apartados (ejemplo malo: Reglamento 2019/1896 art. 82 entero). Ejemplo bueno: «1. La Guardia Europea… realizará la gestión europea integrada…» (art. 7.1, un solo apartado).
-2. **Subrayado amarillo dentro del rojo:** la frase que responde a la pregunta va envuelta en `<mark class="ex-key">…</mark>` dentro del `ref-concepto` (no en preguntas «incorrecta» ni «todas son correctas»).
-3. **Explicación A/B/C/D de las IA breve:** una línea corta por opción.
-4. Herramienta: `node prompts/herramientas/citas-completas/rojo-corto.js N --apply` (recorta >650 y subraya); `--solo-amarillo` solo subraya sin recortar (aplicado solo a T1-T5; T6-T27 NO se tocan: hay que rehacer sus respuestas más largas). Tras `--apply`: bump de caché, commit y push.
-5. Temas ya hechos: no recortar, solo amarillo. Temas nuevos: recorte + amarillo desde el principio (puedes llamar a rojo-corto.js al final de cada tema).
+1. **El rojo NO se recorta.** Es el apartado (o artículo sin apartados) literal y COMPLETO donde está la respuesta, entre « », sin límite de caracteres (modelo: Tema 1, mediana ~400, máximo ~2.500). El recorte a 650 caracteres con «(…)» fue un error; hay que deshacerlo donde se hizo (T6, T7, T8: rehacer el rojo con `apN.js --redo` o `appN.js` y luego el amarillo).
+2. **El amarillo va DENTRO del rojo**, sobre la frase/palabras que contestan la pregunta (`<mark class="ex-key">…</mark>`); no en «incorrecta» ni «todas son correctas». Herramienta: `node prompts/herramientas/citas-completas/rojo-corto.js N --solo-amarillo --apply` (**nunca sin `--solo-amarillo`**).
+3. Explicación A/B/C/D de las IA: una línea corta por opción, la correcta con ✓ y nunca la más larga.
+4. `git add` solo de lo propio (HTML de preguntas, service worker, herramientas de tu tema), nunca carpetas enteras compartidas.
