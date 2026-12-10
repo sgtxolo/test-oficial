@@ -8,4 +8,4 @@ preguntas(4).filter(o=>ids.has(o.q.id)).slice(a,b).forEach(o=>{const q=o.q;const
  const w=words(q.pregunta.replace(/^[^.]*\.\s*/,'')+' '+q.opciones.join(' '));
  const sc=P.map((p,i)=>[(nm?p.nm===nm:true)?w.filter(x=>p.n.includes(' '+x+' ')).length/(w.length||1):0,i]).sort((x,y)=>y[0]-x[0]).slice(0,2);
  const l=([s,i])=>P[i].nm+'|'+P[i].art+'.'+P[i].ap+' '+s.toFixed(2);
- console.log(q.id+' n'+nm+' '+q.pregunta.replace(/^[^.]*\.\s*/,'').slice(0,85)+' => '+q.opciones[q.correcta].slice(0,40)+' || '+l(sc[0])+' ; '+l(sc[1]))});
+ console.log(q.id+' n'+nm+' '+q.pregunta.replace(/^[^.]*\.\s*/,'').slice(0,75)+' => '+q.opciones[q.correcta].slice(0,45)+' || '+l(sc[0])+' ; '+l(sc[1]))});

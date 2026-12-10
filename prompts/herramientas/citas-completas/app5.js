@@ -2,7 +2,7 @@
 const fs=require('fs');const {norm,preguntas,src,R}=require('./lib.js');const {normaDe}=require('./norma5.js');
 const P=JSON.parse(fs.readFileSync(process.env.TEMP+'/par5.json','utf8'));P.forEach(p=>p.n=' '+norm(p.txt)+' ');
 const NOM=['','Reglamento (UE) 2016/399, Código de fronteras Schengen','Reglamento (UE) 2019/1896, Guardia Europea de Fronteras y Costas','Tratado de Prüm','Decisión 2008/615/JAI'];
-let MAN={};try{MAN=JSON.parse(fs.readFileSync(__dirname+'/man3.json','utf8'))}catch(e){}
+let MAN={};try{MAN=JSON.parse(fs.readFileSync(__dirname+'/man5.json','utf8'))}catch(e){}
 const sw=new Set('de la el en los las un una y a que se por con del al es su para o lo como no sera seran este esta'.split(' '));
 const words=x=>[...new Set(norm(x).split(' ').filter(w=>w.length>3&&!sw.has(w)))];
 const AUTO=process.argv.includes('--auto'),APPLY=process.argv.includes('--apply');
