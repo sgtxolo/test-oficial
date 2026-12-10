@@ -9,10 +9,11 @@ const apply=process.argv.includes('--apply');const LOOSE=process.argv.includes('
 const IA=process.argv.includes('--ia');const Q=preguntas(3).filter(x=>x.q.id.includes('ia')===IA);
 const rev=[],ok=[],sin=[];let nuevo=src;const cambios=[];
 for(const o of Q){const q=o.q;const r=((q.explicacion.match(/ref-concepto">([\s\S]*?)<\/span>/)||[])[1]||'').replace(/<[^>]+>/g,'');
- if(r.length>=150&&/^«/.test(r))continue;
+ const OPM=process.argv.includes('--op');const opn=norm(q.opciones[q.correcta]);if(OPM){if(opn.length<30||!/^«/.test(r)||(' '+norm(r)+' ').includes(' '+opn+' '))continue}else if(r.length>=150&&/^«/.test(r))continue;
  const nm=normaDe(q);if(!nm){sin.push(q.id);continue}
+ if(/incorrect|falsa|no es correct|NO|excepto|salvo/i.test(q.pregunta)){sin.push(q.id);continue}
  const lit=norm(r.replace(/^[«"]|[»"]$/g,'').replace(/([a-záéíóúñ])-s?([a-záéíóúñ])/g,'$1$2'));const op=norm(q.opciones[q.correcta]);
- const cands=[lit,op].filter(x=>x.length>=18);
+ const FR=process.argv.includes('--frag');const fr=t=>{const w=t.split(' ');return FR&&w.length>=9?[w.slice(0,8).join(' '),w.slice(-8).join(' ')]:[]};const cands=(OPM?[op]:[op].concat(fr(op),[lit],fr(lit))).filter(x=>x.length>=18);
  const mencionaEM=/exposici[oó]n de motivos|pre[aá]mbulo/i.test(q.pregunta+q.explicacion);
  let hits=[],how='';
  for(const c of cands){hits=P.map((p,i)=>p.nm===nm&&p.n.includes(' '+c+' ')?i:-1).filter(i=>i>=0);if(hits.length){how='literal';break}}
@@ -36,6 +37,6 @@ for(const o of Q){const q=o.q;const r=((q.explicacion.match(/ref-concepto">([\s\
  const ex=mr[1]+'<span class="ref-norma">'+loc+' · '+nomb+'</span><span class="ref-concepto">«'+p.txt.replace(/^\d{1,2}\. /,ap?ap+'. ':'').replace(/"/g,'\\"')+'»</span>'+tail;
  ok.push({id:q.id,how,loc,q:q.pregunta.slice(0,90),c:q.opciones[q.correcta].slice(0,60),t:p.txt.slice(0,130)});cambios.push([o,ex]);
 }
-console.log({ok:ok.length,rev:rev.length,sin:sin.length});if(process.argv.includes('--muestra'))ok.filter(x=>x.how==='palabras').forEach(x=>console.log(x.id,x.how,x.loc,'|',x.q,'=>',x.c,' || ',x.t));
+console.log({ok:ok.length,rev:rev.length,sin:sin.length});if(process.argv.includes('--muestra'))ok.filter(x=>process.argv.includes('--todas')||x.how==='palabras').forEach(x=>console.log(x.id,x.how,x.loc,'|',x.q,'=>',x.c,' || ',x.t));
 fs.writeFileSync(process.env.TEMP+'/rev3'+(IA?'ia':'')+'.json',JSON.stringify({rev,sin}));
 if(apply){let s=src;for(const [o,ex] of cambios.sort((a,b)=>b[0].i-a[0].i)){const q=Object.assign({},o.q,{explicacion:ex});s=s.slice(0,o.i)+JSON.stringify(q).replace(/\u2028/g,'\u2028').replace(/\u2029/g,'\u2029')+s.slice(o.j)}fs.writeFileSync(R+'test-oficial-conocimiento.html',s);console.log('aplicado')}
