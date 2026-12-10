@@ -9,14 +9,14 @@ const TEMA = process.env.TEMA || "4";   /* otro tema: ESQ4=<esquema original vol
 const { ART, norm, frases } = require("./literal-t4.js");
 const esc = x => x.replace(/&/g, "&amp;").replace(/</g, "&lt;");
 const limpia = x => x.replace(/<span class="(?:m-nota[^"]*|tag-nuevo|m-ast|m-flecha)"[^>]*>[\s\S]*?<\/span>/g, " ").replace(/<br\s*\/?>/g, " ").replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
-const FR = {};
+const FR = {}, MK = {};   /* MK: marcas del propio temario (✱, EX, EXOF) de cada frase */
 if (MODO === "escaneado") {
   const alin = require("./alinear.js"), pintaEsq = require("./render.js");
   const PAL = JSON.parse(fs.readFileSync("prompts/herramientas/clave-v5/t4-palabras.json", "utf8"));
   const ARTS = Object.keys(ART).map(k => ({ k, us: [...ART[k].matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].map(p => ({ t: limpia(p[1]) })).filter(u => u.t.length > 3) }));
   alin(ARTS, PAL, new Set(ARTS.flatMap(a => a.us)));
   for (const a of ARTS) FR[a.k] = a.us.flatMap(u => { const r = pintaEsq(u, esc); const m = r.match(/^([\s\S]*?)(?:<ul class="fr">([\s\S]*)<\/ul>)?$/); return [m[1], ...(m[2] ? [...m[2].matchAll(/<li>([\s\S]*?)<\/li>/g)].map(x => x[1]) : [])]; }).filter(f => /<(?:b|strong)[ >]/.test(f) || /class="(?:cua|ray)"/.test(f));
-} else for (const k of Object.keys(ART)) FR[k] = frases(ART[k]);
+} else for (const k of Object.keys(ART)) { FR[k] = frases(ART[k]); MK[k] = FR[k].marks; }
 let T45 = null;
 if (process.env.COLORES) {
   if (TEMA === "4") { T45 = require("./t45-limpia.js"); T45.forEach((x, i) => { FR["t45:" + i] = x.frases; }); }
@@ -49,6 +49,7 @@ const out = partes.map(t => {
     R.forEach((s, i) => { let c = 0; for (const w of r) if (s.has(w)) c++; const sc = c / Math.sqrt(1 + s.size); if (sc > bs) { bs = sc; best = i; } });
     ex.forEach(x => B[best].e.add(x)); if (as) B[best].as = true; idsL.forEach(x => B[best].ids.add(x));
   };
+  (MK[kk] || []).forEach((m, i) => { for (const x of m.split(",")) { if (x === "*") B[i].as = true; else if (x) B[i].e.add(x); } });   /* las marcas del temario mandan: la frase de un párrafo marcado entra siempre */
   for (const li of lis) asigna(li.replace(/<span[\s\S]*?<\/span>/g, ""), li);
   /* cuadros: cada fila lleva la frase literal más parecida; esa frase sale de la lista para no repetirla */
   const usadas = new Set();

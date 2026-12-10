@@ -23,10 +23,10 @@ const conv = x => naranjaCorto(x
   .replace(/<br\s*\/?>/g, " ").replace(/<(?!\/?b[ >])[^>]+>/g, "").replace(/\s+/g, " ").trim());
 /* frases de un artículo: cada párrafo troceado en frases; solo las que llevan subrayado */
 function frases(txt) {
-  const out = [];
+  const out = []; out.marks = [];   /* out.marks[i]: marca del temario en el párrafo de la frase i ("*", "EX", "EXOF"…) */
   for (const p of txt.matchAll(/<p([^>]*)>([\s\S]*?)<\/p>/g)) {
     const t = conv(p[2]); if (!/<b class=/.test(t)) continue;
-    for (const f of t.split(/(?<=[.;:])\s+(?=(?:<b[^>]*>)?[A-ZÁÉÍÓÚ0-9])/)) if (/<b class=/.test(f)) out.push(f.trim());
+    for (const f of t.split(/(?<=[.;:])\s+(?=(?:<b[^>]*>)?[A-ZÁÉÍÓÚ0-9])/)) if (/<b class=/.test(f)) { out.push(f.trim()); out.marks.push((p[1].match(/data-ex="([^"]*)"/) || [])[1] || ""); }
   }
   return out;
 }
