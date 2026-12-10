@@ -16,7 +16,7 @@ Entra, sí o sí:
 2. **Fuera de la R:** una frase entra si tiene pregunta del banco oficial **y está subrayada** en el temario del usuario. Si la pregunta cae en texto **en blanco (sin subrayar), NO entra.**
 3. Las marcas EXOF / examen / EX / ✱ entran siempre, estén o no dentro de una R.
 
-No entra nada más: tener una pregunta no basta si la frase no está subrayada, y los apartados «NR» (no resumen) no entran. Si un tema no tiene R (p. ej. un apartado nuevo como el 4.5), se hace igual a partir de los colores y negritas del temario escaneado. **Antes de generar, listar los apartados con R del tema y comprobar con el usuario que coinciden con su papel.** (La etiqueta «· Rn» del título es solo una marca visual; la numeración R1..Rn de las fichas impresas no se usa.) (Ojo: `literal-gen.js` por defecto NO conserva los artículos con R enteros; hay que lanzarlo con `CON_R=1` o ajustar el criterio, y comprobar que los títulos con R salen en la prueba.)
+No entra nada más: tener una pregunta no basta si la frase no está subrayada, y los apartados «NR» (no resumen) no entran. Si un tema no tiene R (p. ej. un apartado nuevo como el 4.5), se hace igual a partir de los colores y negritas del temario escaneado. **Antes de generar, listar los apartados con R y NR que has visto en las imágenes y seguir adelante; esa lista va en el informe final para que el usuario la confirme.** (La etiqueta «· Rn» del título es solo una marca visual; la numeración R1..Rn de las fichas impresas no se usa.) (Ojo: `literal-gen.js` por defecto NO conserva los artículos con R enteros; hay que lanzarlo con `CON_R=1` o ajustar el criterio, y comprobar que los títulos con R salen en la prueba.)
 
 **Marcas manuscritas del usuario (aprendido en el T7, mirando las imágenes una a una):** la R manuscrita es escasa (en el T7 solo se ve en el art. 58.1; el resto de «R» son las chinchetas impresas, que NO cuentan). Hay también **«NR» manuscrito en azul = «no resumen»: ese apartado (o el artículo entero si va junto al título) NO entra** aunque tenga EX o preguntas (en el T7: arts. 52.2, 54, 56.2, 56.3, 56.5, 57 y LO 1/1982 art. 9.4). Los círculos azules con «EX/EXOF» son las marcas de examen. Para marcar un artículo con R en la prueba: añadir « · R» al final de su título en `repaso-tN-base.html` (`literal-gen.js` con `CON_R=1` lo deja entero) y quitar a mano las frases NR de la prueba.
 
@@ -43,7 +43,7 @@ No entra nada más: tener una pregunta no basta si la frase no está subrayada, 
 ### A4. ENTREGA DEL ESQUEMA
 1. Generar en `repaso-tN-prueba-colores.html` (o `-prueba-esquemas.html`) sin tocar la app.
 2. Comprobar **en navegador real**: arrancar el servidor con `preview_start` y la configuración `t8prueba` de `.claude/launch.json` (sirve `C:/Users/ruben/Desktop/HTML OFICIAL`; no arrancar servidores con Bash) y abrir `http://localhost:<puerto>/repaso-tN-esquema-clave-nuevo.html`: sin errores de consola, imágenes cargadas, narración (simular `speechSynthesis.speak` y ver qué lee), «⚡ Rápidas», enlace «🖍 Art.» y vuelta, y una pregunta del test con lila + rojo + amarillo + A/B/C/D. Después comprobar que la web publicada (`https://sgtxolo.github.io/test-oficial/…`) sirve la versión nueva del service worker (pesa >1 GB y el despliegue puede fallar o tardar). Parar el servidor con `preview_stop` al acabar.
-3. Con su visto bueno: guardar `repaso-tN-anterior-vXXXX.html`, sustituir (sin rótulo MUESTRA/PRUEBA), regenerar `clave-tests/tN-esq.js`, subir caché, commit y push.
+3. Si la comprobación del punto 2 sale bien (así se hizo el T7): guardar `repaso-tN-anterior-vXXXX.html`, sustituir (sin rótulo MUESTRA/PRUEBA), regenerar `clave-tests/tN-esq.js` (ids `data-q` únicos de la página), subir caché, commit y push, y decirle al usuario que la versión anterior queda guardada por si hay que volver atrás.
 
 ---
 
@@ -69,5 +69,5 @@ Detalle técnico en `prompts/PROMPT_CITAS_COMPLETAS.md` (leerlo entero). En `tes
 ---
 
 ## CIERRE DEL TEMA
-Orden: (A) esquema en prueba → (B) preguntas → visto bueno → esquema a la app → caché, commit, push → actualizar memorias (`esquema-clave-…` y `citas-completas-por-tema`).
+Orden: (A) esquema en prueba → comprobar en navegador → (B) preguntas → esquema a la app → caché, commit, push → actualizar memorias (`esquema-clave-…` y `citas-completas-por-tema`).
 **Al terminar, decir:** qué hay hecho de cada parte, cuántas preguntas quedan sin sitio (ids y motivo), qué se ha verificado en navegador y qué NO.
