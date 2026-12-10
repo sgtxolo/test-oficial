@@ -7,8 +7,8 @@
 ## PARTE A — ESQUEMA CLAVE
 
 ### A1. QUÉ ENTRA (criterio de contenido — lo primero que hay que aplicar)
-El esquema se construye **sobre los apartados con marca R** del temario del usuario. **La R puede ser manuscrita o una R dentro de un círculo** (datos en `expres-subrayado/datos-tN.js` y fichas «RECUERDA»). Entra, sí o sí:
-1. **Todo apartado con R** (manuscrita o en círculo). Dentro de él, las marcas de examen **EXOF**, **examen**, **EX** y **✱** (señales al margen) y las preguntas del **banco oficial** (insignia ×n con su enlace).
+El esquema se construye **sobre los apartados con marca R** del temario del usuario. **Hay DOS tipos de R, y valen las dos igual: una R manuscrita y otra R manuscrita con un círculo alrededor** (hay que buscar y listar ambas en el temario escaneado/subrayado) (datos en `expres-subrayado/datos-tN.js` y fichas «RECUERDA»). Entra, sí o sí:
+1. **Todo apartado con R** (manuscrita, o manuscrita con círculo). Dentro de él, las marcas de examen **EXOF**, **examen**, **EX** y **✱** (señales al margen) y las preguntas del **banco oficial** (insignia ×n con su enlace).
 2. **Fuera de la R:** una frase entra si tiene pregunta del banco oficial **y está subrayada** en el temario del usuario. Si la pregunta cae en texto **en blanco (sin subrayar), NO entra.**
 3. Las marcas EXOF / examen / EX / ✱ entran siempre, estén o no dentro de una R.
 
