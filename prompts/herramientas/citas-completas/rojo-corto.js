@@ -9,6 +9,12 @@ function marcar(txt,opt){const ws=[...txt.matchAll(/\S+/g)].map(m=>({s:m.index,e
   for(let i=0;i+L<=ws.length;i++){const seg=ws.slice(i,i+L).map(w=>w.n).filter(Boolean);if(seg.length<L)continue;
    const j=ow.join(' ').indexOf(seg.join(' '));if(j<0)continue;if(L<3&&seg.join('').length<8)continue;
    return txt.slice(0,ws[i].s)+'<mark class="ex-key">'+txt.slice(ws[i].s,ws[i+L-1].e)+'</mark>'+txt.slice(ws[i+L-1].e)}}
+ const cw=[...new Set(ow.filter(w=>w.length>3&&!sw.has(w)))];if(cw.length<1)return txt;
+ const need=Math.max(1,Math.ceil(cw.length*0.6));const W=Math.min(ws.length,ow.length+5);let best=null;
+ for(let i=0;i+1<=ws.length;i++){const e=Math.min(ws.length,i+W);let hit=0,first=-1,last=-1;const seen=new Set();
+  for(let k=i;k<e;k++){const n=ws[k].n;if(cw.includes(n)&&!seen.has(n)){seen.add(n);hit++;if(first<0)first=k;last=k}}
+  if(hit>=need&&(!best||hit>best.hit||(hit===best.hit&&last-first<best.last-best.first)))best={hit,first,last}}
+ if(best&&(cw.length>1||ow.join('').length>5))return txt.slice(0,ws[best.first].s)+'<mark class="ex-key">'+txt.slice(ws[best.first].s,ws[best.last].e)+'</mark>'+txt.slice(ws[best.last].e);
  return txt}
 function recortar(txt,q){const ws=words(q.opciones[q.correcta]+' '+q.pregunta.slice(-160));
  const fr=txt.split(/(?<=[.;:]) (?=[A-ZÁÉÍÓÚ0-9(«])/);const sc=fr.map((f,i)=>({i,f,s:ws.filter(w=>norm(f).split(' ').includes(w)).length}));
