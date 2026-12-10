@@ -144,7 +144,7 @@
   }
   function guion(t, p, entero) {
     var mano = ((window.VOZ_G || {})[t] || {})[p.id];
-    if (false && mano) return mano.map(function (s) { return { t: s.replace(/^Situaci[oó]n:\s*([a-záéíóúñ])/, function (m, c) { return c.toUpperCase(); }), lit: true }; });
+    if (mano) return mano.map(function (s) { return { t: s.replace(/^Situaci[oó]n:\s*([a-záéíóúñ])/, function (m, c) { return c.toUpperCase(); }), lit: true }; });
     var o = [], m = p.m || {}, partes = String(p.nombre || '').split(' · '), norma = limpia(partes.length > 1 ? partes[0] : ''), art = limpia(partes[partes.length - 1] || '');
     function di(s, lit) { s = limpia(s); if (s) o.push({ t: s, lit: !!lit }); }
     var donde = { nums: [], fx: [] }; try { donde = localiza(t, p); } catch (e) {}
@@ -168,6 +168,9 @@
     });
     /* si el Exprés lo omite casi todo, se lee el artículo completo */
     if (!entero && ps.map(function (el) { return textoDe(el, false); }).join('').replace(/[^a-záéíóúñ]/gi, '').length < 40) entero = true;
+    /* como en el tema 1: se avisa de cuántos apartados tiene el artículo antes de leerlos */
+    var nap = 0; ps.forEach(function (el) { var q = apartados(textoDe(el, entero)).match(/(^|[.:;]\s+)Apartado (\d{1,2})\./g) || []; q.forEach(function (x) { var n = +x.match(/(\d+)\.$/)[1]; if (n === nap + 1) nap = n; }); });
+    if (nap >= 2) di('Este artículo comprende ' + nap + ' apartados.');
     ps.forEach(function (el) {
       var txt = textoDe(el, entero); if (txt.replace(/[^a-záéíóúñ0-9]/gi, '').length < 3) return;
       di(conPunto(enumera(apartados(txt)).replace(/(^|[.:] )Apartado ([2-9]|\d{2})\./g, '$1Pasamos al apartado $2.')), true); leido++;
@@ -309,7 +312,7 @@
   var abierto = 0, estaba = false;
   ['click', 'dblclick'].forEach(function (ev) { window.addEventListener(ev, function (e) { if (estaba && Date.now() - abierto < 500 && vis.contains(e.target)) { e.stopPropagation(); e.preventDefault(); } }, true); });
   /* versión a la vista: si en internet hay una más nueva, se ofrece actualizar */
-  var VERSION = 1060, nueva = 0;
+  var VERSION = 1061, nueva = 0;
   function compruebaVersion() {
     if (location.protocol === 'file:' || !window.fetch) return;
     fetch('service-worker.js?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.text(); }).then(function (s) { var m = s.match(/oposicion-cache-v(\d+)/); if (m && +m[1] > VERSION) { nueva = +m[1]; pinta(); } }).catch(function () {});
