@@ -40,3 +40,20 @@
 2. Comprobar en navegador (narración, botones) y que la web **ha publicado** la versión (pesa >1 GB y el despliegue puede fallar).
 3. Con su visto bueno: guardar el anterior (`repaso-tN-anterior-vXXXX.html`), sustituir (quitando «PRUEBA» del título), regenerar `clave-tests/tN-esq.js`, subir caché, commit y push.
 4. Decir con claridad qué no se ha verificado.
+
+---
+
+## Segunda parte OBLIGATORIA del mismo tema: citas completas en las preguntas (añadido 10/12/2026)
+
+Al hacer un tema, **se hacen las dos cosas seguidas en la misma conversación**: primero el esquema clave (todo lo de arriba) y después las preguntas del tema siguiendo `prompts/PROMPT_CITAS_COMPLETAS.md` (leerlo entero, sobre todo las dos secciones «ACTUALIZACIÓN 10/12/2026»). Un tema no se da por cerrado hasta tener las dos partes. Resumen de lo que exige la parte de preguntas, en `test-oficial-conocimiento.html` (ids `N-…` oficiales y `N-ia-…` IA):
+
+1. Orden de la explicación: `ex-resp` (no se toca) → lila `ref-norma` («Art. X.Y · norma completa») → rojo `ref-concepto` → solo en IA, explicación A/B/C/D.
+2. **Rojo = solo el apartado o las frases donde está la respuesta**, literal del temario limpio (`prompts/temario-limpio/temaN/`), entre « », máximo ~650 caracteres; si es más largo, recortar a las frases con la respuesta y «(…)» en lo omitido. Nunca un artículo entero.
+3. **Dentro del rojo, la frase que responde a la pregunta va subrayada en amarillo**: `<mark class="ex-key">…</mark>` (no en preguntas «incorrecta» ni «todas son correctas»). Se aplica con `node prompts/herramientas/citas-completas/rojo-corto.js N --apply` (recorta y subraya; `--solo-amarillo` solo subraya).
+4. IA: una línea corta por opción (`<span class="ex-opc">`), la correcta con ✓ y nunca la opción más larga. Lotes de ~40 en `lotes-tN/`, aplicados con `apl-opc.js`.
+5. Ninguna pregunta se borra; lo que no tenga sitio en el temario se deja y se lista al final con el motivo.
+6. Antes de escribir en el HTML de 44 MB: `git pull`; al final `git pull --rebase`, comprobar con `dump1.js N 5` que quedan 0 pendientes, bump de caché, commit y push.
+
+**Orden de trabajo del tema N:** (a) esquema clave en prueba → (b) preguntas: trocear, rojo automático, opciones IA, rojo manual, auditoría, `rojo-corto.js` → (c) visto bueno, pasar el esquema a la app → (d) caché, commit, push → (e) actualizar las memorias `esquema-clave-…` y `citas-completas-por-tema`.
+
+**Al terminar, decir:** qué hay hecho de cada parte (esquema y preguntas), cuántas preguntas quedan sin sitio (ids y motivo) y qué no se ha verificado.
