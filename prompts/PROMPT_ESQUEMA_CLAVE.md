@@ -57,3 +57,7 @@ Al hacer un tema, **se hacen las dos cosas seguidas en la misma conversación**:
 **Orden de trabajo del tema N:** (a) esquema clave en prueba → (b) preguntas: trocear, rojo automático, opciones IA, rojo manual, auditoría, `rojo-corto.js` → (c) visto bueno, pasar el esquema a la app → (d) caché, commit, push → (e) actualizar las memorias `esquema-clave-…` y `citas-completas-por-tema`.
 
 **Al terminar, decir:** qué hay hecho de cada parte (esquema y preguntas), cuántas preguntas quedan sin sitio (ids y motivo) y qué no se ha verificado.
+
+### Recordatorio fijo sobre el rojo (pedido expreso del usuario, 10/12/2026)
+- El rojo es **texto LITERAL del temario** (nunca parafraseado), **corto** (solo el apartado o las frases que contienen la respuesta, ~650 caracteres como máximo, con «(…)» en lo omitido) y **la parte que responde a la pregunta va subrayada en amarillo** dentro del rojo (`<mark class="ex-key">`).
+- Este prompt (esquema clave) es el único que se sigue por tema: incluye la parte de preguntas; `PROMPT_CITAS_COMPLETAS.md` es su detalle técnico.
