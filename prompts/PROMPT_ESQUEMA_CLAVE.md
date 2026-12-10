@@ -7,12 +7,16 @@
 ## PARTE A — ESQUEMA CLAVE
 
 ### A1. QUÉ ENTRA (criterio de contenido — lo primero que hay que aplicar)
-El esquema se construye **sobre los apartados con marca R** del temario del usuario. **Hay DOS tipos de R, y valen las dos igual: una R manuscrita y otra R manuscrita con un círculo alrededor** (hay que buscar y listar ambas en el temario escaneado/subrayado) (datos en `expres-subrayado/datos-tN.js` y fichas «RECUERDA»). Entra, sí o sí:
-1. **Todo apartado con R** (manuscrita, o manuscrita con círculo). Dentro de él, las marcas de examen **EXOF**, **examen**, **EX** y **✱** (señales al margen) y las preguntas del **banco oficial** (insignia ×n con su enlace).
+El esquema se construye **sobre las R MANUSCRITAS** que el usuario ha escrito a boli en su temario (se ven en las imágenes del temario subrayado, p. ej. `expres-subrayado/img/tN/`; **hay que mirar las imágenes una a una**, los datos `datos-tN.js` no son fiables para esto). Reglas:
+- **R manuscrita junto a un apartado numerado (1., 2., 3…) → solo ESE apartado.** Ej.: art. 8 bis del Estatuto, R en los apartados 1 y 2; art. 18, R en los apartados 1, 2, 3, 6 y 7 (no en el 4 ni el 5).
+- **R manuscrita (a menudo con un círculo) junto al TÍTULO del artículo → el ARTÍCULO ENTERO**, con todos sus apartados (ej. art. 4 y art. 5 de la ley de cooperación).
+- **NO cuentan las R impresas** del temario: la insignia gris en forma de chincheta con «R2», «R23»… que remite a las preguntas de «Recuerda» del final del tema. Si un apartado lleva esa insignia impresa y además una R manuscrita, vale la manuscrita.
+Entra, sí o sí:
+1. **Todo apartado/artículo con R manuscrita** (según las reglas de arriba). Dentro de él, las marcas de examen **EXOF**, **examen**, **EX** y **✱** (señales al margen) y las preguntas del **banco oficial** (insignia ×n con su enlace).
 2. **Fuera de la R:** una frase entra si tiene pregunta del banco oficial **y está subrayada** en el temario del usuario. Si la pregunta cae en texto **en blanco (sin subrayar), NO entra.**
 3. Las marcas EXOF / examen / EX / ✱ entran siempre, estén o no dentro de una R.
 
-No entra nada más: tener una pregunta no basta si la frase no está subrayada, y los apartados «NR» (no resumen) no entran. Si un tema no tiene R (p. ej. un apartado nuevo como el 4.5), se hace igual a partir de los colores y negritas del temario escaneado. **Antes de generar, listar los apartados con R del tema y comprobar con el usuario que coinciden con su papel.** (Ojo: `literal-gen.js` por defecto NO conserva los artículos con R enteros; hay que lanzarlo con `CON_R=1` o ajustar el criterio, y comprobar que los títulos con R salen en la prueba.)
+No entra nada más: tener una pregunta no basta si la frase no está subrayada, y los apartados «NR» (no resumen) no entran. Si un tema no tiene R (p. ej. un apartado nuevo como el 4.5), se hace igual a partir de los colores y negritas del temario escaneado. **Antes de generar, listar los apartados con R del tema y comprobar con el usuario que coinciden con su papel.** (La etiqueta «· Rn» del título es solo una marca visual; la numeración R1..Rn de las fichas impresas no se usa.) (Ojo: `literal-gen.js` por defecto NO conserva los artículos con R enteros; hay que lanzarlo con `CON_R=1` o ajustar el criterio, y comprobar que los títulos con R salen en la prueba.)
 
 **Las fichas «RECUERDA / preguntas R» del final del tema NO van como apartado aparte en el esquema clave** (quitar esos bloques, p. ej. «RECUERDA del temario — R1 a R13»). La R se deja **como marca al principio del artículo o apartado** (insignia «R2», etc., junto al título) o citada en él, y el artículo se estudia en su sitio.
 
