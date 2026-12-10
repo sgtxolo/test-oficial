@@ -40,3 +40,30 @@ Cada herramienta lee el fichero entero, lo modifica y lo escribe de golpe. Si ot
 - Al terminar el tema vuelve a ejecutar `apl-opc.js` con todos los lotes y comprueba con `dump1.js N 5` que salen 0 pendientes; repítelo unos minutos después de tu último commit.
 - Antes de tu commit final haz `git pull --rebase` y vuelve a comprobar que tus preguntas siguen rehechas.
 - El formato de la explicación por opciones: `<span class="ex-opc"><br><b>A)</b> texto…</span>` dentro de la cola (lo hace `apl-opc.js`); la correcta lleva ✓.
+
+
+---
+
+## ACTUALIZACIÓN 10/12/2026 (método afinado con T2, T3 y T4) — LÉELO ANTES QUE LO DE ARRIBA
+
+Herramientas ya hechas, en `prompts/herramientas/citas-completas/`. Para el tema N copia el modelo más parecido (T3 = dos normas con artículos; T4 = cuatro normas con artículos, anexos y apartados «(1)») y adáptalo:
+- `par3.js` / `par5.js`: trocea `prompts/temario-limpio/temaN/temario.txt` en apartados → `%TEMP%/parN.json` (`nm` = norma 1..k, `art`, `ap`, `txt`). Parte antes los artículos pegados («texto. ARTÍCULO 46»), une guiones, arregla capitulares («L a»), detecta apartados «1.» y «(1)», anexos. Comprueba que salen todos los artículos (lista de `art` por norma).
+- `norma4.js` / `norma5.js`: de qué norma habla la pregunta (por el enunciado, luego por el lila).
+- `ap4.js` / `ap5.js` (pasada 1, automática): `--op --literal --apply` (rojo que no contiene la opción correcta), `--literal --frag --apply` (oficiales) y `--ia --literal --frag --apply` (IA). Busca primero la opción correcta, luego el rojo viejo, también por fragmentos de 8 palabras. Ignora preguntas negativas («incorrecta», «NO», «excepto»).
+- `app3.js` / `app5.js` (pasada 2): lee `%TEMP%/restN.json` (ids cuyo rojo no empieza por «, sácalos con un script como `$TEMP/rest3.js`). `--auto` aplica solo con ≥0,75 de coincidencia; `--sug` (T4) con ≥0,58; `man3.json`/`man5.json` = mapeo manual `{"id":[art,ap,norma]}` (ap 0 = artículo entero; `null` = no tocar; el art de anexos es texto, p. ej. "anexo VI"). `cand3.js`/`cand5.js` y `sug5.js` listan candidatos para decidir a mano.
+- `aud3.js`/`aud5.js`: audita que el rojo contenga las palabras de la opción correcta; los que fallan se revisan a mano.
+- `dump1.js N 40` vuelca 40 IA pendientes de explicación; los lotes se escriben en `lotesN/b-XXXX.json` con `{"id":[A,B,C,D]}` (4 textos en orden A–D: «Correcta: …» en la verdadera y «Falla: …» en las demás; en preguntas negativas la «Correcta» es la afirmación incorrecta, explica por qué es falsa) y se aplican con `node apl-opc.js N lotesN/*.json` (reaplica si otra conversación los pisa). Haz commit y push tras cada 1-2 lotes.
+
+### Estado por tema
+- T1: hecho salvo ~127 sin apartado localizable (datos de Forma GC, Instituciones Internacionales…).
+- T2: rojo hecho por otra conversación; opciones IA hechas (1.605). Falta auditar 8 oficiales de rojo corto y rojos de IA mal enlazados.
+- T3: hecho. Quedan ~52 sin sitio en el temario (vídeos «forma»: FAO, sedes, art. 49/50/20 TUE, fichas 3-ia-3001/2/3).
+- T4: opciones IA hechas (1.156). Rojo: quedan ~193 con rojo antiguo (considerandos del Código de fronteras, Reglamento de Ejecución de EUROSUR que no está troceado, preguntas genéricas) y 20 dudosas del auditor.
+- T5 en adelante: pendiente.
+
+### Reglas aprendidas
+1. Pasada automática estricta primero; revisa 15 muestras. Lo dudoso, a mano con el candidato y el temario delante. No inventes: lo que no tenga sitio se deja y se lista.
+2. Si el rojo viejo es un fragmento del artículo correcto, vale; si apunta a otro artículo, corrígelo (auditoría).
+3. Orden de trabajo por tema: (a) trocear, (b) rojo automático, (c) opciones de las IA por lotes de 40, (d) rojo manual, (e) auditoría, (f) bump de caché, commit y push, (g) actualizar la memoria `citas-completas-por-tema`.
+4. Antes de commit: `git pull --rebase` (otra conversación escribe el mismo HTML de 44 MB; si el pull se queja de cambios sin commitear, haz commit primero). Después comprueba con `dump1.js N 5` que siguen 0 pendientes.
+5. En Windows/Git Bash: los `sed` con barras invertidas fallan; edita los scripts con un `node` auxiliar usando `String.fromCharCode(92)`. Los scripts usan `$TEMP` (carpeta temporal) para sus JSON intermedios: regenera `parN.json` si se borra.
