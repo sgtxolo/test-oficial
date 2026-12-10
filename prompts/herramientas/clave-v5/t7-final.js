@@ -23,6 +23,20 @@ h = h.split(/(?=<h3[ >])/).map(t => {
   return t.replace(/\s*$/, "") + '\n<details class="foto"><summary>📷 Ver el esquema de tu temario</summary><img src="expres-subrayado/img/t7/' + pre + "-" + m[1] + '.jpg" alt="Esquema de tu temario"></details>\n';
 }).join("");
 if (!/details\.foto/.test(h)) h = h.replace("</head>", "<style>details.foto{margin:8px 0}details.foto summary{cursor:pointer;font:700 13px system-ui;color:#17324d}details.foto img{display:block;width:100%;height:auto;margin:8px 0;border:1px solid #cdd8e5;border-radius:8px}</style></head>");
+/* 🔊 narración: en los artículos con foto el narrador lee el ARTÍCULO COMPLETO (texto oculto .solovoz antes de la foto, tomado del temario limpio); las líneas del esquema quedan visibles pero no se leen (.sinvoz) */
+const PAR = JSON.parse(fs.readFileSync(process.env.TEMP + "/par7.json", "utf8")); let narr = 0; pos = 0;
+const esc = x => x.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+h = h.split(/(?=<h3[ >])/).map(t => {
+  if (!t.startsWith("<h3")) return t;
+  const m = t.match(/^<h3>Art[ií]culo (\d+)(?![\d])/); const k = h.indexOf(t.slice(0, 120), pos); pos = Math.max(pos, k); const pre = corte > 0 && k > corte ? "c" : "a";
+  if (!m || !/details class="foto"/.test(t) || /class="solovoz"/.test(t)) return t;
+  const ps = PAR.filter(q => q.nm === (pre === "a" ? 1 : 2) && q.art === m[1]); if (!ps.length) return t;
+  narr++;
+  let u = t.replace(/<(ul|table)(?![^>]*sinvoz)([^>]*)>/g, (x, tag, at) => /class="/.test(at) ? "<" + tag + at.replace('class="', 'class="sinvoz ') + ">" : "<" + tag + ' class="sinvoz"' + at + ">");
+  return u.replace('<details class="foto">', () => '<div class="solovoz"><ul>' + ps.map(q => "<li>" + esc(q.txt) + "</li>").join("") + "</ul></div>\n<details class=\"foto\">");
+}).join("");
+if (!/\.solovoz\{/.test(h)) h = h.replace("</head>", "<style>.solovoz{height:0;overflow:hidden}@media print{.solovoz{display:none}}</style></head>");
+h = h.replace(/clave-voz\.js\?v=\d+/, "clave-voz.js?v=1018");
 /* ⚡ Rápidas */
 const q = {}; new Function("window", fs.readFileSync("expres/q7.js", "utf8"))(q); const Q = q.EXPRES_Q[7];
 const src = fs.readFileSync("prompts/herramientas/preguntas-rapidas.js", "utf8").split(String.fromCharCode(13)).join("");
@@ -39,4 +53,4 @@ x = x.replace("</h1>", () => '</h1>\n<div id="nbanco" style="margin:6px 0;paddin
 x = x.replace(/(<td[^>]*><strong>([^<]{1,6})<\/strong><\/td><td[^>]*>)\2 /g, "$1");
 x = x.replace(/(<span class="as">✱<\/span>)(?: <span class="as">✱<\/span>)+/g, "$1");
 x = x.replace(/ ?<span class="om">[^<]*<\/span>/g, "");
-fs.writeFileSync(P, x); console.log("fotos", fotos, "| botones Art.", botones, "| rápidas del exprés", ya, "acortadas", cort, "| banco", idsq.length, "oficial", idsq.length - fo, "forma", fo);
+fs.writeFileSync(P, x); console.log("narración", narr, "| fotos", fotos, "| botones Art.", botones, "| rápidas del exprés", ya, "acortadas", cort, "| banco", idsq.length, "oficial", idsq.length - fo, "forma", fo);
