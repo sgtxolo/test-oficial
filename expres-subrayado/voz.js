@@ -144,18 +144,16 @@
   }
   function guion(t, p, entero) {
     var mano = ((window.VOZ_G || {})[t] || {})[p.id];
-    if (mano) return mano.map(function (s) { return { t: s.replace(/^Situaci[oó]n:s*([a-záéíóúñ])/, function (m, c) { return c.toUpperCase(); }), lit: true }; });
+    if (false && mano) return mano.map(function (s) { return { t: s.replace(/^Situaci[oó]n:\s*([a-záéíóúñ])/, function (m, c) { return c.toUpperCase(); }), lit: true }; });
     var o = [], m = p.m || {}, partes = String(p.nombre || '').split(' · '), norma = limpia(partes.length > 1 ? partes[0] : ''), art = limpia(partes[partes.length - 1] || '');
     function di(s, lit) { s = limpia(s); if (s) o.push({ t: s, lit: !!lit }); }
     var donde = { nums: [], fx: [] }; try { donde = localiza(t, p); } catch (e) {}
     var fichas = donde.fx.map(function (i) { var d = document.createElement('div'); d.innerHTML = fichaExpres(t, { fx: i }) || ''; return d.firstChild; }).filter(Boolean);
     var cab = fichas.length === 1 && fichas[0].querySelector('.ex-fh'), tit = '';
     if (cab) { var c = cab.cloneNode(true); [].forEach.call(c.querySelectorAll('span'), function (x) { if (/sello|ex-p|head/.test(x.className)) x.remove(); }); var mm = c.textContent.split('—'); if (mm.length > 1) tit = limpia(mm.slice(1).join(', ').replace(/·\s*R\d+/g, '')); }
-    di((norma ? norma + ', ' : '') + conPunto(art) + (tit ? ' Trata sobre: ' + conPunto(tit) : ''));
-    if (m.exof) di('Atención: esto ha caído en examen oficial. Presta máxima atención.');
-    else if (m.ex) di('Esto ha caído en preguntas de examen. Presta atención.');
-    else if (m.ast) di('Este artículo está marcado como importante.');
-    if ((m.r || []).length) di('Además entra en ' + (m.r.length > 1 ? 'las reglas R ' + m.r.join(' y R ') : 'la regla R ' + m.r[0]) + ' del bloque Recuerda.');
+    /* solo se dice qué artículo es (siempre con su número) y luego se lee el texto, sin avisos ni «repito» */
+    var nart = /art[ií]culo|art\./i.test(art) ? art : (donde.nums.length ? 'Artículo ' + donde.nums.join(', ') : art);
+    di((norma ? norma + ', ' : '') + conPunto(nart));
 
     var oficiales = [], todas = [], leido = 0;
     var ps = [], vistos = {};
@@ -172,30 +170,19 @@
     if (!entero && ps.map(function (el) { return textoDe(el, false); }).join('').replace(/[^a-záéíóúñ]/gi, '').length < 40) entero = true;
     ps.forEach(function (el) {
       var txt = textoDe(el, entero); if (txt.replace(/[^a-záéíóúñ0-9]/gi, '').length < 3) return;
-      var of = respuestas(el, entero, true), ex = (el.getAttribute('data-ex') || '');
-      if (of.length || /EXOF/.test(ex)) di('Ojo, esto que viene ha caído en examen.');
-      else if (/\*/.test(ex)) di('Esta parte es importante.');
       di(conPunto(enumera(apartados(txt)).replace(/(^|[.:] )Apartado ([2-9]|\d{2})\./g, '$1Pasamos al apartado $2.')), true); leido++;
-      if (of.length) di('Repito, porque lo han preguntado en examen oficial: ' + conPunto(listaDe(of.slice(0, 5))));
-      var ec = excepciones(txt); if (ec.length) di('Atención, trampa con la excepción: ' + conPunto(listaDe(ec)));
-      var pl = marcados_(el, entero, 'plazo').filter(function (x) { return /\d|\b(horas?|d[ií]as?|semanas?|mes(es)?|años?|plazo|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|quince|veinte|treinta)\b/i.test(x); });if (pl.length) di('Fíjate en los plazos y cifras: ' + conPunto(listaDe(pl.slice(0, 5))));
-      citados(t, p, donde.nums, txt).forEach(function (c) { if (!vistos[c]) { vistos[c] = 1; di(c); } });
-      oficiales = oficiales.concat(of); todas = todas.concat(respuestas(el, entero, false));
     });
     if (!leido) {
       var cu = [], oc = ((window.VOZ_T || {})[t] || {})[p.id];
       try { cu = (C[t] || {})[p.id] || []; } catch (e) {}
       if (oc) {
         /* el Exprés no trae este artículo: se lee el texto reconocido de la propia foto de tu temario (voz-texto-tN.js) */
-        di('Te leo este artículo tal y como viene en tu temario.');
         oc.split('\n').forEach(function (par) { var s = limpia(par); if (s.replace(/[^a-záéíóúñ0-9]/gi, '').length > 2) di(conPunto(enumera(apartados(s))), true); }); leido++;
       } else if (cu.length) {
         di('De este artículo no tengo el texto en el Exprés, así que te leo su cuadro de esquema.');
         cu.forEach(function (x) { var d = document.createElement('div'); d.innerHTML = x.h; var s = textoDe(d, true); if (s) di(conPunto(s), true); });
       } else di('De este artículo todavía no tengo texto para narrar. Léelo en la imagen.');
     }
-    var rep = unicos(oficiales.concat(todas)).slice(0, 6);
-    if (rep.length) di('Mini repaso. Quédate con esto: ' + conPunto(listaDe(rep)));
     return o;
   }
 
@@ -322,7 +309,7 @@
   var abierto = 0, estaba = false;
   ['click', 'dblclick'].forEach(function (ev) { window.addEventListener(ev, function (e) { if (estaba && Date.now() - abierto < 500 && vis.contains(e.target)) { e.stopPropagation(); e.preventDefault(); } }, true); });
   /* versión a la vista: si en internet hay una más nueva, se ofrece actualizar */
-  var VERSION = 980, nueva = 0;
+  var VERSION = 1060, nueva = 0;
   function compruebaVersion() {
     if (location.protocol === 'file:' || !window.fetch) return;
     fetch('service-worker.js?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.text(); }).then(function (s) { var m = s.match(/oposicion-cache-v(\d+)/); if (m && +m[1] > VERSION) { nueva = +m[1]; pinta(); } }).catch(function () {});
