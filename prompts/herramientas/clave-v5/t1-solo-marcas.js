@@ -2,7 +2,7 @@
    Fuera: las filas sin marca (artículos con R enteros sin marca) y los grupos «Art. N» que se quedan sin ninguna marca; el apartado vacío se quita.
    node prompts/herramientas/clave-v5/t1-solo-marcas.js [--aplicar]     (ejecutar DESPUÉS de t1-contexto.js y t1-completar.js) */
 const fs = require("fs"); const P = "repaso-t1-esquema-clave-nuevo.html"; const F = fs.readFileSync(P, "utf8"); const APLICAR = process.argv.includes("--aplicar");
-const MARCA = /class="(?:as|e|ex)"/, txt = s => s.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+const MARCA = /class="(?:as|e|ex|rsm)"/, txt = s => s.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
 const BLOQ = /(<div class="artl">[^<]*<\/div>)|(<ul class="cl">[\s\S]*?<\/ul>)|(<table class="esq">[\s\S]*?<\/table>)/g;
 let quitadas = 0, grupos = 0, vacios = 0, antes = 0, despues = 0; const quitados = [];
 const out = F.split(/(?=<h3)/).map((p, n) => {
