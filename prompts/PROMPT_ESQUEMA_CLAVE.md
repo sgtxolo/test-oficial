@@ -28,6 +28,12 @@ El esquema se construye sobre las **marcas manuscritas del usuario** en su temar
 **Reparto final (así quedó el T1):** de todo lo anterior, **lo que se queda es lo que lleva EXOF, EX, examen o ✱** más el contexto que exige A0.2. Un apartado con R entera pero **sin ninguna de esas marcas** se quita cuando hace falta para el tope de páginas (en el T1 salieron 12 apartados así), y las filas que solo están por tener preguntas del banco oficial **no mandan** (el banco no basta). Las preguntas del banco enlazadas a un apartado sí se muestran con sus botones.
 **Antes de generar, listar los apartados con R y NR vistos en las imágenes; esa lista va en el informe final.**
 
+### A1 bis. TODO LO QUE CITA EL RESUMEN DEL COMPAÑERO TIENE QUE ESTAR (regla del usuario, 11/12/2026)
+Hay un resumen **aprobado y muy bueno** de cada tema hecho por un compañero (Teniente de la Fuente): `C:\Users\ruben\Desktop\OFICIAL 2026-27\resumenes oficial TENIENTE DE LA FUENTE\TEMA N …docx` (ya están en esa carpeta T1-T10 y T12-T15; si falta el del tema, pedírselo al usuario). Son archivos .docx (zip): el texto está en `word/document.xml`; extraerlo con node (no hay Python).
+- **Todo apartado que cite ese resumen debe estar en el esquema clave**, tenga o no marca EX/EXOF/✱. Se busca cada línea del resumen en el texto literal del tema (`prompts/temario-limpio/temaN/`, `tmp-tN/prueba-sin-filtrar.html`, `tmp-tN/esq1.html`) y se comprueba contra el esquema. Lo que falte se añade como fila literal con su frase introductoria, su artículo y sus colores (A0).
+- Hacer la comprobación con un script (similitud de palabras clave entre cada línea del resumen y las filas del esquema) y **repasar a ojo** los que salgan sin equivalente. En el T1: de 255 líneas del resumen, 102 ya estaban, 54 estaban en el tema pero no en el esquema y 91 no estaban en el volcado (había que sacarlas del texto literal).
+- Si con esto el esquema pasa del tope de A2, **no se recorta lo del resumen**: avisar al usuario con las páginas esperadas y qué quedaría fuera, y que decida.
+
 ### A2. EXTENSIÓN (tope de páginas; regla del usuario, 11/12/2026)
 Páginas del PDF del temario subrayado del tema → páginas del esquema (A4, **sin** contar «CUADROS», «PLAZOS Y CIFRAS» ni las preguntas):
 - Temario de ~100 páginas → **10 páginas**.
