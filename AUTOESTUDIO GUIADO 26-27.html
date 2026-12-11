@@ -478,6 +478,12 @@ function extrasHoy(out){
   .filter(f=>{const id="flojo-"+f.n+"-"+f.d;return addD(f.d,3)<=todayISO&&(bk[id+"|0"]?tickDia(id,0)===todayISO:f.p<UMB)})
   .sort((a,b)=>a.p-b.p).slice(0,2).forEach(f=>{const id="flojo-"+f.n+"-"+f.d;
    r.push({flojo:true,titulo:"Repaso de tema flojo",t:"T"+f.n,key:id,blks:[{x:[30,"Repaso de tema flojo T"+f.n+" ("+f.p+" %): test de 30 preguntas en modo 'Un tema' y repasa en el resumen lo fallado."],k:id,j:0}]})});
+ /* Tope diario (11/12/2026): hoy solo se añaden ~45 min de pendientes; lo que no cabe pasa al día siguiente (se recalcula cada día). Lo ya marcado hoy se queda siempre */
+ let queda=45,algo=false;
+ r.forEach(g=>{g.blks=g.blks.filter(o=>{
+  if(bOk(o.k,o.j))return true;
+  const m=o.x[0];if(queda>=m||!algo){queda-=m;algo=true;return true}
+  return false})});
  return r.filter(g=>g.blks.length);
 }
 function pendientesHoy(out,fl){
