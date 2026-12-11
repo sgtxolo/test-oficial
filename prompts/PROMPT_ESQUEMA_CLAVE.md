@@ -87,3 +87,13 @@ Detalle técnico en `prompts/PROMPT_CITAS_COMPLETAS.md` (leerlo entero). En `tes
 ## CIERRE DEL TEMA
 Orden: (A) esquema en prueba → comprobar en navegador → (B) preguntas → esquema a la app → caché, commit, push → actualizar memorias (`esquema-clave-…` y `citas-completas-por-tema`).
 **Al terminar, decir:** qué hay hecho de cada parte, cuántas preguntas quedan sin sitio (ids y motivo), qué se ha verificado en navegador y qué NO.
+
+---
+
+### A1 ter. CADA FRAGMENTO SE ENTIENDE SOLO (regla del usuario, 11/12/2026; modelo = Tema 1)
+- **Nunca una letra o un romano sin su frase introductoria.** Una letra a), b), c)… o un romano i), ii)… va siempre bajo la frase que la presenta (p. ej. «3. El fiscal podrá:», «2. Podrán impugnar…:»).
+- **Si una letra tiene marca, entra la lista ENTERA** (a, b, c, d…): otro día puede caer otra letra.
+- **Orden del artículo y agrupado bajo «Art. N»** (no mezclar los apartados del art. 7 con los del art. 8).
+- **Ningún trozo empieza a mitad de párrafo:** un fragmento suelto («En caso de urgencia…») se une al párrafo del que sale, con su número.
+- Herramientas del T1: `prompts/herramientas/clave-v5/t1-contexto.js` (frase introductoria y letras hermanas) y `t1-completar.js` (trozos sueltos, «Art. N», orden). Necesitan el volcado completo del tema (`tmp-tN/esq1.html` y `tmp-tN/prueba-sin-filtrar.html`), así que **conservarlos al terminar cada tema**. Después, repasar sección a sección que no queda ninguna letra huérfana.
+- **Nada de recortes de pantalla ni cuadros redactados a mano en el esquema clave** (rechazado el 11/12): texto literal del temario con sus colores.
