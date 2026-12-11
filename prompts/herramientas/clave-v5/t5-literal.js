@@ -74,6 +74,7 @@ const FUENTE = {
   6: parse("aec.txt", /^Artículo (\d+)\.\s/, /^Anexo/),
 };
 const TR = fs.readFileSync(D + "transcrito.txt", "utf8").split(/\r?\n/).filter(l => /^\[\d+\]/.test(l)).map(l => { const t = l.replace(/^\[\d+\]\s*/, ""); const m = t.match(/^(\d+(?: (?:bis|ter|quater))?)\.\s/); return { n: m ? m[1] : "", t }; });
+const MAN = {}; { let k = null; for (const l of fs.readFileSync("prompts/herramientas/clave-v5/manual-t5.txt", "utf8").split(/\r?\n/)) { if (!l.trim()) continue; if (l[0] === "@") { k = l.slice(1); MAN[k] = []; } else if (k) MAN[k].push(l); } }
 const secs = []; let n = 0, s = null;
 const head = [];
 for (const l of fs.readFileSync("prompts/herramientas/clave-v5/clave-t5.txt", "utf8").split(/\r?\n/)) {
@@ -87,6 +88,7 @@ const out = []; let cn = 0, okS = 0, noS = [], tot = 0, hit = 0;
 for (const x of secs) {
   if (x.n !== cn) { cn = x.n; out.push("== " + cn); }
   out.push(x.raw); x.caps.forEach(c => out.push(c));
+  if (MAN[x.n + "|" + x.a]) { MAN[x.n + "|" + x.a].forEach(l => out.push(l)); okS++; hit += MAN[x.n + "|" + x.a].length; tot++; continue; }
   let src = (FUENTE[x.n] || {})[x.a]; tot++;
   if ((!src || !src.length) && (x.n === 2 || x.n === 3)) { const P0 = new Set(pal(x.lineas.join(" ").replace(/[{}]/g, ""))); const c = TR.filter(u => { const q = pal(u.t); return q.length && q.filter(w => P0.has(w)).length / q.length >= 0.6; }); if (c.length) { src = c; } }
   if (!src || !src.length) { x.lineas.forEach(l => out.push(l)); noS.push(x.n + "#" + x.a + " (sin texto fuente)"); continue; }

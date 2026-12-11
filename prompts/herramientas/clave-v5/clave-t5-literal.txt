@@ -123,14 +123,12 @@ También: intercambio sobre {visados de larga duración y permisos de residencia
 #2|15||
 §1. «nacional de un tercer país»: toda persona que no sea ciudadano de la Unión en el sentido del artículo 17, apartado 1, del Tratado;
 #2 bis|15||*
-2 bis.1 · Arquitectura centralizada: {RCDI} · sistema central del VIS · interfaces nacionales (INU) · comunicación con las INU · canal seguro con el {SES} · comunicación con PEB, correspondencia biométrica, RCDI y detector de identidades múltiples
-Además: plataforma de solicitud (PSV) · {VISMail} · pasarela para transportistas · servicio web · repositorio de informes y estadísticas
-2 bis.3 · Sistema central en {Estrasburgo (Francia)}; reserva en {Sankt Johann (Austria)}
-2 bis.6 · PSV de la UE: sitio web y app · almacenamiento temporal · cuenta segura · comprobación · correo · {pago} · citas · portal de proveedores · {robot conversacional}
-2 bis.7 · Estado que aún no aplica todo Schengen: puede pedir a eu-LISA enlaces a su procedimiento mediante {URL}
+§1. El VIS se basará en una {arquitectura centralizada} y consistirá en: a) el registro común de datos de identidad (RCDI); b) un sistema de información central (el «sistema central del VIS»); c) interfaces nacionales uniformes (INU) en cada Estado miembro; d) una infraestructura de comunicación entre el sistema central del VIS y las INU; e) un canal seguro de comunicación entre el sistema central del VIS y el sistema central del Sistema de Entradas y Salidas (SES); f) una infraestructura de comunicación segura entre el sistema central del VIS y las infraestructuras centrales del portal europeo de búsqueda (PEB), el servicio de correspondencia biométrica compartido, el RCDI, y el detector de identidades múltiples; f bis) la Plataforma de solicitud de visados de la UE (en lo sucesivo, «{PSV de la UE}»); g) un mecanismo de consulta sobre las solicitudes y el intercambio de información entre las autoridades competentes en materia de visados (VISMail); h) una pasarela para los transportistas; i) un servicio web seguro que permita la comunicación entre el sistema central del VIS, por una parte, y los sistemas internacionales (bases de datos de Interpol), por otra; j) un repositorio de datos para la presentación de informes y estadísticas.
+§6. La PSV de la UE constará de los componentes siguientes: a) un sitio web público y una aplicación para dispositivos móviles; b) capacidad de almacenamiento temporal; c) un servicio de cuenta segura; d) una herramienta de comprobación para solicitantes; e) un servicio web para titulares de visados; f) un servicio de correo electrónico; g) una herramienta de pago; h) una herramienta para la gestión de citas (herramienta de citas); i) un portal para los proveedores de servicios externos; j) un módulo de configuración para eu-LISA, las autoridades centrales y los consulados; k) un soporte lógico (software) para generar y leer códigos de barras 2D cifrados; l) un servicio web seguro que permita la comunicación de los componentes de la PSV de la UE; m) una función de asistencia que gestionará eu-LISA; n) una copia únicamente de lectura de la base de datos del VIS; o) una funcionalidad que permita al solicitante imprimir documentos; p) un robot conversacional; q) una infraestructura de comunicación segura para que los Estados miembros accedan a la PSV de la UE.
+§7. Todo Estado miembro que aún no aplique el acervo de Schengen en su totalidad podrá solicitar a eu-LISA que introduzca enlaces al procedimiento nacional de solicitud pertinente de dicho Estado miembro mediante la inclusión de un localizador uniforme de recursos (URL) en el sitio web.
 #5|16|✱|
 !16 .522 .617
-En el VIS solo: datos alfanuméricos · imágenes faciales · impresiones dactilares · copias escaneadas del documento de viaje · vínculos con otras solicitudes [✱]
+§1. En el VIS {solo} se registrarán las categorías de datos siguientes: a) datos alfanuméricos; b) imágenes faciales; c) las impresiones dactilares; c bis) las copias escaneadas de la página de datos personales del documento de viaje; d) los vínculos con otras solicitudes.
 #6|16|✱|*
 §2. Los Estados miembros notificarán a la Comisión y a eu-LISA las {autoridades competentes} a que se refiere el artículo 6, apartado 3, que tengan acceso al VIS para introducir, modificar, suprimir o consultar datos en el VIS
 6.2 bis · Huellas e imagen facial de menores: solo para {consultar el VIS} y, si hay respuesta positiva, verificar su identidad [✱]
@@ -138,8 +136,8 @@ En el VIS solo: datos alfanuméricos · imágenes faciales · impresiones dactil
 6.2 sexies · Autoridades designadas y Europol: sin acceso en el mismo caso de {diez años o más} [✱]
 6.2 septies · Guardia Europea de Fronteras y Costas, {excepto equipos de gestión de fronteras}: sin acceso en ese caso [✱]
 #7|17|✱|
-7.1 · Utilización del VIS: {necesaria, apropiada y proporcionada} [✱]
-7.3 · {Interés superior del niño}: consideración primordial (Convención de la ONU); bienestar, seguridad, riesgo de trata, opinión según edad y madurez
+§1. Toda autoridad competente autorizada para acceder al VIS garantizará que la utilización del VIS es {necesaria, apropiada y proporcionada} para cumplir los cometidos de las autoridades competentes.
+§3. El {interés superior del niño} será una consideración primordial de los Estados miembros en todos los procedimientos con arreglo al presente Reglamento, de conformidad con las garantías establecidas en la Convención de las Naciones Unidas sobre los Derechos del Niño. Se tendrán en cuenta el bienestar, la seguridad y la protección del menor, especialmente cuando exista el riesgo de que este sea víctima de la trata de seres humanos. Las opiniones del menor también serán tomadas en consideración, teniendo debidamente en cuenta su edad y madurez.
 #7 bis|18||
 7 bis.1 · La PSV ofrece {información general} al público; responden Comisión y Estados miembros
 7 bis.3 · {eu-LISA} publica y actualiza la información pública
@@ -148,7 +146,7 @@ En el VIS solo: datos alfanuméricos · imágenes faciales · impresiones dactil
 §3. No obstante lo dispuesto en el artículo 7 quater, si procede, el solicitante facilitará los datos en el formulario de solicitud que figura en el anexo I del Reglamento (CE) no 810/2009. Todos estos datos se registrarán y almacenarán en la capacidad de almacenamiento temporal, respetando los períodos de conservación de datos establecidos en el artículo 7 quinquies.
 §4. La PSV de la UE también contendrá un servicio de cuenta segura. El servicio de cuenta segura ofrecerá la posibilidad de que el solicitante conserve los datos facilitados para solicitudes posteriores, siempre y cuando el solicitante dé su {consentimiento libre y explícito} a dicho almacenamiento, en el sentido del artículo 4, punto 11, del Reglamento (UE) 2016/679. El servicio de cuenta segura permitirá al solicitante presentar su solicitud en varias etapas.
 #7 quater|18||
-Familiar de ciudadano de la Unión (o con derecho equivalente): puede pedir visado {sin la PSV}, en persona en el consulado o proveedor externo
+§1. Un nacional de un tercer país que sea miembro de la familia de un ciudadano de la Unión o de un nacional de un tercer país que disfrute de un derecho de libre circulación equivalente al de los ciudadanos de la Unión en virtud de un acuerdo entre la Unión y sus Estados miembros, por una parte, y un tercer país, por otra, podrá presentar una solicitud de visado {sin utilizar la PSV de la UE} y tendrá derecho a presentarla {en persona} en el consulado o en las instalaciones del proveedor de servicios externo, a su elección.
 #7 quinquies|18|✱|*
 1 · Presentado el formulario: la PSV hace {control previo automatizado de competencia}
 2 · El solicitante puede subir copia del documento de viaje, justificativos y {seguro médico} en formato digital
@@ -156,25 +154,25 @@ Familiar de ciudadano de la Unión (o con derecho equivalente): puede pedir visa
 8 · Admisible: notificación al {consulado o autoridades centrales}; no admisible: informa al solicitante de lo que falta [✱]
 9-10 · Después, comprobación manual; al aceptar, los datos temporales {se eliminan}, salvo los de contacto
 #8|19|✱|
-8.1 · Solicitud admisible: la autoridad crea el expediente en el VIS en {tres días laborables} [✱]
+§1. Cuando la solicitud sea admisible, la autoridad competente en materia de visados creará el expediente de solicitud en el {plazo de tres días laborables}, introduciendo en el VIS los datos a que se refiere el artículo 9, en la medida en que dichos datos deban ser facilitados por el solicitante.
 #9 bis|19||
-9 bis.1 · El VIS tramita cada expediente {de forma automática y por separado} para detectar respuestas positivas
+§1. Los expedientes de solicitud serán tramitados de {forma automática} por el VIS para detectar respuestas positivas de conformidad con el presente artículo. El VIS examinará cada expediente de solicitud por separado.
 #9 ter|19|✱|
 §1. Por lo que se refiere a un nacional de un tercer país que sea miembro de la familia de un ciudadano de la Unión al que se aplique la Directiva 2004/38/CE o de un nacional de un tercer país que disfrute de un derecho de libre circulación equivalente al de los ciudadanos de la Unión en virtud de un acuerdo entre la Unión y sus Estados miembros, por una parte, y un tercer país, por otra, las consultas automatizadas con arreglo al artículo 9 bis, apartado 3, se realizarán únicamente con el objeto de comprobar que no existen indicios concretos ni motivos razonables basados en indicios concretos para concluir que la presencia de dicho nacional de un tercer país en el territorio de los Estados miembros supone un riesgo para la seguridad o un riesgo elevado de epidemia de conformidad con la D¡- rectiva 2004/38/CE. [✱]
 #9 quater|19||
-9 quater.1 · Toda respuesta positiva la {verifica manualmente} la autoridad de visados que tramita
-9 quater.2 · Acceso al expediente y vinculados, y {temporal} a SIS, SES, SEIAV, Eurodac y SLTD de Interpol mientras duren verificaciones, examen y recurso
+§1. Cualquier respuesta positiva será verificada manualmente por la autoridad competente en materia de visados del Estado miembro que tramite la solicitud de visado.
+§2. A los efectos de la verificación manual, la autoridad competente en materia de visados tendrá acceso al expediente de solicitud y a los expedientes de solicitud vinculados, así como a las respuestas positivas activadas durante la tramitación automatizada. La autoridad competente en materia de visados tendrá asimismo acceso temporal a los datos del SIS, el SES, el SEIAV, Eurodac o la base de datos SLTD de Interpol que activaron la respuesta positiva, mientras duren las verificaciones a que se refiere el presente artículo y el examen de la solicitud de visado y en caso de procedimiento de recurso.
 #9 quinquies|20|✱|
 §3. La autoridad desianada para identidad del solicitante registrada en el expediente de solicitud se corresponde con los datos que figuran en uno de los sistemas de información o bases de datos consultados.
 1 · Cada Estado designa una {autoridad designada para el VIS} para verificación manual y seguimiento
 2 · Operativa al menos durante la {jornada laboral habitual} [✱]
 #9 sexies|20|✱|*
-1 · Lista de alerta rápida del SEIAV: verifica la {unidad nacional del SEIAV} que introdujo los datos (si fue Europol, la del Estado que tramita)
-2 · Plazo: {dos días laborables}
-4 · Datos de Europol: pide dictamen; Europol responde en {sesenta horas}; si no, no hay motivos para oponerse
-5 · Dictamen motivado a la autoridad de visados en {siete días naturales}; sin respuesta, no hay oposición
+§1. La unidad nacional del SEIAV del Estado miembro que haya introducido los datos en la lista de alerta rápida del SEIAV o, si los datos fueron introducidos por Europol, la unidad nacional del SEIAV del Estado miembro que tramite la solicitud verificará manualmente las respuestas positivas y hará un seguimiento de estas.
+§2. La unidad nacional del SEIAV correspondiente verificará, en un plazo de {dos días laborables} a partir de la notificación enviada por el VIS, si los datos registrados en el expediente de solicitud se corresponden con los datos de la lista de alerta rápida del SEIAV.
+§4. Cuando Europol haya introducido los datos en la lista de alerta rápida del SEIAV, la unidad nacional del SEIAV del Estado miembro que tramite la solicitud pedirá sin demora un dictamen a Europol a los efectos de redactar su propio dictamen motivado. Europol responderá en un plazo de {sesenta horas} a partir de la fecha de la solicitud. Si Europol no responde en dicho plazo, se considerará que no hay motivos para oponerse a la expedición del visado.
+§5. La unidad nacional del SEIAV enviará el dictamen motivado a la autoridad central competente en materia de visados en el plazo de {siete días naturales} a partir de la notificación enviada por el VIS. Si la unidad nacional del SEIAV no responde en dicho plazo, se considerará que no hay motivos para oponerse a la expedición del visado.
 #9 septies|20||
-Tras verificación manual, las respuestas positivas se notifican a la {oficina SIRENE} del Estado que tramita
+§1. En caso de respuestas positivas, y tras una verificación manual, la autoridad competente en materia de visados o la autoridad designada para el VIS notificará dichas respuestas positivas a la {oficina Sirene} del Estado miembro que tramite la solicitud.
 #9 octies|20|✱|
 §o las condenas por otros delitos graves dictadas más de quince años antes de la fecha de la solicitud de visado [✱]
 1 · La autoridad designada puede consultar la {Oficina Central de Interpol}, Europol o la autoridad de condena
@@ -190,7 +188,7 @@ Tras verificación manual, las respuestas positivas se notifican a la {oficina S
 !21 .552 .628
 §2. En el expediente de solicitud también se indicarán los motivos de prórroga del visado, que podrán ser uno o varios de los siguientes: r L a) fuerza mayor; b) motivos humanitarios; c) (Suprimido) d) razones personales graves. n Moth/os de prórroga del visado: . Fuerza mayor. . Motivos humanitarios. . Razones personales graves. [✱]
 #20|21||
-20.1 · Controles de fronteras o territorio: búsqueda con {impresiones dactilares}, únicamente para identificar a quien pueda estar registrado o no cumpla las condiciones
+§1. Las autoridades competentes para realizar controles en las fronteras en las que se utilice el SES o en el territorio de los Estados miembros con respecto al cumplimiento de las condiciones de entrada, estancia o residencia en el territorio de los Estados miembros tendrán acceso al VIS para efectuar una búsqueda con las impresiones dactilares de una persona, únicamente a efectos de la identificación de cualquier persona que pueda haber sido registrada previamente en el VIS o que no cumpla o haya dejado de cumplir las condiciones de entrada, estancia o residencia en el territorio de los Estados miembros.
 #21|21||
 §En caso de que la solicitud se dirija a un Estado miembro distinto del {Estado miembro responsable}, las autoridades del Estado miembro al que se haya dirigido la solicitud se pondrán en contacto con las autoridades del Estado miembro responsable.
 #22 terdecies|22|✱|
@@ -198,31 +196,28 @@ Tras verificación manual, las respuestas positivas se notifican a la {oficina S
 §2. Cada Estado miembro dispondrá de una lista de sus autoridades designadas y la comunicará a la Comisión y a eu-LISA. Cada Estado miembro podrá modificar o sustituir en todo momento la lista comunicada e informará en consecuencia a la Comisión y a eu-LISA.
 1 · Autoridades designadas: consultan para prevenir, detectar o investigar {terrorismo u otros delitos graves} [✱]
 #22 quaterdecies|22||
-1 · Europol designa una unidad operativa como «{autoridad designada de Europol}»; datos solo para el caso específico
-2 · Y una {unidad especializada} como punto de acceso central
+§1. Europol designará a una de sus unidades operativas como «{autoridad designada de Europol}» y la autorizará a solicitar el acceso a datos del VIS a través del punto de acceso central del VIS, a fin de apoyar y reforzar la actuación de los Estados miembros en materia de prevención, detección e investigación de los delitos de terrorismo u otros delitos graves. Los datos a los que acceda Europol solo se tratarán para los fines del caso específico para el que se hayan consultado.
+§2. Europol designará a una {unidad especializada}, compuesta por agentes de Europol debidamente habilitados, como punto de acceso central.
 #22 quindecies|22|✱|*
-2 · Urgencia excepcional (peligro inminente para la vida): tramitación inmediata y {verificación a posteriori} [✱]
-Verificación a posteriori: máximo {siete días laborables} desde la tramitación
+§2. En caso de {urgencia excepcional}, cuando se necesite prevenir un peligro inminente para la vida de una persona asociado a un delito de terrorismo u otro delito grave, el punto de acceso central tramitará las solicitudes de inmediato y verificará únicamente {a posteriori} si se cumplen todas las condiciones, incluida la existencia real de un caso de urgencia. La verificación a posteriori se llevará a cabo sin retrasos indebidos y, en cualquier caso, en un plazo máximo de siete días laborables desde la fecha de tramitación de la solicitud.
 #22 novodecies|-|||Acceso de Europol a los datos del VIS
 §1. Europol tendrá acceso al VIS a efectos de consulta si se cumplen todas las condiciones siguientes; a) la consulta es necesaria y proporcionada para apoyar y reforzar la actuación de los Estados miembros en materia de prevención, detección o investigación de los delitos de terrorismo otros delitos graves incluidos en el mandato de Europol; b) la consulta es necesaria y proporcionada en un caso concreto; c) existen motivos razonables para considerar que la consulta de los datos del VIS contribuirá sustancialmente a la prevención, detección o investigación de cualquiera de los delitos en cuestión, en particular cuando exista una sospecha fundada de que el sospechoso, el autor o la víctima de un delito de terrorismo u otro delito grave pertenecen a una categoría regulada en el presente Reglamento; d) cuando en una consulta del CDI iniciada de conformidad con el artículo 22 del Reglamento (UE) 2019/817, la respuesta recibida con arreglo al apartado 2 de dicho artículo indica que los datos están almacenados en el VIS.
 §4. La imagen facial mencionada en el apartado 3, letra e), no será el único criterio de búsqueda.
 #22 vicies|22|✱|*
-1-2 · {eu-LISA} registra las operaciones; también cada Estado y Europol
-4 · Uso: solo admisibilidad, legalidad, integridad y seguridad [✱]
-4 · Supresión: {un año} desde la expiración del periodo de conservación, salvo control ya iniciado
-4 · Para otros fines, datos personales fuera en {un mes}, salvo investigación penal específica en curso
+§1. eu-LISA llevará un registro de todas las operaciones de tratamiento de datos en el VIS relacionadas con el acceso por parte de los puntos de acceso central. Dichos registros indicarán la fecha y hora de cada operación, los datos utilizados para iniciar la búsqueda, los datos transmitidos por el VIS y el nombre del personal autorizado de los puntos de acceso central que introduzcan o extraigan los datos.
+§2. Además, cada Estado miembro y Europol llevarán un registro de todas las operaciones de tratamiento de datos en el VIS derivadas de las solicitudes de consulta de datos del VIS o del acceso a los datos del VIS.
+§4. Los registros se utilizarán solo para comprobar la admisibilidad de la solicitud, controlar la legalidad del tratamiento de datos y garantizar la integridad y seguridad de los datos. Los registros se protegerán con medidas adecuadas contra todo acceso no autorizado. Se suprimirán transcurrido {un año} desde la expiración del período de conservación, siempre que no sean necesarios para procedimientos de supervisión ya iniciados. El Supervisor Europeo de Protección de Datos y las autoridades de control competentes tendrán acceso a los registros previa petición, a fin de poder desempeñar sus funciones. La autoridad encargada del control de la admisibilidad de la solicitud también tendrá acceso a los registros con este fin. Para otros fines distintos, los datos personales serán suprimidos de todos los registros nacionales y de Europol en el plazo de {un mes}, salvo que dicho Estado miembro o Europol necesiten los datos para la investigación penal específica en curso para la cual se hubiesen solicitado los datos.
 #23|23|✱ EX|
 !23 .095 .378
-1 · Cada expediente se almacena {cinco años como máximo} [✱]
-3 · Huellas e imagen de {menores de 12 años}: se suprimen al expirar el visado o permiso y, con visado, al salir de las fronteras exteriores [EX]
+§1. Cada expediente de solicitud se almacenará en el VIS durante {cinco años como máximo}, sin perjuicio de la supresión a que se refieren los artículos 24 y 25 y de la conservación de los registros a que se refiere el artículo 34. Dicho período comenzará: a) en la fecha de expiración del visado, del visado para estancia de larga duración o del permiso de residencia, cuando se haya expedido un visado, un visado para estancia de larga duración o un permiso de residencia; b) en la nueva fecha de expiración del visado, del visado para estancia de larga duración o del permiso de residencia, cuando se haya prorrogado o renovado un visado, un visado para estancia de larga duración o un permiso de residencia; c) en la fecha de creación del expediente de solicitud en el VIS, cuando se haya retirado y archivado la solicitud; d) en la fecha de la decisión de la autoridad responsable, cuando se haya denegado, retirado o anulado un visado, un visado para estancia de larga duración o un permiso de residencia, según proceda.
+§3. Las impresiones dactilares y las imágenes faciales de {menores de 12 años} se suprimirán una vez expirado el visado, el visado para estancia de larga duración o el permiso de residencia y, en el caso del visado, cuando el menor haya salido de las fronteras exteriores.
 #24|23|EXOF|*
-1 · Solo el {Estado miembro responsable} puede modificar (rectificar o suprimir) [EXOF]
-2 · Otro Estado con pruebas de inexactitud: informa inmediatamente
-2 · Vínculos: respuesta en {tres días laborables}; si no, el requirente rectifica y avisa por VISMail
-3 · El responsable comprueba lo antes posible y rectifica o suprime {inmediatamente}
+§1. Solo el Estado miembro responsable tendrá derecho a modificar los datos que ha transmitido al VIS mediante la rectificación o supresión de dichos datos.
+§2. Cuando un Estado miembro tenga pruebas que indiquen que los datos tratados en el VIS son inexactos o que su tratamiento en el VIS es contrario al presente Reglamento, informará inmediatamente de ello al Estado miembro responsable. Cuando la inexactitud de los datos se refiera a los vínculos creados o cuando falte un vínculo, el Estado miembro responsable verificará los datos en cuestión y proporcionará una respuesta en el plazo de {tres días laborables}, y cuando sea necesario, rectificará el vínculo. Si no se diera ninguna respuesta dentro del plazo fijado, el Estado miembro requirente rectificará el vínculo y notificará por VISMail al Estado miembro responsable la rectificación realizada.
+§3. El Estado miembro responsable comprobará, a la mayor brevedad posible, los datos en cuestión y, si es necesario, procederá inmediatamente a rectificarlos o suprimirlos.
 #25|23||
-1 · Quien adquiere la {nacionalidad} de un Estado miembro antes de vencer el periodo: se suprimen inmediatamente expedientes y vínculos
-2 · Informa sin demora al Estado responsable por {VISMail}
+§1. Cuando, antes de la expiración del período, un solicitante haya adquirido la nacionalidad de un Estado miembro, los expedientes de solicitud y los vínculos que le conciernan serán suprimidos inmediatamente del VIS por el Estado miembro que creó los respectivos expedientes de solicitud y los vínculos.
+§2. Cada Estado miembro informará sin demora al Estado miembro responsable de que el solicitante ha adquirido su nacionalidad. Este mensaje se transmitirá por VISMail.
 #26|23|✱|
 !23 .790 .985
 1 · {eu-LISA}: gestión técnica y operativa del VIS y sus componentes [✱]
@@ -235,20 +230,20 @@ Verificación a posteriori: máximo {siete días laborables} desde la tramitaci�
 #27|-|EXOF||Ubicación del VIS central
 Principal en {Estrasburgo (Francia)}; copia de seguridad en {Sankt Johann im Pongau (Austria)} [EXOF]
 #27 bis|25|✱|
-Interoperabilidad del VIS con {SIS, SES, SEIAV, Eurodac, ECRIS-TCN y Europol}, basada en el PEB [✱]
+§1. Se establecerá la {interoperabilidad} entre el VIS y el SIS, el SES, el SEIAV, Eurodac, el ECRIS-TCN y los datos de Europol a fin de permitir el tratamiento automatizado de las consultas de otros sistemas. La interoperabilidad se basará en el PEB.
 #28|25||*
 §2. Cada Estado miembro designará la autoridad nací nal que permitirá acceder al VIS a las autoridades competentes a que se re ere el artículo 6, ap todos 1 y 2, y conectará a dicha {autoridad nacional} con la INU.
 1 · Conexión con los sistemas nacionales a través de la {INU}
 3 · Procedimientos de tratamiento {automatizados}
 #29|25||
-1 · El Estado responsable garantiza: {legalidad de la recogida} y de la transmisión; exactitud, actualización, calidad e integridad
+§1. Los Estados miembros velarán por que los datos se traten con las adecuadas garantías jurídicas y, en particular, por que únicamente el personal debidamente autorizado tenga acceso a los datos tratados en el VIS para el desempeño de sus tareas con arreglo al presente Reglamento. Cada Estado miembro responsable garantizará, en particular: a) la legalidad de la recogida de datos; b) la legalidad de la transmisión de datos al VIS; c) la exactitud, actualización, calidad e integridad de los datos que se transmiten al VIS.
 #30|25|✱|
-1 · Archivos nacionales: solo cuando sea necesario, en {casos concretos} y durante el tiempo necesario [✱]
+§1. Los datos extraídos del VIS podrán registrarse en archivos nacionales {solo cuando sea necesario} y en casos concretos, de conformidad con el objetivo del VIS y de acuerdo con las disposiciones legales pertinentes, incluidas las relativas a la protección de datos, y solo durante el período de tiempo que sea necesaria en ese caso concreto.
 #31|25|✱|
 §1. Los datos tratados en el VIS de conformidad con el presente Reglamento ho se transmitirán ni se pondrán a disposición de un tercer país u organización interpacifinal, a excepción de la comunicación a {interpol} con el fin de llevar a cabo las consultas establecidas en el artículo 9 bis, apartado 4, letra g), y en el artículo 22 ter, apartado 3, letra g), del presente Reglamento. La transmisión de datos personales a Interpol está sujeta a lo dispuesto en el capítulo V del Reglamento (UE) 2018/1725 y el capítulo V del Reglamento (U E) 2016/679. [✱]
 3 · La transmisión no afecta a los derechos de solicitantes y beneficiarios de protección internacional ({no devolución})
 #32|25||
-1 · El {Estado miembro responsable} garantiza la seguridad antes y durante la transmisión a la interfaz nacional; cada Estado, la de lo que reciba
+§1. El Estado miembro responsable garantizará la seguridad de los datos antes y durante su transmisión a la interfaz nacional. Cada Estado miembro garantizará la seguridad de los datos que reciba del VIS.
 #32 bis|26|✱|
 §1. Cualquier acontecimiento que repercuta o pueda repercutir en la seguridad del VIS y pueda causar daños o pérdidas de los datos del VIS será considerado un incidente de seguridad. en particular cuando se haya podido acceder sin autorización a los datos o cuando se haya podido poner en peligro la {disponibilidad, integridad y confidencialidad} de estos. [✱]
 §2. Los incidentes de seguridad se gestionarán de tal modo que se garantice una respuesta rápida, efectiva v adecuada.
@@ -256,17 +251,18 @@ Interoperabilidad del VIS con {SIS, SES, SEIAV, Eurodac, ECRIS-TCN y Europol}, b
 #33|26||
 §3. Las reclamaciones de indemnización contra un Estado miembro por el perjuicio a los que se refieren los apartados 1 y 2 se regirán por el Derecho nacional del Estado miembro demandado. Las reclamaciones de indemnización contra la institución, órgano u organismo de la Unión por el perjuicio al que se refieren los apartados 1 y 2 estarán sujetas a las condiciones establecidas en los Tratados.
 #34|26||
-1-2 · Registros de las operaciones: Estados, Guardia Europea de Fronteras y Costas y {eu-LISA}
-4 · Se suprimen {un año} después de expirar el periodo de retención, salvo supervisión en curso
+§1. Cada Estado miembro, la Agencia Europea de la Guardia de Fronteras y Costas y eu-LISA conservarán registros de todas sus operaciones de tratamiento de datos en el VIS.
+§2. Se conservará un registro de cada operación de tratamiento de datos efectuada en el VIS y en el SES, el SEIAV, el SIS, el ECRIS-TCN y Eurodac.
+§4. Los registros conservados con arreglo al presente artículo únicamente se emplearán para supervisar la admisibilidad del tratamiento de datos y para garantizar la seguridad de los datos. Los registros se protegerán con medidas adecuadas contra todo acceso o modificación no autorizados, y se suprimirán transcurrido un período de {un año} desde la expiración del período de retención a que se refiere el artículo 23, cuando no se requieran para procedimientos de supervisión ya en curso.
 #35|26||
-Autocontrol: toda autoridad habilitada cumple el Reglamento y coopera con la {autoridad nacional de control}
+§1. Los Estados miembros velarán por que toda autoridad habilitada para acceder a los datos del VIS tome las medidas necesarias para garantizar el cumplimiento del presente Reglamento y coopere, en caso necesario, con la autoridad nacional de control.
 #36|26|✱|
-Sanciones: {efectivas, proporcionadas y disuasorias} [✱]
+§1. Serán {efectivas, proporcionadas y disuasorias}.
 #38|27|✱|
 §1. A fin de ejercer sus derechos en virtud de los artículos 15 a 18 del Reglamento (U E) 2016/679, cualquier persona tendrá derecho a que se le comuniquen los datos sobre ella registrados en el VIS, así como el Estado miembro que los haya introducido en el VIS. Estado miembro solicttuo la examinará y responderá lo antes posible,
 §2. Cualquier persona podrá solicitar la rectificación de los datos inexactos y la supresión de los datos registrados ilegalmente sobre ella. Cuando la solicitud se dirija al Estado miembro responsable y se compruebe que los datos del VIS son inexactos o han sido registrados ilegalmente, el Estado miembro responsable, de conformidad con lo dispuesto en el artículo 24, apartado 3, rectificará o suprimirá dichos datos en el VIS sin demora. ' El Estado miembro responsable contirmará sin demora por escrito a la persona afectada que ha tomado las medidas necesarias para rectificar o suprimir los datos que le conciernen, En caso de que la solicitud se dirija a un Estado miembro distinto del Estado miembro responsable, las autoridades del Estado miembro al que se haya dirigido la solicitud se pondrán en contacto con las autoridades del Estado miembro responsable El Estado miembro responsable procederá de conformidad con el párrafo segundo del presente apartado. El Estado miembro que se haya puesto en contacto con la autoridad del Estado miembro responsable informará a la persona afectada de que su solicitud ha sido transmitida, del Estado miembro al que ha sido transmitida y del procedimiento ulterior.
 #40|27||
-1 · Acción o reclamación ante autoridades u órganos jurisdiccionales del Estado que {denegó} el derecho
+§1. Toda persona tendrá derecho a interponer una acción o a presentar una reclamación ante las autoridades o los órganos jurisdiccionales competentes del Estado miembro que haya denegado el derecho de acceso, rectificación, compleción o supresión de datos.
 #41|27|✱|
 §2. La autoridad de control a que se refiere el artículo 41, apartado 1, de la Directiva (UE) 2016/680 controlará la {legalidad del tratamiento} de los datos personales por parte de los Estados miembros de conformidad con lo dispuesto en el capítulo III ter, incluido el acceso a los datos personales por parte de los Estados miembros y su transmisión al VIS y desde el VIS.
 3 · Auditoría del sistema nacional {al menos cada cuatro años}; publica {anualmente} número de solicitudes [✱]
@@ -292,16 +288,16 @@ Nacional de tercer país: quien {no sea ciudadano de la Unión}
 §3. En el marco del Comité a que se refiere el artículo 52, apartado 1, estas notificaciones se revisarán {anualmente} a fin de trasladar al tercer país de que se trate a la lista que figura en el anexo IV.
 §5. Las siguientes categorías de personas estarán exentas del requisito de posesión del visado de tránsito aeroportuario previsto en los apartados 1 y 2; a) los titulares de un visado uniforme válido, de un visado nacional de larga duración o de un permiso de residencia expedido por un Estado miembro; b) los nacionales de terceros países titulares de un permiso de residencia válido expedido por un Estado miembro que no participe en la adopción del presente Reglamento o por un Estado miembro que todavía no aplique las disposiciones del acervo de Schengen en su totalidad, o los nacionales de terceros países titulares de uno de los permisos de residencia válidos enumerados en el anexo V, expedidos por Andorra, Canadá, Japón, San Marino, el Reino Unido o los Estados Unidos de América que garanticen la readmisión incondicional del titular, o los titulares de un permiso de residencia válido de uno o de varios de los países y territorios de ultramar del Reino de los Países Bajos (Aruba, Curazao, San Martín, Bonaire, San Eustaquio y Saba); c) los nacionales de terceros países titulares de un visado válido para un Estado miembro que no participe en la adopción del presente Reglamento o de un Estado miembro que todavía no aplique las disposiciones del acervo de Schengen en su totalidad, o de Canadá, Japón o los Estados Unidos de América, o los titulares de un visado válido de uno o de varios de los países y territorios de ultramar del Reino de los Países Bajos (Aruba, Curazao, San Martín, Bonaire. San Eustaquio y Saba) cuando viajen al país expedidor o a cualquier otro tercer país, o cuando, tras haber utilizado el visado, regresen del país expedidor; d) los familiares de los ciudadanos de la Unión a que se refiere el artículo 1, apartado 2, letra a), los miembros de la familia de nacionales de terceros países a que se refiere el articulo 1, apartado 2, letra b), y los miembros de la familia de nacionales del Reino Unido beneficiarios del Acuerdo de Retirada entre la Unión Europea y el Reino Unido a que se refiere el artículo 1, apartado 2, letra c);
 #4|29|✱|
-1 · Examinan y deciden: los {consulados} [✱]
-1 bis · Los Estados pueden decidir que sean las {autoridades centrales}
+§1. Corresponderá a los consulados examinar las solicitudes y decidir al respecto.
+§1 bis. Los Estados miembros podrán decidir que las autoridades centrales examinen las solicitudes y decidan sobre ellas.
 #5|29|EX ✱|
 !29 .885 .999
 !30 .025 .222
-1 · Uniforme: Estado del {único destino}; varios destinos, el del destino principal (duración o finalidad); sin destino principal, el de la {frontera exterior} que se cruce [EX]
-2 · Tránsito: único Estado, ese; varios, el de la frontera exterior de entrada [✱]
-3 · Tránsito aeroportuario: el del aeropuerto; doble o múltiple, el del {primer aeropuerto de tránsito} [✱] [EX]
+1 · Visado uniforme: el Estado miembro del {único destino}; si hay varios destinos o varias visitas en dos meses, el del {destino principal}; si no se puede determinar, el de la {frontera exterior de entrada}
+§2. El Estado miembro competente para examinar y decidir sobre una solicitud de {visado uniforme con fines de tránsito} será: a) en caso de tránsito a través de un único Estado miembro, el Estado miembro de que se trate; o b) en caso de tránsito a través de varios Estados miembros, el Estado miembro cuya frontera exterior se proponga cruzar el solicitante para iniciar el tránsito.
+§3. El Estado miembro competente para examinar y decidir sobre una solicitud de {visado de tránsito aeroportuario} será: a) en caso de un único tránsito aeroportuario, el Estado miembro en cuyo territorio esté situado el aeropuerto de tránsito, o b) en caso de tránsito aeroportuario doble o múltiple, el Estado miembro en cuyo territorio esté situado el primer aeropuerto de tránsito.
 #6|30||
-1 · Competente: el consulado en cuyo ámbito {resida legalmente} el solicitante
+§1. El examen de una solicitud y la decisión al respecto corresponderá al consulado del Estado miembro competente en cuyo ámbito territorial resida legalmente el solicitante.
 #9|30|EX|*
 §4. Los Estados miembros colaborarán entre sí para que no pueda darse encaso de que sea imposible examinar una solicitud y tomar una decisión sobre ella porque el Estado/níembro competente de conformidad con los apartados 1 a 3 no tenga presencia ni esté representado en el tercer país en el que el solicitante presente la solicitud con arreglo al artículo 6.
 1 · No antes de {seis meses} (marinos: nueve) y como norma no menos de {quince días naturales} antes; urgencia justificada, se permite menos de quince días hábiles [EX]
@@ -349,7 +345,7 @@ Nacional de tercer país: quien {no sea ciudadano de la Unión}
 #26 bis|33||
 §Los visados se expedirán en {formato digital}. Los visados digitales constituirán un registro en el VIS y tendrán un número de visado único.
 #28|33||
-Error en etiqueta (visado no digital): se invalida con {dos trazos en aspa con tinta indeleble} y se expide un visado digital
+§Si se detecta un error en una etiqueta de visado correspondiente a un visado no expedido en formato digital, se invalidará la etiqueta de visado haciendo sobre ella {dos trazos en aspa con tinta indeleble}, y se expedirá un visado digital con los datos correctos.
 #29|33|✱|
 §4. Los visados individuales expedidos a personas que estén incluidas en el {documento de viaje} del solicitante se colocarán en dicho documento de viaje. [✱]
 #30|33||
