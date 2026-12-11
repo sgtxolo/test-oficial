@@ -252,7 +252,7 @@ function views(){
  const q=colaIngles();
  out.forEach(v=>{
   if(!v.e.b||!v.key)return;
-  v.blks=v.e.b.map((x,j)=>({x,k:v.key,j,ing:v.e.ing}));
+  const adv=adelDe();v.blks=v.e.b.map((x,j)=>({x:adv[v.key+"|"+j]?[Math.max(5,x[0]-adv[v.key+"|"+j]),x[1]]:x,k:v.key,j,ing:v.e.ing}));
   if(v.d<todayISO||v.skipped||!v.e.core||!v.e.b.some(esIng))return;
   v.blks=v.blks.map(o=>{if(!esIng(o.x))return o;const n=q.shift();return n?{x:n.t.b[n.j],k:n.t.key,j:n.j,ing:n.t.ing}:null}).filter(Boolean);
  });
@@ -486,10 +486,40 @@ function extrasHoy(out){
   return false})});
  return r.filter(g=>g.blks.length);
 }
+/* Tiempo libre (11/12/2026): al pulsar «Terminado» en un pendiente, los minutos que sobran (estimados − tardados) se ofrecen para adelantar el siguiente tema; lo adelantado se descuenta de ese bloque */
+const adelDe=()=>leeLS("plan-libre",{}).adel||{};
+function libreHoy(){const l=leeLS("plan-libre",{});return {d:todayISO,min:l.d===todayISO?(l.min||0):0,nota:l.d===todayISO?(l.nota||""):"",adel:l.adel||{}}}
+function terminaPendiente(g){
+ const pend=g.blks.filter(o=>!bOk(o.k,o.j)),est=pend.reduce((a,o)=>a+o.x[0],0);if(!est)return;
+ const T=leeLS("plan-tiempos",{}),cr=Math.round(pend.reduce((a,o)=>a+segs(T[o.k+"|"+o.j]),0)/60);
+ const r=prompt("Has terminado «"+g.t.replace(/^[^:]*: /,"")+"». Estaba previsto "+est+" min. ¿Cuántos minutos has tardado de verdad?",String(cr||Math.round(est/2)));
+ if(r===null)return;const usado=Math.max(0,Math.round(+String(r).replace(",","."))||0);
+ pend.forEach(o=>{fija(o.k);paraCrono(o.k+"|"+o.j);bk[o.k+"|"+o.j]=true;mk("bk",o.k+"|"+o.j)});
+ const l=libreHoy();l.min+=Math.max(0,est-usado);ponLS("plan-libre",l);save();
+ const y=window.scrollY;render();window.scrollTo(0,y);
+}
+function bloqueAdelanto(out){
+ const l=libreHoy();if(l.min<10)return null;
+ const nx=out.find(x=>x.d>todayISO&&x.pr&&!x.skipped&&x.key&&!x.slack&&x.e.core&&!done[x.key]&&x.blks);if(!nx)return null;
+ const c=nx.blks.filter(o=>!esIng(o.x)&&!esRutina(o.x)&&!bOk(o.k,o.j)).sort((a,b)=>b.x[0]-a.x[0])[0];if(!c)return null;
+ const m=Math.min(l.min,c.x[0]),tema=nx.e.t.replace(/^[^:]*: /,"");
+ const rw=document.createElement("div");rw.className="blk";
+ const bc=document.createElement("input");bc.type="checkbox";bc.setAttribute("aria-label","Hecho: adelantar "+tema);
+ bc.onchange=()=>{const L=libreHoy(),id=c.k+"|"+c.j;L.adel[id]=(L.adel[id]||0)+m;L.min-=m;
+  if(m>=c.x[0]){fija(c.k);bk[id]=true;mk("bk",id)}
+  ponLS("plan-libre",L);save();const y=window.scrollY;render();window.scrollTo(0,y)};
+ const mm=document.createElement("span");mm.className="min";mm.textContent=m+" min";
+ const tx=document.createElement("span");tx.textContent="Adelanta «"+tema+"»: "+adapta(c.x[1])+(m<c.x[0]?" (solo lo que quepa; mañana ese bloque queda en "+(c.x[0]-m)+" min)":" (mañana ese bloque ya no hace falta)");
+ rw.append(bc,mm,tx);return rw;
+}
 function pendientesHoy(out,fl){
  const w=document.createElement("div");w.className="blks";
- extrasHoy(out).filter(g=>!!g.flojo===!!fl).forEach(g=>{const h=document.createElement("div");h.className="mv";h.textContent=g.titulo;w.appendChild(h);
+ extrasHoy(out).filter(g=>!!g.flojo===!!fl).forEach(g=>{const h=document.createElement("div");h.className="mv";h.textContent=g.titulo+" ";
+  if(!g.flojo&&g.blks.some(o=>!bOk(o.k,o.j))){const tb=document.createElement("button");tb.className="skipbtn";tb.textContent="✔ Terminado";tb.title="Dar por terminado todo este pendiente";tb.onclick=()=>terminaPendiente(g);h.appendChild(tb)}
+  w.appendChild(h);
   const v={arr:true,d:todayISO,key:g.key,blks:g.blks};g.blks.forEach(o=>w.appendChild(filaBloque(v,o,g.t)))});
+ if(!fl){const l=libreHoy(),ad=bloqueAdelanto(out);
+  if(ad){const h=document.createElement("div");h.className="mv";h.textContent="Te sobran "+l.min+" min: adelanta el siguiente tema";w.appendChild(h);w.appendChild(ad)}}
  return w;
 }
 /* En las vueltas, más tiempo a los temas flojos y menos a los dominados */
