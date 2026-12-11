@@ -3,7 +3,7 @@
 const fs = require("fs"), path = require("path");
 const SC = process.env.ESQ4 || "C:/Users/ruben/AppData/Local/Temp/claude/s/710434076378/scratchpad/esq4.html";
 const esq = fs.readFileSync(SC, "utf8");
-const norm = t => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/<[^>]+>/g, "").replace(/\s*·\s*r\d+\s*$/i, "").replace(/[^a-z0-9]+/g, " ").trim().replace(/(?:\s+(?:exof|ex|examen|r\d+))+$/, "");   /* marcas al final del título (EXOF, EX, ✱, R3…) no cuentan */
+const norm = t => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/<[^>]+>/g, "").replace(/\s*·\s*r\d*\s*$/i, "").replace(/[^a-z0-9]+/g, " ").trim().replace(/(?:\s+(?:exof|ex|examen|r\d+))+$/, "");   /* marcas al final del título (EXOF, EX, ✱, R3…) no cuentan */
 const MAPA = { "m-personalizado": "y", "m-destacable": "o", "m-autoridad": "v", "m-plazo": "n", "m-accion": "p", "m-resp": "o", "m-clave": "o" };
 const ART = {}, HEAD = {};   /* HEAD: título original del artículo en el esquema del temario */
 for (const a of esq.split('<div class="articulo">').slice(1)) {
@@ -22,12 +22,13 @@ const conv = x => naranjaCorto(x
   .replace(/<u class="?m-clave"?>([\s\S]*?)<\/u>/g, '<b class="o">$1</b>')
   .replace(/<br\s*\/?>/g, " ").replace(/<(?!\/?b[ >])[^>]+>/g, "").replace(/\s+/g, " ").trim());
 /* frases de un artículo: cada párrafo troceado en frases; solo las que llevan subrayado */
-function frases(txt) {
-  const out = []; out.marks = [];   /* out.marks[i]: marca del temario en el párrafo de la frase i ("*", "EX", "EXOF"…) */
+function frases(txt, plano) {
+  const out = []; out.marks = []; out.plain = [];   /* out.marks[i]: marca del temario en el párrafo de la frase i ("*", "EX", "EXOF"…) */
   for (const p of txt.matchAll(/<p([^>]*)>([\s\S]*?)<\/p>/g)) {
-    const t = conv(p[2]), mk = (p[1].match(/data-ex="([^"]*)"/) || [])[1] || ""; if (!/<b class=/.test(t)) continue;   /* sin subrayado en el temario no entra, aunque el párrafo lleve marca */
-    for (const f of t.split(/(?<=[.;:])\s+(?=(?:<b[^>]*>)?[A-ZÁÉÍÓÚ0-9])/)) if (/<b class=/.test(f)) { out.push(f.trim()); out.marks.push(mk); }
+    const t = conv(p[2]), mk = (p[1].match(/data-ex="([^"]*)"/) || [])[1] || ""; const sinSub = !/<b class=/.test(t); if (sinSub && !plano) continue;   /* sin subrayado en el temario no entra, aunque el párrafo lleve marca */
+    for (const f of t.split(/(?<=[.;:])\s+(?=(?:<b[^>]*>)?[A-ZÁÉÍÓÚ0-9])/)) if (/<b class=/.test(f) || plano) { out.push(f.trim()); out.marks.push(mk); out.plain.push(!/<b class=/.test(f)); }
   }
+  if (plano) for (let i = out.length - 2; i >= 0; i--) if (out[i].replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim().length <= 18) { out[i + 1] = (out[i] + " " + out[i + 1]).trim(); if (!out.marks[i + 1]) out.marks[i + 1] = out.marks[i]; out[i + 1] = out[i + 1]; out.plain[i + 1] = out.plain[i + 1] && out.plain[i]; out.splice(i, 1); out.marks.splice(i, 1); out.plain.splice(i, 1); }
   return out;
 }
 module.exports = { ART, HEAD, frases, norm, conv };

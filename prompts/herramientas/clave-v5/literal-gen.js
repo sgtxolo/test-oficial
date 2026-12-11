@@ -9,14 +9,14 @@ const TEMA = process.env.TEMA || "4";   /* otro tema: ESQ4=<esquema original vol
 const { ART, HEAD, norm, frases } = require("./literal-t4.js");
 const esc = x => x.replace(/&/g, "&amp;").replace(/</g, "&lt;");
 const limpia = x => x.replace(/<span class="(?:m-nota[^"]*|tag-nuevo|m-ast|m-flecha)"[^>]*>[\s\S]*?<\/span>/g, " ").replace(/<br\s*\/?>/g, " ").replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
-const FR = {}, MK = {};   /* MK: marcas del propio temario (✱, EX, EXOF) de cada frase */
+const FR = {}, MK = {}, PL = {};   /* MK: marcas del propio temario (✱, EX, EXOF) de cada frase */
 if (MODO === "escaneado") {
   const alin = require("./alinear.js"), pintaEsq = require("./render.js");
   const PAL = JSON.parse(fs.readFileSync("prompts/herramientas/clave-v5/t4-palabras.json", "utf8"));
   const ARTS = Object.keys(ART).map(k => ({ k, us: [...ART[k].matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].map(p => ({ t: limpia(p[1]) })).filter(u => u.t.length > 3) }));
   alin(ARTS, PAL, new Set(ARTS.flatMap(a => a.us)));
   for (const a of ARTS) FR[a.k] = a.us.flatMap(u => { const r = pintaEsq(u, esc); const m = r.match(/^([\s\S]*?)(?:<ul class="fr">([\s\S]*)<\/ul>)?$/); return [m[1], ...(m[2] ? [...m[2].matchAll(/<li>([\s\S]*?)<\/li>/g)].map(x => x[1]) : [])]; }).filter(f => /<(?:b|strong)[ >]/.test(f) || /class="(?:cua|ray)"/.test(f));
-} else for (const k of Object.keys(ART)) { FR[k] = frases(ART[k]); MK[k] = FR[k].marks; }
+} else for (const k of Object.keys(ART)) { FR[k] = frases(ART[k], !!process.env.RPLANO); MK[k] = FR[k].marks; PL[k] = FR[k].plain; }
 let T45 = null;
 if (process.env.COLORES) {
   if (TEMA === "4") { T45 = require("./t45-limpia.js"); T45.forEach((x, i) => { FR["t45:" + i] = x.frases; }); }
@@ -48,7 +48,7 @@ const out = partes.map((t, idx) => {
   /* lista anidada: lo que queda del <li> exterior tras la primera </ul> (resto de puntos del artículo) se trata como lista quitada */
   sinUl = sinUl.replace(/@@UL@@((?:\s*<span class="om">[^<]*<\/span>)?\s*<\/li>(?:\s*<li>(?:(?!<ul|<\/li>)[\s\S])*<\/li>)*\s*<\/ul>)/, (m, r) => { quitadas.push(r); return "@@UL@@"; });
   const lis = []; for (const u of quitadas) for (const li of u.matchAll(/<li>((?:(?!<li>|<ul|<\/li>)[\s\S])*)/g)) lis.push(li[1]);
-  const R = F.map(raices);
+  const R = F.map(raices); const PLN = PL[kk] || [];
   const B = F.map(() => ({ e: new Set(), as: false, ids: new Set() }));
   const asigna = (txt, extra) => {
     const idsL = [...new Set([...extra.matchAll(/data-q="([^"]+)"/g)].flatMap(x => x[1].split(",")))];
@@ -56,10 +56,10 @@ const out = partes.map((t, idx) => {
     const as = /<span class="as">/.test(extra);
     if (!idsL.length && !ex.length && !as) return;
     const r = raices(txt); let best = 0, bs = -1;
-    R.forEach((s, i) => { let c = 0; for (const w of r) if (s.has(w)) c++; const sc = c / Math.sqrt(1 + s.size); if (sc > bs) { bs = sc; best = i; } });
+    R.forEach((s, i) => { if (PLN[i]) return; let c = 0; for (const w of r) if (s.has(w)) c++; const sc = c / Math.sqrt(1 + s.size); if (sc > bs) { bs = sc; best = i; } });
     ex.forEach(x => B[best].e.add(x)); if (as) B[best].as = true; idsL.forEach(x => B[best].ids.add(x));
   };
-  (MK[kk] || []).forEach((m, i) => { for (const x of m.split(",")) { if (x === "*") B[i].as = true; else if (x) B[i].e.add(x); } });   /* las marcas del temario mandan: la frase de un párrafo marcado entra siempre */
+  (MK[kk] || []).forEach((m, i) => { if (PLN[i]) return; for (const x of m.split(",")) { if (x === "*") B[i].as = true; else if (x) B[i].e.add(x); } });   /* las marcas del temario mandan: la frase de un párrafo marcado entra siempre */
   for (const li of lis) asigna(li.replace(/<span[\s\S]*?<\/span>/g, ""), li);
   /* cuadros: cada fila lleva la frase literal más parecida; esa frase sale de la lista para no repetirla */
   const usadas = new Set();
@@ -70,7 +70,7 @@ const out = partes.map((t, idx) => {
     const rl = raices(c1), rcel = raices(celda); if (rcel.size < 1 && rl.size < 1) return fila;
     let best = -1, bs = 0;
     /* la frase que contiene el rótulo de la fila y/o las palabras de su celda; puede servir a varias filas */
-    R.forEach((s, i) => { let l = 0, c = 0; for (const w of rl) if (s.has(w)) l++; for (const w of rcel) if (s.has(w)) c++;
+    R.forEach((s, i) => { if (PLN[i]) return; let l = 0, c = 0; for (const w of rl) if (s.has(w)) l++; for (const w of rcel) if (s.has(w)) c++;
       const L = rl.size ? l / rl.size : 0, C = rcel.size ? c / rcel.size : 0; const sc = 1.5 * L + C - 0.002 * s.size; if ((L >= 0.6 || C >= 0.5) && l + c >= 2 && sc > bs) { bs = sc; best = i; } });
     if (best < 0) return fila;
     usadas.add(best); filas++;
@@ -100,7 +100,7 @@ const out = partes.map((t, idx) => {
   const nuevas = {}; let creadas = 0, frasesNuevas = 0;
   claves.forEach((k, pos) => {
     if (usada[k] !== undefined || cubierta.has(k)) return;
-    const idx = (MK[k] || []).map((m, i) => m ? i : -1).filter(i => i >= 0); if (!idx.length) return;
+    const idx = process.env.NUEVAS_TODO && (!process.env.NUEVAS_FILTRO || require(require("path").resolve(process.env.NUEVAS_FILTRO))(k)) ? FR[k].map((_, i) => i) : (MK[k] || []).map((m, i) => m ? i : -1).filter(i => i >= 0); if (!idx.length) return;
     let prev = -1; for (let j = pos - 1; j >= 0; j--) if (usada[claves[j]] !== undefined) { prev = usada[claves[j]]; break; }
     const lis = idx.map(i => { const b = { e: new Set(), as: false, ids: new Set() }; for (const x of MK[k][i].split(",")) { if (x === "*") b.as = true; else if (x) b.e.add(x); } return "<li>" + FR[k][i] + insignias(b) + "</li>"; });
     (nuevas[prev] = nuevas[prev] || []).push("<h3>" + esc(HEAD[k]) + ' <span class="ex">nuevo · marcado en tu temario</span></h3>\n<ul>\n' + lis.join("\n") + "\n</ul>\n");
