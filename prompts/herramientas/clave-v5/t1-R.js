@@ -102,6 +102,15 @@ if (modo === "pre") {
     if (t.startsWith("<h2")) { nrm = NORMA(txt(t)) || nrm; return t; }
     if (!t.startsWith("<h3>") || !nrm) return t;
     const t0 = (t.match(/^<h3>([\s\S]*?)(?:<a class="bt"|<\/h3>)/) || [])[1] || ""; const arts = artsDe(t0); if (!arts.length) return t;
+    t = t.replace(/<tr>((?:(?!<tr>|<\/tr>)[\s\S])*)<\/tr>/g, (tr, cont) => {
+      if (/data-q=|class="(?:as|e|ex)"/.test(cont)) return tr;
+      const g = new Set(gr(txt(cont))); let best = null, bs = 0;
+      for (const x of TR) if (x.n === nrm && arts.includes(x.art)) { let c = 0; for (const w of g) if (x.g.has(w)) c++; const sc = c / Math.max(1, g.size); if (sc > bs) { bs = sc; best = x; } }
+      if (!best || bs < 0.3) return tr;
+      const v = (INV[nrm] || {})[best.art]; const ok = v === ALL || (Array.isArray(v) && (v.includes(best.ap) || v.includes("#" + best.ch)));
+      return ok ? tr.replace(/^<tr>/, "<tr><!--rc-->") : "";
+    });
+    t = t.replace(/<table[^>]*>(?:\s*<tbody>)?\s*(?:<\/tbody>\s*)?<\/table>/g, "");
     return t.replace(/<li>((?:(?!<li>|<\/li>)[\s\S])*)<\/li>/g, (li, cont) => {
       if (/data-q=|class="(?:as|e|ex)"/.test(cont)) return li;
       const g = new Set(gr(txt(cont))); let best = null, bs = 0;
@@ -109,7 +118,7 @@ if (modo === "pre") {
       if (!best || bs < 0.3) { sin++; return li; }
       const v = (INV[nrm] || {})[best.art];
       const ok = v === ALL || (Array.isArray(v) && (v.includes(best.ap) || v.includes("#" + best.ch)));
-      if (ok) { queda++; const r = completa(rellena(li)); if (/\(…\)/.test(r)) (global.PEND = global.PEND || []).push({ n: nrm, art: best.art, ap: best.ap, li: r }); return r; } quit++; return "";
+      if (ok) { queda++; const r = completa(rellena(li)); if (/\(…\)/.test(r)) (global.PEND = global.PEND || []).push({ n: nrm, art: best.art, ap: best.ap, li: r }); return r.replace(/^<li>/, "<li><!--rc-->"); } quit++; return "";
     });
   }).join("");
   h = h.split(/(?=<h3>|<h2[ >])/).map(t => {
@@ -128,5 +137,22 @@ if (modo === "pre") {
     if (!/<li>|<table/.test(t)) return "";
     return t;
   }).join("");
+
+  /* A1 bis: el esquema debe caber en el tramo de páginas del tema (BUDGET = caracteres de texto de li+filas; ≈4.500 por página impresa).
+     Se quita primero lo de menos peso: sin R ni EXOF/EX/examen (solo ✱ o pregunta), después las frases con R menos subrayadas. */
+  if (process.env.BUDGET) {
+    const B = +process.env.BUDGET, L = x => x.replace(/<[^>]+>/g, "").length;
+    const it = []; h.replace(/<(li|tr)>((?:(?!<li>|<tr>|<\/li>|<\/tr>)[\s\S])*)<\/\1>/g, (m, k, c) => { const rc = /^<!--rc-->/.test(c), E = /class="e"[^>]*>(?:EXOF|EX|examen)/i.test(c) || /class="e"/.test(c);
+      const col = (c.match(/<b class="[nvpoy]">[^<]*/g) || []).join("").replace(/<[^>]+>/g, "").length, d = col / Math.max(1, L(c));
+      it.push({ m, len: L(c), sc: E ? 100 + (rc ? 5 : 0) : rc ? 50 + 10 * d : 10 + (/data-q=/.test(c) ? 2 : 0) + (/class="as"/.test(c) ? 1 : 0) }); return m; });
+    let tot = it.reduce((a, x) => a + x.len, 0); const ord = [...it].sort((a, x) => a.sc - x.sc); const kill = new Set(); let i = 0;
+    while (tot > B && i < ord.length) { kill.add(ord[i]); tot -= ord[i].len; i++; }
+    const dead = new Set([...kill].map(x => x.m)); let q = 0;
+    h = h.replace(/<(li|tr)>((?:(?!<li>|<tr>|<\/li>|<\/tr>)[\s\S])*)<\/\1>/g, m => dead.has(m) ? (q++, "") : m);
+    h = h.replace(/<ul>\s*<\/ul>/g, "").replace(/<table[^>]*>(?:\s*<tbody>)?\s*(?:<\/tbody>\s*)?<\/table>/g, "");
+    h = h.split(/(?=<h3>|<h2[ >])/).map(t => t.startsWith("<h3>") && !/<li>|<li |<tr>|<table|<details/.test(t.slice(t.indexOf("</h3>"))) ? "" : t).join("");
+    console.log("recorte por páginas: quitadas", q, "| caracteres ahora", tot);
+  }
+  h = h.replace(/<!--rc-->/g, "");
   fs.writeFileSync("repaso-t1-prueba-colores.html", h); if (global.PEND) fs.writeFileSync("tmp-t1/pend-R.json", JSON.stringify(global.PEND, null, 1)); console.log("apartados R completados a mano:", compStats.hechos); console.log("(…) rellenados:", stats.llenos, "| sin poder rellenar:", stats.sinCasar); console.log("li quitadas:", quit, "| con R o marca:", queda, "| sin casar (se dejan):", sin);
 } else console.log("uso: node t1-R.js pre|post");
