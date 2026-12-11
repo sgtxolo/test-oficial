@@ -97,3 +97,10 @@ Orden: (A) esquema en prueba → comprobar en navegador → (B) preguntas → es
 - **Ningún trozo empieza a mitad de párrafo:** un fragmento suelto («En caso de urgencia…») se une al párrafo del que sale, con su número.
 - Herramientas del T1: `prompts/herramientas/clave-v5/t1-contexto.js` (frase introductoria y letras hermanas) y `t1-completar.js` (trozos sueltos, «Art. N», orden). Necesitan el volcado completo del tema (`tmp-tN/esq1.html` y `tmp-tN/prueba-sin-filtrar.html`), así que **conservarlos al terminar cada tema**. Después, repasar sección a sección que no queda ninguna letra huérfana.
 - **Nada de recortes de pantalla ni cuadros redactados a mano en el esquema clave** (rechazado el 11/12): texto literal del temario con sus colores.
+
+### A1 quater. TOPE DE PÁGINAS Y SECCIONES APARTE (regla del usuario, 11/12/2026; T1 hecho: ~14 págs)
+- Temario de ~100 págs → esquema de 10 págs; ~150 → 15; de 150 hasta 300 → **20 como máximo**.
+- **No cuentan como páginas:** «CUADROS · para repasar y comparar», «PLAZOS Y CIFRAS · lo que más se confunde» y las preguntas. Ahí va lo más importante (plazos, autoridades, comparativas): cuadros ya hechos del tema (~16 como mucho) y frases LITERALES con plazos/cifras (~28). Si hace falta, un par de páginas.
+- Para ajustar el tope, quitar las filas **sin marca** EX/EXOF/✱/examen (con su frase introductoria si queda alguna letra marcada), nunca el contexto de una letra marcada.
+- Presentación: lista compacta con el número o la letra en negrita; **cuadro solo cuando la etiqueta dice algo** (nada de cuadros con «·», «a)» o «1.» solos). Sin cabecera «Art. N» repetida cuando el título ya es ese artículo.
+- Orden de los scripts del T1: `t1-contexto.js` → `t1-completar.js` → `t1-solo-marcas.js` → `t1-cuadros-plazos.js`.
