@@ -144,7 +144,11 @@ if (modo === "pre") {
     const B = +process.env.BUDGET, L = x => x.replace(/<[^>]+>/g, "").length;
     const it = []; h.replace(/<(li|tr)>((?:(?!<li>|<tr>|<\/li>|<\/tr>)[\s\S])*)<\/\1>/g, (m, k, c) => { const rc = /^<!--rc-->/.test(c), E = /class="e"[^>]*>(?:EXOF|EX|examen)/i.test(c) || /class="e"/.test(c);
       const col = (c.match(/<b class="[nvpoy]">[^<]*/g) || []).join("").replace(/<[^>]+>/g, "").length, d = col / Math.max(1, L(c));
-      it.push({ m, len: L(c), sc: E ? 100 + (rc ? 5 : 0) : rc ? 50 + 10 * d : 10 + (/data-q=/.test(c) ? 2 : 0) + (/class="as"/.test(c) ? 1 : 0) }); return m; });
+      it.push({ m, len: L(c), sc: (() => { const ids = [...new Set([...c.matchAll(/data-q="([^"]+)"/g)].flatMap(y => y[1].split(",")))], of = ids.filter(i => !/forma/.test(i)).length;
+        /* prioridad del usuario: examen/EXOF/EX > banco oficial > Forma > ✱ > R sin marca */
+        if (E) return 100 + (rc ? 5 : 0) + Math.min(of, 5); if (of) return 80 + Math.min(of, 10); if (ids.length) return 60 + Math.min(ids.length, 10) / 2; if (/class="as"/.test(c)) return 40 + (rc ? 5 : 0); return rc ? 30 + 10 * d : 10; })()}); return m; });
+    /* reserva para la R manuscrita: las frases con R sin marca más subrayadas conservan un cupo (RESERVA_R, por defecto 20 % del presupuesto) por encima del banco */
+    { let cupo = +(process.env.RESERVA_R || 0.2) * B; for (const x of it.filter(y => y.sc >= 30 && y.sc < 40).sort((p, q) => q.sc - p.sc)) { if (cupo <= 0) break; x.sc = 95; cupo -= x.len; } }
     let tot = it.reduce((a, x) => a + x.len, 0); const ord = [...it].sort((a, x) => a.sc - x.sc); const kill = new Set(); let i = 0;
     while (tot > B && i < ord.length) { kill.add(ord[i]); tot -= ord[i].len; i++; }
     const dead = new Set([...kill].map(x => x.m)); let q = 0;
