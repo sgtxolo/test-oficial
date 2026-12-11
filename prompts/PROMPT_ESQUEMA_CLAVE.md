@@ -22,6 +22,22 @@ No entra nada más: tener una pregunta no basta si la frase no está subrayada, 
 
 **Las fichas «RECUERDA / preguntas R» del final del tema NO van como apartado aparte en el esquema clave** (quitar esos bloques, p. ej. «RECUERDA del temario — R1 a R13»). La R se deja **como marca al principio del artículo o apartado** (insignia «R2», etc., junto al título) o citada en él, y el artículo se estudia en su sitio.
 
+### A1 bis. EXTENSIÓN DEL ESQUEMA SEGÚN LO QUE OCUPE EL TEMARIO (regla del usuario, 11/12/2026)
+El esquema clave tiene que ser corto en proporción al temario subrayado del usuario (páginas del PDF del tema):
+- Temario de **unas 100 páginas** → esquema de **unas 10 páginas**.
+- Temario de **unas 150 páginas** → esquema de **10-15 páginas**.
+- Temario de **unas 200 páginas** → esquema de **10-20 páginas**.
+- Temario de **más de 200 páginas** → esquema de **10-25 páginas, no más** (25 es el tope).
+Contar las páginas del temario del tema antes de empezar y medir las del esquema al terminar (impresas, tamaño A4). Si se pasa del tope, recortar: dejar solo lo que mande A1 con prioridad (R manuscrita + EXOF/examen/EX/✱ + banco oficial subrayado) y quitar lo de menos peso. Poner en el informe final las páginas del temario, las del esquema y el tramo aplicado.
+
+**Orden de prioridad al recortar (regla del usuario, 11/12/2026; ya aplicado en el T1 con `t1-R.js post` y `BUDGET=…`).** Se quita siempre de abajo arriba, hasta entrar en el tramo de páginas:
+1. **EXOF, EX y examen**: no se quitan nunca.
+2. **Banco de preguntas oficial** (las frases con más preguntas oficiales primero). Si hace falta, se quitan también algunas del banco oficial (las de una sola pregunta, las últimas).
+3. **R manuscrita** (frases de apartados o artículos con R, sin marca ni pregunta): entran **dentro del margen de páginas** que quede; reservar un cupo (≈15 % del presupuesto, las más subrayadas) para que no desaparezcan.
+4. **✱** sin otra marca ni pregunta.
+5. **Preguntas de Forma**: lo primero que se quita; solo se dejan si sobra sitio.
+Medir con Chrome headless (`--print-to-pdf`, A4) y contar las páginas del esquema sin el bloque de preguntas y respuestas oficiales, que va aparte y no cuenta. Aproximadamente 4.500 caracteres de texto por página impresa (T1: temario de ~109 págs → tramo 10-15, esquema de 14 págs).
+
 ### A2. FORMATO (aprobado con el Tema 4, 09-10/12/2026)
 1. **Frases enteras y LITERALES del temario subrayado**, con su numeración (24.1., 25.2…). Nada resumido ni inventado.
 2. **Cuadros**: cada fila lleva la frase literal completa del artículo (si no hay frase literal, la fila se deja como estaba).
