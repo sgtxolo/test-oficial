@@ -18,6 +18,7 @@ for (const p of U2.split(/(?=<h3)/).slice(1)) su2[titulo(p)] = items(p);
 const MAPA = new Map(); for (const k in su2) for (const it of su2[k]) { const kk = key(it.html); if (!MAPA.has(kk)) MAPA.set(kk, it.html); }
 const limpio = h => { const m = MAPA.get(key(h)); return (m || h.replace(/<\/?u[^>]*>|<span class="m-[^"]*">|<\/span>/g, "")).replace(MARCAS, "").trim(); };
 const PU = [...U.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].map(m => ({ html: m[1] })); const PK = PU.map(i => key(i.html)); let ultimo = 0;
+const ARTP = (() => { let a = null; return PU.map(i => { const m = txt(i.html).match(/^Art\.\s*(\d+\w*)\./); if (m) a = m[1]; return a; }); })();
 const cierra = h => /[:;]\s*$/.test(txt(h)) || /\bsiguientes?\b|\bpodr[aá]\b\s*:|\bcuando:/.test(txt(h));
 const render = (grupos) => grupos.map(g => (g.art ? '<div class="artl">Art. ' + g.art + "</div>\n" : "") + '<table class="esq">\n' + g.filas.map(f => '<tr><td><strong>' + f.lab + "</strong></td><td" + (f.lead ? ' class="intro"' : "") + ">" + quita(f) + "</td></tr>").join("\n") + "\n</table>").join("\n");
 let sec = 0, anad = 0, fuera = 0;
@@ -25,8 +26,18 @@ const out = F.split(/(?=<h3)/).map((p, n) => {
   if (n === 0) return p;
   const u = PU;
   const fi = items(p); if (!fi.length) return p;
-  const uk = PK; const keep = new Map(); let pos = ultimo - 1, mal = 0;
-  for (const it of fi) { const k = key(it.html); let j = uk.indexOf(k, pos + 1); if (j < 0) j = uk.indexOf(k, Math.max(0, ultimo - 400)); if (j < 0) j = uk.indexOf(k); if (j < 0) { mal++; continue; } keep.set(j, it); pos = j; }
+  const uk = PK; const keep = new Map(); let mal = 0, ancla = -1;
+  const cand = k => { const o = []; let i = -1; while ((i = uk.indexOf(k, i + 1)) >= 0) o.push(i); return o; };
+  for (const it of fi) { const c = cand(key(it.html)); let j = -1;
+    if (ancla < 0) { j = c.find(x => x >= ultimo - 5); if (j === undefined) j = -1; if (j >= 0) ancla = j; }
+    else { let mejor = 1e9; for (const x of c) if (Math.abs(x - ancla) < mejor) { mejor = Math.abs(x - ancla); j = x; } if (mejor > 450) j = -1; }
+    if (j < 0 || keep.has(j)) { mal++; continue; } keep.set(j, it); }
+  const sinCtx = [...keep.keys()].some(j => { const t = tipo(u[j].html); if (t !== "l" && t !== "r") return false;
+    for (let q = j - 1; q >= 0 && j - q <= 25 && ARTP[q] === ARTP[j]; q--) if (tipo(u[q].html) === (t === "r" ? "l" : "p")) return false;
+    const h1 = j + 1 < u.length && ARTP[j + 1] === ARTP[j] && tipo(u[j + 1].html) === t, h0 = j > 0 && ARTP[j - 1] === ARTP[j] && tipo(u[j - 1].html) === t; return !(h0 || h1); });
+  const tt = titulo(p).split(" — ")[0]; const artsT = new Set(); if (/^Art[ií]culos?\s/i.test(tt)) { const h = tt.replace(/^Art[ií]culos?\s/i, "").replace(/(\d+)\s+a\s+(\d+)/g, (m, a, b) => { for (let i = +a; i <= +b; i++) artsT.add(String(i)); return " "; }); for (const m of h.matchAll(/(\d+)(?:\s+(bis|ter))?/g)) artsT.add(m[1] + (m[2] || "")); }
+  const malArt = artsT.size === 1 && [...keep.keys()].some(j => ARTP[j] && !artsT.has(ARTP[j]));
+  if ((sinCtx && artsT.size === 1) || malArt) mal++;
   if (keep.size) ultimo = Math.max(0, Math.min(...keep.keys()));
   if (mal) {
     const u2 = su2[titulo(p)]; if (!u2) { fuera++; return p; }
@@ -40,23 +51,33 @@ const out = F.split(/(?=<h3)/).map((p, n) => {
         for (const c of cadena.reverse()) pend.push(c); }
       for (const c of pend) { const kc = key(u2[c].html); if (!vistos.has(kc) && !fi.some(x => key(x.html) === kc)) { vistos.add(kc); seq.push({ art: arts2[c], lab: marker(u2[c].html) || "·", html: u2[c].html.replace(MARCAS, "").trim(), lead: true }); ins++; } }
       if (pend.length && (t === "l" || t === "r")) { const L = pend[pend.length - 1]; for (let q = L + 1; q < Math.min(u2.length, L + 16); q++) { const tq = tipo(u2[q].html); if (tq === "p" || (t === "r" && tq === "l")) break; if (tq === t && q < j) { const kq = key(u2[q].html); if (!vistos.has(kq) && !fi.some(x => key(x.html) === kq)) { vistos.add(kq); seq.push({ art: arts2[q], lab: marker(u2[q].html) || "·", html: u2[q].html.replace(MARCAS, "").trim(), lead: true }); ins++; } } } }
-      seq.push({ art: arts2[j], lab: it.lab || marker(it.html) || "·", html: it.html, lead: false });
+      let despues = [];
+      if (!pend.length && (t === "l" || t === "r")) { let a = j, b = j;
+        while (a - 1 >= 0 && tipo(u2[a - 1].html) === t && marker(u2[a - 1].html) < marker(u2[a].html)) a--;
+        while (b + 1 < u2.length && tipo(u2[b + 1].html) === t && marker(u2[b + 1].html) > marker(u2[b].html)) b++;
+        const dd = q => { const kq = key(u2[q].html); if (!vistos.has(kq) && !fi.some(x => key(x.html) === kq)) { vistos.add(kq); return { art: arts2[q], lab: marker(u2[q].html) || "·", html: u2[q].html.replace(MARCAS, "").trim(), lead: true }; } return null; };
+        for (let q = a; q < j; q++) { const r = dd(q); if (r) { seq.push(r); ins++; } }
+        for (let q = j + 1; q <= b; q++) { const r = dd(q); if (r) { despues.push(r); ins++; } } }
+      seq.push({ art: arts2[j], lab: it.lab || marker(it.html) || "·", html: it.html, lead: false }); despues.forEach(r => seq.push(r));
     }
     if (!ok || !ins) { fuera++; return p; }
     const grupos = []; let g = null; for (const f of seq) { if (!g || g.art !== f.art) { g = { art: f.art, filas: [] }; grupos.push(g); } g.filas.push(f); }
     anad += ins; sec++; let puesto = false; const tabla = render(grupos);
     return p.replace(/<table class="esq">[\s\S]*?<\/table>|<ul>[\s\S]*?<\/ul>/g, () => { if (puesto) return ""; puesto = true; return tabla; });
   }
-  const need = new Set(keep.keys());
-  const prev = (j, t) => { for (let q = j - 1; q >= 0; q--) if (tipo(u[q].html) === t) return q; return -1; };
+  const K2 = su2[titulo(p)] ? new Set(su2[titulo(p)].map(i => key(i.html))) : null;
+  const need = new Set(keep.keys()); const poner = q => { need.add(q); };
+  const prev = (j, t) => { for (let q = j - 1; q >= 0 && j - q <= 25; q--) { if (ARTP[q] !== ARTP[j]) return -1; if (tipo(u[q].html) === t) return q; } return -1; };
   for (const j of [...keep.keys()]) {
     let q = j;
-    if (tipo(u[q].html) === "r") { q = prev(q, "l"); if (q >= 0) need.add(q); }
-    if (q >= 0 && tipo(u[q].html) === "l") { const pq = prev(q, "p"); if (pq >= 0) need.add(pq); }
+    if (tipo(u[q].html) === "r") { q = prev(q, "l"); if (q >= 0) poner(q); }
+    if (q >= 0 && tipo(u[q].html) === "l") { const pq = prev(q, "p"); if (pq >= 0) poner(pq); }
   }
   for (const j of [...keep.keys()]) { const t = tipo(u[j].html); if (t !== "l" && t !== "r") continue;
-    const L = prev(j, t === "r" ? "l" : "p"); if (L < 0) continue;
-    for (let q = L + 1; q < u.length; q++) { const tq = tipo(u[q].html); if (tq === "p" || (t === "r" && tq === "l")) break; if (tq === t) need.add(q); } }
+    const L = prev(j, t === "r" ? "l" : "p");
+    if (L < 0) { let a = j, b = j; while (a - 1 >= 0 && ARTP[a - 1] === ARTP[j] && tipo(u[a - 1].html) === t && marker(u[a - 1].html) < marker(u[a].html)) a--; while (b + 1 < u.length && ARTP[b + 1] === ARTP[j] && tipo(u[b + 1].html) === t && marker(u[b + 1].html) > marker(u[b].html)) b++; for (let q = a; q <= b; q++) poner(q); continue; }
+    let visto = "", saltos = 0;
+    for (let q = L + 1; q < Math.min(u.length, L + 40); q++) { if (ARTP[q] !== ARTP[j]) break; const tq = tipo(u[q].html); if (tq === "p" || (t === "r" && tq === "l")) break; if (tq === "x") { if (++saltos > 2) break; continue; } saltos = 0; if (tq === t) { const mk = marker(u[q].html); if (visto && mk <= visto && t === "l") break; visto = mk; poner(q); } } }
   // artículo de cada elemento (último «Art. N.» visto)
   let art = null; const arts = u.map(i => { const a = artDe(i.html); if (a) art = a; return art; });
   const ord = [...need].sort((a, b) => a - b); const grupos = []; let g = null;
