@@ -42,7 +42,7 @@ const out = F.split(/(?=<h3)/).map((p, n) => {
   for (const r of res) for (const [re, a] of ART_FIX) if (re.test(txt(r.html))) r.art = a;
   // 2) agrupar por artículo
   let art = artT; for (const r of res) { const a = r.art || artDe(r.html, r.lab); if (a) art = a; if (artT) { r.art = artT; art = artT; } else r.art = art; if (!r.lab || r.lab === "·") r.lab = marker(r.html) || "·"; }
-  const quita = f => /^(?:\d+\.|[a-z]\)|[ivxl]+\))$/.test(f.lab) ? f.html.replace(/^(\s*<b[^>]*>)?\s*(?:Art\.\s*\d+\w*\.\s*)?(?:\d+\.|[a-z]\)|[ivxl]+\))\s*/, "$1") : f.html;
+  const quita = f => /^(?:\d+\.|[a-z]\)|[ivxl]+\))$/.test(f.lab) ? f.html.replace(/^\s*<b[^>]*>Art\.\s*\d+\w*\.<\/b>\s*/, "").replace(/^(\s*<b[^>]*>)?\s*(?:Art\.\s*\d+\w*\.\s*)?(?:<\/b>)?\s*(?:\d+\.|[a-z]\)|[ivxl]+\))\s*/, "$1") : f.html;
   const num = a => a === null ? -1 : parseInt(a) + (/bis/.test(a) ? .5 : /ter/.test(a) ? .7 : 0);
   const ordenA = [...new Set(res.map(r => r.art))].sort((a, b) => num(a) - num(b)); const res0 = res.slice(); res.length = 0; for (const a of ordenA) for (const r of res0) if (r.art === a) res.push(r);
   /* dentro de cada artículo, en el orden de sus párrafos (las filas con etiqueta venían antes que la lista) */
@@ -54,8 +54,15 @@ const out = F.split(/(?=<h3)/).map((p, n) => {
     const nA = a => a === null ? -1 : parseInt(a) + (/bis/.test(a) ? .5 : /ter/.test(a) ? .7 : 0);
     res.sort((x, y) => nA(x.art) - nA(y.art) || x.pn - y.pn || x.k2 - y.k2 || x.i - y.i); }
   const grupos = []; let g = null; for (const r of res) { if (!g || g.art !== r.art) { g = { art: r.art, filas: [] }; grupos.push(g); } g.filas.push(r); }
-  const tabla = grupos.map(g => (g.art ? '<div class="artl">Art. ' + g.art + "</div>\n" : "") + '<table class="esq">\n' + g.filas.map(f => "<tr><td><strong>" + f.lab + "</strong></td><td" + (f.lead ? ' class="intro"' : "") + ">" + quita(f) + "</td></tr>").join("\n") + "\n</table>").join("\n");
+  /* filas con etiqueta propia («Embarazo forzado», «Art. 101 · Especialidad») -> tabla; las que solo llevan número o letra -> lista compacta */
+  const pelada = f => /^(?:·|\d+\.|[a-z]\)|[ivxl]+\))$/.test(f.lab);
+  const li = f => '<li' + (f.lead ? ' class="intro"' : "") + ">" + (f.lab && f.lab !== "·" ? '<b class="mk">' + f.lab + "</b> " : "") + quita(f) + "</li>";
+  const filas = fs2 => { let o = "", ul = [], tb = []; const volcar = () => { if (ul.length) { o += '<ul class="cl">\n' + ul.join("\n") + "\n</ul>\n"; ul = []; } if (tb.length) { o += '<table class="esq">\n' + tb.join("\n") + "\n</table>\n"; tb = []; } };
+    let modo = ""; for (const f of fs2) { const m = pelada(f) ? "ul" : "tb"; if (m !== modo) { volcar(); modo = m; } if (m === "ul") ul.push(li(f)); else tb.push("<tr><td><strong>" + f.lab + "</strong></td><td" + (f.lead ? ' class="intro"' : "") + ">" + quita(f) + "</td></tr>"); } volcar(); return o; };
+  const tabla = grupos.map(g => (g.art && !artT ? '<div class="artl">Art. ' + g.art + "</div>\n" : "") + filas(g.filas)).join("");
   let puesto = false; secs++;
-  return p.replace(/(?:<div class="artl">[^<]*<\/div>\s*)?<table class="esq">[\s\S]*?<\/table>|<ul>[\s\S]*?<\/ul>/g, () => { if (puesto) return ""; puesto = true; return tabla; });
+  return p.replace(/(?:<div class="artl">[^<]*<\/div>\s*)?(?:<table class="esq">[\s\S]*?<\/table>|<ul[^>]*>[\s\S]*?<\/ul>)/g, () => { if (puesto) return ""; puesto = true; return tabla; });
 }).join("");
-fs.writeFileSync(P, out); console.log("secciones", secs, "| trozos unidos a su párrafo", unidos);
+const CSS2 = "ul.cl{list-style:none;margin:4px 0;padding-left:6px}ul.cl li{margin:3px 0;line-height:1.45}ul.cl li.intro{font-weight:600}.mk{color:#14532d;font-weight:800;margin-right:2px}";
+const fin = /ul\.cl\{/.test(out) ? out : out.replace("</style></head>", () => CSS2 + "</style></head>");
+fs.writeFileSync(P, fin); console.log("secciones", secs, "| trozos unidos a su párrafo", unidos);
