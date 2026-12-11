@@ -22,6 +22,30 @@ function parse(file, artRe, finRe) {
   }
   return arts;
 }
+const DICC = new Set(); for (const fl of ["sis.txt", "eur.txt", "vis.txt", "cv.txt", "aec.txt", "transcrito.txt"]) for (const w of nk(fs.readFileSync(D + fl, "utf8")).match(/[a-z]{3,}/g) || []) DICC.add(w);
+const ok = t => t.length > 25 && limpia(t) >= 0.95 && !/[\^_~|<>\\]/.test(t) && /^(\d+(?: [a-z]+)?\.\s+)?[A-ZÁÉÍÓÚ«(a-z]/.test(t) && !/^(\d+(?: [a-z]+)?\.\s+)?[a-záéíóú]/.test(t) && !/[A-ZÁÉÍÓÚ]{5,}/.test(t);
+const limpia = t => { const w = nk(t).match(/[a-z]{3,}/g) || []; return w.length ? w.filter(x => DICC.has(x)).length / w.length : 0; };
+const SUF = "bis|ter|quater|quinquies|sexies|septies|octies|novies|decies|undecies|duodecies|terdecies|quaterdecies|quindecies|sexdecies|septdecies|octodecies|novodecies|vicies";
+function parseScan2(a, b) {
+  const L = fs.readFileSync(D + "escaneado-paginas.txt", "utf8").split(/\r?\n/).slice(a, b);
+  const occ = {}; let cur = null, u = null;
+  const BAS = /^(ES|DO L.*|L \d+\/\d+.*|.*\bL \d+\/\d+$|\d{1,2}\.\d{1,2}\.\d{4}|Diario Oficial.*|=====PAG.*|\d{1,3}|prefortia|academia|BASES DE DATOS EUROPEAS|TOMO.*|Todos los derechos.*)$/;
+  for (let l of L) {
+    l = l.trim(); if (!l || BAS.test(l)) continue;
+    const m = l.match(new RegExp("^ART[IÍ]C\\S{0,4}\\.?\\s?(?:O\\s)?(\\d+)\\s*(" + SUF + ")?\\b", "i"));
+    if (m && /^ART/i.test(l)) { const id = m[1] + (m[2] ? " " + m[2].toLowerCase() : ""); cur = []; (occ[id] = occ[id] || []).push(cur); u = null; cur.skip = 2; continue; }
+    if (!cur) continue;
+    if (/^(CAP[IÍ]TULO|T[IÍ]TULO) /i.test(l)) { cur = null; continue; }
+    const q = l.match(/^(\d+(?: (?:bis|ter|quater|quinquies|sexies|septies))?)\.?\s+([A-ZÁÉÍÓÚa-záéíóú«(].*)$/);
+    if (q && /^\d/.test(l) && (+q[1] === (u ? (+u.n || 0) + 1 : 1) || q[1].includes(" ") || !u)) cur.push(u = { n: q[1], t: l });
+    else if (u) u.t += /[a-záéíóú]-$/.test(u.t) ? l : " " + l;
+    else if (cur.skip > 0 && !/[.:;]$/.test(l)) cur.skip--;
+    else cur.push(u = { n: "", t: l });
+  }
+  const arts = {};
+  for (const id in occ) { let best = null, bs = -1; for (const o of occ[id]) { for (const x of o) x.t = x.t.replace(/([a-záéíóú])- ?(?=[a-záéíóú])/g, "$1").replace(/\u00AD\s*/g, "").replace(/\s+/g, " "); const sc = o.length ? o.reduce((p, x) => p + limpia(x.t) * x.t.length, 0) / o.reduce((p, x) => p + x.t.length, 0) : 0; if (sc > bs) { bs = sc; best = o; } } if (best) arts[id] = best.filter(x => ok(x.t)); }
+  return arts;
+}
 function parseScan(a, b) {
   const L = fs.readFileSync(D + "escaneado-paginas.txt", "utf8").split(/\r?\n/).slice(a, b);
   const arts = {}; let cur = null, u = null;
@@ -41,13 +65,15 @@ function parseScan(a, b) {
   for (const k in arts) for (const x of arts[k]) x.t = x.t.replace(/([a-záéíóú])- ?(?=[a-záéíóú])/g, "$1").replace(/\u00AD\s*/g, "").replace(/\s+/g, " ");
   return arts;
 }
+function fil(a) { for (const k in a) a[k] = a[k].filter(x => ok(x.t)); return a; }
 const FUENTE = {
-  2: parseScan(6600, 12750),
-  3: parseScan(12750, 15440),
+  2: Object.assign(parseScan2(6600, 12750), fil(parseScan(6600, 12750))),
+  3: Object.assign(parseScan2(12750, 15440), fil(parseScan(12750, 15440))),
   1: parse("sis.txt", /^Artículo (\d+(?: [a-z]+)?)$/, /^CAPÍTULO /),
   5: parse("eur.txt", /^Artículo (\d+(?: [a-z]+)?)(?:\s+\S.*)?$/, /^(CAPÍTULO|Anexo) /),
   6: parse("aec.txt", /^Artículo (\d+)\.\s/, /^Anexo/),
 };
+const TR = fs.readFileSync(D + "transcrito.txt", "utf8").split(/\r?\n/).filter(l => /^\[\d+\]/.test(l)).map(l => { const t = l.replace(/^\[\d+\]\s*/, ""); const m = t.match(/^(\d+(?: (?:bis|ter|quater))?)\.\s/); return { n: m ? m[1] : "", t }; });
 const secs = []; let n = 0, s = null;
 const head = [];
 for (const l of fs.readFileSync("prompts/herramientas/clave-v5/clave-t5.txt", "utf8").split(/\r?\n/)) {
@@ -61,7 +87,8 @@ const out = []; let cn = 0, okS = 0, noS = [], tot = 0, hit = 0;
 for (const x of secs) {
   if (x.n !== cn) { cn = x.n; out.push("== " + cn); }
   out.push(x.raw); x.caps.forEach(c => out.push(c));
-  const src = (FUENTE[x.n] || {})[x.a]; tot++;
+  let src = (FUENTE[x.n] || {})[x.a]; tot++;
+  if ((!src || !src.length) && (x.n === 2 || x.n === 3)) { const P0 = new Set(pal(x.lineas.join(" ").replace(/[{}]/g, ""))); const c = TR.filter(u => { const q = pal(u.t); return q.length && q.filter(w => P0.has(w)).length / q.length >= 0.6; }); if (c.length) { src = c; } }
   if (!src || !src.length) { x.lineas.forEach(l => out.push(l)); noS.push(x.n + "#" + x.a + " (sin texto fuente)"); continue; }
   const usadas = new Map(); let sinc = [];
   for (const l of x.lineas) {
