@@ -4,8 +4,10 @@ for(const [f,nm] of [['lo4.txt',1],['l12.txt',2]]){
  const L=fs.readFileSync(D+f,'utf8').replace(/[\x07\x00]/g,'').replace(/­/g,'').split(/\r?\n/).map(l=>l.trim()).filter(Boolean);
  let art=null,aps=[];const close=()=>{if(art&&aps.length){if(aps.length===1&&aps[0].n===0)P.push({nm,art,ap:0,txt:aps[0].t.trim()});else aps.forEach(a=>P.push({nm,art,ap:a.n,txt:(a.n?a.n+'. ':'')+a.t.trim()}));(out[nm]=out[nm]||[]).push(art)}aps=[]};
  for(const l of L){
-  let m=l.match(/^Art[ií]culo (\d+(?: (?:bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies))?)\.\s*(.*)$/i);
-  if(m){close();art=m[1].toLowerCase();continue}
+  let m=l.match(/^Art[ií]culo (\d+(?: (?:bis|ter|qu[aá]ter|quinquies|sexies|septies|octies|nonies|decies))?)\.\s*(.*)$/i);
+  let d=l.match(/^Disposici[oó]n (adicional|transitoria|derogatoria|final) ((?:[a-zñáéíóú]+)(?: bis)?)\.\s*(.*)$/i);
+  if(d){close();art='da '+d[1].toLowerCase()+' '+d[2].toLowerCase();continue}
+  if(m){close();art=m[1].toLowerCase().replace('á','a');continue}
   if(!art)continue;
   m=l.match(/^(\d{1,2})\. (.*)$/);
   if(m&&+m[1]===aps.filter(a=>a.n).length+1){aps.push({n:+m[1],t:m[2]});continue}
