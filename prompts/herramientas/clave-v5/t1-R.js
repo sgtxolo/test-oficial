@@ -146,9 +146,10 @@ if (modo === "pre") {
       const col = (c.match(/<b class="[nvpoy]">[^<]*/g) || []).join("").replace(/<[^>]+>/g, "").length, d = col / Math.max(1, L(c));
       it.push({ m, len: L(c), sc: (() => { const ids = [...new Set([...c.matchAll(/data-q="([^"]+)"/g)].flatMap(y => y[1].split(",")))], of = ids.filter(i => !/forma/.test(i)).length;
         /* prioridad del usuario: examen/EXOF/EX > banco oficial > Forma > ✱ > R sin marca */
-        if (E) return 100 + (rc ? 5 : 0) + Math.min(of, 5); if (of) return 80 + Math.min(of, 10); if (ids.length) return 60 + Math.min(ids.length, 10) / 2; if (/class="as"/.test(c)) return 40 + (rc ? 5 : 0); return rc ? 30 + 10 * d : 10; })()}); return m; });
-    /* reserva para la R manuscrita: las frases con R sin marca más subrayadas conservan un cupo (RESERVA_R, por defecto 20 % del presupuesto) por encima del banco */
-    { let cupo = +(process.env.RESERVA_R || 0.2) * B; for (const x of it.filter(y => y.sc >= 30 && y.sc < 40).sort((p, q) => q.sc - p.sc)) { if (cupo <= 0) break; x.sc = 95; cupo -= x.len; } }
+        if (E) return 100 + (rc ? 5 : 0) + Math.min(of, 5); if (of >= 2) return 80 + Math.min(of, 10); if (of) return 55 + 4 * d;   /* banco oficial con una sola pregunta va por debajo de la R */ if (ids.length) return 35 + 10 * d; if (rc) return 60 + 10 * d; if (/class="as"/.test(c)) return 40; return 10; })()}); return m; });
+    /* reserva para la R manuscrita: las frases con R sin marca más subrayadas conservan un cupo (RESERVA_R, por defecto 10 % del presupuesto) por encima del banco */
+    { let cupo = +(process.env.RESERVA_R || 0.15) * B; for (const x of it.filter(y => y.sc >= 60 && y.sc < 71).sort((p, q) => q.sc - p.sc)) { if (cupo <= 0) break; x.sc = 95; cupo -= x.len; } }
+    if (process.env.DBG) { const bk = {}; it.forEach(x => { const k = x.sc >= 100 ? "E" : x.sc >= 80 ? "of>=2/Rres" : x.sc >= 60 ? "R" : x.sc >= 55 ? "of1" : x.sc >= 40 ? "as" : x.sc >= 35 ? "forma" : "otro"; bk[k] = (bk[k] || 0) + x.len; }); console.log(bk); }
     let tot = it.reduce((a, x) => a + x.len, 0); const ord = [...it].sort((a, x) => a.sc - x.sc); const kill = new Set(); let i = 0;
     while (tot > B && i < ord.length) { kill.add(ord[i]); tot -= ord[i].len; i++; }
     const dead = new Set([...kill].map(x => x.m)); let q = 0;
