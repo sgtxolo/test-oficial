@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repaso 30 min · Tema 4</title>
+<style>
+:root{--azul:#1d5fd1;--verde:#12803c;--nar:#c25a00;--rojo:#c1121f;--mor:#7b2cbf;--ink:#111;--gris:#666}
+*{box-sizing:border-box}
+body{font:11.8px/1.3 "Segoe UI",system-ui,sans-serif;color:var(--ink);margin:0;background:#eef0f4}
+.barra{position:sticky;top:0;z-index:5;background:#14213d;color:#fff;padding:8px 14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.barra b{font-size:14px}.barra button{border:0;border-radius:6px;padding:6px 11px;font-weight:600;cursor:pointer;background:#fca311;color:#14213d}
+.barra .leyenda{font-size:12px;opacity:.95}
+.hoja{width:210mm;min-height:297mm;margin:12px auto;background:#fff;padding:7mm 8mm 6mm;box-shadow:0 2px 10px #0003;page-break-after:always}
+h1{font-size:16px;margin:0 0 5px;padding:4px 8px;background:#14213d;color:#fff;border-radius:4px;display:flex;justify-content:space-between}
+h1 small{font-weight:400;font-size:11px;opacity:.85}
+.col{column-count:2;column-gap:9mm}
+.blq{break-inside:avoid;margin:0 0 4px;border:1px solid #cfd4de;border-radius:5px;overflow:hidden}
+.blq h2{margin:0;font-size:11.6px;padding:2px 7px;background:#e8ecf5;color:#14213d;letter-spacing:.2px}
+.blq ul{margin:0;padding:2px 6px 3px 15px}
+.blq li{margin:0}
+.blq p{margin:0;padding:3px 7px}
+.sub{font-size:10.5px;color:var(--gris)}
+.p,.a,.c,.n,.m{text-transform:uppercase}
+.p{color:var(--azul);font-weight:700}      /* plazos */
+.a{color:var(--verde);font-weight:700}     /* autoridades / órganos */
+.c{color:var(--nar);font-weight:700}       /* cifras, mayorías, nº */
+.n{color:var(--rojo);font-weight:700}      /* NO / prohibido / trampa */
+.m{color:var(--mor);font-weight:700}       /* acción / verbo clave */
+.ex{display:inline-block;font-size:9px;font-weight:700;color:#fff;background:var(--rojo);border-radius:3px;padding:0 3px;margin-left:3px;vertical-align:1px}
+table{border-collapse:collapse;width:100%;font-size:11.6px}
+td,th{border:1px solid #cfd4de;padding:2px 5px;vertical-align:top}
+th{background:#f1f3f9;text-align:left;font-size:11.5px}
+.test{border:2px dashed #14213d;border-radius:6px;padding:3px 8px;margin-top:4px;font-size:11.6px}
+.test h2{margin:0 0 2px;font-size:11px}
+.test details{margin:1px 0}.test summary{cursor:pointer}.test details[open] summary{font-weight:600}
+.test .r{color:var(--verde);font-weight:700}
+/* modo tapar */
+body.tapar .p,body.tapar .a,body.tapar .c,body.tapar .n,body.tapar .m{background:#14213d;color:transparent;border-radius:3px;cursor:pointer;user-select:none}
+body.tapar .rev{background:transparent!important;user-select:auto}
+body.tapar .p.rev{color:var(--azul)}body.tapar .a.rev{color:var(--verde)}body.tapar .c.rev{color:var(--nar)}body.tapar .n.rev{color:var(--rojo)}body.tapar .m.rev{color:var(--mor)}
+@media screen{.hoja{width:auto;max-width:210mm;min-height:0}}@media screen and (max-width:620px){.col{column-count:1}.hoja{padding:6mm 4mm}}
+@media print{body{background:#fff}.barra{display:none}.hoja{margin:0;box-shadow:none;padding:8mm}.test details{display:block}}
+@page{size:A4;margin:0}.hoja:last-of-type{page-break-after:auto}@media print{.hoja{height:296mm;overflow:hidden}}
+</style>
+</head>
+<body>
+<div class="barra">
+<b>⏱ Repaso 30 min · Tema 4</b>
+<button onclick="document.body.classList.toggle('tapar')">🙈 Modo tapar (toca para ver)</button>
+<button onclick="window.print()">🖨 Imprimir</button>
+<span class="leyenda"><span class="p">azul = plazo</span> · <span class="a">verde = autoridad/órgano</span> · <span class="c">naranja = cifra/mayoría</span> · <span class="n">rojo = NO/trampa</span> · <span class="m">morado = acción</span></span>
+</div>
+
+<!-- ================= PÁGINA 1 ================= -->
+<section class="hoja">
+<h1><span>T4 · PÁG. 1/2 — Código de Fronteras Schengen y retorno</span><small>Reglamento (UE) 2016/399 · 2024/1349</small></h1>
+<div class="col">
+
+<div class="blq"><h2>CFS · ENTRADA Y CONTROLES (arts. 2-24)</h2><ul>
+<li>Estancia corta: máx. <span class="p">90 días</span> dentro de cualquier período de <span class="p">180 días</span> (art. 6)</li>
+<li>Condiciones de entrada (6.1): documento de viaje válido · visado o autorización · justificar objeto y medios · <span class="n">no</span> inscrito como no admisible en el <span class="a">SIS</span> · <span class="n">no</span> amenaza para orden público, seguridad interior, salud pública o relaciones internacionales · datos biométricos</li>
+<li>Fronteras interiores: se cruzan en <span class="c">cualquier lugar</span> sin inspección fronteriza (22) <span class="ex">EX</span> · la ausencia de controles <span class="n">no afecta</span> a las competencias policiales, a las inspecciones de seguridad ni a la obligación legal de llevar documentos (23) <span class="ex">EX</span></li>
+<li>Filas separadas: <span class="m">obligatorias</span> en fronteras aéreas · <span class="m">potestativas</span> en terrestres y marítimas</li>
+<li>Programa nacional de facilitación: concesión máx. <span class="p">1 año</span> · prolongación <span class="p">5 años</span>, evaluable cada año</li>
+<li>Evaluación de los Estados miembros: al menos cada <span class="p">5 años</span> · informe sobre el estado de Schengen: <span class="p">1 vez al año</span> (<span class="a">Comisión</span> → PE y Consejo)</li>
+</ul></div>
+
+<div class="blq"><h2>RESTABLECIMIENTO DE CONTROLES INTERIORES (25-28)</h2><table>
+<tr><th>Caso</th><th>Plazo</th></tr>
+<tr><td>Amenaza <span class="n">imprevisible</span> (actuación inmediata)</td><td>Máx. <span class="p">1 mes</span> · prórrogas hasta un máx. de <span class="p">3 meses</span></td></tr>
+<tr><td>Amenaza <span class="m">previsible</span></td><td><span class="p">6 meses</span>, prorrogable por períodos de <span class="p">6 meses</span> hasta máx. <span class="p">2 años</span> · notificación con <span class="p">4 semanas</span> de antelación</td></tr>
+<tr><td>Prórroga adicional (situación excepcional)</td><td><span class="p">6 meses</span> más (+ otros <span class="p">6 meses</span> definitivos) · dictamen de la <span class="a">Comisión</span> a los <span class="p">3 meses</span> de la notificación</td></tr>
+<tr><td>Emergencia de salud pública a gran escala (28)</td><td>Decisión de ejecución del <span class="a">Consejo</span>, hasta <span class="p">6 meses</span>, renovable por <span class="p">6 meses</span> <span class="ex">EXOF</span></td></tr>
+<tr><td>Informe tras suprimir los controles</td><td><span class="p">4 semanas</span> · si se prorrogan: informe a los <span class="p">12 meses</span> y otro a los <span class="p">12 meses</span> más</td></tr>
+</table>
+<p class="sub">Notifican a PE, Consejo, Comisión y demás Estados (25 bis.2). <span class="a">Comisión</span> emite dictamen a los <span class="p">12 meses</span> sobre necesidad y proporcionalidad.</p></div>
+
+<div class="blq"><h2>CIRCUNSTANCIAS EXCEPCIONALES (art. 29)</h2><ul>
+<li>Si peligra el funcionamiento global del espacio sin controles: el <span class="a">Consejo</span> puede <span class="m">recomendar</span> restablecer controles</li>
+<li>Si el Estado <span class="n">no aplica</span> la recomendación: informa por escrito de sus motivos y la <span class="a">Comisión</span> informa a PE y Consejo</li>
+<li>Urgencia (conocida menos de <span class="p">10 días</span> antes del fin del período): la <span class="a">Comisión</span> adopta recomendaciones por acto de ejecución de aplicación inmediata · en <span class="p">14 días</span> presenta al Consejo la propuesta de recomendación <span class="ex">EX ✱</span></li>
+</ul></div>
+
+<div class="blq"><h2>ACTOS DELEGADOS (CFS art. 37)</h2><ul>
+<li>Objeciones del <span class="a">PE</span> o del <span class="a">Consejo</span>: <span class="p">2 meses</span> desde la notificación <span class="ex">EX</span></li>
+<li>La delegación puede revocarse en cualquier momento por el PE o el Consejo <span class="ex">EX</span></li>
+</ul></div>
+
+<div class="blq"><h2>RETORNO FRONTERIZO (Reglamento 2024/1349)</h2><ul>
+<li>Residencia en la frontera o zonas de tránsito: máx. <span class="p">12 semanas</span> · cuentan desde que desaparece el derecho de permanencia</li>
+<li>Internamiento: lo más corto posible, mientras haya perspectiva razonable de expulsión · <span class="n">no excede de 12 semanas</span></li>
+</ul></div>
+
+<div class="blq"><h2>EUROSUR Y RIESGOS (Reg. 2019/1896 arts. 9-35)</h2><ul>
+<li>Punto de contacto nacional · hasta <span class="c">2</span> funcionarios de enlace del Estado en la Agencia (13.2) <span class="ex">EXOF</span></li>
+<li>Funcionarios de enlace de la Agencia: nombrados por el <span class="a">Director Ejecutivo</span> con aprobación del Consejo de Administración · hasta <span class="c">4</span> Estados próximos</li>
+<li>Análisis de riesgos: <span class="p">anual</span> · estratégico cada <span class="p">2 años</span> · vulnerabilidad: <span class="p">1 vez al año</span>; cada Estado al menos cada <span class="p">3 años</span></li>
+<li>Niveles de impacto: <span class="c">bajo · medio · alto · crítico</span> (crítico → medidas de la Agencia, 35.1.d) <span class="ex">EX</span></li>
+<li>Ciclo de política estratégica plurianual: <span class="p">5 años</span> · evaluación a los <span class="p">4 años</span></li>
+</ul></div>
+
+</div>
+</section>
+
+<!-- ================= PÁGINA 2 ================= -->
+<section class="hoja">
+<h1><span>T4 · PÁG. 2/2 — Agencia (Frontex) y cooperación Prüm</span><small>Reg. 2019/1896 · Tratado de Prüm · Decisión 2008/615/JAI</small></h1>
+<div class="col">
+
+<div class="blq"><h2>INTERVENCIÓN FRONTERIZA RÁPIDA (arts. 39-42)</h2><table>
+<tr><th>Qué</th><th>Plazo / órgano</th></tr>
+<tr><td>Decisión</td><td><span class="a">Director Ejecutivo</span>: <span class="p">2 días hábiles</span></td></tr>
+<tr><td>Plan operativo</td><td>Director Ejecutivo + Estado: <span class="p">3 días hábiles</span> <span class="ex">EX ✱</span></td></tr>
+<tr><td>Despliegue</td><td>Primeros equipos: <span class="p">5 días hábiles</span> · adicionales: <span class="p">12 días hábiles</span></td></tr>
+<tr><td>Retorno rápido: plan operativo</td><td><span class="p">5 días hábiles</span></td></tr>
+<tr><td>Supervisores de retorno forzoso</td><td>Solicitud mín. <span class="p">21 días hábiles</span> antes del despliegue · perfil y número: <span class="a">Consejo de Administración</span></td></tr>
+<tr><td>Evaluación de actividades</td><td>Informe al Consejo de Administración en <span class="p">60 días</span></td></tr>
+</table>
+<p class="sub">Cada operación: uno o más <span class="a">agentes de coordinación</span> asesorados por un <span class="a">observador de derechos fundamentales</span>.</p></div>
+
+<div class="blq"><h2>CUERPO PERMANENTE Y EQUIPOS (54-85)</h2><ul>
+<li>Cuerpo permanente: <span class="c">4 categorías</span> de personal · capacidad fijada por el <span class="a">Consejo de Administración</span> a propuesta del <span class="a">Director Ejecutivo</span> <span class="ex">EX</span></li>
+<li>Personal estatutario: contrato <span class="p">5 años</span>, <span class="c">una</span> renovación por igual período y luego <span class="c">indefinido</span></li>
+<li>Uniforme del cuerpo permanente (estatutarios) · en comisión o corta duración: <span class="m">uniforme propio</span> · identificación visible y <span class="m">brazalete azul</span> con insignias de la Unión y de la Agencia</li>
+<li>Armamento del personal en comisión: <span class="a">legislación del Estado de origen</span> · uso de la fuerza: legislación del <span class="a">Estado de acogida</span> y en presencia de sus guardias de fronteras</li>
+<li>Responsabilidad civil: del <span class="a">Estado de acogida</span>, salvo <span class="n">negligencia grave o dolo</span> (origen o Agencia)</li>
+<li>Antenas: el <span class="a">Director Ejecutivo</span> nombra un jefe de antena · informe <span class="p">trimestral</span> al Consejo de Administración</li>
+<li>Datos personales: la Agencia conserva máx. <span class="p">90 días</span> · los de retorno se eliminan a los <span class="p">30 días</span> · examen a los <span class="p">3 meses</span> y cada <span class="p">6 meses</span></li>
+</ul></div>
+
+<div class="blq"><h2>ÓRGANOS DE LA AGENCIA (93-111)</h2><ul>
+<li>Organismo de la Unión con personalidad jurídica · representa el <span class="a">Director Ejecutivo</span> · sede en <span class="c">Varsovia</span></li>
+<li><span class="a">Consejo de Administración</span>: <span class="c">1</span> representante por Estado + <span class="c">2</span> de la Comisión · mandato <span class="p">4 años</span> renovable · Presidente y Vicepresidente por <span class="c">2/3</span>, <span class="p">4 años</span>, renovable <span class="n">una sola vez</span></li>
+<li>Director Ejecutivo y <span class="c">3</span> adjuntos: elegidos por el Consejo de Administración por <span class="c">2/3</span>, de una lista de <span class="c">3</span> candidatos de la <span class="a">Comisión</span> · <span class="p">5 años</span>, renovable <span class="n">una sola vez</span> otros 5</li>
+<li><span class="a">Agente de Derechos Fundamentales</span>: lo designa el Consejo de Administración de una lista de <span class="c">3</span>, previa consulta al <span class="a">Foro Consultivo</span></li>
+<li>Gastos: administrativos, de infraestructura, operativos y de personal · uso de armas y fuerza: <span class="m">necesidad, proporcionalidad y precaución</span></li>
+</ul></div>
+
+<div class="blq"><h2>TRATADO DE PRÜM (2005)</h2><ul>
+<li>Puntos de contacto nacionales: consulta de perfiles de <span class="a">ADN</span> y <span class="a">datos dactiloscópicos</span> mediante índices de referencia</li>
+<li>Escoltas en vuelos: policías o empleados públicos formados · el punto nacional notifica la escolta con <span class="p">3 días</span> de antelación como mínimo</li>
+<li>Urgente necesidad (art. 25): los agentes pueden <span class="m">cruzar la frontera sin autorización previa</span> para evitar un peligro inminente para la vida o integridad física</li>
+<li><span class="a">Comité de Ministros</span>: decide por <span class="c">unanimidad</span> · seguimiento: grupo de trabajo conjunto</li>
+<li>Entrada en vigor: <span class="p">90 días</span> tras el depósito del <span class="c">2.º</span> instrumento · denuncia: efecto a los <span class="p">6 meses</span></li>
+</ul></div>
+
+<div class="blq"><h2>DECISIÓN PRÜM 2008/615/JAI</h2><ul>
+<li>Datos en grandes acontecimientos: suprimir en máx. <span class="p">1 año</span></li>
+<li>Registro de consultas: a protección de datos en <span class="p">4 semanas</span> · se conserva <span class="p">2 años</span> · muestreo: <span class="p">18 meses</span></li>
+<li>Medidas de ejecución: el <span class="a">Consejo</span> por <span class="c">mayoría cualificada</span>, previa consulta al <span class="a">PE</span></li>
+</ul></div>
+
+</div>
+
+<div class="test"><h2>🧠 Autotest · 6 preguntas (toca para ver la respuesta)</h2>
+<details><summary>Estancia corta en Schengen: duración máxima y período de referencia.</summary><span class="r">90 días dentro de cualquier período de 180 días.</span></details>
+<details><summary>Controles interiores: plazo de la amenaza imprevisible y de la previsible.</summary><span class="r">Imprevisible: 1 mes (hasta 3 en total) · Previsible: 6 meses, prórrogas de 6 hasta 2 años; notificar con 4 semanas.</span></details>
+<details><summary>Intervención fronteriza rápida: días para decidir, para el plan y para desplegar.</summary><span class="r">2 días hábiles · 3 días hábiles · 5 (primeros equipos) y 12 días hábiles (adicionales).</span></details>
+<details><summary>Director Ejecutivo de la Agencia: elección y mandato.</summary><span class="r">Consejo de Administración, 2/3, lista de 3 candidatos de la Comisión · 5 años, renovable una vez.</span></details>
+<details><summary>Datos de retorno en la Agencia: conservación máxima general y plazo de eliminación.</summary><span class="r">90 días · eliminación a los 30 días de finalizadas las tareas de retorno.</span></details>
+<details><summary>Prüm: plazo de notificación de la escolta en vuelo y efecto de la denuncia.</summary><span class="r">3 días como mínimo · surte efecto a los 6 meses.</span></details>
+</div>
+</section>
+
+<script>
+document.addEventListener('click',e=>{const t=e.target.closest('.p,.a,.c,.n,.m');if(t&&document.body.classList.contains('tapar'))t.classList.toggle('rev')});
+</script>
+<script>function _h(){try{parent.postMessage({r30Alto:document.documentElement.scrollHeight},'*')}catch(e){}}addEventListener('load',_h);addEventListener('load',()=>{if(location.hash==='#imprimir')setTimeout(()=>print(),400)});addEventListener('resize',_h);if(window.ResizeObserver)new ResizeObserver(_h).observe(document.body)</script>
+</body>
+</html>

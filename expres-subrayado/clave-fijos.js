@@ -60,4 +60,6 @@ window.EXSUBCLAVE_SOLO = {};
 window.EXSUBR30 = {
   1: "repaso30-t1.html",
   2: "repaso30-t2.html",
+  3: "repaso30-t3.html",
+  4: "repaso30-t4.html",
 };
