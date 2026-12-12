@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repaso 30 min · Tema 2</title>
+<style>
+:root{--azul:#1d5fd1;--verde:#12803c;--nar:#c25a00;--rojo:#c1121f;--mor:#7b2cbf;--ink:#111;--gris:#666}
+*{box-sizing:border-box}
+body{font:11.8px/1.3 "Segoe UI",system-ui,sans-serif;color:var(--ink);margin:0;background:#eef0f4}
+.barra{position:sticky;top:0;z-index:5;background:#14213d;color:#fff;padding:8px 14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.barra b{font-size:14px}.barra button{border:0;border-radius:6px;padding:6px 11px;font-weight:600;cursor:pointer;background:#fca311;color:#14213d}
+.barra .leyenda{font-size:12px;opacity:.95}
+.hoja{width:210mm;min-height:297mm;margin:12px auto;background:#fff;padding:7mm 8mm 6mm;box-shadow:0 2px 10px #0003;page-break-after:always}
+h1{font-size:16px;margin:0 0 5px;padding:4px 8px;background:#14213d;color:#fff;border-radius:4px;display:flex;justify-content:space-between}
+h1 small{font-weight:400;font-size:11px;opacity:.85}
+.col{column-count:2;column-gap:9mm}
+.blq{break-inside:avoid;margin:0 0 4px;border:1px solid #cfd4de;border-radius:5px;overflow:hidden}
+.blq h2{margin:0;font-size:11.6px;padding:2px 7px;background:#e8ecf5;color:#14213d;letter-spacing:.2px}
+.blq ul{margin:0;padding:2px 6px 3px 15px}
+.blq li{margin:0}
+.blq p{margin:0;padding:3px 7px}
+.sub{font-size:10.5px;color:var(--gris)}
+.p,.a,.c,.n,.m{text-transform:uppercase}
+.p{color:var(--azul);font-weight:700}      /* plazos */
+.a{color:var(--verde);font-weight:700}     /* autoridades / órganos */
+.c{color:var(--nar);font-weight:700}       /* cifras, mayorías, nº */
+.n{color:var(--rojo);font-weight:700}      /* NO / prohibido / trampa */
+.m{color:var(--mor);font-weight:700}       /* acción / verbo clave */
+.ex{display:inline-block;font-size:9px;font-weight:700;color:#fff;background:var(--rojo);border-radius:3px;padding:0 3px;margin-left:3px;vertical-align:1px}
+table{border-collapse:collapse;width:100%;font-size:11.6px}
+td,th{border:1px solid #cfd4de;padding:2px 5px;vertical-align:top}
+th{background:#f1f3f9;text-align:left;font-size:11.5px}
+.test{border:2px dashed #14213d;border-radius:6px;padding:3px 8px;margin-top:4px;font-size:11.6px}
+.test h2{margin:0 0 2px;font-size:11px}
+.test details{margin:1px 0}.test summary{cursor:pointer}.test details[open] summary{font-weight:600}
+.test .r{color:var(--verde);font-weight:700}
+/* modo tapar */
+body.tapar .p,body.tapar .a,body.tapar .c,body.tapar .n,body.tapar .m{background:#14213d;color:transparent;border-radius:3px;cursor:pointer;user-select:none}
+body.tapar .rev{background:transparent!important;user-select:auto}
+body.tapar .p.rev{color:var(--azul)}body.tapar .a.rev{color:var(--verde)}body.tapar .c.rev{color:var(--nar)}body.tapar .n.rev{color:var(--rojo)}body.tapar .m.rev{color:var(--mor)}
+@media screen{.hoja{width:auto;max-width:210mm;min-height:0}}@media screen and (max-width:620px){.col{column-count:1}.hoja{padding:6mm 4mm}}
+@media print{body{background:#fff}.barra{display:none}.hoja{margin:0;box-shadow:none;padding:8mm}.test details{display:block}}
+@page{size:A4;margin:0}.hoja:last-of-type{page-break-after:auto}@media print{.hoja{height:296mm;overflow:hidden}}
+</style>
+</head>
+<body>
+<div class="barra">
+<b>⏱ Repaso 30 min · Tema 2</b>
+<button onclick="document.body.classList.toggle('tapar')">🙈 Modo tapar (toca para ver)</button>
+<button onclick="window.print()">🖨 Imprimir</button>
+<span class="leyenda"><span class="p">azul = plazo</span> · <span class="a">verde = autoridad/órgano</span> · <span class="c">naranja = cifra/mayoría</span> · <span class="n">rojo = NO/trampa</span> · <span class="m">morado = acción</span></span>
+</div>
+
+<!-- ================= PÁGINA 1 ================= -->
+<section class="hoja">
+<h1><span>T2 · PÁG. 1/2 — Dinero y sanciones</span><small>Ley 19/2003 + Ley 10/2010 (blanqueo)</small></h1>
+<div class="col">
+
+<div class="blq"><h2>SANCIONES · comparación de las dos leyes</h2>
+<table>
+<tr><th></th><th>Ley 19/2003</th><th>Ley 10/2010</th></tr>
+<tr><th>Muy grave</th><td>Multa hasta el <span class="c">tanto</span> de la operación, mín. <span class="c">30.000 €</span> + amonestación pública o privada</td><td>Multa mín. <span class="c">150.000 €</span>; máx. la MAYOR de: <span class="c">10 %</span> volumen de negocios · <span class="c">duplo</span> operación · <span class="c">quíntuplo</span> beneficios · <span class="c">10 M €</span>. + amonestación pública · suspensión/revocación</td></tr>
+<tr><th>Grave</th><td>Hasta la <span class="c">mitad</span>, mín. <span class="c">6.000 €</span> + amonestación pública o privada</td><td>Mín. <span class="c">60.000 €</span>; máx. la MAYOR de: <span class="c">10 %</span> · tanto + <span class="c">50 %</span> · <span class="c">triple</span> beneficios · <span class="c">5 M €</span></td></tr>
+<tr><th>Leve</th><td>Hasta un <span class="c">cuarto</span>, mín. <span class="c">3.000 €</span> + amonestación <span class="n">privada</span></td><td>Multa hasta <span class="c">60.000 €</span> + amonestación <span class="n">privada</span></td></tr>
+<tr><th>Cargos</th><td>—</td><td>Muy grave: <span class="c">60.000–10 M €</span> · inhabilitación máx. <span class="p">10 años</span> · Grave: <span class="c">3.000–5 M €</span> · máx. <span class="p">5 años</span></td></tr>
+</table></div>
+
+<div class="blq"><h2>PRESCRIPCIÓN (no confundir infracciones con sanciones)</h2>
+<table>
+<tr><th></th><th>Muy grave</th><th>Grave</th><th>Leve</th></tr>
+<tr><th>Ley 19/2003 · INFRACCIONES</th><td><span class="p">5 años</span></td><td><span class="p">3 años</span></td><td><span class="p">1 año</span></td></tr>
+<tr><th>Ley 19/2003 · SANCIONES</th><td><span class="p">5 años</span></td><td><span class="p">4 años</span></td><td><span class="p">3 años</span></td></tr>
+<tr><th>Ley 10/2010 · INFRACCIONES</th><td><span class="p">5 años</span></td><td><span class="p">5 años</span></td><td><span class="p">2 años</span></td></tr>
+<tr><th>Ley 10/2010 · SANCIONES</th><td><span class="p">3 años</span></td><td><span class="p">2 años</span></td><td><span class="p">1 año</span></td></tr>
+</table>
+<p class="sub">Se cuenta desde la comisión (continuada: desde que cesa). Graduación: sanciones firmes de los <span class="p">últimos 5 años</span> (ambas leyes).</p></div>
+
+<div class="blq"><h2>QUIÉN SANCIONA Y EN CUÁNTO TIEMPO</h2>
+<table>
+<tr><th></th><th>Ley 19/2003 (art. 12)</th><th>Ley 10/2010 (art. 61)</th></tr>
+<tr><th>Instruye</th><td><span class="a">Secretaría de la Comisión de Prevención del Blanqueo</span> (IED: órgano de la DG Comercio Internacional e Inversiones)</td><td><span class="a">Secretaría de la Comisión</span> · incoa/sobresee el <span class="a">Comité Permanente</span> a propuesta de la Secretaría</td></tr>
+<tr><th>Muy grave</th><td><span class="a">Consejo de Ministros</span> a propuesta del Mº de Economía (IED: Industria, Comercio y Turismo)</td><td><span class="a">Consejo de Ministros</span> a propuesta del Ministro de Economía</td></tr>
+<tr><th>Grave</th><td><span class="a">Ministro de Economía</span> a propuesta de la Sec. de Estado de Economía</td><td><span class="a">Ministro de Economía</span> a propuesta de la Comisión</td></tr>
+<tr><th>Leve</th><td><span class="a">DG del Tesoro y Política Financiera</span> a propuesta del instructor</td><td><span class="a">DG del Tesoro y Política Financiera</span> a propuesta del instructor</td></tr>
+<tr><th>Resolver</th><td><span class="p">1 año</span> desde la incoación</td><td><span class="p">1 año</span> desde el inicio · ampliable <span class="p">6 meses</span> (Secretario de la Comisión)</td></tr>
+</table>
+<p class="sub">Amonestación pública (Ley 10/2010): publicada en BOE y web <span class="p">5 años</span>.</p></div>
+
+<div class="blq"><h2>LEY 19/2003 · Movimientos de capitales</h2><ul>
+<li>Art. 3: residentes o no que hagan operaciones con el exterior facilitan datos al <span class="a">Mº de Economía y Banco de España</span> (también los intermediarios financieros).<span class="ex">EXOF×5</span></li>
+<li>Art. 4: <span class="a">Gobierno</span> (<span class="a">Consejo de Ministros</span>, a propuesta del <span class="a">Ministro de Economía</span>) puede <span class="m">prohibir o limitar</span> movimientos de capitales (cláusula de salvaguardia).</li>
+<li>Art. 7 bis: inversión extranjera directa = al menos el <span class="c">10 %</span> del capital social · titularidad real > <span class="c">25 %</span>.</li>
+<li>Art. 8: infracción grave si no se declara o se falsea una operación de más de <span class="c">6.000.000 €</span>, o se incumple un requerimiento <span class="m">expreso y por escrito</span>.</li>
+<li>Fuera de plazo y sin requerimiento: ≤ <span class="p">6 meses</span> hasta <span class="c">300 €</span> (mín. 150) · > <span class="p">6 meses</span> hasta <span class="c">600 €</span> (mín. 300).</li>
+<li>DA 1.ª: delitos con pena de prisión superior a <span class="c">3 años</span> · medios de pago > <span class="c">6.000 €</span> por persona y viaje · > <span class="c">80.500 €</span> por territorio nacional. <span class="n">¡Trampa! Ley 10/2010 usa 10.000 y 100.000 €</span></li>
+</ul></div>
+
+<div class="blq"><h2>LEY 10/2010 · Cifras y plazos</h2>
+<table>
+<tr><th>Art.</th><th>Qué</th><th>Cifra / plazo</th></tr>
+<tr><td>2</td><td>Inmobiliarios (alquiler)</td><td>≥ <span class="c">120.000 €/año</span> o <span class="c">10.000 €/mes</span></td></tr>
+<tr><td>4 bis</td><td>Conservar titularidad real</td><td><span class="p">10 años</span> desde el cese</td></tr>
+<tr><td>7</td><td>Casinos: resto de diligencia debida</td><td>≥ <span class="c">2.000 €</span> · identificar a TODOS al entrar</td></tr>
+<tr><td>25</td><td>Conservar documentación</td><td><span class="p">10 años</span> · a los <span class="p">5 años</span> solo accede el <span class="a">control interno</span></td></tr>
+<tr><td>28</td><td>Examen externo</td><td><span class="p">anual</span> · informe en <span class="p">3 meses</span> · experto sin servicios en <span class="p">3 años</span> antes/después · 2 años sucesivos: informe de seguimiento</td></tr>
+<tr><td>34</td><td>Declarar medios de pago</td><td>≥ <span class="c">10.000 €</span> entrada/salida · ≥ <span class="c">100.000 €</span> por territorio nacional · sin portador: <span class="p">30 días</span> antes</td></tr>
+<tr><td>35</td><td>Intervención de medios de pago</td><td>Desvío > <span class="c">10 %</span> o <span class="c">3.000 €</span> · <span class="p">30 días</span> ampliable a <span class="p">90</span> · reclamar en <span class="p">15 días hábiles</span></td></tr>
+<tr><td>38</td><td>Comercio de bienes</td><td>Cobros/pagos de no residentes > <span class="c">10.000 €</span></td></tr>
+<tr><td>43</td><td>Acceso al Fichero Titularidades Financieras</td><td>Registro de accesos <span class="p">5 años</span></td></tr>
+<tr><td>DA 3.ª</td><td>Registro de Titularidades Reales</td><td>Mº de <span class="a">Justicia</span> (DG Seguridad Jurídica y Fe Pública) · <span class="p">10 años</span> tras extinción</td></tr>
+</table></div>
+
+</div>
+</section>
+
+<!-- ================= PÁGINA 2 ================= -->
+<section class="hoja">
+<h1><span>T2 · PÁG. 2/2 — Terrorismo y delincuencia organizada</span><small>Ley 10/2010 (órganos) · Convenio 196 · Palermo y Protocolos</small></h1>
+<div class="col">
+
+<div class="blq"><h2>LEY 10/2010 · Órganos y deberes</h2><ul>
+<li>Art. 17 <b>examen especial</b>: por escrito y <span class="n">con independencia de la cuantía</span>. Art. 18: se comunica <span class="m">por iniciativa propia</span> al <span class="a">Servicio Ejecutivo (SEPBLAC)</span>, incluso la mera tentativa.</li>
+<li>Art. 24: <span class="n">prohibido revelar</span> al cliente o a terceros la comunicación o el examen. Art. 22: los <span class="a">abogados</span> no están sujetos a arts. 7.3, 18 y 21 al defender o fijar la posición jurídica del cliente.</li>
+<li>Art. 26 ter: <span class="a">representante</span> ante el Servicio Ejecutivo, <span class="n">residente en España</span>, con cargo de administración. Art. 27: órganos centralizados de prevención por <span class="m">orden del Ministro de Economía</span>.</li>
+<li>Art. 43: Fichero de Titularidades Financieras: responsable la <span class="a">Secretaría de Estado de Economía</span>; el Servicio Ejecutivo es el <span class="a">encargado del tratamiento</span>.</li>
+<li>Art. 44: <span class="a">Comisión de Prevención del Blanqueo e Infracciones Monetarias</span> (depende de la Sec. de Estado de Economía) · preside el <span class="a">Secretario de Estado de Economía</span> · <span class="a">Comité Permanente</span> preside el <span class="a">DG del Tesoro</span> · asistencia <span class="n">personal y no delegable</span> · nombra al Director del Servicio Ejecutivo previa consulta al <span class="a">Banco de España</span>.</li>
+<li>Art. 45: apoyo = <span class="a">Secretaría</span> (instruye sancionadores) + <span class="a">Servicio Ejecutivo</span> (recibe comunicaciones, analiza, supervisa). Art. 46: informes de inteligencia financiera <span class="n">sin valor probatorio</span>.</li>
+</ul></div>
+
+<div class="blq"><h2>CONVENIO CdE PREVENCIÓN TERRORISMO (n.º 196 · Varsovia 16-5-2005)</h2><ul>
+<li>Delitos: <span class="m">provocación pública</span> (5) · <span class="m">reclutamiento</span> (6: incitar, sin necesidad de difusión) · <span class="m">adiestramiento</span> (7: dar instrucciones). Art. 8: <span class="n">no es necesario</span> que el delito terrorista se cometa.</li>
+<li>Art. 9 accesorios: <span class="m">cómplice · organizar u ordenar · contribuir</span> a un grupo.</li>
+<li>Art. 10: personas jurídicas = responsabilidad <span class="c">penal, civil o administrativa</span>. Art. 11: penas <span class="c">efectivas, proporcionadas y disuasorias</span>.</li>
+<li>Art. 14 competencia obligatoria: <span class="m">territorio · buque/aeronave con su pabellón · nacionales</span>.</li>
+<li>Art. 20 reserva (excepción política): <span class="p">3 años</span> renovables · SG informa <span class="p">12 meses</span> antes · la Parte notifica <span class="p">3 meses</span> antes · si no, prórroga <span class="p">6 meses</span> y luego sin efecto.</li>
+<li>Vigor (23): 1.er día del mes tras <span class="p">3 meses</span> con <span class="c">6</span> firmas (≥ <span class="c">4</span> miembros del CdE). Adhesión (24): <span class="a">Comité de Ministros</span> por <span class="c">unanimidad</span>. Enmiendas (27): Parte, Comité o Consulta; vigor el <span class="p">30.º día</span> tras aceptarlas TODAS. Denuncia (31): <span class="p">3 meses</span>.</li>
+</ul></div>
+
+<div class="blq"><h2>PALERMO (ONU · 15-11-2000)</h2><ul>
+<li>Grupo delictivo organizado: estructurado de <span class="c">3 o más</span> personas, cierto tiempo, concertadas, delito grave, beneficio. <b>Delito grave</b>: privación de libertad máx. ≥ <span class="p">4 años</span>.</li>
+<li>Transnacional si: <span class="c">más de un Estado</span> · preparación en otro · grupo con actividad en varios · efectos sustanciales en otro.</li>
+<li>Art. 18: <span class="n">no se invoca el secreto bancario</span> · <span class="a">autoridad central</span> · salvoconducto cesa a los <span class="p">15 días</span> · no se deniega por asuntos fiscales.</li>
+<li>Art. 32: <span class="a">SG de la ONU</span> convoca la Conferencia de las Partes a más tardar <span class="p">1 año</span> tras el vigor. Art. 35: negociación → arbitraje → <span class="p">6 meses</span> → <span class="a">Corte Internacional de Justicia</span>.</li>
+<li>Firma (36): Palermo <span class="p">12-15 dic 2000</span>, luego Nueva York hasta <span class="p">12-12-2002</span>. Vigor (38): <span class="p">90.º día</span> tras el <span class="c">40.º</span> instrumento (después, el <span class="p">30.º día</span>).</li>
+<li>Enmiendas (39): tras <span class="p">5 años</span> · consenso o <span class="c">2/3</span> de presentes y votantes · vigor <span class="p">90 días</span> tras depósito. Denuncia (40): <span class="p">1 año</span>. Depositario (41): <span class="a">SG ONU</span> · <span class="c">6</span> idiomas.</li>
+</ul></div>
+
+<div class="blq"><h2>PROTOCOLOS DE PALERMO</h2><ul>
+<li><b>Trata</b> (España 25-12-2003): captación, transporte… con <span class="m">fines de explotación</span> · niño = menor de <span class="c">18 años</span> · consentimiento irrelevante · con niños no hace falta medio · art. 5: tentativa, cómplice, organizar · art. 14: <span class="n">non-refoulement</span> · controversias: <span class="p">6 meses</span> → CIJ.</li>
+<li><b>Migrantes</b>: facilitar la entrada ilegal con <span class="m">beneficio financiero u otro material</span>. Art. 8 buque: notificar al <span class="a">Estado del pabellón</span>, que confirma matrícula y <span class="m">autoriza</span> visitar, registrar y adoptar medidas · buque <span class="n">sin nacionalidad</span>: se puede visitar y registrar · autoridad designada, comunicada al SG en el <span class="p">mes siguiente</span> · en el mar solo <span class="a">buques de guerra o aeronaves militares</span>/de gobierno autorizados.</li>
+<li><b>Armas de fuego</b>: registros ≥ <span class="p">10 años</span> · marcación: <span class="m">fabricante, país y n.º de serie</span> (importadas: país de importación y año) · desactivación: piezas esenciales <span class="n">inservibles</span> y verificadas por autoridad · <span class="a">punto de contacto</span> nacional · corredores: registro y licencia. Arma antigua: no las fabricadas después de <span class="c">1899</span>.</li>
+</ul></div>
+
+</div>
+
+<div class="test"><h2>🧠 Autotest · 6 preguntas (toca para ver la respuesta)</h2>
+<details><summary>Prescripción de las INFRACCIONES muy graves, graves y leves en la Ley 10/2010.</summary><span class="r">5 · 5 · 2 años. (Sanciones: 3 · 2 · 1 años.)</span></details>
+<details><summary>Multa mínima de las infracciones muy graves y graves (Ley 10/2010).</summary><span class="r">150.000 € y 60.000 €.</span></details>
+<details><summary>¿Quién impone la sanción por infracción grave de la Ley 19/2003? ¿Y la leve?</summary><span class="r">Grave: el Ministro de Economía a propuesta de la Sec. de Estado de Economía · Leve: la DG del Tesoro y Política Financiera.</span></details>
+<details><summary>Plazo de conservación de documentos y desde cuándo solo accede el control interno (Ley 10/2010, art. 25).</summary><span class="r">10 años · a los 5 años.</span></details>
+<details><summary>Declaración de medios de pago: cifras de entrada/salida y de movimiento interior.</summary><span class="r">10.000 € y 100.000 €. Intervención 30 días, ampliable a 90.</span></details>
+<details><summary>Mínimo de personas del grupo delictivo organizado y pena mínima del delito grave.</summary><span class="r">3 o más personas · privación de libertad máxima de al menos 4 años.</span></details>
+</div>
+</section>
+
+<script>
+document.addEventListener('click',e=>{const t=e.target.closest('.p,.a,.c,.n,.m');if(t&&document.body.classList.contains('tapar'))t.classList.toggle('rev')});
+</script>
+<script>function _h(){try{parent.postMessage({r30Alto:document.documentElement.scrollHeight},'*')}catch(e){}}addEventListener('load',_h);addEventListener('resize',_h);if(window.ResizeObserver)new ResizeObserver(_h).observe(document.body)</script>
+</body>
+</html>

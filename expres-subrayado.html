@@ -515,6 +515,7 @@ const puntosClave = (p, t) => {
 };
 const CLAVE_PG = [8, 10];
 const clavePgDe = () => CLAVE_PG.includes(st.clavePg) ? st.clavePg : 10;
+const r30De = t => (window.EXSUBR30 || {})[t] || null;   // tema con «Repaso 30 min» (repaso30-tN.html)
 const repasoClave = t => (window.EXSUBCLAVE_REPASO || {})[t] || null;   // tema con repaso propio como Esquema clave
 const claveFijos = t => (window.EXSUBCLAVE || {})[t] || {};   // artículos que el usuario quiere SIEMPRE en el Esquema clave (expres-subrayado/clave-fijos.js)
 function claveSet(t, pgs) {
@@ -731,7 +732,7 @@ function cabTema() {
   let h = '<input class="buscar" id="q" type="search" placeholder="Buscar artículo o norma (p. ej. art. 90, Roma, preámbulo)…" value="' + esc(busca) + '"><div class="chips">'
     + '' + (marca ? '<button class="chip on" data-marca-quita="1">🏷 ' + esc(marca) + ' ✕</button>' : '') + '</div>';
   if (ns.length > 1) h += '<div class="chips"><button class="chip' + (inst === 'todas' ? ' on' : '') + '" data-i="todas">Todas las normas</button>' + ns.map(c => '<button class="chip' + (inst === c.p ? ' on' : '') + '" data-i="' + c.p + '">' + esc(c.nombre) + '</button>').join('') + '</div>';
-  h += '<div class="chips"><button class="chip' + (st.clave ? ' on' : '') + '" id="b-clave" title="Solo lo más probable de examen de este tema (' + clavePgDe() + ' págs aprox.), con tu subrayado">⭐ Esquema clave' + (st.clave ? ' (≈' + Math.round(claveDe(t).pg) + ' págs)' : '') + '</button>' + (st.clave ? '<span class="seg">' + CLAVE_PG.map(n => '<button class="' + (clavePgDe() === n ? 'on' : '') + '" data-clavepg="' + n + '">' + n + ' págs</button>').join('') + '</span>' : '') + '<button class="chip" id="b-rep">▶ Repasar la lista</button>' + (D[t].piezas.some(x => quitado(t, x.id)) ? '<button class="chip' + (st.verQuit ? ' on' : '') + '" id="b-quit" title="Ver los artículos que has quitado para devolverlos">🗑️ Quitados (' + D[t].piezas.filter(x => quitado(t, x.id)).length + ')</button>' : '') + '<span class="seg" title="Cómo se ven todos los artículos: lo relleno es lo que estás viendo"><button class="' + (st.vista === 'completo' ? '' : 'on') + '" id="b-vx">⚡ Exprés</button><button class="' + (st.vista === 'completo' ? 'on' : '') + '" id="b-ve">📄 Artículos enteros</button></span><button class="chip' + (st.modoEsq ? ' on' : '') + '" id="b-esq">🧩 Solo esquemas</button>' + (st.clave && repasoClave(t) ? '<span class="seg" id="vcompa" style="margin-left:auto;display:' + ((window.__vc && window.__vc.tiene) ? 'inline-flex' : 'none') + '" title="Qué ver en el Esquema clave: todo, solo lo mío o solo el resumen del compañero">' + [['todo', 'Todo'], ['mio', 'Solo el mío'], ['cmp', 'Solo el del compañero']].map(x => '<button class="' + ((((window.__vc || {}).v) || 'todo') === x[0] ? 'on' : '') + '" data-vc="' + x[0] + '">' + x[1] + '</button>').join('') + '</span>' : '') + '</div>'
+  h += '<div class="chips"><button class="chip' + (st.clave ? ' on' : '') + '" id="b-clave" title="Solo lo más probable de examen de este tema (' + clavePgDe() + ' págs aprox.), con tu subrayado">⭐ Esquema clave' + (st.clave ? ' (≈' + Math.round(claveDe(t).pg) + ' págs)' : '') + '</button>' + (st.clave ? '<span class="seg">' + CLAVE_PG.map(n => '<button class="' + (clavePgDe() === n ? 'on' : '') + '" data-clavepg="' + n + '">' + n + ' págs</button>').join('') + '</span>' : '') + (r30De(t) ? '<button class="chip' + (st.r30 ? ' on' : '') + '" id="b-r30" title="Lo clave en 2 páginas: plazos, autoridades, competencias, sanciones y prescripción">⏱ Repaso 30 min</button>' : '') + '<button class="chip" id="b-rep">▶ Repasar la lista</button>' + (D[t].piezas.some(x => quitado(t, x.id)) ? '<button class="chip' + (st.verQuit ? ' on' : '') + '" id="b-quit" title="Ver los artículos que has quitado para devolverlos">🗑️ Quitados (' + D[t].piezas.filter(x => quitado(t, x.id)).length + ')</button>' : '') + '<span class="seg" title="Cómo se ven todos los artículos: lo relleno es lo que estás viendo"><button class="' + (st.vista === 'completo' ? '' : 'on') + '" id="b-vx">⚡ Exprés</button><button class="' + (st.vista === 'completo' ? 'on' : '') + '" id="b-ve">📄 Artículos enteros</button></span><button class="chip' + (st.modoEsq ? ' on' : '') + '" id="b-esq">🧩 Solo esquemas</button>' + (st.clave && repasoClave(t) ? '<span class="seg" id="vcompa" style="margin-left:auto;display:' + ((window.__vc && window.__vc.tiene) ? 'inline-flex' : 'none') + '" title="Qué ver en el Esquema clave: todo, solo lo mío o solo el resumen del compañero">' + [['todo', 'Todo'], ['mio', 'Solo el mío'], ['cmp', 'Solo el del compañero']].map(x => '<button class="' + ((((window.__vc || {}).v) || 'todo') === x[0] ? 'on' : '') + '" data-vc="' + x[0] + '">' + x[1] + '</button>').join('') + '</span>' : '') + '</div>'
     + '<div class="prog"><span class="pdots">' + '' + '</span><div class="barra"><i style="width:' + pc + '%"></i></div><span>' + pc + '%</span></div>';
   $('#herr .in').innerHTML = h; $('#herr').classList.remove('oculto'); filtrosVista();
 }
@@ -863,7 +864,13 @@ function ajustaRepaso() {
   const aj = () => { try { f.style.height = (f.contentDocument.body.offsetHeight + 20) + 'px'; } catch (e) {} };
   f.onload = () => { aj(); setTimeout(aj, 400); setTimeout(aj, 1500); }; window.addEventListener('resize', aj);
 }
+function r30HTML(t) {
+  const u = r30De(t);
+  return '<div class="rep-clave"><div class="rep-bar"><b>⏱ Repaso 30 min · 2 págs</b><a class="chip" href="' + u + '" target="_blank" rel="noopener">Abrir aparte ↗</a></div><iframe id="r30-if" src="' + u + '" title="Repaso 30 min" scrolling="no" style="width:100%;border:0;min-height:1200px;background:transparent;display:block"></iframe></div>';
+}
+window.addEventListener('message', e => { const d = e.data; if (d && typeof d.r30Alto === 'number') { const f = document.getElementById('r30-if'); if (f && e.source === f.contentWindow) f.style.height = (d.r30Alto + 8) + 'px'; } });
 function lista() {
+  if (st.r30 && r30De(tema)) return r30HTML(tema);
   if (st.clave && repasoClave(tema)) return repasoHTML(tema);
   const t = tema, S = leerStats(); const ps = D[t].piezas.filter(pasaFiltro);
   if (!ps.length) return '<div class="vacio">No hay nada con ese filtro.</div>';
@@ -921,9 +928,10 @@ function filtrosVista() { const h = $('#herr'), b = $('#b-filtros'); if (!h || !
 $('#b-filtros').onclick = () => { herrAbierto = !herrAbierto; try { localStorage.setItem('exsub-herr', herrAbierto ? '1' : '0'); } catch (e) {} filtrosVista(); };
 $('#herr').addEventListener('click', e => {
   const vcb = e.target.closest('[data-vc]'); if (vcb) { const fr = document.getElementById('rep-if'); if (fr && fr.contentWindow) fr.contentWindow.postMessage({vistaClave: vcb.dataset.vc}, '*'); window.__vc = Object.assign(window.__vc || {}, {v: vcb.dataset.vc}); document.querySelectorAll('#vcompa button').forEach(b => b.classList.toggle('on', b === vcb)); return; }
-  const c = e.target.closest('[data-f],[data-i],[data-marca-quita],[data-clavepg],#b-clave,#b-rep,#b-quit,#b-vx,#b-ve,#b-esq'); if (!c) return;
+  const c = e.target.closest('[data-f],[data-i],[data-marca-quita],[data-clavepg],#b-clave,#b-r30,#b-rep,#b-quit,#b-vx,#b-ve,#b-esq'); if (!c) return;
   if (c.dataset.f) filtro = c.dataset.f; if (c.dataset.i) inst = c.dataset.i; if (c.dataset.marcaQuita) marca = null;
-  if (c.id === 'b-clave') { st.clave = !st.clave; guarda(); aviso(st.clave ? '⭐ Esquema clave: solo lo más probable de examen' : 'Vuelves a ver todo el Exprés'); return verTema(); }
+  if (c.id === 'b-r30') { st.r30 = !st.r30; if (st.r30) st.clave = false; guarda(); aviso(st.r30 ? '⏱ Repaso 30 min: lo clave en 2 páginas' : 'Vuelves a ver todo el Exprés'); return verTema(); }
+  if (c.id === 'b-clave') { st.clave = !st.clave; if (st.clave) st.r30 = false; guarda(); aviso(st.clave ? '⭐ Esquema clave: solo lo más probable de examen' : 'Vuelves a ver todo el Exprés'); return verTema(); }
   if (c.dataset.clavepg) { st.clavePg = +c.dataset.clavepg; guarda(); return verTema(); }
   if (c.id === 'b-rep') return repaso();
   if (c.id === 'b-quit') { st.verQuit = !st.verQuit; guarda(); return verTema(); }

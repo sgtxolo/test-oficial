@@ -1,4 +1,4 @@
-const CACHE_NAME = "oposicion-cache-v1113";
+const CACHE_NAME = "oposicion-cache-v1114";
 // La versión de arriba solo sirve para que el navegador vea que el service worker ha cambiado.
 // Los ficheros viven en una caché fija (DATOS) que no se tira en cada versión: así un cambio de
 // versión ya no obliga a volver a bajar las tres apps enteras (unos 6 MB comprimidos) en el móvil.
@@ -266,6 +266,8 @@ const APP_SHELL = [
   "./repaso-t26-borrador.html",
   "./repaso-t1-borrador.html",
   "./repaso-t1-esquema-clave-nuevo.html",
+  "./repaso30-t1.html",
+  "./repaso30-t2.html",
   "./repaso-t4-borrador.html",
   "./repaso-t4-esquema-clave-nuevo.html",
   "./repaso-t5-esquema-clave-nuevo.html",

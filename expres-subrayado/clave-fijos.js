@@ -55,3 +55,9 @@ window.EXSUBCLAVE_REPASO = {
 // EXSUBCLAVE[tema] = {"id-pieza": "f"} fuerza artículos en la selección automática ('f' = entero, 'e' = recortado); EXSUBCLAVE_SOLO[tema] = true => solo esos.
 window.EXSUBCLAVE = {};
 window.EXSUBCLAVE_SOLO = {};
+
+// «Repaso 30 min» (A2 del prompt del esquema clave): 2 págs A4 por tema, botón ⏱ junto a «Esquema clave». Añadir aquí cada tema nuevo.
+window.EXSUBR30 = {
+  1: "repaso30-t1.html",
+  2: "repaso30-t2.html",
+};

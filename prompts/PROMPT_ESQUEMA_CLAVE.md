@@ -65,6 +65,29 @@ El usuario rechazó cuadros ilegibles y una tabla que copiaba frases enteras («
 
 ---
 
+## PARTE A2 — ESQUEMA FINAL «REPASO 30 MIN» (nuevo, 12/12/2026)
+**Qué es:** la última capa del tema, para el **último mes antes del examen**: **2 páginas A4 EXACTAS por tema** (27 temas ≈ 50 págs; unas 25 págs al día, ~30 min por sesión) en las que solo hay **plazos, autoridades, competencias, mayorías y cifras, prohibiciones y, si la norma lo tiene, infracciones / sanciones / prescripción**. Se lee en 3-5 min por página y se alterna con test. **Se hace DESPUÉS de cerrar el esquema clave del tema (Parte A) y sale de él**: las líneas del compañero, las filas con EXOF/EX/✱ y las R. No se inventa nada: cada dato se comprueba contra `prompts/temario-limpio/temaN/`. **Modelos aprobados: `repaso30-t1.html` (Tema 1) y `repaso30-t2.html` (Tema 2).** Copiar el CSS y la estructura del T1; si algo no está claro, abrirlo y hacer lo mismo.
+
+**Contenido (por este orden de prioridad):**
+1. **Infracciones · sanciones · prescripción** (si la norma las tiene; el T1 no): cuadro con leves / graves / muy graves → multa mínima y máxima, otras sanciones, **plazo de prescripción de las infracciones y de las sanciones (por separado y sin confundirlos)**, órgano que incoa, instruye y sanciona, plazo máximo para resolver, graduación. Es lo que «va a salir sí o sí».
+2. **Plazos** (días, meses, años, horas) en tabla **Art. | Qué | Plazo / órgano**.
+3. **Autoridades, órganos y competencias** (quién decide, quién propone, quién recibe la comunicación, quién preside).
+4. **Mayorías y cifras** (2/3, mayoría absoluta, unanimidad, número de miembros, años de mandato, edades, umbrales en euros, porcentajes).
+5. **Definiciones y listas cerradas** muy cortas (los actos del genocidio, los 4 crímenes…), y **los «NO»** (prohibido, excepto, no cabe recurso, no reelegibles…).
+6. **Trampas**: dos normas del mismo tema con cifras parecidas (p. ej. 6.000/80.500 € de la Ley 19/2003 frente a 10.000/100.000 € de la Ley 10/2010): ponerlas juntas y marcadas.
+
+**Formato (idéntico en todos los temas):**
+- Cabecera «Tn · PÁG. 1/2 — …» y «PÁG. 2/2 — …». Bloques `.blq` con título pequeño («ROMA · Cómo se activa (arts. 13-19)»), viñetas de **una o dos líneas** (nunca frases copiadas del artículo) y tablas `Art. | Qué | Plazo / órgano`.
+- **Colores por tipo de dato y TODO LO COLOREADO EN MAYÚSCULAS** (decisión del usuario, 12/12): `.p` azul plazo · `.a` verde autoridad/órgano · `.c` naranja cifra/mayoría · `.n` rojo NO/prohibido/trampa · `.m` morado acción clave. Conservar las marcas del usuario como etiquetas rojas (`EXOF`, `EX`, `✱×n`).
+- Barra superior con **«🙈 Modo tapar»** (tapa lo coloreado y se destapa tocando) e **«🖨 Imprimir»**; al final de la pág. 2 un **autotest de 6 preguntas** con la respuesta oculta (`<details>`), hechas con los datos de la propia hoja.
+- **Exactamente 2 hojas A4**: sin tercera hoja en blanco (`.hoja:last-of-type{page-break-after:auto}` y `@media print{.hoja{height:296mm;overflow:hidden}}`), en pantalla la hoja es fluida (`@media screen{.hoja{width:auto;max-width:210mm;min-height:0}}`, una columna en móvil) y solo al imprimir mide 210 mm: copiar el CSS del T1; letra ≈11,8 px (no bajar de ~11 px: si no cabe, quitar contenido, no encoger). **Medir con `node prompts/herramientas/repaso30-medir.js repaso30-tN.html`** (altura de las columnas ≤ ~1.050 px por hoja y PDF = 2 págs). Si sobra sitio, **no rellenar**.
+- Reparto de páginas: la pág. 1 para lo que más cae (sanciones, plazos, órganos de la norma principal) y la pág. 2 para el resto de normas y el autotest.
+
+**Proceso:** (1) volcar `repaso-tN-esquema-clave-nuevo.html` a texto y leerlo entero (el compañero ya trae casi todos los plazos y autoridades); (2) elegir y escribir; (3) copiar el T1/T2 y sustituir el contenido; (4) medir; (5) **releer cada cifra contra el temario** y anotar lo dudoso en el informe (en el T1 los apartados a) y b) del art. 4 de la LO 18/2003 no están en el esquema y hay que comprobarlos; en el T2 la DA 1.ª de la Ley 19/2003 usa 6.000/80.500 €); (6) guardar como `repaso30-tN.html` en la raíz.
+**Entrega:** guardar como `repaso30-tN.html` en la raíz. **Conectado a la app (12/12/2026):** el botón «⏱ Repaso 30 min» (barra del Esquema clave, en `expres-subrayado.html`) muestra el repaso de cada tema dado de alta en `window.EXSUBR30` de `expres-subrayado/clave-fijos.js` (T1 y T2 ya están). Para un tema nuevo: (1) añadir `N: "repaso30-tN.html"` ahí; (2) añadir `./repaso30-tN.html` al `APP_SHELL` de `service-worker.js`; (3) el archivo debe llevar al final el script `r30Alto` (copiarlo del T1: avisa a la app de su altura); (4) `node prompts/herramientas/bump-cache.js`, `git add` SOLO de lo propio, commit y push. Decir qué se comprobó y qué no (cifras sin verificar, aspecto en pantalla).
+
+---
+
 ## PARTE B — PREGUNTAS DEL TEMA (citas completas, como quedó el Tema 7)
 Detalle técnico en `prompts/PROMPT_CITAS_COMPLETAS.md` (leerlo entero). En `test-oficial-conocimiento.html`, ids `N-…` (oficiales) y `N-ia-…` (IA). **Modelo a mirar antes de empezar: el Tema 7** (rojo completo, amarillo dentro y A/B/C/D; el Tema 1 también vale).
 1. Orden de la explicación: `ex-resp` (no se toca) → lila `ref-norma` («Art. X.Y · norma completa») → rojo `ref-concepto` → solo en IA, explicación A/B/C/D.
@@ -86,5 +109,5 @@ Detalle técnico en `prompts/PROMPT_CITAS_COMPLETAS.md` (leerlo entero). En `tes
 ---
 
 ## CIERRE DEL TEMA
-Orden: (A) esquema → lectura sección a sección → subir → el usuario mide páginas y mira «Todo / Mío / Compañero» → ajustar → (B) preguntas → caché, commit, push → actualizar memorias (`esquema-clave-…` y `citas-completas-por-tema`).
+Orden: (A) esquema → lectura sección a sección → subir → el usuario mide páginas y mira «Todo / Mío / Compañero» → ajustar → (A2) «Repaso 30 min» de 2 págs (`repaso30-tN.html`, sin subir hasta su visto bueno) → (B) preguntas → caché, commit, push → actualizar memorias (`esquema-clave-…` y `citas-completas-por-tema`).
 **Al terminar, decir:** qué hay hecho de cada parte, páginas (temario / esperadas / medidas por el usuario), qué apartados se quitaron por el tope, líneas del compañero (total / ya estaban / añadidas / dudosas), preguntas sin sitio (ids y motivo), qué se verificó y qué NO.
