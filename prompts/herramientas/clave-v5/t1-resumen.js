@@ -31,24 +31,24 @@ console.log("líneas del resumen", lineas.length, "| ya con marca tuya", ya, "| 
    Se localiza el párrafo del tema que contiene sus palabras clave (≥ umbral) y se añade como fila literal «📋 resumen», agrupado por norma y por artículo.   */
 {
   const TXT = "prompts/temario-limpio/tema" + (process.argv[4] || "1") + "/temario.txt";
-  const L = fs.readFileSync(TXT, "utf8").split("\n");
+  const L = fs.readFileSync(TXT, "utf8").replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, " ").split("\n");
   const NORMAS = [["lo", /^1\.1\.\s*L\s?EY ORGÁNICA 18\/2003/, "1.1 — LO 18/2003 de cooperación con la Corte Penal Internacional"], ["carta", /^CARTA DE LOS DERECHOS FUNDAMENTALES/, "1.2 — Carta de los Derechos Fundamentales de la UE"], ["cde", /^1\.3\.\s*E\s?STATUTO DEL CONSEJO DE EUROPA/, "1.3 — Estatuto del Consejo de Europa"], ["cedh", /^CONVENIO PARA LA PROTECCI/, "1.4 — Convenio Europeo de Derechos Humanos y protocolos"], ["roma", /^1\.5\.\s*E\s?STATUTO DE ROMA/, "1.5 — Estatuto de Roma"], ["acuerdo", /^ACUERDO SOBRE PRIVILEGIOS/, "1.6 — Acuerdo sobre privilegios e inmunidades de la CPI"]];
   let norma = null, proto = "", art = null, titulo = "", buf = []; const unidades = [];
   const cierra = () => { if (art !== null && norma) { const t = buf.join(" ").replace(/(\p{L})-\s+(\p{L})/gu, "$1$2").replace(/\s+/g, " ").trim(); const cuerpo = t.replace(/^ARTÍCULO\s+\d+\s*(?:bis|ter|quater)?\.?\s*/i, ""); const partes = cuerpo.split(/(?<=[.;:])\s+(?=\d{1,2}\.\s+[A-ZÁÉÍÓÚ¿«])/);
-      partes.forEach((p, i) => { const m = p.match(/^(\d{1,2})\.\s+/); unidades.push({ norma, proto, art, orden: unidades.length, num: m ? m[1] + "." : "", texto: p.replace(/^(\d{1,2})\.\s+/, "").replace(/^([a-z]\)\s+)?([A-ZÁÉÍÓÚ])\s([a-záéíóúñ]{2,})/, "$1$2$3").trim(), titulo: art + " " + (i ? "" : "") }); }); } buf = []; };
+      partes.forEach((p, i) => { const m = p.match(/^(\d{1,2})\.\s+/); unidades.push({ norma, proto, art, orden: unidades.length, num: m ? m[1] + "." : "", texto: p.replace(/^(\d{1,2})\.\s+/, "").replace(/^([a-z]\)\s+)?([B-NP-XZÁÉÍÓÚ])\s([a-záéíóúñ]{2,})/, "$1$2$3").trim(), titulo: art + " " + (i ? "" : "") }); }); } buf = []; };
   L.forEach((ln, i) => { if (i < 38) return; { const mn = ln.trim().match(/^1\.([1-6])\.\s*[A-ZÁÉÍÓÚ]/); if (mn && !/\.{4,}/.test(ln)) { cierra(); norma = NORMAS[+mn[1] - 1][0]; proto = ""; art = null; return; } }
     const mp = ln.match(/^PROTOCOLO\s+(ADICIONAL|NÚMERO\s+\d+)/i); if (mp) { cierra(); proto = mp[1].replace(/NÚMERO\s+/i, "n.º ").replace(/ADICIONAL/i, "adicional"); art = null; return; }
     const ma = ln.match(/^ART[ÍI]CULO\s+(\d+(?:\s*(?:bis|ter|quater))?)/i); if (ma) { cierra(); art = ma[1].replace(/\s+/g, " ").toLowerCase(); buf.push(ln); return; }
     if (art !== null) buf.push(ln); });
   cierra();
   // cada párrafo se parte en frases/letras; se busca la ventana más corta de frases seguidas que contenga las palabras clave de la línea
-  const limpia = t => t.replace(/\s*\d*\s*\d*\s*R\s?ECUERDA:?/g, "").replace(/\bR\s?\d{1,2}\b\s*/g, "").replace(/(\p{L})(\d{1,2})(?=[\s.,;:)])/gu, "$1").replace(/^((?:[a-z]\)\s+)?)([A-ZÁÉÍÓÚ])\s([a-záéíóúñ]{2,})/, "$1$2$3").replace(/(^|[.:;]\s+|\)\s+|\d\.\s+)([B-NP-XZÁÉÍÓÚ])\s([a-záéíóúñ]{1,})(?=[\s,.;:])/g, "$1$2$3").replace(/\s*[\d\s]*R\s?E\s?CUERDA:?/gi, "").replace(/\s+/g, " ").trim();
+  const limpia = t => t.replace(/\s*\d+\s*\|\s*Todos los derechos reservados\.\s*©\s*academiaprefortia\.com/g, " ").replace(/TEMARIO DE ASCENSO A OFICIAL|\bTOMO \d+\b|\bT\d+ DERECHOS HUMANOS/g, " ").replace(/\b0{2,}\d+\b/g, " ").replace(/\s\d{1,2}\s+(?:El que vota es|[“"]Inter Alia)[^.]*\./g, " ").replace(/(art[ií]culo\s+\d+),\d{1,2}\b/gi, "$1,").replace(/\s*\d*\s*\d*\s*R\s?ECUERDA:?/g, "").replace(/\bR\s?\d{1,2}\b\s*/g, "").replace(/(\p{L})(\d{1,2})(?=[\s.,;:)])/gu, "$1").replace(/^((?:[a-z]\)\s+)?)([A-ZÁÉÍÓÚ])\s([a-záéíóúñ]{2,})/, "$1$2$3").replace(/(^|[.:;]\s+|\)\s+|\d\.\s+)([B-NP-XZÁÉÍÓÚ])\s([a-záéíóúñ]{1,})(?=[\s,.;:])/g, "$1$2$3").replace(/\s*[\d\s]*R\s?E\s?CUERDA:?/gi, "").replace(/\s+/g, " ").trim();
   const frases = t => limpia(t).split(/(?<=[.;:])\s+(?=[A-ZÁÉÍÓÚ¿«]|[a-z]\)\s)/).map(limpia).filter(x => x.length > 3);
   unidades.forEach(u => { u.fr = frases(u.texto); u.frSet = u.fr.map(x => new Set(tok(x))); });
   // recorta una frase larga a las cláusulas que contienen las palabras clave de la línea, con (…) donde se corta
   const recorta = (t, set) => { if (t.length <= 170) return t; const cl = t.split(/(?<=[,;:])\s+/); if (cl.length < 2) return t; let bc = -1, bl = 1e9, bi = 0, bj = cl.length - 1;
     for (let i = 0; i < cl.length; i++) { const uni = new Set(); for (let j = i; j < Math.min(cl.length, i + 2); j++) { tok(cl[j]).forEach(w => uni.add(w)); let c = 0; for (const w of set) if (uni.has(w)) c++; const len = cl.slice(i, j + 1).join(" ").length; if (c > bc || (c === bc && len < bl)) { bc = c; bl = len; bi = i; bj = j; } } }
-    return (bi > 0 ? "(…) " : "") + cl.slice(bi, bj + 1).join(" ") + (bj < cl.length - 1 ? " (…)" : ""); };
+    return (bi > 0 ? (cl[0].length <= 130 ? cl[0] + " " : "") + "(…) " : "") + cl.slice(bi, bj + 1).join(" ") + (bj < cl.length - 1 ? " (…)" : ""); };
   const sinFila2 = JSON.parse(fs.readFileSync(path.join(TMP, "resumen-sin-fila.json"), "utf8")); const piezas = new Map(), noLoc = [];
   for (const { linea } of sinFila2) { const set = new Set(tok(linea)); if (set.size < 2) { noLoc.push(linea); continue; } let mejorC = 0, mejorLen = 1e9, mu = null, ms = 0, me = 0;
     for (const u of unidades) for (let i = 0; i < u.fr.length; i++) { const uni = new Set(); for (let j = i; j < Math.min(u.fr.length, i + 2); j++) { u.frSet[j].forEach(w => uni.add(w)); let c = 0; for (const w of set) if (uni.has(w)) c++; const r = c / set.size; const len = u.fr.slice(i, j + 1).join(" ").length;
@@ -56,9 +56,9 @@ console.log("líneas del resumen", lineas.length, "| ya con marca tuya", ya, "| 
     if (mejorC >= 0.6 && mu) { const k = mu.orden + ":" + ms; if (!piezas.has(k)) { let t = recorta(mu.fr.slice(ms, me + 1).join(" "), set); if (/^[a-z]\)/.test(mu.fr[ms]) && ms > 0) t = recorta(mu.fr[0], new Set()).slice(0, 150).replace(/\s+\S*$/, "") + " (…) " + t; else if (ms > 0 && !/^\(…\)/.test(t)) t = "(…) " + t; piezas.set(k, { u: mu, ms, texto: t }); } } else noLoc.push(linea); }
   let F2 = fs.readFileSync(P, "utf8"); const hay = txt(F2.slice(0, F2.indexOf("<h2>CUADROS") > 0 ? F2.indexOf("<h2>CUADROS") : F2.length)).toLowerCase().replace(/\s+/g, " ");
   const nuevas = [...piezas.values()].filter(p => !hay.includes(p.texto.replace(/^\(…\)\s*/, "").toLowerCase().replace(/\s+/g, " ").slice(0, 50))).map(p => Object.assign({}, p.u, { texto: p.texto, orden: p.u.orden * 100 + p.ms, num: p.ms === 0 ? p.u.num : "" }));
-  nuevas.sort((a, b) => a.orden - b.orden);
+  nuevas.sort((a, b) => a.orden - b.orden); for (let i = nuevas.length - 1; i >= 0; i--) if (/Será Resolución limitada|ATRIBUCIONES DE LA GRAN \(…\) \(…\)/.test(nuevas[i].texto)) nuevas.splice(i, 1); { const vv = new Set(); for (let i = nuevas.length - 1; i >= 0; i--) { const k = nuevas[i].norma + nuevas[i].art + nuevas[i].texto.replace(/\W+/g, "").toLowerCase().slice(0, 45); if (vv.has(k)) nuevas.splice(i, 1); else vv.add(k); } }
   const porNorma = {}; nuevas.forEach(u => (porNorma[u.norma] = porNorma[u.norma] || []).push(u));
-  const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  const esc = s => s.replace(/\bA(los|las|nadie|partir|quien|cada|todo|toda|aquel)\b/g, "A $1").replace(/\bE N (PRIMER|SEGUNDO|SU DEFECTO)/g, "EN $1").replace(/&/g, "&amp;").replace(/</g, "&lt;");
   let bloque = '<h2>📋 DEL RESUMEN DEL COMPAÑERO · apartados que faltaban (literales del temario)</h2>\n';
   for (const [k, , nombre] of NORMAS) { const us = porNorma[k]; if (!us) continue; bloque += "<h3>" + nombre + ' <span class="rsm">📋 resumen</span></h3>\n'; let ga = null;
     for (const u of us) { const g = (u.proto ? "Protocolo " + u.proto + " · " : "") + "Art. " + u.art; if (g !== ga) { if (ga !== null) bloque += "</ul>\n"; bloque += '<div class="artl">' + g + '</div>\n<ul class="cl">\n'; ga = g; }
