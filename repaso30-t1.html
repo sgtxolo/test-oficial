@@ -184,6 +184,6 @@ body.tapar .p.rev{color:var(--azul)}body.tapar .a.rev{color:var(--verde)}body.ta
 <script>
 document.addEventListener('click',e=>{const t=e.target.closest('.p,.a,.c,.n,.m');if(t&&document.body.classList.contains('tapar'))t.classList.toggle('rev')});
 </script>
-<script>function _h(){try{parent.postMessage({r30Alto:document.documentElement.scrollHeight},'*')}catch(e){}}addEventListener('load',_h);addEventListener('resize',_h);if(window.ResizeObserver)new ResizeObserver(_h).observe(document.body)</script>
+<script>function _h(){try{parent.postMessage({r30Alto:document.documentElement.scrollHeight},'*')}catch(e){}}addEventListener('load',_h);addEventListener('load',()=>{if(location.hash==='#imprimir')setTimeout(()=>print(),400)});addEventListener('resize',_h);if(window.ResizeObserver)new ResizeObserver(_h).observe(document.body)</script>
 </body>
 </html>
