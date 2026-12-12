@@ -1,4 +1,4 @@
-/* Selector «Todo / Solo el mío / Solo el del compañero» SIEMPRE VISIBLE (flotante, abajo a la izquierda) y a prueba de que otros scripts de la página
+/* Selector «Todo / Solo el mío / Solo el del compañero». Dentro de la app (el repaso va en un marco) lo maneja la BARRA DE MENÚ de expres-subrayado.html por postMessage; suelto («Abrir aparte») sale flotante abajo a la izquierda y a prueba de que otros scripts de la página
    toquen la cabecera: se crea con JS (y se vuelve a crear si desaparece). Sustituye a la barra y al script antiguos.   node vista-resumen.js N  (último paso de la cadena) */
 const fs = require("fs"); const N = process.argv[2] || "1", P = "repaso-t" + N + "-esquema-clave-nuevo.html"; let F = fs.readFileSync(P, "utf8");
 F = F.replace(/<div id="vistas">[\s\S]*?<\/div>\s*/, "").replace(/<script>\(function\(\)\{var K='clave-vista-t\d+';[\s\S]*?<\/script>\s*/, "").replace(/<script id="vistas-js">[\s\S]*?<\/script>\s*/, "");
@@ -13,7 +13,9 @@ function aplica(v){document.body.classList.remove('v-mio','v-cmp');if(v!=='todo'
 [].forEach.call(document.querySelectorAll('h3'),function(h){var seg=[h],n=h.nextElementSibling;while(n&&!/^H[23]$/.test(n.tagName)&&!(n.classList&&n.classList.contains('qa'))){seg.push(n);n=n.nextElementSibling}
 var tiene=false,grupo=[];function cierra(){if(grupo.length>1){var ok=grupo.some(function(e){return filas(e).some(function(r){return vis(r,v)})});if(!ok)grupo.forEach(function(e){e.classList.add('vh')})}}
 seg.slice(1).forEach(function(e){if(e.classList&&e.classList.contains('artl')){cierra();grupo=[e]}else grupo.push(e);if(filas(e).some(function(r){return vis(r,v)}))tiene=true});cierra();if(!tiene)seg.forEach(function(e){e.classList.add('vh')})})}
-function barra(){if(document.getElementById('vistas-f'))return;var d=document.createElement('div');d.id='vistas-f';d.innerHTML='Ver: '+V.map(function(x){return '<button data-v="'+x[0]+'">'+x[1]+'</button>'}).join('');d.addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;try{localStorage.setItem(K,b.dataset.v)}catch(e){}aplica(b.dataset.v)});document.body.appendChild(d);aplica(actual())}
-barra();setTimeout(function(){barra();aplica(actual())},1500);setInterval(barra,3000)})();</script>`;
+function info(){try{parent.postMessage({vistaClaveInfo:{tiene:!!document.querySelector('li.cmp'),v:actual()}},'*')}catch(e){}}
+window.addEventListener('message',function(e){var d=e.data;if(d&&d.vistaClave){try{localStorage.setItem(K,d.vistaClave)}catch(x){}aplica(d.vistaClave);info()}});
+function barra(){if(window.parent!==window){info();return}if(document.getElementById('vistas-f'))return;var d=document.createElement('div');d.id='vistas-f';d.innerHTML='Ver: '+V.map(function(x){return '<button data-v="'+x[0]+'">'+x[1]+'</button>'}).join('');d.addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;try{localStorage.setItem(K,b.dataset.v)}catch(e){}aplica(b.dataset.v)});document.body.appendChild(d);aplica(actual())}
+barra();setTimeout(function(){barra();aplica(actual());info()},1500);setInterval(barra,3000);window.addEventListener('load',function(){aplica(actual());info()})})();</script>`;
 F = F.replace("</style></head>", () => CSS + "</style></head>").replace("</body>", () => JS + "\n</body>");
 fs.writeFileSync(P, F); console.log("selector flotante puesto en", P, "| barras viejas:", (F.match(/id="vistas"/g) || []).length);
