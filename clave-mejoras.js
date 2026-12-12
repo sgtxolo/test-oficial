@@ -654,7 +654,7 @@
     var A = (window.CLAVE_AMAR || {})[NT]; if (A && A.length) { amarillo(A); unir(); }
     var OF = (window.CLAVE_OF || {})[NT]; if (OF && OF.length) { try { azul(OF); if (ley && !/letra azul/.test(ley.textContent)) ley.insertAdjacentHTML('beforeend', ' · <span class="of">letra azul</span> = respuesta de pregunta OFICIAL (el rojo, lo que más cae a criterio e IA)'); } catch (e) {} }
     botonesPreguntas(); citas(); try { preguntasPartes(); } catch (e) {}
-    cargar(base + 'clave-marcas.js?v=1').catch(function () {});   /* 🖍 Marcas: resaltar, subrayar y tachar como en Esquemas */
+    cargar(base + 'clave-marcas.js?v=8').catch(function () {});   /* 🖍 Marcas: resaltar, subrayar y tachar como en Esquemas */
     /* barra «Escuchar» del esquema: dentro de la app se copia a la barra fija de la página (así no se queda a mitad al hacer scroll) */
     cargar(base + 'clave-espejo.js?v=1').then(function () { var au = $('#aud'); if (au && window.ClaveEspejo) ClaveEspejo.registrar('aud', function () { return $('#aud'); }, /#(aud|bp|bs|bn|vel|est)\b/); }).catch(function () {});
     var q = decodeURIComponent((location.hash.match(/[#&]q=([^&]+)/) || [])[1] || ''), S = (window.CLAVE_SEC || {})[NT];

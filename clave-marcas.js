@@ -229,3 +229,39 @@
 
   aplicaTodas();
 })();
+
+
+/* ===== FALLOS POR APARTADO (12/12/2026) =====
+   Junto al botón «🎯 N» de cada apartado muestra cuánto fallas en las preguntas del banco enlazadas a él: % de respuestas falladas
+   (suma de «falladas» / suma de «vistas» de localStorage «oficialAppState_v1» → qStats, lo mismo que cuenta el test de conocimientos).
+   🔴 fallas mucho (≥35 %) · 🟠 fallas algo (15-35 %) · 🟢 fallas poco (<15 %) · ○ sin datos (menos de 3 respuestas). Se actualiza al volver a esta pestaña. */
+(function () {
+  'use strict';
+  var KEY = 'oficialAppState_v1';
+  var st = document.createElement('style');
+  st.textContent = '.fl-bd{display:inline-block;margin-left:6px;padding:0 7px;border-radius:10px;font:600 11px/18px system-ui,sans-serif;vertical-align:middle;border:1px solid;white-space:nowrap}' +
+    '.fl-bd.m{background:#fde8ea;color:#b00020;border-color:#e8a0a8}.fl-bd.a{background:#fff1df;color:#b45309;border-color:#f0c28a}.fl-bd.p{background:#e6f5ea;color:#1a7f37;border-color:#a8d8b4}.fl-bd.n{background:#f0f0f0;color:#777;border-color:#ccc;font-weight:500}';
+  document.head.appendChild(st);
+  function stats() { try { return (JSON.parse(localStorage.getItem(KEY) || '{}').qStats) || {}; } catch (e) { return {}; } }
+  function pinta() {
+    var S = stats();
+    document.querySelectorAll('h2,h3').forEach(function (h) {
+      var a = h.querySelector('a.bt[href*="#repasar="]'); if (!a) return;
+      var l = decodeURIComponent(a.getAttribute('href').split('#repasar=')[1] || '').split(',').filter(Boolean); if (!l.length) return;
+      var v = 0, f = 0, vis = 0, mal = 0;
+      l.forEach(function (id) { var q = S[id]; if (q && q.vistas) { vis++; v += q.vistas; f += q.falladas || 0; if (q.ultimaCorrecta === false) mal++; } });
+      var b = h.querySelector('.fl-bd');
+      if (!b) { b = document.createElement('span'); b.className = 'fl-bd cl-noprint'; a.insertAdjacentElement('afterend', b); }
+      var pc = v ? Math.round(100 * f / v) : 0, c, t;
+      if (v < 3) { c = 'n'; t = '○ sin datos'; }
+      else if (pc >= 35) { c = 'm'; t = '🔴 fallas mucho · ' + pc + ' %'; }
+      else if (pc >= 15) { c = 'a'; t = '🟠 fallas algo · ' + pc + ' %'; }
+      else { c = 'p'; t = '🟢 fallas poco · ' + pc + ' %'; }
+      b.className = 'fl-bd cl-noprint ' + c; b.textContent = t;
+      b.title = v ? ('Has respondido ' + v + ' veces a ' + vis + ' de las ' + l.length + ' preguntas de este apartado y has fallado ' + f + ' (' + pc + ' %). Falladas la última vez: ' + mal + '.') : ('Aún no has respondido ninguna de las ' + l.length + ' preguntas de este apartado.');
+    });
+  }
+  [500, 2000, 5000].forEach(function (t) { setTimeout(pinta, t); });
+  window.addEventListener('focus', pinta); window.addEventListener('storage', pinta);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) pinta(); });
+})();
