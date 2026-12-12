@@ -38,9 +38,18 @@ function quitaInicio(html, n) {
   }
   return out.replace(/<b(?: class="[a-z]+")?><\/b>/g, "").replace(/^(?:\s|<b(?: class="[a-z]+")?>\s*<\/b>)+/, "");
 }
+
+/* artículos que cita el título de un apartado «Artículos 26 a 28 — …», «GEFC arts. 28.3, 70.4 y 89 — …» */
+function headArts(head) {
+  if (!/^(?:Art[ií]culos|\S+\s+arts\.)\s/.test(head)) return null;
+  let h = head.split(" — ")[0].replace(/^(?:Art[ií]culos|\S+\s+arts\.)\s+/, ""); const out = new Set();
+  h = h.replace(/(\d+)\s+a\s+(\d+)/g, (m, a, b) => { for (let i = +a; i <= +b; i++) out.add(String(i)); return " "; });
+  for (const m of h.matchAll(/(\d+)(?:\.\d+)?(?:\s+(bis|ter|quater|quinquies))?/g)) out.add(m[1] + (m[2] ? " " + m[2] : ""));
+  return out;
+}
 function parsea(p, A) {
   const t = plain(colo[p.i]); let rest = t, art = null, num = null, let_ = null, rom = null, pre = 0;
-  const multi = A && /^Art[ií]culos\s/.test(A.head); let mt = multi ? rest.match(/^(\d{2,3})(?:\.(\d{1,2}))?\.\s+/) : null; if (mt && +mt[1] < 44) mt = null;
+  const HA = A && headArts(A.head); let mt = HA ? rest.match(/^(\d{1,3}(?:\s(?:bis|ter|quater|quinquies))?)(?:\.(\d{1,2}))?\.\s+/) : null; if (mt && !HA.has(mt[1])) mt = null;
   let m = mt ? null : rest.match(/^Art\.\s*(\d+(?:\s?(?:bis|ter|quater|quinquies))?)\.\s*/); if (mt) { art = mt[1]; num = mt[2] || null; pre += mt[0].length; rest = rest.slice(mt[0].length); } else if (m) { art = m[1].replace(/\s+/g, " "); pre += m[0].length; rest = rest.slice(m[0].length); }
   else { m = rest.match(/^(DA\s*\d+\.ª)\s*/); if (m) { art = m[1]; pre += m[0].length; rest = rest.slice(m[0].length); } }
   m = mt ? null : rest.match(/^(\d+)\.\s+/); if (m) { num = m[1]; pre += m[0].length; rest = rest.slice(m[0].length); }
