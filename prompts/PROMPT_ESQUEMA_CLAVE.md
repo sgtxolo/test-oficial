@@ -36,6 +36,7 @@ Hay un resumen **aprobado y muy bueno** de cada tema hecho por un compañero (Te
 - **Arriba de todo, un selector «Ver: Todo (mío + lo nuevo del compañero) · Solo el mío · Solo el del compañero».** Las líneas suyas que ya dice nuestro esquema se ven SOLO en «Solo el del compañero»; en «Todo» no se repite nada. (El usuario lo exigió: «hablan de lo mismo, son iguales».) (se recuerda en el navegador; al imprimir sale lo que se esté viendo).
 - Cómo se sabe dónde va cada línea: el resumen se lee en orden y sus títulos de norma/protocolo dan el contexto; dentro de la norma se busca la fila del esquema o el párrafo del temario (`prompts/temario-limpio/temaN/temario.txt`) con más palabras clave (números en cifra = palabra: «10 días» = «diez días»); si no se sabe, va donde la línea anterior. Las fechas de trámite («HECHO EN…», «ENTRADA EN VIGOR…», ratificaciones, depositario) no se ponen.
 - **Páginas:** el tope de A2 se mide en la vista **«Solo el mío»**; lo del compañero no cuenta (T1: ~13 págs solo mío, ~22 con todo).
+- **Se agrupan por bloques** (una cabecera + sus elementos cortos, p. ej. «CRÍMENES DE LA CORTE:» + GENOCIDIO, LESA HUMANIDAD…): un bloque = una fila con los elementos como fichas; elementos idénticos seguidos = «elemento ×n»; títulos sueltos seguidos (cabeceras de una tabla suya aplanada) = un solo bloque. **TODAS sus mayúsculas van coloreadas** (plazo/cifra azul, autoridad verde, el resto amarillo; léxico de nuestros colores primero). Nada de líneas sueltas sin contexto.
 - Revisar a ojo que cada línea cae en su artículo (sobre todo listas cortas y protocolos) y listar las dudosas.
 
 ### A2. EXTENSIÓN (tope de páginas; regla del usuario, 11/12/2026)
@@ -65,10 +66,11 @@ Contar las páginas del temario antes de empezar. **Quien mide las páginas del 
 7. Caché del service worker (+1), `git add` solo de lo propio, commit y push.
 8. **No ejecutar `hacer.js`, `alinear.js`, `render.js` ni `colores-escaneado.py`** (descartados).
 
-### A5. «CUADROS» Y «PLAZOS Y CIFRAS» (no cuentan como páginas; el usuario los quiere)
-Lo más importante para repasar rápido: **plazos, cifras, mayorías, autoridades y comparativas**. Un par de páginas de esto no importa.
-- **CUADROS · para repasar y comparar:** los cuadros ya hechos del tema (`expres-subrayado/cuadros-tN.js`, formato `vis`) de los artículos que están en el esquema, con el CSS de `vis-clave.css` (extraído de `esquemas.html`). Máximo ~16, los de los apartados con más marcas. **No inventar cuadros nuevos**; si el tema no tiene `cuadros-tN.js`, hacer los cuadros comparativos en tablas literales como el T7 (`repaso-t7-esquema-clave-nuevo.html`, sección «CUADROS»), con texto del temario.
-- **PLAZOS Y CIFRAS · lo que más se confunde:** tabla «Dónde | Frase completa (plazos, cifras y mayorías en azul)» con frases **LITERALES** del tema (filas con color azul y palabra de plazo/cifra/mayoría), de TODO el tema (incluidos los apartados que se quitaron del esquema por el tope). «Dónde» = norma + artículo (p. ej. «Estatuto de Roma · Artículo 15 ter — …»). Máximo ~28, primero las que ya están en el esquema.
+### A5. «CUADROS» Y «PLAZOS Y AUTORIDADES» (no cuentan como páginas; el usuario los quiere) — rehecho el 12/12/2026
+El usuario rechazó los cuadros `vis` heredados y una tabla de plazos que copiaba frases enteras («no se entiende nada, es un copia-pega»). Ahora, **esquemáticos y con las propias listas del compañero** (`tmp-tN/resumen-bloques.json`, lo deja `tN-resumen.js`; sin resumen del compañero, hacerlos con listas literales cortas del esquema):
+- **CUADROS · para repasar y comparar:** una tarjeta por lista (título = cabecera de su lista; elementos como fichas; abajo «norma · art. N»), con nuestros colores. Solo listas de 3 a 30 elementos; el título suelto («Compuesta por») lleva delante la cabecera anterior.
+- **PLAZOS Y AUTORIDADES · para leer en 3 minutos:** tabla **Asunto | Plazo · cifra · mayoría | Quién**, una fila por asunto, con los fragmentos LITERALES extraídos de su línea (N días/meses/años/horas, DOS TERCIOS, MAYORÍA…, UNANIMIDAD; y las autoridades en mayúscula: MINISTERIO…, JUEZ…, SALA…). Nada de frases enteras ni redactado nuevo.
+- Script: `tN-cuadros-plazos.js N` (último de la cadena; adaptar el mapa `NOMBRE` de normas). Usa `colorea-compa.js` (colores compartidos).
 
 ### A6. ENTREGA DEL ESQUEMA
 1. Generar sin tocar la app y guardar `repaso-tN-anterior-vXXXX.html` (versión anterior) antes de sustituir. Sustituir sin rótulo MUESTRA/PRUEBA, regenerar `clave-tests/tN-esq.js` (ids `data-q` únicos), subir caché, commit y push; decirle al usuario que la anterior queda en git por si hay que volver.
