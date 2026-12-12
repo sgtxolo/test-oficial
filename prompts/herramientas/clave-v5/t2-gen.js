@@ -75,7 +75,7 @@ const DOCX = process.env.RESUMEN || "C:/Users/ruben/Desktop/OFICIAL 2026-27/resu
 const STOPR = new Set("para,como,esta,este,será,serán,podrá,podrán,deberá,sobre,entre,desde,hasta,ante,cuando,donde,cada,todo,toda,todos,todas,pero,tendrá,tendrán,siendo,haber,hacer,solo,sino,estos,estas,otros,otras,persona,personas,derecho,derechos,mínimo,máximo".split(","));
 const tokR = x => [...new Set(plain(x).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(w => w.length >= 4 && !STOPR.has(w)).map(w => w.replace(/(?:es|s)$/, "")))];
 const RESUMEN = { lineas: 0, tramite: 0, ya: 0, nuevas: 0, sin: [] };
-{
+if (process.env.CON_RESUMEN) {   /* versión anterior (bloque con texto del temario): RECHAZADA el 12/12; el resumen va con t2-resumen.js */
   const dir = process.env.TEMP + "/r2x"; fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true }); fs.copyFileSync(DOCX, dir + "/r.zip");
   require("child_process").execSync('powershell -NoProfile -Command "Expand-Archive -Path \'' + dir + "/r.zip\' -DestinationPath \'" + dir + '/x\' -Force"');
   const xml = fs.readFileSync(dir + "/x/word/document.xml", "utf8");
@@ -134,6 +134,7 @@ const EXTRAS = [
   { n: 6, nueva: "Artículo 17 — Acuerdos y arreglos", clave: 17, art: "17", lab: "a)", re: /^a\)\s+Adoptar las medidas más apropiadas y eficaces para prevenir y combatir las conductas/, min: 3700, desde: /^a\)\s*/ },
   { n: 6, nueva: "Artículo 17 — Acuerdos y arreglos", clave: 17, art: "17", lab: "b)", re: /^b\)\s+Contribuir conjuntamente a reforzar las disposiciones/, min: 3700, desde: /^b\)\s*/ }
 ];
+if (!process.env.CON_RESUMEN) EXTRAS.length = 0;
 for (const x of EXTRAS) { x.html = esc(sacar(x.re, x.min, x.hasta, x.desde)); } for (let i = EXTRAS.length - 1; i >= 0; i--) if (!EXTRAS[i].html) EXTRAS.splice(i, 1);
 /* 4. apartados */
 const badge = ex => ex.map(x => x === "*" ? ' <span class="as">✱</span>' : ' <span class="e">' + x + "</span>").join("");
