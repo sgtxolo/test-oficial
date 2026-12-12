@@ -2,7 +2,7 @@
    Fuera: las filas sin marca (artículos con R enteros sin marca) y los grupos «Art. N» que se quedan sin ninguna marca; el apartado vacío se quita.
    node prompts/herramientas/clave-v5/t1-solo-marcas.js [--aplicar]     (ejecutar DESPUÉS de t1-contexto.js y t1-completar.js) */
 const fs = require("fs"); const P = "repaso-t1-esquema-clave-nuevo.html"; const F = fs.readFileSync(P, "utf8"); const APLICAR = process.argv.includes("--aplicar");
-const MARCA = /class="(?:as|e|ex|rsm)"/, txt = s => s.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+const MARCA = /class="(?:as|e|ex|rsm|cmp)"/, MIA = /class="(?:as|e|ex)"/, CMP = /class="cmp"/, txt = s => s.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
 const BLOQ = /(<div class="artl">[^<]*<\/div>)|(<ul class="cl">[\s\S]*?<\/ul>)|(<table class="esq">[\s\S]*?<\/table>)/g;
 let quitadas = 0, grupos = 0, vacios = 0, antes = 0, despues = 0; const quitados = [];
 const out = F.split(/(?=<h3)/).map((p, n) => {
@@ -15,9 +15,9 @@ const out = F.split(/(?=<h3)/).map((p, n) => {
   const esLead = it => /class="intro"/.test(it.slice(0, 40)) || /<td class="intro"/.test(it);
   let quedaAlgo = false;
   for (const g of gr) { const todos = g.bl.flatMap(items); antes += todos.reduce((a, i) => a + txt(i).length, 0);
-    const marcados = todos.filter(i => !esLead(i) && MARCA.test(i)).length;
+    const mios = todos.filter(i => !esLead(i) && MIA.test(i) && !CMP.test(i)).length, cmps = todos.filter(i => CMP.test(i)).length, marcados = mios + cmps;
     if (!marcados) { grupos++; quitadas += todos.length; g.bl.forEach(s => s.h = ""); if (g.art) g.art.h = ""; continue; }
-    for (const s of g.bl) { const its = items(s); const keep = its.filter(i => esLead(i) || MARCA.test(i)); quitadas += its.length - keep.length; for (const i of its) if (!keep.includes(i)) quitados.push(txt(i).slice(0, 60));
+    for (const s of g.bl) { const its = items(s); const keep = its.filter(i => mios ? (esLead(i) || MARCA.test(i)) : CMP.test(i)); quitadas += its.length - keep.length; for (const i of its) if (!keep.includes(i)) quitados.push(txt(i).slice(0, 60));
       s.h = keep.length ? (s.t === "ul" ? '<ul class="cl">\n' + keep.join("\n") + "\n</ul>" : '<table class="esq">\n' + keep.join("\n") + "\n</table>") : ""; }
     quedaAlgo = true; despues += g.bl.flatMap(items).reduce((a, i) => a + txt(i).length, 0); }
   if (!quedaAlgo && gr.length) { vacios++; const sobra = segs.filter(s => s.t === "x").map(s => s.h).join("").match(/<h2[\s\S]*?<\/h2>/g) || []; return sobra.join("\n") + (/<span data-q/.test(resto) ? "" : ""); }

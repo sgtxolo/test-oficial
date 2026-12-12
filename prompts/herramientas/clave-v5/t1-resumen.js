@@ -1,75 +1,97 @@
-/* T1, paso 2 bis (entre completar y solo-marcas): TODO lo que cita el resumen del compañero (Teniente de la Fuente) tiene que estar.
-   Etapa 1: cada línea del resumen se busca (por apartado y contexto, similitud de palabras clave, no frase exacta) entre TODAS las filas del esquema
-   completo (antes de quitar las sin marca); la fila que mejor la cubre se marca «📋 resumen» y solo-marcas ya no la quita.
-   Las líneas sin fila equivalente se guardan en tmp-t1/resumen-sin-fila.json (etapa 2: sacarlas del texto literal del tema).
-   node t1-resumen.js "<ruta .docx>" [umbral=0.6]                                                                     */
+/* RESUMEN DEL COMPAÑERO INTEGRADO (regla del usuario, 12/12/2026) — entre completar y solo-marcas.
+   Cada línea del resumen de Teniente de la Fuente se pone LITERAL (sus palabras, su mayúscula) en el apartado que le corresponde del esquema,
+   con NUESTROS colores (léxico sacado del propio esquema: una palabra = un color) y la etiqueta «📋 compañero». Nada de bloque aparte.
+   Arriba hay un selector: Todo / Solo el mío / Solo el del compañero.
+   Dónde va cada línea: (A) la fila del esquema que mejor la cubre → su norma y artículo; (B) si no, el párrafo del temario (temario.txt) que la contiene;
+   (C) si no, el mismo sitio que la línea anterior. Si el artículo no tiene apartado en el esquema, se crea uno en su norma y en su orden.
+   node t1-resumen.js "<ruta .docx>" [tema=1]                                                                                   */
 const fs = require("fs"), path = require("path"), cp = require("child_process");
-const DOCX = process.argv[2], UMBRAL = +(process.argv[3] || 0.6), P = "repaso-t1-esquema-clave-nuevo.html", TMP = "tmp-t1";
+const DOCX = process.argv[2], TEMA = process.argv[3] || "1", P = "repaso-t" + TEMA + "-esquema-clave-nuevo.html", TMP = "tmp-t" + TEMA;
+// ---------- 1) líneas del resumen ----------
 const dir = path.join(TMP, "docx"); fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true });
 fs.copyFileSync(DOCX, path.join(dir, "r.zip")); cp.execSync(`powershell -NoProfile -Command "Expand-Archive -Path '${path.join(dir, "r.zip")}' -DestinationPath '${path.join(dir, "x")}' -Force"`);
 const xml = fs.readFileSync(path.join(dir, "x", "word", "document.xml"), "utf8");
-/* trámite de firma/ratificación/entrada en vigor/fechas: el usuario pidió quitarlo (12/12/2026) */
-const TRAMITE = /^(HECHO EN|ENTRADA EN VIGOR|ENTRO EN VIGOR|ENTRÓ EN VIGOR|RATIFICACIONES? EN PODER|FIRMA Y RATIFICACION|El DEPOSITARIO|ENTRADA EN VIGOR,)/i;
-const lineas = [...xml.matchAll(/<w:p[ >][\s\S]*?<\/w:p>/g)].map(p => [...p[0].matchAll(/<w:t[^>]*>([^<]*)<\/w:t>/g)].map(m => m[1]).join("").replace(/\s+/g, " ").trim()).filter(s => s.length > 12).filter(s => !TRAMITE.test(s));
-const MARCAS = /<span class="(?:q|as|e|ex|om|rsm)[^"]*"[^>]*>[\s\S]*?<\/span>/g, txt = s => s.replace(MARCAS, "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
+const TRAMITE = /^(HECHO EN|ENTRADA EN VIGOR|ENTRO EN VIGOR|ENTRÓ EN VIGOR|RATIFICACIONES? EN PODER|FIRMA Y RATIFICACION|El DEPOSITARIO)/i;
+const TITULO = /^(TEMA \d+|L\.O\s|CARTA DERECHOS|ESTATUTO (DEL|DE LA)|CONVENIO PROTECCION|PROTOCOLO( ADICIONAL| NUMERO \d+)\s*$|ACUERDO SOBRE)/i;
+const CTX = [[/^L\.O\s/, "1", ""], [/^CARTA DERECHOS/, "2", ""], [/^ESTATUTO DEL CONSEJO/, "3", ""], [/^CONVENIO PROTECCION/, "4", ""], [/^PROTOCOLO ADICIONAL/i, "4", "adicional"], [/^PROTOCOLO NUMERO (\d+)/i, "4", "n.º $1"], [/^ESTATUTO DE LA CORTE PENAL/, "5", ""], [/^ACUERDO SOBRE/, "6", ""]];   /* ← por tema: a qué norma/protocolo pertenece cada bloque del resumen */
+const todas = [...xml.matchAll(/<w:p[ >][\s\S]*?<\/w:p>/g)].map(p => [...p[0].matchAll(/<w:t[^>]*>([^<]*)<\/w:t>/g)].map(m => m[1]).join("").replace(/\s+/g, " ").trim()).filter(s => s.length > 3);
+const lineas = todas.filter(s => !TRAMITE.test(s) && !TITULO.test(s));
+const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const MARCAS = /<span class="(?:q|as|e|ex|om|rsm|cmp-tag)[^"]*"[^>]*>[\s\S]*?<\/span>/g, txt = s => s.replace(MARCAS, "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
 const STOP = new Set("para,como,esta,este,será,serán,podrá,podrán,deberá,sobre,entre,desde,hasta,ante,cuando,donde,cada,todo,toda,todos,todas,pero,tendrá,tendrán,siendo,haber,hacer,solo,sino,estos,estas,otros,otras,persona,personas,derecho,derechos".split(","));
-const tok = s => [...new Set(txt(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(w => w.length >= 4 && !STOP.has(w)))];
-let F = fs.readFileSync(P, "utf8"); const fin = F.indexOf("<h2>CUADROS"), cuerpo = fin > 0 ? F.slice(0, fin) : F;
-const RX = /(<tr><td[^>]*>[\s\S]*?<\/td><td[^>]*>)([\s\S]*?)(<\/td><\/tr>)|(<li[^>]*>)([\s\S]*?)(<\/li>)/g;
-const filas = []; for (const m of cuerpo.matchAll(RX)) { const html = m[2] !== undefined ? m[2] : m[5]; filas.push({ ini: m.index, len: m[0].length, html, set: new Set(tok(html)), marcado: /class="(?:as|e|ex)"/.test(html), lead: /class="intro"/.test(m[0].slice(0, 80)) || /<td class="intro"/.test(m[0]) }); }
-const mejor = (set) => { let b = 0, bi = -1; filas.forEach((f, i) => { let c = 0; for (const w of set) if (f.set.has(w)) c++; const r = c / set.size; if (r > b) { b = r; bi = i; } }); return [b, bi]; };
-let ya = 0, marcadas = 0, sinFila = []; const poner = new Set();
-for (const l of lineas) { const set = new Set(tok(l)); if (set.size < 3) continue; const [b, i] = mejor(set);
-  if (b >= UMBRAL) { const f = filas[i]; if (f.marcado || f.lead && false) ya++; else { if (!poner.has(i)) { poner.add(i); marcadas++; } } } else sinFila.push({ linea: l, mejor: +b.toFixed(2) }); }
-// aplicar de atrás adelante para no mover posiciones
-for (const i of [...poner].sort((a, b) => b - a)) { const f = filas[i]; const seg = cuerpo.slice(f.ini, f.ini + f.len); const nuevo = seg.replace(/(<\/td><\/tr>|<\/li>)$/, ' <span class="rsm">📋 resumen</span>$1'); F = F.slice(0, f.ini) + nuevo + F.slice(f.ini + f.len); }
-if (!/\.rsm\{/.test(F)) F = F.replace("</style></head>", () => ".rsm{display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8eefb;color:#1d4ed8;font:700 10px system-ui;border:1px solid #9db4ee;white-space:nowrap}</style></head>");
-fs.writeFileSync(P, F); fs.writeFileSync(path.join(TMP, "resumen-sin-fila.json"), JSON.stringify(sinFila, null, 1));
-console.log("líneas del resumen", lineas.length, "| ya con marca tuya", ya, "| filas marcadas «📋 resumen» (ya existían, sin marca)", marcadas, "| sin fila equivalente (etapa 2)", sinFila.length);
-
-/* ---------- ETAPA 2: las líneas del resumen sin fila equivalente se sacan del TEXTO LITERAL del tema (prompts/temario-limpio/tema1/temario.txt) ----------
-   Se localiza el párrafo del tema que contiene sus palabras clave (≥ umbral) y se añade como fila literal «📋 resumen», agrupado por norma y por artículo.   */
-{
-  const TXT = "prompts/temario-limpio/tema" + (process.argv[4] || "1") + "/temario.txt";
-  const L = fs.readFileSync(TXT, "utf8").replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, " ").split("\n");
-  const NORMAS = [["lo", /^1\.1\.\s*L\s?EY ORGÁNICA 18\/2003/, "1.1 — LO 18/2003 de cooperación con la Corte Penal Internacional"], ["carta", /^CARTA DE LOS DERECHOS FUNDAMENTALES/, "1.2 — Carta de los Derechos Fundamentales de la UE"], ["cde", /^1\.3\.\s*E\s?STATUTO DEL CONSEJO DE EUROPA/, "1.3 — Estatuto del Consejo de Europa"], ["cedh", /^CONVENIO PARA LA PROTECCI/, "1.4 — Convenio Europeo de Derechos Humanos y protocolos"], ["roma", /^1\.5\.\s*E\s?STATUTO DE ROMA/, "1.5 — Estatuto de Roma"], ["acuerdo", /^ACUERDO SOBRE PRIVILEGIOS/, "1.6 — Acuerdo sobre privilegios e inmunidades de la CPI"]];
-  let norma = null, proto = "", art = null, titulo = "", buf = []; const unidades = [];
-  const cierra = () => { if (art !== null && norma) { const t = buf.join(" ").replace(/(\p{L})-\s+(\p{L})/gu, "$1$2").replace(/\s+/g, " ").trim(); const cuerpo = t.replace(/^ARTÍCULO\s+\d+\s*(?:bis|ter|quater)?\.?\s*/i, ""); const partes = cuerpo.split(/(?<=[.;:])\s+(?=\d{1,2}\.\s+[A-ZÁÉÍÓÚ¿«])/);
-      partes.forEach((p, i) => { const m = p.match(/^(\d{1,2})\.\s+/); unidades.push({ norma, proto, art, orden: unidades.length, num: m ? m[1] + "." : "", texto: p.replace(/^(\d{1,2})\.\s+/, "").replace(/^([a-z]\)\s+)?([B-NP-XZÁÉÍÓÚ])\s([a-záéíóúñ]{2,})/, "$1$2$3").trim(), titulo: art + " " + (i ? "" : "") }); }); } buf = []; };
-  L.forEach((ln, i) => { if (i < 38) return; { const mn = ln.trim().match(/^1\.([1-6])\.\s*[A-ZÁÉÍÓÚ]/); if (mn && !/\.{4,}/.test(ln)) { cierra(); norma = NORMAS[+mn[1] - 1][0]; proto = ""; art = null; return; } }
+const NUM = { 1: "uno", 2: "dos", 3: "tres", 4: "cuatro", 5: "cinco", 6: "seis", 7: "siete", 8: "ocho", 9: "nueve", 10: "diez", 12: "doce", 15: "quince", 20: "veinte", 24: "veinticuatro", 30: "treinta", 72: "setenta", 180: "ciento" };
+const tok = s => [...new Set(txt(s).replace(/\b(\d{1,3})\b/g, (m, n) => NUM[n] ? NUM[n] : m).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(w => w.length >= 4 && !STOP.has(w)))];
+const cob = (set, otro) => { let c = 0; for (const w of set) if (otro.has(w)) c++; return set.size ? c / set.size : 0; };
+// ---------- 2) estructura del esquema: normas, apartados, grupos «Art. N» ----------
+let F = fs.readFileSync(P, "utf8"); const fin = F.indexOf("<h2>CUADROS") > 0 ? F.indexOf("<h2>CUADROS") : F.indexOf('<div class="qa"');
+let cuerpo = F.slice(0, fin), cola = F.slice(fin);
+const normaDe = h2 => { const m = txt(h2).match(new RegExp("^" + TEMA + "\\.(\\d+)")); return m ? m[1] : null; };
+const artsDeTitulo = t => { const h = txt(t).split(" — ")[0].replace(/\s*·.*$/, ""); if (!/^Art[ií]culos?\s/i.test(h)) return []; const o = []; let r = h.replace(/^Art[ií]culos?\s/i, "").replace(/(\d+)\s+a\s+(\d+)/g, (m, a, b) => { for (let i = +a; i <= +b; i++) o.push(String(i)); return " "; }); for (const m of r.matchAll(/(\d+)(?:\s+(bis|ter|quater))?/g)) o.push(m[1] + (m[2] ? " " + m[2] : "")); return o; };
+const partes = cuerpo.split(/(?=<h2[ >]|<h3[ >])/); const secs = []; let norma = null;
+partes.forEach((p, i) => { if (/^<h2/.test(p)) { norma = normaDe(p.match(/<h2[^>]*>([\s\S]*?)<\/h2>/)[1]) || norma; return; } if (!/^<h3/.test(p)) return;
+  const h3 = p.match(/<h3[^>]*>[\s\S]*?<\/h3>/)[0], tit = txt(h3.replace(/<(a|button|span)[\s\S]*?<\/\1>/g, "")).replace(/\s*·\s*R\d*.*$/, "");
+  secs.push({ i, norma, h3, tit, arts: artsDeTitulo(tit) }); });
+// filas del esquema (para ubicar por contenido)
+const filas = []; secs.forEach((s, si) => { const p = partes[s.i]; let art = s.arts.length === 1 ? s.arts[0] : null;
+  for (const m of p.matchAll(/<div class="artl">(?:Protocolo ([^·<]*)·\s*)?Art\. ([^<]*)<\/div>|<tr><td[^>]*>[\s\S]*?<\/td><td[^>]*>([\s\S]*?)<\/td><\/tr>|<li[^>]*>([\s\S]*?)<\/li>/g)) { if (m[2] !== undefined) { art = m[2].trim().toLowerCase(); continue; } const h = m[3] !== undefined ? m[3] : m[4]; filas.push({ si, norma: s.norma, art, set: new Set(tok(h)) }); } });
+// ---------- 3) texto literal del tema (para saber de qué artículo habla una línea) ----------
+const NORMAS_TXT = {}; const L = fs.readFileSync("prompts/temario-limpio/tema" + TEMA + "/temario.txt", "utf8").replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, " ").replace(/\r/g, "").split("\n");
+const unidades = []; { let nm = null, proto = "", art = null, titArt = "", buf = [];
+  const cierra = () => { if (art !== null && nm) { const t = buf.join(" ").replace(/(\p{L})-\s+(\p{L})/gu, "$1$2").replace(/\s+/g, " ").trim(); unidades.push({ norma: nm, proto, art, tit: titArt, set: new Set(tok(t)), n: unidades.length }); } buf = []; };
+  L.forEach((ln, i) => { if (i < 38) return; const mn = ln.trim().match(new RegExp("^" + TEMA + "\\.(\\d+)\\.\\s*[A-ZÁÉÍÓÚ]")); if (mn && !/\.{4,}/.test(ln)) { cierra(); nm = mn[1]; proto = ""; art = null; return; }
     const mp = ln.match(/^PROTOCOLO\s+(ADICIONAL|NÚMERO\s+\d+)/i); if (mp) { cierra(); proto = mp[1].replace(/NÚMERO\s+/i, "n.º ").replace(/ADICIONAL/i, "adicional"); art = null; return; }
-    const ma = ln.match(/^ART[ÍI]CULO\s+(\d+(?:\s*(?:bis|ter|quater))?)/i); if (ma) { cierra(); art = ma[1].replace(/\s+/g, " ").toLowerCase(); buf.push(ln); return; }
-    if (art !== null) buf.push(ln); });
-  cierra();
-  // cada párrafo se parte en frases/letras; se busca la ventana más corta de frases seguidas que contenga las palabras clave de la línea
-  const limpia = t => t.replace(/\s*(?:\d+\s*\|\s*)?Todos los derechos reservados\.\s*©\s*academiaprefortia\.com\s*(?:\|\s*\d+)?/g, " ").replace(/\.(\d{1,2})(?=\s+[a-z]\))/g, ".").replace(/(»|\))(\d{1,2})(?=[:\s])/g, "$1").replace(/\s*\d+\s*\|\s*Todos los derechos reservados\.\s*©\s*academiaprefortia\.com/g, " ").replace(/TEMARIO DE ASCENSO A OFICIAL|\bTOMO \d+\b|\bT\d+ DERECHOS HUMANOS/g, " ").replace(/\b0{2,}\d+\b/g, " ").replace(/\s\d{1,2}\s+(?:El que vota es|[“"]Inter Alia)[^.]*\./g, " ").replace(/(art[ií]culo\s+\d+),\d{1,2}\b/gi, "$1,").replace(/\s*\d*\s*\d*\s*R\s?ECUERDA:?/g, "").replace(/\bR\s?\d{1,2}\b\s*/g, "").replace(/(\p{L})(\d{1,2})(?=[\s.,;:)])/gu, "$1").replace(/^((?:[a-z]\)\s+)?)([A-ZÁÉÍÓÚ])\s([a-záéíóúñ]{2,})/, "$1$2$3").replace(/(^|[.:;]\s+|\)\s+|\d\.\s+)([B-NP-XZÁÉÍÓÚ])\s([a-záéíóúñ]{1,})(?=[\s,.;:])/g, "$1$2$3").replace(/\s*[\d\s]*R\s?E\s?CUERDA:?/gi, "").replace(/\s+/g, " ").trim();
-  const frases = t => limpia(t).split(/(?<=[.;:])\s+(?=[A-ZÁÉÍÓÚ¿«]|[a-z]\)\s)/).map(limpia).filter(x => x.length > 3);
-  unidades.forEach(u => { u.fr = frases(u.texto); u.frSet = u.fr.map(x => new Set(tok(x))); });
-  // recorta una frase larga a las cláusulas que contienen las palabras clave de la línea, con (…) donde se corta
-  const recorta = (t, set) => { if (t.length <= 170) return t; const cl = t.split(/(?<=[,;:])\s+/); if (cl.length < 2) return t; let bc = -1, bl = 1e9, bi = 0, bj = cl.length - 1;
-    for (let i = 0; i < cl.length; i++) { const uni = new Set(); for (let j = i; j < Math.min(cl.length, i + 2); j++) { tok(cl[j]).forEach(w => uni.add(w)); let c = 0; for (const w of set) if (uni.has(w)) c++; const len = cl.slice(i, j + 1).join(" ").length; if (c > bc || (c === bc && len < bl)) { bc = c; bl = len; bi = i; bj = j; } } }
-    return (bi > 0 ? (cl[0].length <= 130 ? cl[0] + " " : "") + "(…) " : "") + cl.slice(bi, bj + 1).join(" ") + (bj < cl.length - 1 ? " (…)" : ""); };
-  const sinFila2 = JSON.parse(fs.readFileSync(path.join(TMP, "resumen-sin-fila.json"), "utf8")); const piezas = new Map(), noLoc = [];
-  const esLetra = x => /^([a-z]|[ivxl]+)\)\s/.test(x);
-  for (const { linea } of sinFila2) { const set = new Set(tok(linea)); if (set.size < 2) { noLoc.push(linea); continue; }
-    const busca = (maxV) => { let mc = 0, ml = 1e9, mu = null, i0 = 0, i1 = 0; for (const u of unidades) for (let i = 0; i < u.fr.length; i++) { const uni = new Set(); for (let j = i; j < Math.min(u.fr.length, i + maxV); j++) { u.frSet[j].forEach(w => uni.add(w)); let c = 0; for (const w of set) if (uni.has(w)) c++; const r = c / set.size; const len = u.fr.slice(i, j + 1).join(" ").length;
-        if (r > mc + 0.001 || (Math.abs(r - mc) <= 0.001 && len < ml)) { mc = r; ml = len; mu = u; i0 = i; i1 = j; } if (r >= 0.999) break; } } return [mc, mu, i0, i1]; };
-    let [mc, mu, i0, i1] = busca(1); if (mc < 0.6) [mc, mu, i0, i1] = busca(2);   // primero una frase entera; si no basta, dos seguidas
-    if (mc < 0.6 || !mu) { noLoc.push(linea); continue; }
-    // frases ENTERAS (sin recortar). Si cae en una letra a), b)…: la frase que la introduce y TODA la lista
-    let ini = i0, fin = i1, lead = "";
-    if (esLetra(mu.fr[i0])) { let ls = i0; while (ls > 0 && esLetra(mu.fr[ls])) ls--; let le = i0; while (le + 1 < mu.fr.length && esLetra(mu.fr[le + 1])) le++; lead = mu.fr[ls]; ini = ls + 1; fin = le; }
-    const k = mu.orden + ":" + (lead ? "L" + ini : ini); if (!piezas.has(k)) piezas.set(k, { u: mu, ms: lead ? ini - 1 : ini, texto: ((lead ? lead + " " : "") + mu.fr.slice(ini, fin + 1).join(" ")).replace(/\s+/g, " ").trim() }); }
-  let F2 = fs.readFileSync(P, "utf8"); const hay = txt(F2.slice(0, F2.indexOf("<h2>CUADROS") > 0 ? F2.indexOf("<h2>CUADROS") : F2.length)).toLowerCase().replace(/\s+/g, " ");
-  const nuevas = [...piezas.values()].filter(p => !hay.includes(p.texto.replace(/^\(…\)\s*/, "").toLowerCase().replace(/\s+/g, " ").slice(0, 50))).map(p => Object.assign({}, p.u, { texto: p.texto, orden: p.u.orden * 100 + p.ms, num: p.ms === 0 ? p.u.num : "" }));
-  nuevas.sort((a, b) => a.orden - b.orden); for (let i = nuevas.length - 1; i >= 0; i--) if (/Será Resolución limitada|ATRIBUCIONES DE LA GRAN \(…\) \(…\)/.test(nuevas[i].texto)) nuevas.splice(i, 1); { const vv = new Set(); for (let i = nuevas.length - 1; i >= 0; i--) { const k = nuevas[i].norma + nuevas[i].art + nuevas[i].texto.replace(/\W+/g, "").toLowerCase().slice(0, 45); if (vv.has(k)) nuevas.splice(i, 1); else vv.add(k); } }
-  const porNorma = {}; nuevas.forEach(u => (porNorma[u.norma] = porNorma[u.norma] || []).push(u));
-  const esc = s => s.replace(/\bA(los|las|nadie|partir|quien|cada|todo|toda|aquel|puerta|plazo)\b/g, "A $1").replace(/\bE N (PRIMER|SEGUNDO|SU DEFECTO)/g, "EN $1").replace(/&/g, "&amp;").replace(/</g, "&lt;");
-  let bloque = '<h2>📋 DEL RESUMEN DEL COMPAÑERO · apartados que faltaban (literales del temario)</h2>\n';
-  for (const [k, , nombre] of NORMAS) { const us = porNorma[k]; if (!us) continue; bloque += "<h3>" + nombre + ' <span class="rsm">📋 resumen</span></h3>\n'; let ga = null;
-    for (const u of us) { const g = (u.proto ? "Protocolo " + u.proto + " · " : "") + "Art. " + u.art; if (g !== ga) { if (ga !== null) bloque += "</ul>\n"; bloque += '<div class="artl">' + g + '</div>\n<ul class="cl">\n'; ga = g; }
-      bloque += "<li>" + (u.num ? '<b class="mk">' + u.num + "</b> " : "") + esc(u.texto) + ' <span class="rsm">📋 resumen</span></li>\n'; } bloque += "</ul>\n"; }
-  const pos = F2.indexOf("<h2>CUADROS"); F2 = pos > 0 ? F2.slice(0, pos) + bloque + F2.slice(pos) : F2.replace('<div class="qa"', bloque + '<div class="qa"');
-  fs.writeFileSync(P, F2); fs.writeFileSync(path.join(TMP, "resumen-no-localizadas.json"), JSON.stringify(noLoc, null, 1));
-  console.log("ETAPA 2 → párrafos literales añadidos", nuevas.length, "(" + nuevas.reduce((a, u) => a + u.texto.length, 0) + " caracteres) | no localizadas", noLoc.length);
-}
+    const ma = ln.match(/^ART[ÍI]CULO\s+(\d+(?:\s*(?:bis|ter|quater))?)\.?\s*(.*)$/i); if (ma) { cierra(); art = ma[1].replace(/\s+/g, " ").toLowerCase(); titArt = (ma[2] || "").split(/\s{2,}/)[0].replace(/\s*\bR\d+\b.*$/i, "").replace(/\.\s*$/, "").slice(0, 110); buf.push(ln); return; }
+    if (art !== null) buf.push(ln); }); cierra(); }
+// ---------- 4) léxico de colores del propio esquema ----------
+const cnt = {}; for (const m of F.matchAll(/(?:<b class="([yopvn])">[^<]+<\/b>\s*){1,12}/g)) { const cls = m[1]; const frase = [...m[0].matchAll(/<b class="[yopvn]">([^<]+)<\/b>/g)].map(x => x[1].trim()).join(" ").toLowerCase().replace(/[,.;:]+$/, ""); if (frase.length < 3 || /^\d+$/.test(frase)) continue; (cnt[frase] = cnt[frase] || {})[cls] = (cnt[frase][cls] || 0) + 1; }
+const lex = Object.entries(cnt).map(([f, c]) => [f, Object.entries(c).sort((a, b) => b[1] - a[1])[0][0]]).filter(([f]) => f.length >= 4 || /^[a-záéíóú]{3}$/.test(f) && false);
+lex.sort((a, b) => b[0].length - a[0].length);
+const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); const mapa = new Map(lex); const reLex = lex.length ? new RegExp("(?<![\\p{L}\\d])(" + lex.map(x => reEsc(x[0])).join("|") + ")(?![\\p{L}\\d])", "giu") : null;
+const colorea = t => { let h = esc(t); if (reLex) h = h.replace(reLex, (m) => '<b class="' + (mapa.get(m.toLowerCase()) || "y") + '">' + m + "</b>");
+  return h.split(/(<[^>]+>)/).map(seg => /^</.test(seg) ? seg : seg.replace(/(?<![\p{L}\d])(sin perjuicio|no|ni|salvo|únicamente|solo|solamente|siempre que|además|mínimo|máximo|exceder|todos)(?![\p{L}\d])/giu, '<span class="cua">$1</span>')).join(""); };
+// ---------- 5) dónde va cada línea ----------
+const dest = []; let ant = null, ctx = null, ultArt = -1;
+const numA = a => parseInt(a) + (/bis/.test(a) ? .5 : /ter/.test(a) ? .7 : 0);
+for (const linea of todas) { let es = false; for (const [re, nm, pr] of CTX) { const m = linea.match(re); if (m && TITULO.test(linea)) { ctx = { norma: nm, proto: pr.replace("$1", m[1] || "") }; ultArt = -1; ant = null; es = true; break; } } if (es) continue; if (TRAMITE.test(linea)) continue;
+  const set = new Set(tok(linea)); let t = null;
+  if (set.size >= 2) {
+    let bf = 0, bfi = -1; filas.forEach((f, i) => { if (ctx && (f.norma !== ctx.norma || ctx.proto)) return; const r = cob(set, f.set); if (r > bf) { bf = r; bfi = i; } });
+    let bu = 0, bui = -1; unidades.forEach((u, i) => { if (ctx && (u.norma !== ctx.norma || (u.proto || "") !== ctx.proto)) return; let r = cob(set, u.set); if (numA(u.art) < ultArt - 0.1) r -= 0.25;   // el resumen sigue el orden de los artículos
+      if (r > bu + 1e-9 || (Math.abs(r - bu) < 1e-9 && bui >= 0 && u.set.size < unidades[bui].set.size)) { bu = r; bui = i; } });
+    if (bf >= 0.75 && filas[bfi].art) t = { norma: filas[bfi].norma, art: filas[bfi].art, proto: "" };
+    else if (bu >= 0.4) { const u = unidades[bui]; t = { norma: u.norma, art: u.art, proto: u.proto, tit: u.tit }; }
+    else if (bf >= 0.6 && filas[bfi].art) t = { norma: filas[bfi].norma, art: filas[bfi].art, proto: "" }; }
+  if (!t) t = ant ? Object.assign({}, ant) : ctx ? null : null; if (!t) continue; ant = t; ultArt = Math.max(ultArt, numA(t.art)); dest.push({ linea, t }); }
+// ---------- 6) insertar ----------
+const clave = t => t.norma + "|" + (t.proto || "") + "|" + t.art; const porClave = new Map(); for (const d of dest) { const k = clave(d.t); if (!porClave.has(k)) porClave.set(k, { t: d.t, lineas: [] }); porClave.get(k).lineas.push(d.linea); }
+const li = l => '<li class="cmp"><span class="cmp-tag">📋 compañero</span> ' + colorea(l) + "</li>";
+const numArt = a => parseInt(a) + (/bis/.test(a) ? .5 : /ter/.test(a) ? .7 : /quater/.test(a) ? .8 : 0);
+const ordProto = p => !p ? 0 : /adicional/.test(p) ? 1 : 1 + parseInt((p.match(/\d+/) || [0])[0]);
+let creadas = 0, puestas = 0; const nuevas = [];
+for (const { t, lineas: ls } of porClave.values()) {
+  // apartado existente de esa norma que incluye el artículo (y no es de protocolo)
+  const s = !t.proto && secs.find(x => x.norma === t.norma && (x.arts.includes(t.art) || (x.arts.length === 0 && false)));
+  if (s) { let p = partes[s.i]; const lis = ls.map(li).join("\n");
+    const rx = new RegExp('(<div class="artl">Art\\. ' + reEsc(t.art.replace(/ /g, " ")) + '</div>\\s*(?:<ul class="cl">[\\s\\S]*?</ul>\\s*|<table class="esq">[\\s\\S]*?</table>\\s*)*)', "i");
+    if (s.arts.length === 1) { const cola2 = (p.match(/(\s*(?:<span data-q[^>]*><\/span>\s*)*)$/) || ["", ""])[1]; const base = p.slice(0, p.length - cola2.length);
+      p = /<\/ul>\s*$/.test(base) ? base.replace(/<\/ul>\s*$/, "\n" + lis + "\n</ul>") + cola2 : base + '\n<ul class="cl">\n' + lis + "\n</ul>" + cola2; }
+    else if (rx.test(p)) p = p.replace(rx, (m) => m + '<ul class="cl">\n' + lis + "\n</ul>\n"); else p = p.replace(/(\s*(?:<span data-q[^>]*><\/span>\s*)?)$/, (m, z) => '\n<div class="artl">Art. ' + t.art + '</div>\n<ul class="cl">\n' + lis + "\n</ul>" + z);
+    partes[s.i] = p; puestas += ls.length; }
+  else { nuevas.push({ t, ls }); } }
+// apartados nuevos (artículos que el esquema no traía, y protocolos): en su norma y en su orden
+for (const { t, ls } of nuevas.sort((a, b) => ordProto(a.t.proto) - ordProto(b.t.proto) || numArt(a.t.art) - numArt(b.t.art))) {
+  const u = unidades.find(x => x.norma === t.norma && x.art === t.art && x.proto === (t.proto || "")); const tit = ((t.proto ? "Protocolo " + t.proto + " — " : "") + "Artículo " + t.art + (u && /^[A-ZÁÉÍÓÚ]{3}/.test(u.tit || "") && u.tit.length > 6 ? " — " + (u.tit.charAt(0) + u.tit.slice(1).toLowerCase()).replace(/\b(corte|españa|estatuto|convenio|tribunal|asamblea consultiva|asamblea|consejo de europa|consejo|comité de ministros|comité|estados?|gran sala|protocolo)\b/gi, m => m.charAt(0).toUpperCase() + m.slice(1).toLowerCase()) : "")).replace(/\s+/g, " ");
+  const bloque = "<h3>" + esc(tit.replace(/\s+\S*R\d+\S*$/i, "")) + ' <span class="rsm">📋 compañero</span></h3>\n<ul class="cl">\n' + ls.map(li).join("\n") + "\n</ul>\n";
+  // posición: detrás del apartado de esa norma con el artículo más cercano por debajo (los protocolos, al final de la norma); si no hay, delante del primero
+  const misma = secs.filter(x => x.norma === t.norma); const kNew = ordProto(t.proto) * 1000 + numArt(t.art); const kx = x => (x.tit.match(/^Protocolo/) ? 1000 : 0) + Math.min(...(x.arts.length ? x.arts.map(numArt) : [9999]));
+  let pred = null; if (t.proto) { const hp = partes.findIndex(x => /^<h2[^>]*>\s*PROTOCOLOS?\b/i.test(x)); pred = hp >= 0 ? { i: hp } : misma[misma.length - 1]; } else for (const x of misma) { if (kx(x) <= kNew && (!pred || kx(x) >= kx(pred))) pred = x; }
+  if (pred) partes[pred.i] = partes[pred.i].replace(/(\s*)$/, "\n" + bloque + "$1"); else if (misma[0]) partes[misma[0].i] = bloque + partes[misma[0].i]; else cola = bloque + cola;
+  creadas++; puestas += ls.length; }
+F = partes.join("") + cola;
+// ---------- 7) CSS, selector y script ----------
+const CSS = ".cmp-tag{display:inline-block;margin-right:6px;padding:0 6px;border-radius:9px;background:#e8eefb;color:#1d4ed8;font:700 10px system-ui;border:1px solid #9db4ee;white-space:nowrap}.rsm{display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8eefb;color:#1d4ed8;font:700 10px system-ui;border:1px solid #9db4ee;white-space:nowrap}li.cmp{border-left:3px solid #3b82f6;padding-left:6px}#vistas{margin:8px 0;padding:6px 10px;border:2px solid #3b82f6;border-radius:10px;background:#eef4ff;font:600 13px system-ui}#vistas button{margin:0 3px;padding:4px 10px;border:1px solid #3b82f6;border-radius:14px;background:#fff;color:#1d4ed8;font:700 12px system-ui;cursor:pointer}#vistas button.on{background:#1d4ed8;color:#fff}body.v-mio li.cmp{display:none}body.v-cmp ul.cl>li:not(.cmp),body.v-cmp table.esq>tbody>tr,body.v-cmp table.esq>tr{display:none}.vh{display:none!important}@media print{#vistas{display:none}}";
+const BAR = '<div id="vistas">Ver: <button data-v="todo" class="on">Todo (mío + compañero)</button><button data-v="mio">Solo el mío</button><button data-v="cmp">Solo el del compañero</button></div>';
+const JS = "<script>(function(){var K='clave-vista-t" + TEMA + "';function es(el,v){var c=el.matches&&el.matches('li.cmp');return v==='cmp'?c:v==='mio'?!c:true}\nfunction aplica(v){document.body.classList.remove('v-mio','v-cmp');if(v!=='todo')document.body.classList.add('v-'+v);document.querySelectorAll('#vistas button').forEach(function(b){b.classList.toggle('on',b.dataset.v===v)});\ndocument.querySelectorAll('.vh').forEach(function(e){e.classList.remove('vh')});if(v==='todo')return;\nvar hs=[].slice.call(document.querySelectorAll('h3'));hs.forEach(function(h){var seg=[h],n=h.nextElementSibling;while(n&&!/^H[23]$/.test(n.tagName)&&!(n.classList&&n.classList.contains('qa'))){seg.push(n);n=n.nextElementSibling}var tiene=false,grupo=[],ocultaG=function(){if(grupo.length>1){var ok=grupo.some(function(e){return e.querySelector&&(v==='cmp'?e.querySelector('li.cmp'):e.querySelector('li:not(.cmp),tr'))});if(!ok)grupo.forEach(function(e){e.classList.add('vh')})}};seg.slice(1).forEach(function(e){if(e.classList&&e.classList.contains('artl')){ocultaG();grupo=[e]}else grupo.push(e);if(e.querySelector&&(v==='cmp'?e.querySelector('li.cmp'):e.querySelector('li:not(.cmp),tr')))tiene=true});ocultaG();if(!tiene)seg.forEach(function(e){e.classList.add('vh')})})}\nvar bar=document.getElementById('vistas');if(bar){bar.addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;try{localStorage.setItem(K,b.dataset.v)}catch(e){}aplica(b.dataset.v)});var g='todo';try{g=localStorage.getItem(K)||'todo'}catch(e){}setTimeout(function(){aplica(g)},1200)}})();</script>";
+if (!/id="vistas"/.test(F)) { F = F.replace(/(<div id="nbanco"[\s\S]*?<\/div>)/, (m) => m + "\n" + BAR); if (!/id="vistas"/.test(F)) F = F.replace("</h1>", "</h1>\n" + BAR); F = F.replace("</style></head>", () => CSS + "</style></head>"); F = F.replace("</body>", () => JS + "\n</body>"); }
+fs.writeFileSync(P, F);
+console.log("líneas del resumen", lineas.length, "| colocadas", puestas, "| apartados nuevos creados", creadas, "| léxico de colores", lex.length, "frases");
