@@ -83,8 +83,7 @@ window.MEJORAS = function () {
   cabTema = function () {
     cab0(); const fila = [...document.querySelectorAll('#herr .in .chips')].pop(); if (!fila) return;
     const n = visibles(tema).filter(p => debe(tema, p)).length;
-    fila.insertAdjacentHTML('beforeend', '<button class="chip' + (st.tapa ? ' on' : '') + '" data-px="tapa" title="Tapa tu fosforito: toca la caja para verlo (T en el visor)">🙈 Tapar subrayado</button>'
-      + '<button class="chip' + (filtro === 'toca' ? ' on' : '') + '" data-px="toca">🧠 Toca hoy (' + n + ')</button>'+ [['hot', '🔥 Cae mucho'], ['warm', '🟡 Puede caer'], ['cold', '❄️ Poco probable']].map(x => '<button class="chip' + (SEL.niv.has(x[0]) ? ' on' : '') + '" data-px="niv:' + x[0] + '" title="Probabilidad de que caiga (puedes juntar varias)">' + x[1] + '</button>').join('') + '<button class="chip' + (SEL.est.has('mal') && SEL.est.has('dud') && SEL.est.size === 2 ? ' on' : '') + '" data-px="flojo" title="Solo los artículos 🔴 y 🟡 de tus tests: lo que peor tienes">🎯 Lo más flojo</button>');
+    /* (12/12/2026) quitados por el usuario: Tapar subrayado, Toca hoy, Cae mucho / Puede caer / Poco probable, Lo más flojo */
   };
   $('#herr').addEventListener('click', e => {
     const b = e.target.closest('[data-px]'); if (!b) return; const x = b.dataset.px;

@@ -1,0 +1,19 @@
+/* Selector «Todo / Solo el mío / Solo el del compañero» SIEMPRE VISIBLE (flotante, abajo a la izquierda) y a prueba de que otros scripts de la página
+   toquen la cabecera: se crea con JS (y se vuelve a crear si desaparece). Sustituye a la barra y al script antiguos.   node vista-resumen.js N  (último paso de la cadena) */
+const fs = require("fs"); const N = process.argv[2] || "1", P = "repaso-t" + N + "-esquema-clave-nuevo.html"; let F = fs.readFileSync(P, "utf8");
+F = F.replace(/<div id="vistas">[\s\S]*?<\/div>\s*/, "").replace(/<script>\(function\(\)\{var K='clave-vista-t\d+';[\s\S]*?<\/script>\s*/, "").replace(/<script id="vistas-js">[\s\S]*?<\/script>\s*/, "");
+F = F.replace(/#vistas\{[^}]*\}#vistas button\{[^}]*\}#vistas button\.on\{[^}]*\}/, "").replace(/#vistas-f\{[^}]*\}[\s\S]*?(?=<\/style>)/, "");
+const CSS = "#vistas-f{position:fixed;left:10px;bottom:10px;z-index:9500;display:flex;gap:4px;align-items:center;padding:6px 8px;border:2px solid #1d4ed8;border-radius:22px;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.3);font:700 12px system-ui,sans-serif;color:#1d4ed8}#vistas-f button{padding:5px 11px;border:1px solid #1d4ed8;border-radius:14px;background:#fff;color:#1d4ed8;font:700 12px system-ui;cursor:pointer}#vistas-f button.on{background:#1d4ed8;color:#fff}body.v-mio li.cmp{display:none}body:not(.v-cmp):not(.v-mio) li.cmp.dup{display:none}body.v-cmp ul.cl>li:not(.cmp),body.v-cmp table.esq>tbody>tr,body.v-cmp table.esq>tr{display:none}.vh{display:none!important}@media print{#vistas-f{display:none}}";
+const JS = `<script id="vistas-js">(function(){var K='clave-vista-t${N}',V=[['todo','Todo'],['mio','Solo el mío'],['cmp','Solo el del compañero']];
+function vis(li,v){var c=li.classList.contains('cmp'),d=li.classList.contains('dup');return v==='cmp'?c:v==='mio'?!c:(!c||!d)}
+function filas(e){var o=[];if(e.matches&&e.matches('li,tr'))o.push(e);if(e.querySelectorAll)[].push.apply(o,e.querySelectorAll('li,tr'));return o}
+function actual(){var g='todo';try{g=localStorage.getItem(K)||'todo'}catch(e){}return g}
+function aplica(v){document.body.classList.remove('v-mio','v-cmp');if(v!=='todo')document.body.classList.add('v-'+v);var b=document.getElementById('vistas-f');if(b)[].forEach.call(b.querySelectorAll('button'),function(x){x.classList.toggle('on',x.dataset.v===v)});
+[].forEach.call(document.querySelectorAll('.vh'),function(e){e.classList.remove('vh')});
+[].forEach.call(document.querySelectorAll('h3'),function(h){var seg=[h],n=h.nextElementSibling;while(n&&!/^H[23]$/.test(n.tagName)&&!(n.classList&&n.classList.contains('qa'))){seg.push(n);n=n.nextElementSibling}
+var tiene=false,grupo=[];function cierra(){if(grupo.length>1){var ok=grupo.some(function(e){return filas(e).some(function(r){return vis(r,v)})});if(!ok)grupo.forEach(function(e){e.classList.add('vh')})}}
+seg.slice(1).forEach(function(e){if(e.classList&&e.classList.contains('artl')){cierra();grupo=[e]}else grupo.push(e);if(filas(e).some(function(r){return vis(r,v)}))tiene=true});cierra();if(!tiene)seg.forEach(function(e){e.classList.add('vh')})})}
+function barra(){if(document.getElementById('vistas-f'))return;var d=document.createElement('div');d.id='vistas-f';d.innerHTML='Ver: '+V.map(function(x){return '<button data-v="'+x[0]+'">'+x[1]+'</button>'}).join('');d.addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;try{localStorage.setItem(K,b.dataset.v)}catch(e){}aplica(b.dataset.v)});document.body.appendChild(d);aplica(actual())}
+barra();setTimeout(function(){barra();aplica(actual())},1500);setInterval(barra,3000)})();</script>`;
+F = F.replace("</style></head>", () => CSS + "</style></head>").replace("</body>", () => JS + "\n</body>");
+fs.writeFileSync(P, F); console.log("selector flotante puesto en", P, "| barras viejas:", (F.match(/id="vistas"/g) || []).length);
