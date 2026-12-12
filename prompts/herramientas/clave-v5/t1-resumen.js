@@ -8,7 +8,9 @@ const DOCX = process.argv[2], UMBRAL = +(process.argv[3] || 0.6), P = "repaso-t1
 const dir = path.join(TMP, "docx"); fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true });
 fs.copyFileSync(DOCX, path.join(dir, "r.zip")); cp.execSync(`powershell -NoProfile -Command "Expand-Archive -Path '${path.join(dir, "r.zip")}' -DestinationPath '${path.join(dir, "x")}' -Force"`);
 const xml = fs.readFileSync(path.join(dir, "x", "word", "document.xml"), "utf8");
-const lineas = [...xml.matchAll(/<w:p[ >][\s\S]*?<\/w:p>/g)].map(p => [...p[0].matchAll(/<w:t[^>]*>([^<]*)<\/w:t>/g)].map(m => m[1]).join("").replace(/\s+/g, " ").trim()).filter(s => s.length > 12);
+/* trámite de firma/ratificación/entrada en vigor/fechas: el usuario pidió quitarlo (12/12/2026) */
+const TRAMITE = /^(HECHO EN|ENTRADA EN VIGOR|ENTRO EN VIGOR|ENTRÓ EN VIGOR|RATIFICACIONES? EN PODER|FIRMA Y RATIFICACION|El DEPOSITARIO|ENTRADA EN VIGOR,)/i;
+const lineas = [...xml.matchAll(/<w:p[ >][\s\S]*?<\/w:p>/g)].map(p => [...p[0].matchAll(/<w:t[^>]*>([^<]*)<\/w:t>/g)].map(m => m[1]).join("").replace(/\s+/g, " ").trim()).filter(s => s.length > 12).filter(s => !TRAMITE.test(s));
 const MARCAS = /<span class="(?:q|as|e|ex|om|rsm)[^"]*"[^>]*>[\s\S]*?<\/span>/g, txt = s => s.replace(MARCAS, "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
 const STOP = new Set("para,como,esta,este,será,serán,podrá,podrán,deberá,sobre,entre,desde,hasta,ante,cuando,donde,cada,todo,toda,todos,todas,pero,tendrá,tendrán,siendo,haber,hacer,solo,sino,estos,estas,otros,otras,persona,personas,derecho,derechos".split(","));
 const tok = s => [...new Set(txt(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(w => w.length >= 4 && !STOP.has(w)))];
